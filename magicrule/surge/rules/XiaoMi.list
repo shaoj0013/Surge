@@ -1,8 +1,8 @@
 # NAME: XiaoMi
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 21:57:34
-# DOMAIN-SUFFIX: 181
+# UPDATED: 2026-11-26 11:34:53
+# DOMAIN-SUFFIX: 180
 # IP-CIDR: 15
 
 DOMAIN-SUFFIX,408399.com
@@ -126,7 +126,6 @@ DOMAIN-SUFFIX,qinghedaxue.com
 DOMAIN-SUFFIX,qsb.browser.miui.srv
 DOMAIN-SUFFIX,res.mi.baidu.com
 DOMAIN-SUFFIX,restapi.amap.com
-DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,sentry.d.mi.com
 DOMAIN-SUFFIX,sentry.d.xiaomi.net
 DOMAIN-SUFFIX,shunwei.cn

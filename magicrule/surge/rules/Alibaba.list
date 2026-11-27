@@ -1,9 +1,9 @@
 # NAME: Alibaba
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 17:42:58
+# UPDATED: 2026-11-26 12:05:02
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 1470
+# DOMAIN-SUFFIX: 1471
 # IP-CIDR: 139
 # IP-CIDR6: 9
 
@@ -1116,6 +1116,7 @@ DOMAIN-SUFFIX,oss-cn-shanghai.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-shenzhen.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-wulanchabu.aliyuncs.com
 DOMAIN-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN-SUFFIX,oss-enet.aliyuncs.com
 DOMAIN-SUFFIX,oss-eu-central-1.aliyuncs.com
 DOMAIN-SUFFIX,oss-eu-west-1.aliyuncs.com
 DOMAIN-SUFFIX,oss-me-east-1.aliyuncs.com

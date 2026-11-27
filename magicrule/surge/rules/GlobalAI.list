@@ -1,9 +1,9 @@
 # NAME: GlobalAI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-20 17:23:49
+# UPDATED: 2026-11-26 13:40:08
 # DOMAIN: 73
-# DOMAIN-SUFFIX: 347
+# DOMAIN-SUFFIX: 348
 # DOMAIN-KEYWORD: 11
 # IP-CIDR: 1
 # IP-CIDR6: 2
@@ -227,6 +227,7 @@ DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai

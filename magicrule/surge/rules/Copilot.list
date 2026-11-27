@@ -1,9 +1,9 @@
 # NAME: Copilot
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-20 17:37:06
+# UPDATED: 2026-11-26 14:04:06
 # DOMAIN: 71
-# DOMAIN-SUFFIX: 306
+# DOMAIN-SUFFIX: 307
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 1
 # IP-CIDR6: 2
@@ -204,6 +204,7 @@ DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
