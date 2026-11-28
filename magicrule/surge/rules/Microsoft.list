@@ -1,12 +1,13 @@
 # NAME: Microsoft
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:34:06
-# DOMAIN: 124
+# UPDATED: 2026-11-28 00:15:24
+# DOMAIN: 125
 # DOMAIN-SUFFIX: 784
 # DOMAIN-KEYWORD: 4
 # USER-AGENT: 3
 
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,azure.microsoft.com
 DOMAIN,azuremarketplace.microsoft.com

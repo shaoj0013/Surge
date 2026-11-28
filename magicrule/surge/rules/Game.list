@@ -1,9 +1,9 @@
 # NAME: Game
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-26 15:29:50
+# UPDATED: 2026-11-28 02:25:15
 # DOMAIN: 125
-# DOMAIN-SUFFIX: 1163
+# DOMAIN-SUFFIX: 1164
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 12
 
@@ -436,6 +436,7 @@ DOMAIN-SUFFIX,fabricmc.net
 DOMAIN-SUFFIX,faceit-cdn.net
 DOMAIN-SUFFIX,faceit.com
 DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,fce.gg
 DOMAIN-SUFFIX,feihuo.com
 DOMAIN-SUFFIX,ffbuddy.com
 DOMAIN-SUFFIX,ficgs.com
