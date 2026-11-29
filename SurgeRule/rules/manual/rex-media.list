@@ -1,0 +1,14 @@
+# UPDATED: 2026-11-15 06:16:28 UTC+8
+# NAME: rex
+# GROUP: rex-media
+# SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
+# MERGED: 手工维护 (无上游来源)
+# EXTRA: 7 条手工补充
+# RULES: 7
+DOMAIN-SUFFIX,uhdnow.com
+DOMAIN-SUFFIX,uhdgo.com
+DOMAIN-SUFFIX,lilyemby.app
+DOMAIN-SUFFIX,lilyemby.com
+DOMAIN-SUFFIX,lilyemby.xyz
+DOMAIN-SUFFIX,jiedaibao.gs
+DOMAIN-SUFFIX,lumenvids.com

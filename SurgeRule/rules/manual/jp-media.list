@@ -1,0 +1,43 @@
+# UPDATED: 2026-11-15 06:16:28 UTC+8
+# NAME: 日本节点
+# GROUP: jp-media
+# SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
+# MERGED: 手工维护 (无上游来源)
+# EXTRA: 36 条手工补充
+# RULES: 36
+DOMAIN-SUFFIX,dmm.co.jp
+DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,javtrailers.com
+DOMAIN-SUFFIX,javdb.com
+DOMAIN-SUFFIX,jdforrepam.com
+DOMAIN-SUFFIX,jdbstatic.com
+DOMAIN-SUFFIX,spfcas.com
+DOMAIN-SUFFIX,memojav.com
+DOMAIN-SUFFIX,memojav.org
+DOMAIN-SUFFIX,javp.cc
+DOMAIN-SUFFIX,javp.cc.cd
+DOMAIN-SUFFIX,javrate.com
+DOMAIN-SUFFIX,startspoint.com
+DOMAIN-SUFFIX,dandanplay.net
+DOMAIN-SUFFIX,wsrv.nl
+DOMAIN-SUFFIX,jable.tv
+DOMAIN-SUFFIX,missav.media
+DOMAIN-SUFFIX,missav.ws
+DOMAIN-SUFFIX,missav.fans
+DOMAIN-SUFFIX,missav.ai
+DOMAIN-SUFFIX,mrstcdn.store
+DOMAIN-SUFFIX,netflav5.com
+DOMAIN-SUFFIX,123av.com
+DOMAIN-SUFFIX,tangxinvlog.app
+DOMAIN-SUFFIX,kanav.ad
+DOMAIN-SUFFIX,quanyuanhj.com
+DOMAIN-SUFFIX,getav.net
+DOMAIN-SUFFIX,javplayer.cc
+DOMAIN-SUFFIX,deepfreespace.site
+DOMAIN-SUFFIX,alonestreaming.com
+DOMAIN-SUFFIX,huangguoai.com
+DOMAIN-SUFFIX,pic.drleao.cn
+DOMAIN-SUFFIX,rlhjeyuvw.cc
+DOMAIN,rex.openharbor.dpdns.org
+DOMAIN-KEYWORD,javday
+DOMAIN-KEYWORD,surrit

@@ -6,8 +6,8 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 791 个 |
-| 规则条数 | 1,276,158 条 |
+| 规则文件 | 795 个 |
+| 规则条数 | 1,276,260 条 |
 | 体积 | 34 MB |
 
 ## 上游来源
@@ -19,6 +19,7 @@
 | **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 24 | 716,464 | 中等覆盖自维护, 两种格式各一份 |
 | **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
 | **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
+| **手工维护** | 仓库根目录 | 4 | 102 | 没有上游来源, 自己维护的规则集 (见下) |
 
 ### 选型思路
 
@@ -47,7 +48,8 @@
     │   │   ├── ruleset/     # RULE-SET 格式
     │   │   └── domainset/   # DOMAIN-SET 格式
     │   ├── iRingo/          # News / PrivateRelay / Siri
-    │   └── GetSomeFries/    # ASN.China / ASN.Telegram / HTTPDNS.Block
+    │   ├── GetSomeFries/    # ASN.China / ASN.Telegram / HTTPDNS.Block
+    │   └── manual/          # 手工维护的规则集 (抓取器每次自动同步)
     └── tools/
         └── fetch_surgerule.py
 
@@ -101,6 +103,24 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 目录名已经标明了格式 (`domainset/` vs `non_ip/`、`ip/`、`ruleset/`),
 `catalog.json` 里每个文件也有 `format` 字段。
 
+## 手工维护的规则集
+
+`rules/manual/` 下这 4 个文件没有上游来源, 是自己维护的:
+
+| 文件 | 规则数 | 内容 |
+| --- | --- | --- |
+| `jp-media.list` | 36 | 日本节点 |
+| `Apple-Push.list` | 19 | Apple 全球推送与基础服务 |
+| `rex-media.list` | 7 | rex |
+| `emby-media.list` | 40 | emby |
+
+**正本在仓库根目录** (`jp-media.list` 等), 因为 Surge 配置按那个路径引用
+(`raw.githubusercontent.com/.../Surge/refs/heads/main/jp-media.list`)。
+`rules/manual/` 只是副本, 抓取器每次运行都会重新同步一遍, 两边不会不一致。
+
+抓取器不会碰这些文件的内容 —— 它只负责搬运, 以及在根目录删掉某个文件时
+把副本一并清掉。上游同步过来的规则和手工规则互不干扰。
+
 ## 更新方式
 
 ### GitHub Actions (在用)
@@ -126,6 +146,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
   每个仓库都重新列很快就用光了;
 - 带 token 请求 (CI 用 `GITHUB_TOKEN`, 本机用 `gh` 登录的凭据);
 - **内容没变就不动文件**, 免得每次都产生一次无意义的时间戳 diff;
+- 仓库根目录的手工规则集自动同步到 `rules/manual/`, 且清理上游文件时不会误删;
 - 路径映射撞名检查 —— 两个上游文件写到同一个本地路径会直接报错,
   不会让规则集悄悄少一半;
 - 抓完核对索引与磁盘是否对得上。

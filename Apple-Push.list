@@ -2,7 +2,7 @@
 # NAME: Apple Push
 # GROUP: Apple-Push
 # MERGED: Apple
-# SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule
+# SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
 # EXTRA: 4 条手工补充
 # RULES: 19
 DOMAIN,init-p01md-lb.push-apple.com.akadns.net

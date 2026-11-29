@@ -1,6 +1,6 @@
 {
- "rule_count": 791,
- "total_entry_count": 1276158,
+ "rule_count": 795,
+ "total_entry_count": 1276260,
  "sources": [
   {
    "name": "GetSomeFries",
@@ -31,6 +31,11 @@
    "name": "iRingo",
    "file_count": 3,
    "entry_count": 15
+  },
+  {
+   "name": "手工维护",
+   "file_count": 4,
+   "entry_count": 102
   }
  ],
  "rules": [
@@ -6522,6 +6527,59 @@
    "size": 16785,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/tld-not-cn.txt",
    "unsupported_types": []
+  },
+  {
+   "path": "rules/manual/Apple-Push.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 19,
+   "size": 958,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN": 10,
+    "DOMAIN-SUFFIX": 9
+   }
+  },
+  {
+   "path": "rules/manual/emby-media.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 40,
+   "size": 1256,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN-SUFFIX": 35,
+    "DOMAIN": 2,
+    "DOMAIN-KEYWORD": 3
+   }
+  },
+  {
+   "path": "rules/manual/jp-media.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 36,
+   "size": 1199,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN-SUFFIX": 33,
+    "DOMAIN": 1,
+    "DOMAIN-KEYWORD": 2
+   }
+  },
+  {
+   "path": "rules/manual/rex-media.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 7,
+   "size": 420,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN-SUFFIX": 7
+   }
   },
   {
    "path": "rules/Sukka/domainset/apple_cdn.conf",

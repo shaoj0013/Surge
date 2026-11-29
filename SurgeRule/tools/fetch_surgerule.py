@@ -35,6 +35,13 @@ WORKERS = 12
 # 每个仓库都重新列目录很快就用完了 —— 缓存几小时足够。
 TREE_TTL = 6 * 3600
 
+# 手工维护的规则集: 文件放在仓库根目录 (用户的 Surge 配置按那个路径引用),
+# 这里每次抓取都同步一份到 rules/manual/。
+# 这些文件没有上游来源, 抓取器不碰它们的内容, 只负责搬运。
+MANUAL_FILES = ("jp-media.list", "Apple-Push.list",
+                "rex-media.list", "emby-media.list")
+MANUAL_DIR = Path("rules") / "manual"
+
 # Surge 能识别的规则行类型。URL-REGEX / PROCESS-NAME 也认,
 # 上游本来就提供, 不做剔除。
 SUPPORTED_SURGE = {
@@ -440,7 +447,10 @@ def fetch_source(source, downloader, out_dir, dry_run=False):
 
 
 def prune(out_dir, keep):
-    """删掉上游已经不再提供的文件。"""
+    """删掉上游已经不再提供的文件。
+
+    rules/manual/ 是手工维护的, 不归上游管 —— 跳过。
+    """
     rules_dir = out_dir / "rules"
     if not rules_dir.exists():
         return []
@@ -448,6 +458,8 @@ def prune(out_dir, keep):
     removed = []
     for path in sorted(rules_dir.rglob("*")):
         if not path.is_file():
+            continue
+        if MANUAL_DIR in path.relative_to(out_dir).parents:
             continue
         rel = str(path.relative_to(out_dir))
         if rel not in keep_names:
@@ -457,6 +469,63 @@ def prune(out_dir, keep):
         if path.is_dir() and not any(path.iterdir()):
             path.rmdir()
     return removed
+
+
+def sync_manual(out_dir, dry_run=False):
+    """把仓库根目录的手工规则集同步到 rules/manual/。
+
+    根目录那几个文件是用户 Surge 配置直接引用的, 不能挪走;
+    这里留一份副本, 让 rules/ 下能一次凑齐所有规则集。
+    """
+    root = out_dir.parent
+    target_dir = out_dir / MANUAL_DIR
+    copied = []
+    for name in MANUAL_FILES:
+        src = root / name
+        if not src.exists():
+            log(f"手工规则 {name} 不在仓库根目录, 跳过")
+            continue
+        payload = src.read_bytes()
+        dst = target_dir / name
+        changed = not dst.exists() or dst.read_bytes() != payload
+        copied.append((name, changed))
+        if changed and not dry_run:
+            target_dir.mkdir(parents=True, exist_ok=True)
+            dst.write_bytes(payload)
+    if not dry_run:
+        # 根目录删掉的文件, 这里也要跟着删
+        if target_dir.exists():
+            for path in sorted(target_dir.glob("*.list")):
+                if path.name not in MANUAL_FILES:
+                    path.unlink()
+    changed = [name for name, is_changed in copied if is_changed]
+    log(f"手工规则集: {len(copied)} 个, 更新 {len(changed)} 个")
+    return copied
+
+
+def manual_entries(out_dir):
+    """手工规则集的索引条目。"""
+    out = []
+    target_dir = out_dir / MANUAL_DIR
+    if not target_dir.exists():
+        return out
+    for path in sorted(target_dir.glob("*.list")):
+        payload = path.read_bytes()
+        entries = parse_ruleset(payload)
+        counts = {}
+        for kind, _value in entries:
+            counts[kind] = counts.get(kind, 0) + 1
+        out.append({
+            "path": str(path.relative_to(out_dir)),
+            "source": "手工维护",
+            "format": "ruleset",
+            "entry_count": len(entries),
+            "size": len(payload),
+            "upstream": "",
+            "unsupported_types": [],
+            "type_counts": counts,
+        })
+    return out
 
 
 def build_catalog(entries, out_dir):
@@ -519,6 +588,8 @@ def main():
 
     if not args.dry_run:
         removed = prune(out_dir, [e["path"] for e in entries])
+        sync_manual(out_dir)
+        entries = entries + manual_entries(out_dir)
         catalog = build_catalog(entries, out_dir)
         log(f"catalog: {catalog['rule_count']} 个文件, "
             f"{catalog['total_entry_count']} 条规则")
