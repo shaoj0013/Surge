@@ -1,0 +1,139 @@
+# SurgeRule — 自托管 Surge 规则集
+
+从五个主流上游同步下来的 Surge 规则集, 统一收在 `rules/` 下, 每天自动更新一次。
+和之前那份 MagicRule 聚合不同: 这里每个文件都是上游原生产物, 不做改写,
+只用目录结构区分「哪种格式、哪个来源」。
+
+| 指标 | 数值 |
+| --- | --- |
+| 规则文件 | 791 个 |
+| 规则条数 | 1,276,158 条 |
+| 体积 | 34 MB |
+
+## 上游来源
+
+| 源 | 上游仓库 | 文件数 | 条数 | 定位 |
+| --- | --- | --- | --- | --- |
+| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 404,892 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
+| **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **全量分区**。按单个 App / 服务切分, 覆盖最细 |
+| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 24 | 716,464 | 中等覆盖自维护, 两种格式各一份 |
+| **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
+| **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
+
+### 选型思路
+
+主力用 Sukka: 它按 Surge 引擎特性深度优化, 拒绝类规则默认走 `DOMAIN-SET` 格式 ——
+只含域名、不触发 DNS 解析、内存占用低, 也不需要正则。blackmatrix7 负责补齐
+「某个 App 要单独走哪条线路」这种细粒度需求。iRingo 叠加在美区 Apple ID 场景上。
+
+### 没有收录的部分
+
+- blackmatrix7 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` 大合集:
+  单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
+- blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
+- Loyalsoldier / iRingo / GetSomeFries 的 `.yaml` 文件: Clash 格式, Surge 用不了。
+
+## 目录结构
+
+    SurgeRule/
+    ├── catalog.json    # 结构化索引 (每个文件的来源、格式、条数、上游地址)
+    ├── rules/
+    │   ├── Sukka/
+    │   │   ├── domainset/   # DOMAIN-SET 格式 (裸域名, 一行一个)
+    │   │   ├── non_ip/      # RULE-SET 格式 (不含 IP, 不触发 DNS 解析)
+    │   │   └── ip/          # RULE-SET 格式 (含 IP, 会触发 DNS 解析)
+    │   ├── blackmatrix7/   # 按 App / 服务分区, 目录层级与上游一致
+    │   ├── Loyalsoldier/
+    │   │   ├── ruleset/     # RULE-SET 格式
+    │   │   └── domainset/   # DOMAIN-SET 格式
+    │   ├── iRingo/          # News / PrivateRelay / Siri
+    │   └── GetSomeFries/    # ASN.China / ASN.Telegram / HTTPDNS.Block
+    └── tools/
+        └── fetch_surgerule.py
+
+## 在 Surge 中使用
+
+本仓库的 raw 地址可以直接用, 在配置里引用:
+
+    [Rule]
+    # --- 广告 / 隐私 (DOMAIN-SET, 拒绝匹配, 不触发 DNS 解析) ---
+    DOMAIN-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/domainset/reject.conf,REJECT
+    DOMAIN-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/domainset/reject_extra.conf,REJECT
+
+    # --- 非 IP 规则 (国内直连 / 国外代理) ---
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/non_ip/domestic.conf,DIRECT
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/non_ip/global.conf,Proxy
+
+    # --- IP 规则放最后 ---
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/ip/domestic.conf,DIRECT
+
+    # --- 按 App 细分 ---
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/blackmatrix7/YouTube/YouTube.list,Proxy
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/blackmatrix7/Netflix/Netflix.list,Proxy
+
+    # --- 美区 Apple ID 相关 ---
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/iRingo/News/News.list,Proxy
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/iRingo/PrivateRelay/iCloud.PrivateRelay.list,Proxy
+
+## 加载顺序 (重要)
+
+**必须把 `domainset` 和 `non_ip` 放在所有 `ip` 规则之前**, 没有例外。
+
+Surge 按顺序匹配规则。只要任何一个 `ip` 规则组排在 `domainset` / `non_ip` 之前,
+命中 IP 规则时就会触发 DNS 解析, **DNS 污染保护直接失效** —— 你会直接暴露在 GFW 的
+污染下面。所以:
+
+1. `DOMAIN-SET` (全部)
+2. `RULE-SET` 里的非 IP 规则 (全部)
+3. 你自己写的 `DOMAIN` / `DOMAIN-SUFFIX` / `DOMAIN-KEYWORD`
+4. `RULE-SET` 里的 IP 规则
+5. 你自己写的 `IP-CIDR` / `IP-CIDR6` / `IP-ASN` / `GEOIP`
+
+Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为了让这个顺序一眼能看出来。
+
+## 两种格式怎么区分
+
+| 格式 | 长什么样 | 用哪个指令 |
+| --- | --- | --- |
+| `domainset` | 裸域名, 一行一个, 没有类型前缀 | `DOMAIN-SET,` |
+| `ruleset` | `类型,值`, 比如 `DOMAIN-SUFFIX,example.com` | `RULE-SET,` |
+
+目录名已经标明了格式 (`domainset/` vs `non_ip/`、`ip/`、`ruleset/`),
+`catalog.json` 里每个文件也有 `format` 字段。
+
+## 更新方式
+
+### GitHub Actions (在用)
+
+`.github/workflows/surgerule.yml` 每天 **18:23 UTC**(北京时间 02:23)自动跑一次:
+
+- 抓取 → 内容变了才 commit + push, 没变就不产生提交
+- 也可以在 Actions 页面手动触发
+- 每次运行的摘要写进该次 workflow 的 Summary
+
+### 本机手动跑
+
+    cd SurgeRule
+    python3 tools/fetch_surgerule.py              # 抓取并写盘
+    python3 tools/fetch_surgerule.py --dry-run    # 只报告将要发生的变更
+    python3 tools/fetch_surgerule.py --source Sukka   # 只处理某一个源
+
+`.work/` 是下载缓存 (按来源 URL 存) 和 GitHub 目录树缓存, 不入库。
+
+抓取器做的几件事:
+
+- 目录树用 GitHub API 列, **缓存 6 小时** —— 未认证时 tree API 只有 60 次/小时,
+  每个仓库都重新列很快就用光了;
+- 带 token 请求 (CI 用 `GITHUB_TOKEN`, 本机用 `gh` 登录的凭据);
+- **内容没变就不动文件**, 免得每次都产生一次无意义的时间戳 diff;
+- 路径映射撞名检查 —— 两个上游文件写到同一个本地路径会直接报错,
+  不会让规则集悄悄少一半;
+- 抓完核对索引与磁盘是否对得上。
+
+## 说明
+
+- 规则内容全部来自上游各公开仓库, 本目录只做聚合; 唯一的加工是排序 + 去重 +
+  剔除 Surge 不认识的行类型 (当前 0 条)
+- 各上游的许可证跟随其仓库本身 (Sukka 是 AGPL-3.0, `List/ip/china_ip.conf` 是 CC BY-SA 2.0)
+- 上游新增 / 删除文件后, 下一次运行会自动同步 (目录树缓存过期后重新列)
+

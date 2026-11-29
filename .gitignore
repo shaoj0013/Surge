@@ -1,5 +1,5 @@
-# 抓取过程中的 manifest 缓存, 不入库
-magicrule/.work/
+# 抓取过程中的下载缓存和目录树缓存, 不入库
+SurgeRule/.work/
 
 # macOS
 .DS_Store

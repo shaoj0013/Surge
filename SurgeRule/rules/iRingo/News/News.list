@@ -1,0 +1,6 @@
+# > News
+
+DOMAIN,apple.comscoreresearch.com
+DOMAIN,news-edge.apple.com
+DOMAIN,news-events.apple.com
+URL-REGEX,^https?:\/\/news-assets\.apple\.com\/(audio-narrative|podcast\/audio)\/.*

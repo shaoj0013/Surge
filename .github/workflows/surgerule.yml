@@ -1,0 +1,68 @@
+name: 定时更新 SurgeRule 规则集
+
+on:
+  schedule:
+    # 每天 18:23 UTC = 北京时间 02:23。
+    # 选在凌晨低峰: 避开整点 (GitHub 定时任务在整点最容易排队),
+    # 也避开欧美白天的工作时段 —— 实测故障积压的调度会延后数小时才跑。
+    - cron: "23 18 * * *"
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 只更新指定的源 (留空 = 全部)
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: surgerule-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: 抓取规则
+        env:
+          # tree API 未认证时限流 60 次/小时, 几个仓库就吃光了
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -o pipefail
+          ARGS=""
+          if [ -n "${{ inputs.source }}" ]; then ARGS="$ARGS --source ${{ inputs.source }}"; fi
+          python3 SurgeRule/tools/fetch_surgerule.py $ARGS 2>&1 | tee /tmp/fetch.log
+
+      - name: 提交变更
+        run: |
+          if [ -z "$(git status --porcelain -- SurgeRule)" ]; then
+            echo "规则无变化, 不提交"
+            exit 0
+          fi
+
+          SUMMARY=$(grep -E '^(完成|catalog)' /tmp/fetch.log | tr '\n' ' ' | sed 's/  */ /g')
+          git config user.name "surgerule-bot"
+          git config user.email "surgerule-bot@users.noreply.github.com"
+          git add SurgeRule
+          git commit -m "chore(surgerule): 自动更新规则集" -m "$SUMMARY"
+          git push
+
+      - name: 变更摘要
+        if: always()
+        run: |
+          {
+            echo "### SurgeRule 自动更新"
+            echo ""
+            echo '```'
+            grep -E '^(完成|catalog|  [A-Za-z])' /tmp/fetch.log | head -20 || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
