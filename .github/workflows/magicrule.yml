@@ -13,7 +13,7 @@ on:
         type: boolean
         default: false
       fast:
-        description: 快速模式 (按 rule_updated_at 预筛, 省流量但可能漏更新)
+        description: 快速模式 (条件请求, 服务器说没变就不重下正文)
         type: boolean
         default: false
 

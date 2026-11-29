@@ -681,7 +681,7 @@ def main():
     parser.add_argument("client", nargs="?", default="Surge", help="客户端名称, 默认 Surge")
     parser.add_argument("--force", action="store_true", help="忽略缓存, 全量重抓")
     parser.add_argument("--fast", action="store_true",
-                        help="只抓上游标记为已更新的规则, 省流量但可能漏更新")
+                        help="条件请求: 带 ETag / Last-Modified 问一次, 没变就不重下正文")
     parser.add_argument("--dry-run", action="store_true",
                         help="只报告将要发生的变更, 不写盘")
     args = parser.parse_args()
