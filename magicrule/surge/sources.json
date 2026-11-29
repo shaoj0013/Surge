@@ -324,14 +324,6 @@
      }
     ]
    },
-   "AdGuardSDNSFilterDirect": {
-    "sources": [
-     {
-      "kind": "v2fly",
-      "file": "segment"
-     }
-    ]
-   },
    "Adidas": {
     "sources": [
      {
@@ -383,32 +375,12 @@
    "Advertising": {
     "sources": [
      {
-      "kind": "v2fly",
-      "file": "segment"
-     },
-     {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list"
      },
      {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list"
      },
      {
       "kind": "text",
@@ -419,20 +391,8 @@
    "AdvertisingLite": {
     "sources": [
      {
-      "kind": "v2fly",
-      "file": "supersonic"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list"
-     },
-     {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/AdRule.list"
-     },
-     {
-      "kind": "text",
-      "url": "https://ruleset.skk.moe/List/non_ip/reject.conf"
      }
     ]
    },
@@ -849,10 +809,6 @@
      {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml"
-     },
-     {
-      "kind": "text",
-      "url": "https://ruleset.skk.moe/List/non_ip/apple_services.conf"
      }
     ]
    },
@@ -1902,10 +1858,6 @@
    },
    "China": {
     "sources": [
-     {
-      "kind": "v2fly",
-      "file": "sakurafrp"
-     },
      {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list"
@@ -5800,10 +5752,6 @@
      },
      {
       "kind": "text",
-      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list"
-     },
-     {
-      "kind": "text",
       "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list"
      }
     ]
@@ -9092,11 +9040,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "ookla-speedtest"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml"
+      "file": "speedtest"
      }
     ]
    },
@@ -9645,10 +9589,6 @@
      {
       "kind": "v2fly",
       "file": "qcloud"
-     },
-     {
-      "kind": "text",
-      "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Tencent.list"
      },
      {
       "kind": "text",
@@ -11020,7 +10960,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "mojang"
+      "file": "bethesda"
      },
      {
       "kind": "text",

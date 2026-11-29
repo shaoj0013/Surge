@@ -135,6 +135,24 @@ def local_entries(path):
     return parse_typed(path.read_bytes())
 
 
+def v2fly_direct_count(data_dir, name):
+    """文件里自己定义了多少条 (不算 include: 进来的)。
+
+    v2fly 里有 google-gemini 这种纯转发文件, 展开后和 google-deepmind 一模一样,
+    挑来源时要用这个把"真身"选出来, 不然同一份内容每次挑到的来源都不一样。
+    """
+    path = data_dir / name
+    if not path.is_file():
+        return 0
+    count = 0
+    for raw in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or line.startswith("include:"):
+            continue
+        count += 1
+    return count
+
+
 def github_tree(repo, branch):
     """列仓库里的规则文件, 返回 (文件名归一化, raw 地址) 列表。
 
@@ -185,6 +203,8 @@ def build():
     expanded = {}
     for name in v2_files:
         expanded[name] = set(parse_v2fly(data_dir, name))
+    direct_counts = {name: v2fly_direct_count(data_dir, name)
+                     for name in v2_files}
     # 反向索引: 域名 -> 候选分类文件
     inverted = {}
     for name, entries in expanded.items():
@@ -194,13 +214,16 @@ def build():
 
     provider_urls = sorted({p for ps in provider_of.values() for p in ps})
     provider_cache = {}
+    provider_norm = {}
 
     def load_provider(url):
         if url not in provider_cache:
             try:
                 provider_cache[url] = set(parse_typed(curl_bytes(url)))
+                provider_norm[url] = normalized_set(provider_cache[url])
             except Exception:
                 provider_cache[url] = None
+                provider_norm[url] = set()
         return provider_cache[url]
 
     log(f"抓取 {len(provider_urls)} 个 provider 源")
@@ -214,18 +237,29 @@ def build():
     incomplete = []
     by_name = {re.sub(r"[^a-z0-9]", "", name.lower()): name for name in v2_files}
 
-    def source_ratio(entries, local, local_domains):
+    def source_ratio(entries, local, local_domains, entries_norm=None,
+                     local_norm=None):
         """来源内容有多大比例真的出现在规则里 —— 上游会按规则挑来源, 不是全都要。"""
         if not entries:
             return 0.0
         # 按归一化后的值比: 中文域名和 punycode 是同一个域名, 不然会误判。
-        entries_norm = normalized_set(entries)
-        hit = len(entries_norm & normalized_set(local))
-        if hit / len(entries) >= 0.9:
+        if entries_norm is None:
+            entries_norm = normalized_set(entries)
+        if local_norm is None:
+            local_norm = normalized_set(local)
+        hit = len(entries_norm & local_norm)
+        # 除了"来源里有多少落在规则里", 还得看"来源盖住了规则多少" ——
+        # 光看占比会被大规则骗: 几千个域名凑巧都在规则里, 占比是 100%,
+        # 但它对这个规则其实一点贡献都没有。
+        min_cover = max(1, len(local) * 0.01)
+        if hit / len(entries) >= 0.9 and hit >= min_cover:
             return hit / len(entries)
         # 类型对不上时退回按域名比
-        src_domains = {normalize_value(v) for _, v in entries}
-        return len(src_domains & local_domains) / len(src_domains)
+        src_domains = {value for _, value in entries_norm}
+        dom_hit = len(src_domains & local_domains)
+        if dom_hit / len(src_domains) < 0.9 or dom_hit < min_cover:
+            return 0.0
+        return dom_hit / len(src_domains)
 
     # 已有映射先校验: 还能覆盖住当前内容就沿用, 避免每次重跑都重新推导。
     existing_path = ROOT / "surge" / "sources.json"
@@ -258,6 +292,7 @@ def build():
 
     for name in names:
         local = set(local_entries(rules_dir / f"{name}.list"))
+        local_norm = normalized_set(local)
         local_domains = {normalize_value(v) for _, v in local}
         providers = [p for p in provider_of.get(name, [])
                      if p != V2FLY_ROOT_URL]
@@ -267,7 +302,7 @@ def build():
             union = set()
             for source in kept:
                 union |= source_entries_of(source)
-            if union and len(normalized_set(union) & normalized_set(local)) \
+            if union and len(normalized_set(union) & local_norm) \
                     / max(1, len(local)) >= 0.99:
                 mapping[name] = {"sources": kept}
                 stats["沿用"] = stats.get("沿用", 0) + 1
@@ -278,7 +313,9 @@ def build():
             entries = provider_cache.get(url)
             if not entries:
                 continue
-            if source_ratio(entries, local, local_domains) >= 0.9:
+            if source_ratio(entries, local, local_domains,
+                            entries_norm=provider_norm.get(url),
+                            local_norm=local_norm) >= 0.9:
                 sources.append({"kind": "text", "url": url})
 
         # v2fly 分类文件: 选内容确实出现在规则里的那个。
@@ -286,14 +323,19 @@ def build():
         for domain in local_domains:
             candidates |= inverted.get(domain, set())
         best = None
-        for candidate in candidates:
+        for candidate in sorted(candidates):
             entries = expanded[candidate]
-            ratio = source_ratio(entries, local, local_domains)
+            ratio = source_ratio(entries, local, local_domains,
+                                 local_norm=local_norm)
             if ratio < 0.9:
                 continue
-            cover = len(entries & local)
-            if best is None or (ratio, cover) > (best[1], best[2]):
-                best = (candidate, ratio, cover)
+            cover = len(normalized_set(entries) & local_norm)
+            # 打平时挑"真身" (自己定义了条目的那个), 再按文件名定序 —— 同一个
+            # 候选集合在两次运行里必须挑出同一个, 否则每次都会产生一次无意义提交。
+            key = (ratio, cover, direct_counts.get(candidate, 0))
+            if best is None or key > best[1] or (
+                    key == best[1] and candidate < best[0]):
+                best = (candidate, key)
         if best:
             sources.insert(0, {"kind": "v2fly", "file": best[0]})
         if not sources:
@@ -303,7 +345,9 @@ def build():
                 entries = load_provider(url)
                 if not entries:
                     continue
-                if source_ratio(entries, local, local_domains) >= 0.9:
+                if source_ratio(entries, local, local_domains,
+                                entries_norm=provider_norm.get(url),
+                                local_norm=local_norm) >= 0.9:
                     sources.append({"kind": "text", "url": url})
                     break
         if not sources:

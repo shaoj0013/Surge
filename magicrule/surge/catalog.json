@@ -3,7 +3,7 @@
  "client": "Surge",
  "generated_at": "2026-11-28T15:58:27.991414+00:00",
  "rule_count": 1185,
- "total_line_count": 178010,
+ "total_line_count": 805606,
  "rules": [
   {
    "id": "80294b1d-d7b7-48c1-a745-7eedcfbb22f4",
@@ -265,9 +265,9 @@
    "chinese_name": "58同城",
    "description": "",
    "file": "rules/58TongCheng.list",
-   "line_count": 61,
+   "line_count": 70,
    "type_counts": {
-    "DOMAIN-SUFFIX": 61
+    "DOMAIN-SUFFIX": 70
    },
    "rule_updated_at": "2026-11-28T18:23:18+08:00",
    "rebuilt": true,
@@ -579,16 +579,16 @@
    "chinese_name": "AdGuardS DNS Filter Direct",
    "description": "AdGuard DNS Filter 中的例外规则，现在单独作为Direct文件。\r\n\r\n请将其放到AdGuard DNS Filter规则之前进行放行。",
    "file": "rules/AdGuardSDNSFilterDirect.list",
-   "line_count": 4,
+   "line_count": 194683,
    "type_counts": {
-    "DOMAIN-SUFFIX": 4
+    "DOMAIN": 194605,
+    "DOMAIN-SUFFIX": 4,
+    "IP-CIDR": 74
    },
    "rule_updated_at": "2026-11-28T23:56:15+08:00",
-   "rebuilt": true,
+   "rebuilt": false,
    "providers": [],
-   "v2fly": [
-    "segment"
-   ],
+   "v2fly": [],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/1eb94324-e043-4a8b-af95-521d3e950bda"
   },
   {
@@ -662,27 +662,24 @@
    "chinese_name": "去广告",
    "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
    "file": "rules/Advertising.list",
-   "line_count": 53487,
+   "line_count": 247536,
    "type_counts": {
-    "DOMAIN": 12,
-    "DOMAIN-KEYWORD": 25,
-    "DOMAIN-SUFFIX": 53318,
-    "IP-CIDR": 132
+    "DOMAIN": 17704,
+    "DOMAIN-SUFFIX": 228584,
+    "DOMAIN-KEYWORD": 208,
+    "USER-AGENT": 1,
+    "IP-CIDR": 1018,
+    "IP-CIDR6": 6,
+    "IP-ASN": 15
    },
    "rule_updated_at": "",
    "rebuilt": true,
    "providers": [
     "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list",
     "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
-    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
-    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list",
-    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list",
-    "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list",
     "https://raw.githubusercontent.com/scomper/surge-list/master/reject.list"
    ],
-   "v2fly": [
-    "segment"
-   ],
+   "v2fly": [],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/f3516347-4a0b-4b18-bde8-1e2b50374df8"
   },
   {
@@ -691,24 +688,20 @@
    "chinese_name": "去广告精简版",
    "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
    "file": "rules/AdvertisingLite.list",
-   "line_count": 9111,
+   "line_count": 182436,
    "type_counts": {
-    "DOMAIN": 71,
-    "DOMAIN-KEYWORD": 164,
-    "DOMAIN-SUFFIX": 8640,
-    "IP-CIDR": 232,
+    "DOMAIN": 22853,
+    "DOMAIN-SUFFIX": 159186,
+    "DOMAIN-KEYWORD": 163,
+    "IP-CIDR": 230,
     "IP-CIDR6": 4
    },
    "rule_updated_at": "",
    "rebuilt": true,
    "providers": [
-    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list",
-    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/AdRule.list",
-    "https://ruleset.skk.moe/List/non_ip/reject.conf"
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/AdRule.list"
    ],
-   "v2fly": [
-    "supersonic"
-   ],
+   "v2fly": [],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/96b1c745-cbb5-463d-90e4-687fae3954e3"
   },
   {
@@ -939,9 +932,10 @@
    "chinese_name": "阿里巴巴",
    "description": "",
    "file": "rules/Alibaba.list",
-   "line_count": 1386,
+   "line_count": 1624,
    "type_counts": {
-    "DOMAIN-SUFFIX": 1238,
+    "DOMAIN": 5,
+    "DOMAIN-SUFFIX": 1471,
     "IP-CIDR": 139,
     "IP-CIDR6": 9
    },
@@ -998,9 +992,10 @@
    "chinese_name": "阿里云",
    "description": "",
    "file": "rules/Aliyun.list",
-   "line_count": 89,
+   "line_count": 101,
    "type_counts": {
-    "DOMAIN-SUFFIX": 89
+    "DOMAIN": 4,
+    "DOMAIN-SUFFIX": 97
    },
    "rule_updated_at": "2026-11-28T18:25:09+08:00",
    "rebuilt": true,
@@ -1091,13 +1086,13 @@
    "chinese_name": "Amazon",
    "description": "",
    "file": "rules/Amazon.list",
-   "line_count": 247,
+   "line_count": 282,
    "type_counts": {
-    "DOMAIN": 14,
+    "DOMAIN": 21,
+    "DOMAIN-SUFFIX": 241,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 213,
-    "IP-CIDR": 17,
-    "USER-AGENT": 2
+    "USER-AGENT": 2,
+    "IP-CIDR": 17
    },
    "rule_updated_at": "2026-11-28T18:29:08+08:00",
    "rebuilt": true,
@@ -1140,8 +1135,8 @@
    "line_count": 27,
    "type_counts": {
     "DOMAIN": 5,
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 19,
+    "DOMAIN-KEYWORD": 1,
     "USER-AGENT": 2
    },
    "rule_updated_at": "2026-11-28T18:18:12+08:00",
@@ -1251,9 +1246,10 @@
    "chinese_name": "Android 应用下载",
    "description": "",
    "file": "rules/AndroidDownload.list",
-   "line_count": 6,
+   "line_count": 15,
    "type_counts": {
-    "DOMAIN-SUFFIX": 6
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 14
    },
    "rule_updated_at": "2026-11-28T18:25:01+08:00",
    "rebuilt": true,
@@ -1516,11 +1512,14 @@
    "chinese_name": "Apple",
    "description": "",
    "file": "rules/Apple.list",
-   "line_count": 343,
+   "line_count": 2077,
    "type_counts": {
-    "DOMAIN": 50,
-    "DOMAIN-SUFFIX": 283,
-    "IP-CIDR": 10
+    "DOMAIN": 283,
+    "DOMAIN-SUFFIX": 1771,
+    "DOMAIN-KEYWORD": 5,
+    "USER-AGENT": 5,
+    "IP-CIDR": 10,
+    "IP-CIDR6": 3
    },
    "rule_updated_at": "2026-11-28T18:24:51+08:00",
    "rebuilt": true,
@@ -1528,8 +1527,7 @@
     "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Apple.yaml",
     "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
     "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/apple.txt",
-    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml",
-    "https://ruleset.skk.moe/List/non_ip/apple_services.conf"
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml"
    ],
    "v2fly": [
     "itunes"
@@ -1544,8 +1542,8 @@
    "file": "rules/Apple APNs.list",
    "line_count": 12,
    "type_counts": {
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 2,
+    "DOMAIN-KEYWORD": 1,
     "IP-CIDR": 5,
     "IP-CIDR6": 4
    },
@@ -1778,10 +1776,10 @@
    "file": "rules/AppleProxy.list",
    "line_count": 64,
    "type_counts": {
-    "DOMAIN": 30,
-    "DOMAIN-SUFFIX": 28,
-    "IP-CIDR": 1,
-    "USER-AGENT": 5
+    "DOMAIN": 33,
+    "DOMAIN-SUFFIX": 25,
+    "USER-AGENT": 5,
+    "IP-CIDR": 1
    },
    "rule_updated_at": "2026-11-28T18:20:28+08:00",
    "rebuilt": true,
@@ -1822,9 +1820,10 @@
    "chinese_name": "Apple 更新服务",
    "description": "",
    "file": "rules/AppleUpdate.list",
-   "line_count": 21,
+   "line_count": 97,
    "type_counts": {
-    "DOMAIN-SUFFIX": 21
+    "DOMAIN": 66,
+    "DOMAIN-SUFFIX": 31
    },
    "rule_updated_at": "2026-11-28T18:19:18+08:00",
    "rebuilt": true,
@@ -3180,13 +3179,11 @@
    "chinese_name": "字节跳动",
    "description": "",
    "file": "rules/ByteDance.list",
-   "line_count": 708,
+   "line_count": 1067,
    "type_counts": {
-    "DOMAIN": 4,
-    "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 701,
-    "IP-CIDR": 1,
-    "USER-AGENT": 1
+    "DOMAIN": 29,
+    "DOMAIN-SUFFIX": 1037,
+    "IP-CIDR": 1
    },
    "rule_updated_at": "2026-11-28T18:24:56+08:00",
    "rebuilt": true,
@@ -3374,9 +3371,10 @@
    "chinese_name": "CA证书机构",
    "description": "",
    "file": "rules/CAS.list",
-   "line_count": 74,
+   "line_count": 259,
    "type_counts": {
-    "DOMAIN-SUFFIX": 74
+    "DOMAIN": 27,
+    "DOMAIN-SUFFIX": 232
    },
    "rule_updated_at": "2026-11-28T18:15:15+08:00",
    "rebuilt": true,
@@ -3410,9 +3408,10 @@
    "chinese_name": "CBS",
    "description": "",
    "file": "rules/CBS.list",
-   "line_count": 36,
+   "line_count": 39,
    "type_counts": {
-    "DOMAIN-SUFFIX": 35,
+    "DOMAIN": 4,
+    "DOMAIN-SUFFIX": 34,
     "USER-AGENT": 1
    },
    "rule_updated_at": "2026-11-28T18:21:47+08:00",
@@ -3635,14 +3634,14 @@
    "chinese_name": "中国",
    "description": "",
    "file": "rules/China.list",
-   "line_count": 449,
+   "line_count": 10312,
    "type_counts": {
-    "DOMAIN": 4,
-    "DOMAIN-KEYWORD": 8,
-    "DOMAIN-SUFFIX": 425,
-    "IP-CIDR": 6,
-    "IP-CIDR6": 4,
-    "USER-AGENT": 2
+    "DOMAIN": 20,
+    "DOMAIN-SUFFIX": 6398,
+    "DOMAIN-KEYWORD": 10,
+    "USER-AGENT": 30,
+    "IP-CIDR": 3850,
+    "IP-CIDR6": 4
    },
    "rule_updated_at": "2026-11-28T18:24:01+08:00",
    "rebuilt": true,
@@ -3650,9 +3649,7 @@
     "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list",
     "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Domestic.yaml"
    ],
-   "v2fly": [
-    "sakurafrp"
-   ],
+   "v2fly": [],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/9665e26a-1482-493e-a664-dbf69f5a2392"
   },
   {
@@ -3695,9 +3692,10 @@
    "chinese_name": "中国游戏",
    "description": "",
    "file": "rules/ChinaGame.list",
-   "line_count": 63,
+   "line_count": 294,
    "type_counts": {
-    "DOMAIN-SUFFIX": 63
+    "DOMAIN": 2,
+    "DOMAIN-SUFFIX": 292
    },
    "rule_updated_at": "2026-11-28T18:18:31+08:00",
    "rebuilt": true,
@@ -3713,10 +3711,11 @@
    "chinese_name": "中国IP",
    "description": "",
    "file": "rules/ChinaIPs.list",
-   "line_count": 5517,
+   "line_count": 23022,
    "type_counts": {
-    "IP-CIDR": 5451,
-    "IP-CIDR6": 66
+    "IP-CIDR": 12513,
+    "IP-CIDR6": 5433,
+    "IP-ASN": 5076
    },
    "rule_updated_at": "",
    "rebuilt": true,
@@ -3749,10 +3748,14 @@
    "chinese_name": "中国媒体",
    "description": "",
    "file": "rules/ChinaMedia.list",
-   "line_count": 54,
+   "line_count": 356,
    "type_counts": {
-    "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 53
+    "DOMAIN": 65,
+    "DOMAIN-SUFFIX": 209,
+    "DOMAIN-KEYWORD": 1,
+    "USER-AGENT": 13,
+    "IP-CIDR": 39,
+    "IP-CIDR6": 29
    },
    "rule_updated_at": "2026-11-28T18:25:40+08:00",
    "rebuilt": true,
@@ -3996,9 +3999,10 @@
    "chinese_name": "思科",
    "description": "",
    "file": "rules/Cisco.list",
-   "line_count": 118,
+   "line_count": 122,
    "type_counts": {
-    "DOMAIN-SUFFIX": 118
+    "DOMAIN": 2,
+    "DOMAIN-SUFFIX": 120
    },
    "rule_updated_at": "2026-11-28T18:26:18+08:00",
    "rebuilt": true,
@@ -4145,9 +4149,11 @@
    "chinese_name": "Cloudflare",
    "description": "",
    "file": "rules/Cloudflare.list",
-   "line_count": 77,
+   "line_count": 99,
    "type_counts": {
-    "DOMAIN-SUFFIX": 77
+    "DOMAIN-SUFFIX": 77,
+    "IP-CIDR": 15,
+    "IP-CIDR6": 7
    },
    "rule_updated_at": "2026-11-28T18:18:02+08:00",
    "rebuilt": true,
@@ -4220,8 +4226,9 @@
    "chinese_name": "Clubhouse",
    "description": "如果的你代理服务器不支持或没有开启 udp-relay，请不要使用本文件。",
    "file": "rules/Clubhouse.list",
-   "line_count": 3,
+   "line_count": 5,
    "type_counts": {
+    "DOMAIN": 2,
     "DOMAIN-SUFFIX": 3
    },
    "rule_updated_at": "2026-11-28T18:19:44+08:00",
@@ -4530,9 +4537,10 @@
    "chinese_name": "通信服务",
    "description": "",
    "file": "rules/Communication.list",
-   "line_count": 21,
+   "line_count": 160,
    "type_counts": {
-    "DOMAIN-SUFFIX": 21
+    "DOMAIN": 2,
+    "DOMAIN-SUFFIX": 158
    },
    "rule_updated_at": "2026-11-28T18:25:58+08:00",
    "rebuilt": true,
@@ -4811,10 +4819,10 @@
    "chinese_name": "加密货币",
    "description": "",
    "file": "rules/Cryptocurrency.list",
-   "line_count": 18,
+   "line_count": 241,
    "type_counts": {
-    "DOMAIN": 2,
-    "DOMAIN-SUFFIX": 16
+    "DOMAIN": 8,
+    "DOMAIN-SUFFIX": 233
    },
    "rule_updated_at": "2026-11-28T18:22:19+08:00",
    "rebuilt": true,
@@ -5135,8 +5143,8 @@
    "line_count": 27,
    "type_counts": {
     "DOMAIN": 2,
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 23,
+    "DOMAIN-KEYWORD": 1,
     "USER-AGENT": 1
    },
    "rule_updated_at": "2026-11-28T18:17:50+08:00",
@@ -5349,10 +5357,10 @@
    "chinese_name": "开发者",
    "description": "",
    "file": "rules/Developer.list",
-   "line_count": 102,
+   "line_count": 743,
    "type_counts": {
-    "DOMAIN": 22,
-    "DOMAIN-SUFFIX": 80
+    "DOMAIN": 96,
+    "DOMAIN-SUFFIX": 647
    },
    "rule_updated_at": "2026-11-28T18:23:53+08:00",
    "rebuilt": true,
@@ -5578,11 +5586,11 @@
    "chinese_name": "直连",
    "description": "直连指不应该被去广告分流规则屏蔽的域名、IP等，请将此分流规则置于去广告规则之前。",
    "file": "rules/Direct.list",
-   "line_count": 270,
+   "line_count": 259,
    "type_counts": {
-    "DOMAIN": 36,
-    "DOMAIN-KEYWORD": 9,
-    "DOMAIN-SUFFIX": 224,
+    "DOMAIN": 30,
+    "DOMAIN-SUFFIX": 218,
+    "DOMAIN-KEYWORD": 10,
     "USER-AGENT": 1
    },
    "rule_updated_at": "2026-11-28T18:19:39+08:00",
@@ -5702,10 +5710,10 @@
    "chinese_name": "Disney",
    "description": "",
    "file": "rules/Disney.list",
-   "line_count": 176,
+   "line_count": 248,
    "type_counts": {
-    "DOMAIN": 3,
-    "DOMAIN-SUFFIX": 173
+    "DOMAIN": 6,
+    "DOMAIN-SUFFIX": 242
    },
    "rule_updated_at": "2026-11-28T18:26:58+08:00",
    "rebuilt": true,
@@ -6015,8 +6023,8 @@
    "file": "rules/Download.list",
    "line_count": 6,
    "type_counts": {
-    "DOMAIN-KEYWORD": 5,
-    "DOMAIN-SUFFIX": 1
+    "DOMAIN-SUFFIX": 1,
+    "DOMAIN-KEYWORD": 5
    },
    "rule_updated_at": "2026-11-28T18:27:49+08:00",
    "rebuilt": true,
@@ -6364,10 +6372,10 @@
    "chinese_name": "电子商务",
    "description": "",
    "file": "rules/ECommerce.list",
-   "line_count": 235,
+   "line_count": 1331,
    "type_counts": {
-    "DOMAIN": 34,
-    "DOMAIN-SUFFIX": 201
+    "DOMAIN": 39,
+    "DOMAIN-SUFFIX": 1292
    },
    "rule_updated_at": "2026-11-28T18:28:40+08:00",
    "rebuilt": true,
@@ -7660,10 +7668,12 @@
    "chinese_name": "游戏",
    "description": "含有Steam、Blizzard、Discord、Rockstar等分流规则",
    "file": "rules/Game.list",
-   "line_count": 171,
+   "line_count": 1305,
    "type_counts": {
-    "DOMAIN": 6,
-    "DOMAIN-SUFFIX": 165
+    "DOMAIN": 125,
+    "DOMAIN-SUFFIX": 1164,
+    "DOMAIN-KEYWORD": 4,
+    "IP-CIDR": 12
    },
    "rule_updated_at": "2026-11-28T18:27:09+08:00",
    "rebuilt": true,
@@ -7870,10 +7880,11 @@
    "chinese_name": "Gemini",
    "description": "",
    "file": "rules/Gemini.list",
-   "line_count": 66,
+   "line_count": 54,
    "type_counts": {
-    "DOMAIN": 16,
-    "DOMAIN-SUFFIX": 50
+    "DOMAIN": 17,
+    "DOMAIN-SUFFIX": 34,
+    "DOMAIN-KEYWORD": 3
    },
    "rule_updated_at": "2026-11-28T18:25:42+08:00",
    "rebuilt": true,
@@ -8025,11 +8036,11 @@
    "chinese_name": "GitHub",
    "description": "",
    "file": "rules/GitHub.list",
-   "line_count": 104,
+   "line_count": 74,
    "type_counts": {
     "DOMAIN": 33,
-    "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 70
+    "DOMAIN-SUFFIX": 40,
+    "DOMAIN-KEYWORD": 1
    },
    "rule_updated_at": "2026-11-28T18:17:54+08:00",
    "rebuilt": true,
@@ -8071,12 +8082,14 @@
    "chinese_name": "全球",
    "description": "",
    "file": "rules/Global.list",
-   "line_count": 1834,
+   "line_count": 24307,
    "type_counts": {
-    "DOMAIN": 8,
-    "DOMAIN-KEYWORD": 9,
-    "DOMAIN-SUFFIX": 1816,
-    "USER-AGENT": 1
+    "DOMAIN": 1912,
+    "DOMAIN-SUFFIX": 22245,
+    "DOMAIN-KEYWORD": 57,
+    "USER-AGENT": 9,
+    "IP-CIDR": 80,
+    "IP-CIDR6": 4
    },
    "rule_updated_at": "",
    "rebuilt": true,
@@ -8094,14 +8107,14 @@
    "chinese_name": "全球AI",
    "description": "",
    "file": "rules/GlobalAI.list",
-   "line_count": 410,
+   "line_count": 438,
    "type_counts": {
-    "DOMAIN": 72,
-    "DOMAIN-KEYWORD": 5,
-    "DOMAIN-SUFFIX": 324,
-    "IP-ASN": 3,
-    "IP-CIDR": 4,
-    "IP-CIDR6": 2
+    "DOMAIN": 73,
+    "DOMAIN-SUFFIX": 348,
+    "DOMAIN-KEYWORD": 11,
+    "IP-CIDR": 1,
+    "IP-CIDR6": 2,
+    "IP-ASN": 3
    },
    "rule_updated_at": "2026-11-28T18:19:16+08:00",
    "rebuilt": true,
@@ -8155,10 +8168,10 @@
    "chinese_name": "全球游戏",
    "description": "",
    "file": "rules/GlobalGame.list",
-   "line_count": 80,
+   "line_count": 884,
    "type_counts": {
-    "DOMAIN": 19,
-    "DOMAIN-SUFFIX": 61
+    "DOMAIN": 97,
+    "DOMAIN-SUFFIX": 787
    },
    "rule_updated_at": "2026-11-28T18:20:43+08:00",
    "rebuilt": true,
@@ -8191,13 +8204,14 @@
    "chinese_name": "全球媒体",
    "description": "",
    "file": "rules/GlobalMedia.list",
-   "line_count": 361,
+   "line_count": 1714,
    "type_counts": {
-    "DOMAIN": 59,
-    "DOMAIN-KEYWORD": 21,
-    "DOMAIN-SUFFIX": 256,
-    "IP-CIDR": 21,
-    "IP-CIDR6": 4
+    "DOMAIN": 88,
+    "DOMAIN-SUFFIX": 1114,
+    "DOMAIN-KEYWORD": 27,
+    "USER-AGENT": 19,
+    "IP-CIDR": 266,
+    "IP-CIDR6": 200
    },
    "rule_updated_at": "2026-11-28T18:21:16+08:00",
    "rebuilt": true,
@@ -8216,9 +8230,10 @@
    "chinese_name": "全球网盘服务",
    "description": "",
    "file": "rules/GlobalNetDisk.list",
-   "line_count": 11,
+   "line_count": 59,
    "type_counts": {
-    "DOMAIN-SUFFIX": 11
+    "DOMAIN": 3,
+    "DOMAIN-SUFFIX": 56
    },
    "rule_updated_at": "2026-11-28T18:09:47+08:00",
    "rebuilt": true,
@@ -8234,10 +8249,10 @@
    "chinese_name": "全球学术",
    "description": "",
    "file": "rules/GlobalScholar.list",
-   "line_count": 152,
+   "line_count": 320,
    "type_counts": {
     "DOMAIN": 76,
-    "DOMAIN-SUFFIX": 76
+    "DOMAIN-SUFFIX": 244
    },
    "rule_updated_at": "2026-11-28T18:26:34+08:00",
    "rebuilt": true,
@@ -8405,9 +8420,12 @@
    "chinese_name": "Google",
    "description": "不含有Youtube分流规则",
    "file": "rules/Google.list",
-   "line_count": 188,
+   "line_count": 1142,
    "type_counts": {
-    "DOMAIN-SUFFIX": 188
+    "DOMAIN": 241,
+    "DOMAIN-SUFFIX": 893,
+    "DOMAIN-KEYWORD": 6,
+    "IP-CIDR": 2
    },
    "rule_updated_at": "2026-11-28T18:22:45+08:00",
    "rebuilt": true,
@@ -8843,9 +8861,11 @@
    "chinese_name": "HBO(美国)",
    "description": "",
    "file": "rules/HBOUSA.list",
-   "line_count": 6,
+   "line_count": 45,
    "type_counts": {
-    "DOMAIN-SUFFIX": 6
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 42,
+    "USER-AGENT": 2
    },
    "rule_updated_at": "2026-11-28T18:23:06+08:00",
    "rebuilt": true,
@@ -9327,9 +9347,9 @@
    "chinese_name": "华为",
    "description": "",
    "file": "rules/Huawei.list",
-   "line_count": 392,
+   "line_count": 402,
    "type_counts": {
-    "DOMAIN-SUFFIX": 392
+    "DOMAIN-SUFFIX": 402
    },
    "rule_updated_at": "2026-11-28T18:25:12+08:00",
    "rebuilt": true,
@@ -9645,9 +9665,9 @@
    "chinese_name": "IBM",
    "description": "",
    "file": "rules/IBM.list",
-   "line_count": 8,
+   "line_count": 18,
    "type_counts": {
-    "DOMAIN-SUFFIX": 8
+    "DOMAIN-SUFFIX": 18
    },
    "rule_updated_at": "2026-11-28T18:22:42+08:00",
    "rebuilt": true,
@@ -9722,8 +9742,9 @@
    "chinese_name": "iCloud Private Relay",
    "description": "",
    "file": "rules/iCloudPrivateRelay.list",
-   "line_count": 3,
+   "line_count": 9,
    "type_counts": {
+    "DOMAIN": 6,
     "DOMAIN-SUFFIX": 3
    },
    "rule_updated_at": "2026-11-28T18:20:48+08:00",
@@ -10135,8 +10156,8 @@
    "file": "rules/Instagram.list",
    "line_count": 76,
    "type_counts": {
-    "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 75
+    "DOMAIN-SUFFIX": 75,
+    "DOMAIN-KEYWORD": 1
    },
    "rule_updated_at": "2026-11-28T18:24:53+08:00",
    "rebuilt": true,
@@ -10250,12 +10271,13 @@
    "chinese_name": "爱奇艺",
    "description": "",
    "file": "rules/iQIYI.list",
-   "line_count": 64,
+   "line_count": 81,
    "type_counts": {
     "DOMAIN": 4,
     "DOMAIN-SUFFIX": 47,
-    "IP-CIDR": 9,
-    "USER-AGENT": 4
+    "DOMAIN-KEYWORD": 1,
+    "USER-AGENT": 6,
+    "IP-CIDR": 23
    },
    "rule_updated_at": "2026-11-28T18:25:32+08:00",
    "rebuilt": true,
@@ -10409,8 +10431,8 @@
    "file": "rules/Japonx.list",
    "line_count": 14,
    "type_counts": {
-    "DOMAIN-KEYWORD": 2,
-    "DOMAIN-SUFFIX": 12
+    "DOMAIN-SUFFIX": 12,
+    "DOMAIN-KEYWORD": 2
    },
    "rule_updated_at": "2026-11-28T18:25:04+08:00",
    "rebuilt": true,
@@ -10695,8 +10717,8 @@
    "file": "rules/JOOX.list",
    "line_count": 4,
    "type_counts": {
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 1,
+    "DOMAIN-KEYWORD": 1,
     "USER-AGENT": 2
    },
    "rule_updated_at": "2026-11-28T18:25:11+08:00",
@@ -11214,15 +11236,14 @@
    "chinese_name": "快手",
    "description": "",
    "file": "rules/KuaiShou.list",
-   "line_count": 682,
+   "line_count": 694,
    "type_counts": {
-    "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 681
+    "DOMAIN": 3,
+    "DOMAIN-SUFFIX": 691
    },
    "rule_updated_at": "2026-11-28T18:23:41+08:00",
    "rebuilt": true,
    "providers": [
-    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list",
     "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list"
    ],
    "v2fly": [
@@ -11366,10 +11387,12 @@
    "chinese_name": "本地局域网地址",
    "description": "",
    "file": "rules/Lan.list",
-   "line_count": 146,
+   "line_count": 173,
    "type_counts": {
-    "DOMAIN": 14,
-    "DOMAIN-SUFFIX": 132
+    "DOMAIN": 17,
+    "DOMAIN-SUFFIX": 124,
+    "IP-CIDR": 18,
+    "IP-CIDR6": 14
    },
    "rule_updated_at": "2026-11-28T18:24:34+08:00",
    "rebuilt": true,
@@ -11733,10 +11756,10 @@
    "chinese_name": "Line",
    "description": "",
    "file": "rules/Line.list",
-   "line_count": 28,
+   "line_count": 41,
    "type_counts": {
-    "DOMAIN-SUFFIX": 20,
-    "IP-CIDR": 8
+    "DOMAIN-SUFFIX": 21,
+    "IP-CIDR": 20
    },
    "rule_updated_at": "2026-11-28T18:18:26+08:00",
    "rebuilt": true,
@@ -12604,11 +12627,12 @@
    "chinese_name": "Microsoft",
    "description": "",
    "file": "rules/Microsoft.list",
-   "line_count": 625,
+   "line_count": 916,
    "type_counts": {
-    "DOMAIN": 22,
-    "DOMAIN-KEYWORD": 2,
-    "DOMAIN-SUFFIX": 601
+    "DOMAIN": 125,
+    "DOMAIN-SUFFIX": 784,
+    "DOMAIN-KEYWORD": 4,
+    "USER-AGENT": 3
    },
    "rule_updated_at": "2026-11-28T18:20:50+08:00",
    "rebuilt": true,
@@ -12997,10 +13021,10 @@
    "chinese_name": "Monotype字体",
    "description": "",
    "file": "rules/Monotype.list",
-   "line_count": 5,
+   "line_count": 14,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 4
+    "DOMAIN-SUFFIX": 13
    },
    "rule_updated_at": "2026-11-28T18:14:32+08:00",
    "rebuilt": true,
@@ -13124,10 +13148,10 @@
    "chinese_name": "Mozilla",
    "description": "",
    "file": "rules/Mozilla.list",
-   "line_count": 31,
+   "line_count": 88,
    "type_counts": {
-    "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 30
+    "DOMAIN": 7,
+    "DOMAIN-SUFFIX": 81
    },
    "rule_updated_at": "2026-11-28T18:28:57+08:00",
    "rebuilt": true,
@@ -13297,8 +13321,8 @@
    "line_count": 6,
    "type_counts": {
     "DOMAIN": 2,
-    "DOMAIN-KEYWORD": 2,
-    "DOMAIN-SUFFIX": 2
+    "DOMAIN-SUFFIX": 2,
+    "DOMAIN-KEYWORD": 2
    },
    "rule_updated_at": "2026-11-28T18:27:03+08:00",
    "rebuilt": true,
@@ -13374,9 +13398,9 @@
    "type_counts": {
     "DOMAIN": 2,
     "DOMAIN-SUFFIX": 52,
+    "USER-AGENT": 1,
     "IP-CIDR": 144,
-    "IP-CIDR6": 50,
-    "USER-AGENT": 1
+    "IP-CIDR6": 50
    },
    "rule_updated_at": "2026-11-28T18:28:01+08:00",
    "rebuilt": true,
@@ -13527,12 +13551,12 @@
    "chinese_name": "网易云音乐",
    "description": "",
    "file": "rules/NetEaseMusic.list",
-   "line_count": 47,
+   "line_count": 52,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 12,
-    "IP-CIDR": 32,
-    "USER-AGENT": 2
+    "DOMAIN-SUFFIX": 13,
+    "USER-AGENT": 3,
+    "IP-CIDR": 35
    },
    "rule_updated_at": "2026-11-28T18:19:09+08:00",
    "rebuilt": true,
@@ -13550,14 +13574,14 @@
    "chinese_name": "Netflix",
    "description": "",
    "file": "rules/Netflix.list",
-   "line_count": 1347,
+   "line_count": 1619,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-KEYWORD": 4,
     "DOMAIN-SUFFIX": 28,
-    "IP-CIDR": 1114,
-    "IP-CIDR6": 199,
-    "USER-AGENT": 1
+    "DOMAIN-KEYWORD": 4,
+    "USER-AGENT": 1,
+    "IP-CIDR": 1386,
+    "IP-CIDR6": 199
    },
    "rule_updated_at": "2026-11-28T18:24:47+08:00",
    "rebuilt": true,
@@ -14031,8 +14055,9 @@
    "chinese_name": "英伟达",
    "description": "",
    "file": "rules/Nvidia.list",
-   "line_count": 65,
+   "line_count": 68,
    "type_counts": {
+    "DOMAIN": 3,
     "DOMAIN-SUFFIX": 65
    },
    "rule_updated_at": "2026-11-28T18:22:26+08:00",
@@ -14167,8 +14192,8 @@
    "file": "rules/OneDrive.list",
    "line_count": 22,
    "type_counts": {
-    "DOMAIN-KEYWORD": 3,
-    "DOMAIN-SUFFIX": 19
+    "DOMAIN-SUFFIX": 19,
+    "DOMAIN-KEYWORD": 3
    },
    "rule_updated_at": "2026-11-28T18:18:24+08:00",
    "rebuilt": true,
@@ -14423,10 +14448,10 @@
    "chinese_name": "OPPO",
    "description": "",
    "file": "rules/OPPO.list",
-   "line_count": 65,
+   "line_count": 73,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 64
+    "DOMAIN-SUFFIX": 72
    },
    "rule_updated_at": "2026-11-28T18:17:45+08:00",
    "rebuilt": true,
@@ -14668,9 +14693,10 @@
    "chinese_name": "密码管理",
    "description": "",
    "file": "rules/PasswordManager.list",
-   "line_count": 5,
+   "line_count": 32,
    "type_counts": {
-    "DOMAIN-SUFFIX": 5
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 31
    },
    "rule_updated_at": "2026-11-28T18:23:36+08:00",
    "rebuilt": true,
@@ -14787,9 +14813,10 @@
    "chinese_name": "电讯盈科",
    "description": "",
    "file": "rules/PCCW.list",
-   "line_count": 27,
+   "line_count": 33,
    "type_counts": {
-    "DOMAIN-SUFFIX": 27
+    "DOMAIN": 4,
+    "DOMAIN-SUFFIX": 29
    },
    "rule_updated_at": "2026-11-28T18:22:54+08:00",
    "rebuilt": true,
@@ -14957,10 +14984,11 @@
    "chinese_name": "PikPak",
    "description": "",
    "file": "rules/PikPak.list",
-   "line_count": 8,
+   "line_count": 23,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-SUFFIX": 7
+    "DOMAIN-SUFFIX": 21,
+    "DOMAIN-KEYWORD": 1
    },
    "rule_updated_at": "2026-11-28T18:28:41+08:00",
    "rebuilt": true,
@@ -15116,8 +15144,9 @@
    "chinese_name": "PlayStation",
    "description": "",
    "file": "rules/PlayStation.list",
-   "line_count": 5,
+   "line_count": 8,
    "type_counts": {
+    "DOMAIN": 3,
     "DOMAIN-SUFFIX": 5
    },
    "rule_updated_at": "2026-11-28T18:27:18+08:00",
@@ -15375,8 +15404,8 @@
    "file": "rules/PrivateTracker.list",
    "line_count": 122,
    "type_counts": {
-    "DOMAIN-KEYWORD": 3,
-    "DOMAIN-SUFFIX": 119
+    "DOMAIN-SUFFIX": 119,
+    "DOMAIN-KEYWORD": 3
    },
    "rule_updated_at": "2026-11-28T18:29:00+08:00",
    "rebuilt": true,
@@ -15979,9 +16008,10 @@
    "chinese_name": "利洁时",
    "description": "",
    "file": "rules/RB.list",
-   "line_count": 62,
+   "line_count": 457,
    "type_counts": {
-    "DOMAIN-SUFFIX": 62
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 456
    },
    "rule_updated_at": "2026-11-28T18:10:40+08:00",
    "rebuilt": true,
@@ -16222,9 +16252,9 @@
    "chinese_name": "Rockstar Games",
    "description": "",
    "file": "rules/Rockstar.list",
-   "line_count": 10,
+   "line_count": 18,
    "type_counts": {
-    "DOMAIN": 3,
+    "DOMAIN": 11,
     "DOMAIN-SUFFIX": 7
    },
    "rule_updated_at": "2026-11-28T18:27:01+08:00",
@@ -17126,8 +17156,8 @@
    "line_count": 17,
    "type_counts": {
     "DOMAIN": 4,
-    "DOMAIN-KEYWORD": 3,
-    "DOMAIN-SUFFIX": 10
+    "DOMAIN-SUFFIX": 10,
+    "DOMAIN-KEYWORD": 3
    },
    "rule_updated_at": "2026-11-28T18:20:51+08:00",
    "rebuilt": true,
@@ -17302,9 +17332,10 @@
    "chinese_name": "全球社交媒体",
    "description": "",
    "file": "rules/SocialMediaGlobal.list",
-   "line_count": 74,
+   "line_count": 627,
    "type_counts": {
-    "DOMAIN-SUFFIX": 74
+    "DOMAIN": 15,
+    "DOMAIN-SUFFIX": 612
    },
    "rule_updated_at": "2026-11-28T18:19:59+08:00",
    "rebuilt": true,
@@ -17552,18 +17583,18 @@
    "chinese_name": "Speedtest",
    "description": "",
    "file": "rules/Speedtest.list",
-   "line_count": 24,
+   "line_count": 3526,
    "type_counts": {
-    "DOMAIN": 2,
-    "DOMAIN-SUFFIX": 22
+    "DOMAIN": 3394,
+    "DOMAIN-SUFFIX": 130,
+    "DOMAIN-KEYWORD": 1,
+    "USER-AGENT": 1
    },
    "rule_updated_at": "2026-11-28T18:26:20+08:00",
    "rebuilt": true,
-   "providers": [
-    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml"
-   ],
+   "providers": [],
    "v2fly": [
-    "ookla-speedtest"
+    "speedtest"
    ],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/ce9f8244-c4c5-4a55-a932-24125a7f84f2"
   },
@@ -17591,13 +17622,13 @@
    "chinese_name": "Spotify",
    "description": "",
    "file": "rules/Spotify.list",
-   "line_count": 45,
+   "line_count": 39,
    "type_counts": {
     "DOMAIN": 10,
-    "DOMAIN-KEYWORD": 3,
-    "DOMAIN-SUFFIX": 30,
-    "IP-CIDR": 1,
-    "USER-AGENT": 1
+    "DOMAIN-SUFFIX": 23,
+    "DOMAIN-KEYWORD": 4,
+    "USER-AGENT": 1,
+    "IP-CIDR": 1
    },
    "rule_updated_at": "2026-11-28T18:27:28+08:00",
    "rebuilt": true,
@@ -17858,11 +17889,11 @@
    "chinese_name": "Steam",
    "description": "",
    "file": "rules/Steam.list",
-   "line_count": 84,
+   "line_count": 97,
    "type_counts": {
-    "DOMAIN": 8,
+    "DOMAIN": 18,
+    "DOMAIN-SUFFIX": 64,
     "DOMAIN-KEYWORD": 3,
-    "DOMAIN-SUFFIX": 61,
     "IP-CIDR": 12
    },
    "rule_updated_at": "2026-11-28T18:25:31+08:00",
@@ -18234,9 +18265,11 @@
    "chinese_name": "群晖",
    "description": "",
    "file": "rules/Synology.list",
-   "line_count": 20,
+   "line_count": 27,
    "type_counts": {
-    "DOMAIN-SUFFIX": 20
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 25,
+    "DOMAIN-KEYWORD": 1
    },
    "rule_updated_at": "2026-11-28T18:28:37+08:00",
    "rebuilt": true,
@@ -18273,9 +18306,9 @@
    "chinese_name": "泰康",
    "description": "",
    "file": "rules/TaiKang.list",
-   "line_count": 4,
+   "line_count": 59,
    "type_counts": {
-    "DOMAIN-SUFFIX": 4
+    "DOMAIN-SUFFIX": 59
    },
    "rule_updated_at": "2026-11-28T18:21:00+08:00",
    "rebuilt": true,
@@ -18540,13 +18573,13 @@
    "chinese_name": "Telegram",
    "description": "",
    "file": "rules/Telegram.list",
-   "line_count": 52,
+   "line_count": 62,
    "type_counts": {
-    "DOMAIN": 1,
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 24,
-    "IP-CIDR": 20,
-    "IP-CIDR6": 6
+    "DOMAIN-KEYWORD": 1,
+    "IP-CIDR": 25,
+    "IP-CIDR6": 7,
+    "IP-ASN": 5
    },
    "rule_updated_at": "2026-11-28T18:21:53+08:00",
    "rebuilt": true,
@@ -18590,16 +18623,16 @@
    "chinese_name": "腾讯",
    "description": "",
    "file": "rules/Tencent.list",
-   "line_count": 2616,
+   "line_count": 2781,
    "type_counts": {
-    "DOMAIN-SUFFIX": 2587,
-    "IP-CIDR": 24,
-    "USER-AGENT": 5
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 2751,
+    "USER-AGENT": 5,
+    "IP-CIDR": 24
    },
    "rule_updated_at": "2026-11-28T18:22:14+08:00",
    "rebuilt": true,
    "providers": [
-    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Tencent.list",
     "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Tencent.list"
    ],
    "v2fly": [
@@ -19099,11 +19132,11 @@
    "chinese_name": "TikTok",
    "description": "",
    "file": "rules/TikTok.list",
-   "line_count": 67,
+   "line_count": 66,
    "type_counts": {
     "DOMAIN": 9,
-    "DOMAIN-KEYWORD": 2,
-    "DOMAIN-SUFFIX": 55,
+    "DOMAIN-SUFFIX": 52,
+    "DOMAIN-KEYWORD": 4,
     "USER-AGENT": 1
    },
    "rule_updated_at": "2026-11-28T18:27:32+08:00",
@@ -19524,8 +19557,8 @@
    "file": "rules/Twitter.list",
    "line_count": 36,
    "type_counts": {
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 27,
+    "DOMAIN-KEYWORD": 1,
     "IP-CIDR": 8
    },
    "rule_updated_at": "2026-11-28T18:21:21+08:00",
@@ -19806,9 +19839,9 @@
    "chinese_name": "中国银联",
    "description": "",
    "file": "rules/UnionPay.list",
-   "line_count": 14,
+   "line_count": 53,
    "type_counts": {
-    "DOMAIN-SUFFIX": 14
+    "DOMAIN-SUFFIX": 53
    },
    "rule_updated_at": "2026-11-28T18:20:05+08:00",
    "rebuilt": true,
@@ -19824,9 +19857,9 @@
    "chinese_name": "Unity",
    "description": "",
    "file": "rules/Unity.list",
-   "line_count": 16,
+   "line_count": 24,
    "type_counts": {
-    "DOMAIN-SUFFIX": 16
+    "DOMAIN-SUFFIX": 24
    },
    "rule_updated_at": "2026-11-28T18:26:47+08:00",
    "rebuilt": true,
@@ -20863,8 +20896,8 @@
    "line_count": 30,
    "type_counts": {
     "DOMAIN": 1,
-    "DOMAIN-KEYWORD": 1,
     "DOMAIN-SUFFIX": 13,
+    "DOMAIN-KEYWORD": 1,
     "IP-CIDR": 15
    },
    "rule_updated_at": "2026-11-28T18:22:58+08:00",
@@ -21310,9 +21343,10 @@
    "chinese_name": "Xbox",
    "description": "",
    "file": "rules/Xbox.list",
-   "line_count": 40,
+   "line_count": 45,
    "type_counts": {
-    "DOMAIN-SUFFIX": 40
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 44
    },
    "rule_updated_at": "2026-11-28T18:19:56+08:00",
    "rebuilt": true,
@@ -21322,7 +21356,7 @@
     "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Xbox.list"
    ],
    "v2fly": [
-    "mojang"
+    "bethesda"
    ],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/31773c1a-ed65-4217-bd36-f9796c1ec96e"
   },
@@ -21672,9 +21706,10 @@
    "chinese_name": "Yahoo",
    "description": "",
    "file": "rules/Yahoo.list",
-   "line_count": 5,
+   "line_count": 178,
    "type_counts": {
-    "DOMAIN-SUFFIX": 5
+    "DOMAIN": 1,
+    "DOMAIN-SUFFIX": 177
    },
    "rule_updated_at": "2026-11-28T18:25:29+08:00",
    "rebuilt": true,
@@ -21690,10 +21725,10 @@
    "chinese_name": "Yandex",
    "description": "",
    "file": "rules/Yandex.list",
-   "line_count": 99,
+   "line_count": 214,
    "type_counts": {
-    "DOMAIN": 2,
-    "DOMAIN-SUFFIX": 40,
+    "DOMAIN": 18,
+    "DOMAIN-SUFFIX": 139,
     "IP-CIDR": 41,
     "IP-CIDR6": 16
    },
@@ -21918,11 +21953,12 @@
    "chinese_name": "YouTube",
    "description": "",
    "file": "rules/YouTube.list",
-   "line_count": 186,
+   "line_count": 189,
    "type_counts": {
     "DOMAIN": 3,
+    "DOMAIN-SUFFIX": 180,
     "DOMAIN-KEYWORD": 1,
-    "DOMAIN-SUFFIX": 179,
+    "USER-AGENT": 2,
     "IP-CIDR": 2,
     "IP-CIDR6": 1
    },

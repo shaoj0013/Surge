@@ -345,7 +345,9 @@ def normalize_value(value):
     value = value.strip().lower().rstrip(".")
     if value.startswith("*."):
         value = value[2:]
-    if not value or "/" in value or ":" in value or value.isdigit():
+    # 纯 ASCII 的域名本来就是 punycode 形式, 不用再走一遍 IDNA 编码
+    # (编码很贵, 1 万条规则反复算能把整轮拖成几分钟)。
+    if not value or value.isascii():
         return value
     try:
         return ".".join(
@@ -624,10 +626,9 @@ def build_catalog(client, out_dir, index, entries_by_name, sources_map):
         path = rules_dir / f"{safe_name(name)}.list"
         if not path.exists():
             continue
-        # 目录索引以落地文件为准: 重建失败的规则保留旧内容, 也照样要出现在索引里。
-        values = entries_by_name.get(name)
-        if values is None:
-            values = parse_typed(path.read_bytes())
+        # 目录索引以落地文件为准 —— 用户加载的是 rules/ 下的文件,
+        # 重建失败被保底的规则写盘的还是旧内容, 索引也得照实写。
+        values = parse_typed(path.read_bytes())
         counts = {}
         for kind, _ in values:
             counts[kind] = counts.get(kind, 0) + 1
