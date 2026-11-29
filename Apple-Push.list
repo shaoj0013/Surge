@@ -1,22 +1,13 @@
-# UPDATED: 2026-11-12 08:32:08 UTC+8
+# UPDATED: 2026-11-29 13:25:00 UTC+8
 # NAME: Apple Push
 # GROUP: Apple-Push
 # MERGED: Apple
 # SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
 # EXTRA: 4 条手工补充
-# RULES: 19
-DOMAIN,init-p01md-lb.push-apple.com.akadns.net
-DOMAIN,init-p01st-lb.push-apple.com.akadns.net
-DOMAIN,init-p01st.push.apple.com
-DOMAIN,init-s01st-lb.push-apple.com.akadns.net
-DOMAIN,init-s01st.push.apple.com
-DOMAIN,push-apple.com.akadns.net
+# RULES: 8
+# 注: init-*.push.apple.com / init-*-lb.push-apple.com.akadns.net 等子域
+#     已被下方 push.apple.com / push-apple.com.akadns.net 两条 SUFFIX 覆盖, 无需单列。
 DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
-DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net
-DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net
-DOMAIN-SUFFIX,init-p01st.push.apple.com
-DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net
-DOMAIN-SUFFIX,init-s01st.push.apple.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-SUFFIX,stats.pushthesat.com

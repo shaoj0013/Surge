@@ -1,11 +1,13 @@
 # > Apple Intelligence & Siri 终极完整分流 (本地规则 + 扩展匹配)
+# ChatGPT 扩展 (chatgpt.com / openai.com / oaistatic.com / oaiusercontent.com)
+# 由紧随其后、同为 "AI Suite" 的 blackmatrix7/OpenAI.list 完整覆盖, 此处不再重复。
 
 # === 1. Apple Relay 服务 (包含截图新增节点) ===
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
-DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+# 已涵盖 apple-relay.mask.apple-dns.net
 DOMAIN-SUFFIX,mask.apple-dns.net
 
 # === 2. Siri 听写与基础 API ===
@@ -25,9 +27,3 @@ DOMAIN-SUFFIX,apps.mzstatic.com
 # === 5. 定位防暴露 (扩大了匹配范围，包含截图中的 gspe1) ===
 DOMAIN-SUFFIX,ls.apple.com
 DOMAIN-SUFFIX,gs-loc.apple.com
-
-# === 6. ChatGPT 扩展支持 (原生集成调用) ===
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
