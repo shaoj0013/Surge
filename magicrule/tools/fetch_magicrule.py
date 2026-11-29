@@ -59,6 +59,26 @@ META_KEYS = ("NAME", "AUTHOR", "REPO", "UPDATED")
 
 ROOT = Path(__file__).resolve().parent.parent
 
+
+class NoSource(RuntimeError):
+    """这条规则还没反推出来源映射。
+
+    和下载失败是两回事 —— 这是个结构性缺口 (上游这条规则是多家来源拼的,
+    反推不出来), 每次跑都会命中, 不该当成"这轮跑崩了"。
+    """
+
+# 索引的降级链: GitHub Actions 的出口 IP 段会被 Cloudflare 直接 404
+# (同一台机器上 curl 是 200, 所以是 IP 信誉问题, 不是地址写错)。
+#   1) 直连
+#   2) 走公共读代理 (返回带一段文本头, 要自己截出 JSON)
+#   3) 用库里已提交的 catalog.json 当清单, 保证规则内容照常更新
+INDEX_MIRRORS = (
+    # x-return-format: text 让它原样返回正文, 不加这个头会时好时坏;
+    # 浏览器 UA 会被它 403, 得用 curl 这种朴素 UA。
+    {"prefix": "https://r.jina.ai/", "headers": {"x-return-format": "text"},
+     "user_agent": "curl/8.7.1"},
+)
+
 # 镜像: 官方 CDN 偶尔慢到超时, 换同内容的 GitHub 仓库。
 MIRRORS = (
     ("https://ruleset.skk.moe/",
@@ -221,6 +241,52 @@ class Fetcher:
                 time.sleep(1.2 * (attempt + 1))
         raise RuntimeError(f"{url}: {last}")
 
+    def get_index(self, client, retries=4):
+        """取规则清单索引, 依次尝试直连和镜像。"""
+        target = INDEX_URL.format(client=client)
+        errors = []
+        attempts = [("", {}, UA)] + [(m["prefix"], m.get("headers", {}),
+                                     m.get("user_agent", UA))
+                                 for m in INDEX_MIRRORS]
+        for prefix, headers, user_agent in attempts:
+            url = prefix + target
+            try:
+                text = self.get_text(url, retries=retries, headers=headers,
+                                     user_agent=user_agent)
+            except Exception as exc:
+                errors.append(f"{url}: {exc}")
+                continue
+            start = text.find("{")
+            if start < 0:
+                errors.append(f"{url}: 返回内容不是 JSON")
+                continue
+            try:
+                return json.loads(text[start:])
+            except Exception as exc:
+                errors.append(f"{url}: JSON 解析失败 {exc}")
+        raise RuntimeError("; ".join(errors))
+
+    def get_text(self, url, retries=4, timeout=90, headers=None, user_agent=UA):
+        last = None
+        for attempt in range(retries):
+            try:
+                command = ["curl", "-sSL", "--fail", "--max-time", str(timeout),
+                           "--retry", "1", "--retry-delay", "1"]
+                if user_agent:
+                    command += ["-A", user_agent]
+                for key, value in (headers or {}).items():
+                    command += ["-H", f"{key}: {value}"]
+                command.append(url)
+                result = subprocess.run(command, capture_output=True,
+                                        timeout=timeout + 15)
+                if result.returncode == 0 and result.stdout:
+                    return result.stdout.decode("utf-8", "ignore")
+                last = result.stderr.decode("utf-8", "ignore")[:200]
+            except Exception as exc:  # pragma: no cover - 防御
+                last = str(exc)
+            time.sleep(1.2 * (attempt + 1))
+        raise RuntimeError(f"{url}: {last or '下载失败'}")
+
 
 def safe_name(name):
     cleaned = re.sub(r"[\\/\x00-\x1f]", "_", name).strip()
@@ -267,6 +333,40 @@ def parse_body(payload):
             continue
         lines.append(line)
     return set(lines)
+
+
+def normalize_value(value):
+    """域名归一化: 小写 + 国际域名转 punycode。
+
+    上游和各家来源对同一个国际化域名可能一个写中文、一个写 punycode
+    (安居客.com / xn--49s2b31a.com), 直接比字符串会误判成"内容对不上",
+    白白把规则冻在旧版本上。IP 和带端口的值不做处理。
+    """
+    value = value.strip().lower().rstrip(".")
+    if value.startswith("*."):
+        value = value[2:]
+    if not value or "/" in value or ":" in value or value.isdigit():
+        return value
+    try:
+        return ".".join(
+            part.encode("idna").decode("ascii")
+            if not part.startswith("xn--") else part
+            for part in value.split(".")
+        )
+    except Exception:
+        return value
+
+
+def normalize_entry(kind, value):
+    """只有域名类规则做归一化 —— 别的类型 (USER-AGENT 之类) 原样保留。"""
+    if kind.startswith("DOMAIN"):
+        return normalize_value(value)
+    return value
+
+
+def normalized_set(entries):
+    """把 (类型, 值) 列表变成归一化后的集合, 用来比内容。"""
+    return {(kind, normalize_entry(kind, value)) for kind, value in entries}
 
 
 def v2fly_entries(fetcher, name, depth=0):
@@ -360,6 +460,23 @@ def load_sources(client):
     return data.get("clients", {}).get(client, {})
 
 
+def load_index_from_catalog(client, out_dir):
+    """索引拉不到时的兜底: 用库里已提交的 catalog.json 当清单。"""
+    path = out_dir / "catalog.json"
+    if not path.exists():
+        raise RuntimeError(f"上游索引和本地 {path} 都拿不到清单")
+    catalog = json.loads(path.read_text(encoding="utf-8"))
+    rules = [{
+        "id": rule.get("id", ""),
+        "name": rule["name"],
+        "chinese_name": rule.get("chinese_name") or "",
+        "description": rule.get("description") or "",
+        "rule_updated_at": rule.get("rule_updated_at") or "",
+    } for rule in catalog.get("rules", [])]
+    return {"client": client, "generated_at": catalog.get("generated_at", ""),
+            "rules": rules}
+
+
 def fetch_client(client, out_dir, work_dir, force=False, fast=False,
                  dry_run=False):
     rules_dir = out_dir / "rules"
@@ -369,26 +486,33 @@ def fetch_client(client, out_dir, work_dir, force=False, fast=False,
     # 缓存目录与 build_sources.py 共用, 两个工具不用重复下载。
     # --fast 走条件请求: 服务器说没变就不重下正文。
     fetcher = Fetcher(ROOT / ".work" / "cache", refresh=force, conditional=fast)
-    index = fetcher.get_json(INDEX_URL.format(client=client))
+    try:
+        index = fetcher.get_index(client)
+        log(f"上游索引可用: {index.get('generated_at', '')}")
+    except Exception as exc:
+        log(f"上游索引拉取失败 ({exc}), 改用本地 catalog 当清单")
+        index = load_index_from_catalog(client, out_dir)
     rules = index["rules"]
     log(f"{client}: {len(rules)} 条规则 (上游索引 {index.get('generated_at', '')})")
 
     sources_map = load_sources(client)
     log(f"来源映射: {len(sources_map)} 条规则有可用来源")
 
-    changed, removed, errors = [], [], []
+    changed, removed, errors, no_source = [], [], [], []
     entries_by_name = {}
 
     def build_rule(rule):
         name = rule["name"]
         spec = sources_map.get(name)
         if not spec:
-            raise RuntimeError("没有来源映射")
+            raise NoSource("没有来源映射")
         entries = []
         for source in spec["sources"]:
             entries += source_entries(fetcher, source)
+        # 域名统一写成 punycode —— 上游产物就是这个形式, 免得每次重建都在
+        # 中文域名和 punycode 之间来回横跳。
         # 去重后按 (类型, 值) 排序 —— 上游产物也是这个顺序。
-        unique = set(entries)
+        unique = {(kind, normalize_entry(kind, value)) for kind, value in entries}
         return sorted(unique)
 
     with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
@@ -398,6 +522,9 @@ def fetch_client(client, out_dir, work_dir, force=False, fast=False,
             name = rule["name"]
             try:
                 entries = future.result()
+            except NoSource as exc:
+                no_source.append(f"{name}: {exc}")
+                continue
             except Exception as exc:
                 errors.append(f"{name}: {exc}")
                 continue
@@ -428,9 +555,12 @@ def fetch_client(client, out_dir, work_dir, force=False, fast=False,
                 # 内容没变就不动文件, 免得每次都产生一次无意义的时间戳 diff。
                 unchanged += 1
                 continue
-            missing = old_entries - new_entries
-            if missing and len(missing) > max(1, len(old_entries) * 0.01):
-                frozen.append(f"{name}(缺 {len(missing)}/{len(old_entries)})")
+            # 比"少了多少"时按归一化后的值算 —— 中文域名和 punycode 是同一个域名。
+            old_norm = normalized_set(old_entries)
+            new_norm = normalized_set(new_entries)
+            missing = old_norm - new_norm
+            if missing and len(missing) > max(1, len(old_norm) * 0.01):
+                frozen.append(f"{name}(缺 {len(missing)}/{len(old_norm)})")
                 continue
         payload = render(client, name, entries, read_header(path))
         old_digest = sha256_of(path) if path.exists() else None
@@ -470,15 +600,20 @@ def fetch_client(client, out_dir, work_dir, force=False, fast=False,
     log(f"更新 {len(changed)} 条, 删除 {len(removed)} 条, 失败 {len(errors)} 条")
     log(f"内容未变 {unchanged} 条")
     log(f"保留旧内容 {len(frozen)} 条 (重建结果覆盖不住上次内容)")
+    log(f"缺来源映射 {len(no_source)} 条 (保留旧内容)")
     if changed:
         log("  " + ", ".join(sorted(changed)[:40]) + (" ..." if len(changed) > 40 else ""))
     if removed:
         log("  已删除: " + ", ".join(removed))
     if errors:
         log(f"失败明细 (前 20 条): {errors[:20]}")
+    if no_source:
+        log(f"  缺来源映射: {', '.join(sorted(no_source)[:20])}"
+            + (" ..." if len(no_source) > 20 else ""))
     if frozen:
         log("  " + ", ".join(frozen[:20]) + (" ..." if len(frozen) > 20 else ""))
-    return changed, removed, errors, index, entries_by_name, sources_map
+    return (changed, removed, errors, no_source, index, entries_by_name,
+            sources_map)
 
 
 def build_catalog(client, out_dir, index, entries_by_name, sources_map):
@@ -502,6 +637,7 @@ def build_catalog(client, out_dir, index, entries_by_name, sources_map):
         v2fly = [s.get("file") for s in spec.get("sources", [])
                  if s.get("kind") == "v2fly"]
         entries.append({
+            "id": rule.get("id", ""),
             "name": name,
             "chinese_name": rule.get("chinese_name") or "",
             "description": rule.get("description") or "",
@@ -552,14 +688,19 @@ def main():
     work_dir = ROOT / ".work" / args.client.lower()
     work_dir.mkdir(parents=True, exist_ok=True)
     out_dir = ROOT / args.client.lower()
-    changed, removed, errors, index, entries_by_name, sources_map = fetch_client(
+    (changed, removed, errors, no_source, index, entries_by_name,
+     sources_map) = fetch_client(
         args.client, out_dir, work_dir, force=args.force, fast=args.fast,
         dry_run=args.dry_run)
     if not args.dry_run:
         catalog = build_catalog(args.client, out_dir, index, entries_by_name, sources_map)
         log(f"catalog: {catalog['rule_count']} 条, {catalog['total_line_count']} 行")
-    if errors and len(errors) > len(changed) + 20:
-        log("失败过多, 本轮视为失败")
+    # 判失败只看真失败 (下载/解析挂了)。缺来源映射是结构性缺口, 每轮都在,
+    # 拿它当失败会让 CI 天天红。
+    # 阈值按规则总数给比例: 少量来源抽风不算事, 整体挂掉才算事。
+    rule_count = len(index.get("rules", []))
+    if errors and len(errors) > max(10, rule_count * 0.05):
+        log(f"失败过多 ({len(errors)}/{rule_count}), 本轮视为失败")
         return 1
     return 0
 

@@ -720,6 +720,14 @@
      }
     ]
    },
+   "Anjuke": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/Anjuke.yaml"
+     }
+    ]
+   },
    "Anker": {
     "sources": [
      {
@@ -1205,6 +1213,14 @@
      {
       "kind": "v2fly",
       "file": "bangumi"
+     }
+    ]
+   },
+   "BaoFengYingYin": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/BaoFengYingYin.yaml"
      }
     ]
    },
@@ -2229,6 +2245,14 @@
      {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CNN.list"
+     }
+    ]
+   },
+   "CNNIC": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/CNNIC.yaml"
      }
     ]
    },
@@ -4724,6 +4748,14 @@
      }
     ]
    },
+   "Hpplay": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/hpplay.yaml"
+     }
+    ]
+   },
    "HSBC": {
     "sources": [
      {
@@ -5897,6 +5929,14 @@
      {
       "kind": "v2fly",
       "file": "launchpad"
+     }
+    ]
+   },
+   "LeJu": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/LeJu.yaml"
      }
     ]
    },
@@ -8656,6 +8696,14 @@
      }
     ]
    },
+   "Shanling": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/Shanling.yaml"
+     }
+    ]
+   },
    "ShareThis": {
     "sources": [
      {
@@ -9044,7 +9092,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "ookla-speedtest"
+      "file": "speedtest"
      },
      {
       "kind": "text",
@@ -11025,6 +11073,14 @@
      {
       "kind": "text",
       "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XianYu.list"
+     }
+    ]
+   },
+   "XiaoGouKeJi": {
+    "sources": [
+     {
+      "kind": "text",
+      "url": "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/Domestic-Services/XiaoGouKeJi.yaml"
      }
     ]
    },

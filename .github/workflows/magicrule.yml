@@ -69,7 +69,7 @@ jobs:
             echo "### MagicRule 自动更新"
             echo ""
             echo '```'
-            grep -E '^(Surge:|来源映射|更新|完成|内容未变|保留旧内容|失败明细)' /tmp/fetch.log | head -20 || true
+            grep -E '^(Surge:|来源映射|更新|完成|内容未变|保留旧内容|缺来源映射|失败明细)' /tmp/fetch.log | head -20 || true
             echo '```'
             echo ""
             echo '来源映射:'

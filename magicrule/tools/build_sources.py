@@ -36,8 +36,19 @@ V2FLY_ROOT_URL = f"https://github.com/{V2FLY_REPO}"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 
+# 候选来源仓库: 有些规则旧 catalog 里压根没记来源 (上游自己拼出来的),
+# 但这些仓库的文件名跟规则名是对得上的, 按名字找回来再比内容。
+CANDIDATE_REPOS = (
+    ("dler-io/Rules", "main"),
+    ("LM-Firefly/Rules", "master"),
+    ("ACL4SSR/ACL4SSR", "master"),
+)
+CANDIDATE_PATH_HINTS = ("provider", "ruleset", "services", "media",
+                         "proxy", "special")
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fetch_magicrule import Fetcher, parse_typed  # noqa: E402  复用同一套解析与缓存
+from fetch_magicrule import (Fetcher, normalize_value,  # noqa: E402  复用同一套解析与缓存
+                             normalized_set, parse_typed)
 
 # Surge 不支持的行类型: 出现会让整份规则集加载失败。
 UNSUPPORTED_SURGE = {"URL-REGEX", "PROCESS-NAME", "GEOIP"}
@@ -124,12 +135,49 @@ def local_entries(path):
     return parse_typed(path.read_bytes())
 
 
+def github_tree(repo, branch):
+    """列仓库里的规则文件, 返回 (文件名归一化, raw 地址) 列表。
+
+    拿不到就返回空 —— 少一批候选而已, 不该中断整轮。
+    """
+    api = f"https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1"
+    try:
+        data = json.loads(curl_bytes(api, retries=2, timeout=60))
+    except Exception as exc:
+        log(f"候选仓库 {repo} 列目录失败: {exc}")
+        return []
+    out = []
+    for item in data.get("tree", []):
+        path = item.get("path", "")
+        if item.get("type") != "blob":
+            continue
+        if not path.endswith((".yaml", ".yml", ".list", ".txt", ".conf")):
+            continue
+        if not any(hint in path.lower() for hint in CANDIDATE_PATH_HINTS):
+            continue
+        raw = (f"https://raw.githubusercontent.com/{repo}/{branch}/"
+               f"{path.replace(' ', '%20')}")
+        out.append((re.sub(r"[^a-z0-9]", "", Path(path).stem.lower()), raw))
+    return out
+
+
 def build():
     catalog_path = ROOT / "surge" / "catalog.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     rules_dir = ROOT / "surge" / "rules"
 
     log(f"读取旧 catalog: {len(catalog['rules'])} 条规则")
+
+    # 规则清单优先用上游索引 (能发现上游新增的规则), 拉不到就用本地 catalog。
+    provider_of = {r["name"]: (r.get("providers") or []) for r in catalog["rules"]}
+    try:
+        index = Fetcher(WORK / "cache").get_index("Surge")
+        names = [rule["name"] for rule in index["rules"]]
+        log(f"上游索引可用: {len(names)} 条规则 ({index.get('generated_at', '')})")
+    except Exception as exc:
+        log(f"上游索引拉取失败 ({exc}), 改用本地 catalog")
+        names = [r["name"] for r in catalog["rules"]]
+
     data_dir = ensure_v2fly()
     v2_files = sorted(p.name for p in data_dir.iterdir() if p.is_file())
     log(f"v2fly 分类文件: {len(v2_files)} 个")
@@ -141,11 +189,10 @@ def build():
     inverted = {}
     for name, entries in expanded.items():
         for kind, value in entries:
-            inverted.setdefault(value.lower(), set()).add(name)
+            inverted.setdefault(normalize_value(value), set()).add(name)
     log("v2fly 反向索引构建完成")
 
-    provider_urls = sorted({p for r in catalog["rules"]
-                            for p in (r.get("providers") or [])})
+    provider_urls = sorted({p for ps in provider_of.values() for p in ps})
     provider_cache = {}
 
     def load_provider(url):
@@ -171,11 +218,13 @@ def build():
         """来源内容有多大比例真的出现在规则里 —— 上游会按规则挑来源, 不是全都要。"""
         if not entries:
             return 0.0
-        hit = len(entries & local)
+        # 按归一化后的值比: 中文域名和 punycode 是同一个域名, 不然会误判。
+        entries_norm = normalized_set(entries)
+        hit = len(entries_norm & normalized_set(local))
         if hit / len(entries) >= 0.9:
             return hit / len(entries)
         # 类型对不上时退回按域名比
-        src_domains = {v.lower() for _, v in entries}
+        src_domains = {normalize_value(v) for _, v in entries}
         return len(src_domains & local_domains) / len(src_domains)
 
     # 已有映射先校验: 还能覆盖住当前内容就沿用, 避免每次重跑都重新推导。
@@ -193,11 +242,24 @@ def build():
             return expanded.get(source.get("file"), set())
         return provider_cache.get(source.get("url")) or set()
 
-    for rule in catalog["rules"]:
-        name = rule["name"]
+    # 候选仓库的文件名索引, 按需构建 (只在有规则缺来源时才去列目录)。
+    name_index = None
+
+    def candidates_by_name(name):
+        nonlocal name_index
+        if name_index is None:
+            name_index = {}
+            for repo, branch in CANDIDATE_REPOS:
+                for stem, raw in github_tree(repo, branch):
+                    name_index.setdefault(stem, []).append(raw)
+            log(f"候选仓库文件名索引: {len(name_index)} 个")
+        key = re.sub(r"[^a-z0-9]", "", name.lower())
+        return name_index.get(key, [])
+
+    for name in names:
         local = set(local_entries(rules_dir / f"{name}.list"))
-        local_domains = {v.lower() for _, v in local}
-        providers = [p for p in (rule.get("providers") or [])
+        local_domains = {normalize_value(v) for _, v in local}
+        providers = [p for p in provider_of.get(name, [])
                      if p != V2FLY_ROOT_URL]
 
         kept = existing.get(name, {}).get("sources", [])
@@ -205,7 +267,8 @@ def build():
             union = set()
             for source in kept:
                 union |= source_entries_of(source)
-            if union and len(union & local) / max(1, len(local)) >= 0.99:
+            if union and len(normalized_set(union) & normalized_set(local)) \
+                    / max(1, len(local)) >= 0.99:
                 mapping[name] = {"sources": kept}
                 stats["沿用"] = stats.get("沿用", 0) + 1
                 continue
@@ -233,15 +296,27 @@ def build():
                 best = (candidate, ratio, cover)
         if best:
             sources.insert(0, {"kind": "v2fly", "file": best[0]})
-            stats["v2fly"] += 1
-        elif not sources:
+        if not sources:
+            # 旧 catalog 没记来源的规则: 按文件名在候选仓库里找,
+            # 再比内容确认 —— 名字对得上但内容不符的不算。
+            for url in candidates_by_name(name):
+                entries = load_provider(url)
+                if not entries:
+                    continue
+                if source_ratio(entries, local, local_domains) >= 0.9:
+                    sources.append({"kind": "text", "url": url})
+                    break
+        if not sources:
             guessed = by_name.get(re.sub(r"[^a-z0-9]", "", name.lower()))
             if guessed:
                 sources.append({"kind": "v2fly", "file": guessed})
 
         if sources:
             mapping[name] = {"sources": sources}
-            if any(s["kind"] == "text" for s in sources):
+            kinds = {source["kind"] for source in sources}
+            if "v2fly" in kinds:
+                stats["v2fly"] += 1
+            if "text" in kinds:
                 stats["provider"] += 1
         else:
             stats["unresolved"] += 1
