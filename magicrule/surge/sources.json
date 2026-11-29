@@ -4060,7 +4060,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "google-gemini"
+      "file": "google-deepmind"
      }
     ]
    },
@@ -4196,7 +4196,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "google-gemini"
+      "file": "google-deepmind"
      },
      {
       "kind": "text",
@@ -9092,7 +9092,7 @@
     "sources": [
      {
       "kind": "v2fly",
-      "file": "speedtest"
+      "file": "ookla-speedtest"
      },
      {
       "kind": "text",

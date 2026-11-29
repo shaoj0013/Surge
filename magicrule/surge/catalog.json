@@ -7879,7 +7879,7 @@
    "rebuilt": true,
    "providers": [],
    "v2fly": [
-    "google-gemini"
+    "google-deepmind"
    ],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/c2cc8e43-8769-4c87-89d3-60e29ea05e11"
   },
@@ -8109,7 +8109,7 @@
     "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list"
    ],
    "v2fly": [
-    "google-gemini"
+    "google-deepmind"
    ],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/24dbbb36-e5c5-4800-8fde-4af469213846"
   },
@@ -17563,7 +17563,7 @@
     "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml"
    ],
    "v2fly": [
-    "speedtest"
+    "ookla-speedtest"
    ],
    "source_url": "https://magicrule.pages.dev/#/c/Surge/r/ce9f8244-c4c5-4a55-a932-24125a7f84f2"
   },
