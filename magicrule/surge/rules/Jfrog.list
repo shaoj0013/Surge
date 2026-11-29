@@ -1,11 +1,12 @@
 # NAME: Jfrog
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:31:01
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 4
 
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
 DOMAIN-SUFFIX,bintray.com
+DOMAIN-SUFFIX,d29vzk4ow07wi7.cloudfront.net
 DOMAIN-SUFFIX,jfrog.com
 DOMAIN-SUFFIX,jfrog.org

@@ -1,9 +1,9 @@
 # NAME: MicrosoftDev
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-20 17:55:49
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 22
-# DOMAIN-SUFFIX: 58
+# DOMAIN-SUFFIX: 80
 
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,bingsettingssearch.trafficmanager.net
@@ -31,11 +31,20 @@ DOMAIN-SUFFIX,adaptivecards.io
 DOMAIN-SUFFIX,api-extractor.com
 DOMAIN-SUFFIX,apisof.net
 DOMAIN-SUFFIX,appcenter.ms
+DOMAIN-SUFFIX,az764295.vo.msecnd.net
+DOMAIN-SUFFIX,bingsettingssearch.trafficmanager.net
 DOMAIN-SUFFIX,blazor.net
 DOMAIN-SUFFIX,botframework.com
+DOMAIN-SUFFIX,builds.dotnet.microsoft.com
 DOMAIN-SUFFIX,codethemicrobit.com
+DOMAIN-SUFFIX,dc.services.visualstudio.com
+DOMAIN-SUFFIX,default.exp-tas.com
+DOMAIN-SUFFIX,developer.microsoft.com
 DOMAIN-SUFFIX,devopsassessment.net
 DOMAIN-SUFFIX,dot.net
+DOMAIN-SUFFIX,dotnetcli.trafficmanager.net
+DOMAIN-SUFFIX,download.visualstudio.microsoft.com
+DOMAIN-SUFFIX,dtlgalleryint.cloudapp.net
 DOMAIN-SUFFIX,gamesstack.com
 DOMAIN-SUFFIX,graphengine.io
 DOMAIN-SUFFIX,insiderdevtour.com
@@ -62,11 +71,18 @@ DOMAIN-SUFFIX,msropendata.com
 DOMAIN-SUFFIX,nuget.org
 DOMAIN-SUFFIX,nugettest.org
 DOMAIN-SUFFIX,opentranslatorstothings.org
+DOMAIN-SUFFIX,packages.microsoft.com
+DOMAIN-SUFFIX,poshtestgallery.cloudapp.net
 DOMAIN-SUFFIX,poshtestgallery.com
+DOMAIN-SUFFIX,psg-int-centralus.cloudapp.net
+DOMAIN-SUFFIX,psg-int-eastus.cloudapp.net
 DOMAIN-SUFFIX,pwabuilder.com
 DOMAIN-SUFFIX,reactorms.com.cn
+DOMAIN-SUFFIX,rink.hockeyapp.net
+DOMAIN-SUFFIX,rt.services.visualstudio.com
 DOMAIN-SUFFIX,sankie.net
 DOMAIN-SUFFIX,sqlserveronlinux.com
+DOMAIN-SUFFIX,sundry-star-net-geo.trafficmanager.net
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,uwpcommunitytoolkit.com
 DOMAIN-SUFFIX,vfsforgit.com
@@ -79,9 +95,15 @@ DOMAIN-SUFFIX,visualstudio.eu
 DOMAIN-SUFFIX,visualstudio.net
 DOMAIN-SUFFIX,vsassets.io
 DOMAIN-SUFFIX,vscode-cdn.net
+DOMAIN-SUFFIX,vscode-sync-insiders.trafficmanager.net
+DOMAIN-SUFFIX,vscode-sync.trafficmanager.net
 DOMAIN-SUFFIX,vscode-unpkg.net
 DOMAIN-SUFFIX,vscode-webview.net
+DOMAIN-SUFFIX,vscode.blob.core.windows.net
 DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vscode.download.prss.microsoft.com
+DOMAIN-SUFFIX,vscode.search.windows.net
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,vscodeedu.com
+DOMAIN-SUFFIX,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,xamarin.com

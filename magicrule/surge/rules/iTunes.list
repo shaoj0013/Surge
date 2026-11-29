@@ -1,9 +1,9 @@
 # NAME: iTunes
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-18 13:59:47
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 53
+# DOMAIN-SUFFIX: 99
 
 DOMAIN,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 DOMAIN,amp-api-edge-lb.itunes-apple.com.akadns.net
@@ -69,7 +69,27 @@ DOMAIN-SUFFIX,12diasderegalosdeitunes.gt
 DOMAIN-SUFFIX,12diasderegalosdeitunes.hn
 DOMAIN-SUFFIX,12diasderegalosdeitunes.pe
 DOMAIN-SUFFIX,12joursdecadeauxdeitunes.com
+DOMAIN-SUFFIX,amp-api-edge-lb-cn.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,amp-api-edge-lb.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,aod-ssl.itunes.apple.com
+DOMAIN-SUFFIX,aod.itunes.apple.com
 DOMAIN-SUFFIX,apple-itunes.cn
+DOMAIN-SUFFIX,apptrailers.itunes.apple.com
+DOMAIN-SUFFIX,bag-cdn.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,bag.itunes.apple.com
+DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
+DOMAIN-SUFFIX,client-api.itunes.apple.com
+DOMAIN-SUFFIX,cma.itunes.apple.com
+DOMAIN-SUFFIX,downloaddispatch.itunes.apple.com
+DOMAIN-SUFFIX,entitlements-edge.itunes.apple.com
+DOMAIN-SUFFIX,fpinit.itunes.apple.com
+DOMAIN-SUFFIX,inappcheck-cn.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,inappcheck-lb.itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,inappcheck.itunes.apple.com
+DOMAIN-SUFFIX,init.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,itun.es
 DOMAIN-SUFFIX,itunbes.com
 DOMAIN-SUFFIX,ituneas.com
@@ -88,6 +108,7 @@ DOMAIN-SUFFIX,itunes.rio
 DOMAIN-SUFFIX,itunes.us
 DOMAIN-SUFFIX,itunes12days.com
 DOMAIN-SUFFIX,itunesapple.cn
+DOMAIN-SUFFIX,itunesconnect.apple.com
 DOMAIN-SUFFIX,itunesessentials.com
 DOMAIN-SUFFIX,itunesfestivals.com
 DOMAIN-SUFFIX,itunesiradio.com
@@ -105,4 +126,29 @@ DOMAIN-SUFFIX,itunesstore.co
 DOMAIN-SUFFIX,itunesu.com
 DOMAIN-SUFFIX,itunesu.net
 DOMAIN-SUFFIX,iutunes.com
+DOMAIN-SUFFIX,misc-assets.itunes.apple.com
+DOMAIN-SUFFIX,musicstatus.itunes.apple.com
+DOMAIN-SUFFIX,mvod.itunes.apple.com
+DOMAIN-SUFFIX,myapp.itunes.apple.com
+DOMAIN-SUFFIX,mzstorekit.itunes.apple.com
+DOMAIN-SUFFIX,np-edge.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,pd-nk.itunes.apple.com
+DOMAIN-SUFFIX,pd.itunes.apple.com
+DOMAIN-SUFFIX,play-edge.itunes.apple.com
+DOMAIN-SUFFIX,play.itunes.apple.com
+DOMAIN-SUFFIX,podcasts.itunes.apple.com
+DOMAIN-SUFFIX,radio.itunes.apple.com
+DOMAIN-SUFFIX,se-edge.itunes.apple.com
+DOMAIN-SUFFIX,se2.itunes.apple.com
+DOMAIN-SUFFIX,search.itunes.apple.com
+DOMAIN-SUFFIX,sf-api-token-service.itunes.apple.com
+DOMAIN-SUFFIX,sp.itunes.apple.com
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
+DOMAIN-SUFFIX,su.itunes.apple.com
+DOMAIN-SUFFIX,sync.itunes.apple.com
+DOMAIN-SUFFIX,tf-feedback.itunes.apple.com
+DOMAIN-SUFFIX,universal-activity-service.itunes.apple.com
+DOMAIN-SUFFIX,upp.itunes.apple.com
 DOMAIN-SUFFIX,wwwitunes.com

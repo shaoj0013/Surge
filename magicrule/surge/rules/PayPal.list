@@ -1,10 +1,9 @@
 # NAME: PayPal
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:32:08
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 245
-# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 246
 # USER-AGENT: 1
 
 DOMAIN,venmo.s3.amazonaws.com
@@ -253,5 +252,5 @@ DOMAIN-SUFFIX,xoom.io
 DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
-DOMAIN-KEYWORD,paypal
+DOMAIN-SUFFIX,易付通.cn
 USER-AGENT,PayPal*

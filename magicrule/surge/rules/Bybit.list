@@ -1,9 +1,9 @@
 # NAME: Bybit
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:29:32
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 14
+# DOMAIN-SUFFIX: 16
 
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
@@ -11,7 +11,9 @@ DOMAIN-SUFFIX,byabcde.com
 DOMAIN-SUFFIX,byapis.com
 DOMAIN-SUFFIX,byapps.net
 DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-exchange.github.io
 DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.ada.support
 DOMAIN-SUFFIX,bybit.biz
 DOMAIN-SUFFIX,bybit.cloud
 DOMAIN-SUFFIX,bybit.com

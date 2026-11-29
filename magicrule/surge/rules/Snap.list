@@ -1,11 +1,12 @@
 # NAME: Snap
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:35:07
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 8
+# DOMAIN-SUFFIX: 9
 
 DOMAIN,impala-media-production.s3.amazonaws.com
+DOMAIN-SUFFIX,impala-media-production.s3.amazonaws.com
 DOMAIN-SUFFIX,sc-cdn.net
 DOMAIN-SUFFIX,sc-gw.com
 DOMAIN-SUFFIX,sc-static.net

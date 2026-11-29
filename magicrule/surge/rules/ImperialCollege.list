@@ -1,11 +1,12 @@
 # NAME: ImperialCollege
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:24:33
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 4
 
 DOMAIN,imperial.insendi.com
 DOMAIN-SUFFIX,ic.ac.uk
 DOMAIN-SUFFIX,imperial.ac.uk
+DOMAIN-SUFFIX,imperial.insendi.com
 DOMAIN-SUFFIX,imperialbusiness.school

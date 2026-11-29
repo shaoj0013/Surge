@@ -1,9 +1,9 @@
 # NAME: LastFM
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:00:54
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 29
+# DOMAIN-SUFFIX: 31
 
 DOMAIN,last.us11.list-manage.com
 DOMAIN,lastfm-img.freetls.fastly.net
@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,jdw1v.tk
 DOMAIN-SUFFIX,kn5ak.tk
 DOMAIN-SUFFIX,kwcnn.tk
 DOMAIN-SUFFIX,last.fm
+DOMAIN-SUFFIX,lastfm-img.freetls.fastly.net
 DOMAIN-SUFFIX,lastfm.cn
 DOMAIN-SUFFIX,lastfm.de
 DOMAIN-SUFFIX,lastfm.es
@@ -38,4 +39,5 @@ DOMAIN-SUFFIX,pqqx2.tk
 DOMAIN-SUFFIX,rfnva.tk
 DOMAIN-SUFFIX,rmohl.tk
 DOMAIN-SUFFIX,tnjqk.tk
+DOMAIN-SUFFIX,ws.audioscrobbler.com
 DOMAIN-SUFFIX,wznka.tk

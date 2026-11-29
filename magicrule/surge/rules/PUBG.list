@@ -1,11 +1,12 @@
 # NAME: PUBG
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:29:24
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 4
 
 DOMAIN,pubg1.battleye.com
 DOMAIN-SUFFIX,kraftonde.com
 DOMAIN-SUFFIX,playbattlegrounds.com
 DOMAIN-SUFFIX,pubg.com
+DOMAIN-SUFFIX,pubg1.battleye.com

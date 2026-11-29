@@ -1,13 +1,18 @@
 # NAME: MicrosoftPKI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:32:46
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 5
-# DOMAIN-SUFFIX: 1
+# DOMAIN-SUFFIX: 6
 
 DOMAIN,crl.microsoft.com
 DOMAIN,mscrl.microsoft.com
 DOMAIN,ocsp.microsoft.com
 DOMAIN,oneocsp.microsoft.com
 DOMAIN,www.microsoft.com
+DOMAIN-SUFFIX,crl.microsoft.com
+DOMAIN-SUFFIX,mscrl.microsoft.com
 DOMAIN-SUFFIX,msocsp.com
+DOMAIN-SUFFIX,ocsp.microsoft.com
+DOMAIN-SUFFIX,oneocsp.microsoft.com
+DOMAIN-SUFFIX,www.microsoft.com

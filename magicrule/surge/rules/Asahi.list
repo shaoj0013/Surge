@@ -1,14 +1,15 @@
 # NAME: Asahi
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:34:24
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 6
+# DOMAIN-SUFFIX: 7
 
 DOMAIN,asahishimbun.sc.omtrdc.net
 DOMAIN-SUFFIX,aiasahi.jp
 DOMAIN-SUFFIX,asagaku.com
 DOMAIN-SUFFIX,asahi.com
 DOMAIN-SUFFIX,asahicom.jp
+DOMAIN-SUFFIX,asahishimbun.sc.omtrdc.net
 DOMAIN-SUFFIX,asakonet.co.jp
 DOMAIN-SUFFIX,nikkansports.com

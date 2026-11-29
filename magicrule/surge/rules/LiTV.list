@@ -1,9 +1,9 @@
 # NAME: LiTV
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:28:15
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 11
 
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,ntdfreemobile-tgc.cdn.hinet.net
@@ -16,4 +16,12 @@ DOMAIN,ntdofifreetv-tgc.cdn.hinet.net
 DOMAIN,ntdofifreevcpc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,litv.tv
 DOMAIN-SUFFIX,litvfreepc.akamaized.net
+DOMAIN-SUFFIX,ntdfreemobile-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdfreepc-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdfreetv-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdfreevcpc-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdofifreemobile-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdofifreepc-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdofifreetv-tgc.cdn.hinet.net
+DOMAIN-SUFFIX,ntdofifreevcpc-tgc.cdn.hinet.net
 DOMAIN-SUFFIX,ofiii.com

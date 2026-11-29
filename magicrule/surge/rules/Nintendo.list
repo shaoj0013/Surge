@@ -1,8 +1,8 @@
 # NAME: Nintendo
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:42:13
-# DOMAIN-SUFFIX: 127
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN-SUFFIX: 129
 
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,ac-pocketcamp.com
@@ -131,3 +131,5 @@ DOMAIN-SUFFIX,xenoblade.com
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.cn
 DOMAIN-SUFFIX,xn--mts47c3w9b1qr.net
 DOMAIN-SUFFIX,yoshisnewisland.com
+DOMAIN-SUFFIX,神奇宝贝.cn
+DOMAIN-SUFFIX,神奇宝贝.net

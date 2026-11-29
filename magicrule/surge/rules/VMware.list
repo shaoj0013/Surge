@@ -1,9 +1,9 @@
 # NAME: VMware
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:32:22
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 103
+# DOMAIN-SUFFIX: 104
 
 DOMAIN,vmware.tt.omtrdc.net
 DOMAIN-SUFFIX,air-watch.com
@@ -70,6 +70,7 @@ DOMAIN-SUFFIX,vmw.com
 DOMAIN-SUFFIX,vmware-cloudmanagement.com
 DOMAIN-SUFFIX,vmware-techcenter.com
 DOMAIN-SUFFIX,vmware.com
+DOMAIN-SUFFIX,vmware.tt.omtrdc.net
 DOMAIN-SUFFIX,vmware20mosaic.com
 DOMAIN-SUFFIX,vmwareausnews.com
 DOMAIN-SUFFIX,vmwarecertificationvideos.com

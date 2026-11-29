@@ -1,9 +1,9 @@
 # NAME: Roblox
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:30:57
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 7
-# DOMAIN-SUFFIX: 44
+# DOMAIN-SUFFIX: 51
 
 DOMAIN,d1unuk07s6td74.cloudfront.net
 DOMAIN,d348twzf7a8p5.cloudfront.net
@@ -13,6 +13,10 @@ DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 DOMAIN,roblox-poc.global.ssl.fastly.net
 DOMAIN,robloxcorp.s.llnwi.net
 DOMAIN-SUFFIX,blox.com
+DOMAIN-SUFFIX,d1unuk07s6td74.cloudfront.net
+DOMAIN-SUFFIX,d348twzf7a8p5.cloudfront.net
+DOMAIN-SUFFIX,devforum-uploads.s3.dualstack.us-east-2.amazonaws.com
+DOMAIN-SUFFIX,doy2mn9upadnk.cloudfront.net
 DOMAIN-SUFFIX,goblocks.com
 DOMAIN-SUFFIX,goblox.com
 DOMAIN-SUFFIX,gooblox.com
@@ -29,6 +33,8 @@ DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,roadblocks.com
 DOMAIN-SUFFIX,roblocks.com
 DOMAIN-SUFFIX,roblox-api.arkoselabs.com
+DOMAIN-SUFFIX,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
+DOMAIN-SUFFIX,roblox-poc.global.ssl.fastly.net
 DOMAIN-SUFFIX,roblox.ca
 DOMAIN-SUFFIX,roblox.cc
 DOMAIN-SUFFIX,roblox.cl
@@ -53,6 +59,7 @@ DOMAIN-SUFFIX,roblox.tv
 DOMAIN-SUFFIX,roblox.uk
 DOMAIN-SUFFIX,roblox.us
 DOMAIN-SUFFIX,roblox.vn
+DOMAIN-SUFFIX,robloxcorp.s.llnwi.net
 DOMAIN-SUFFIX,robloxlabs.com
 DOMAIN-SUFFIX,rowblocks.com
 DOMAIN-SUFFIX,rowblox.com

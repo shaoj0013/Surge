@@ -1,9 +1,9 @@
 # NAME: Fandom
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:36:44
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 12
 
 DOMAIN,fandom.zendesk.com
 DOMAIN-SUFFIX,cortexrpg.com
@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,cursecdn.com
 DOMAIN-SUFFIX,dndbeyond.com
 DOMAIN-SUFFIX,fanatical.com
 DOMAIN-SUFFIX,fandom.com
+DOMAIN-SUFFIX,fandom.zendesk.com
 DOMAIN-SUFFIX,futhead.com
 DOMAIN-SUFFIX,gamepedia.com
 DOMAIN-SUFFIX,muthead.com

@@ -1,8 +1,8 @@
 # NAME: McDonalds
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 20:15:42
-# DOMAIN-SUFFIX: 45
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN-SUFFIX: 47
 
 DOMAIN-SUFFIX,4008-517-517.cn
 DOMAIN-SUFFIX,aboutmcdonalds.com
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,happymeal.co.nz
 DOMAIN-SUFFIX,happymeal.com
 DOMAIN-SUFFIX,happymeal.com.au
 DOMAIN-SUFFIX,happymealdigital.com
+DOMAIN-SUFFIX,mcd
 DOMAIN-SUFFIX,mcd-holdings.co.jp
 DOMAIN-SUFFIX,mcd.cn
 DOMAIN-SUFFIX,mcd.com
@@ -24,6 +25,7 @@ DOMAIN-SUFFIX,mcdelivery.com.sg
 DOMAIN-SUFFIX,mcdelivery.com.tw
 DOMAIN-SUFFIX,mcdindia.com
 DOMAIN-SUFFIX,mcdindonesia.com
+DOMAIN-SUFFIX,mcdonalds
 DOMAIN-SUFFIX,mcdonalds-online.com
 DOMAIN-SUFFIX,mcdonalds.be
 DOMAIN-SUFFIX,mcdonalds.ca

@@ -1,15 +1,23 @@
 # NAME: AbemaTV
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 17:12:18
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN: 5
 # DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 23
 # USER-AGENT: 1
 
+DOMAIN,abematv.akamaized.net
+DOMAIN,ds-linear-abematv.akamaized.net
+DOMAIN,ds-vod-abematv.akamaized.net
+DOMAIN,linear-abematv.akamaized.net
+DOMAIN,vod-abematv.akamaized.net
+DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,abematv.akamaized.net
+DOMAIN-SUFFIX,abematv.co.jp
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,ameba.jp
 DOMAIN-SUFFIX,amebame.com
@@ -28,5 +36,4 @@ DOMAIN-SUFFIX,hayabusa.media
 DOMAIN-SUFFIX,linear-abematv.akamaized.net
 DOMAIN-SUFFIX,vod-abematv.akamaized.net
 DOMAIN-SUFFIX,winticket.jp
-DOMAIN-KEYWORD,abematv.akamaized.net
 USER-AGENT,AbemaTV*

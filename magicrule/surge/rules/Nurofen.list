@@ -1,9 +1,9 @@
 # NAME: Nurofen
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:30:38
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 27
+# DOMAIN-SUFFIX: 28
 
 DOMAIN,nurofensk-prod-env.eu-west-1.elasticbeanstalk.com
 DOMAIN-SUFFIX,nurofen.at
@@ -33,3 +33,4 @@ DOMAIN-SUFFIX,nurofen.ro
 DOMAIN-SUFFIX,nurofen.ru
 DOMAIN-SUFFIX,nurofen.sk
 DOMAIN-SUFFIX,nurofengel.com
+DOMAIN-SUFFIX,nurofensk-prod-env.eu-west-1.elasticbeanstalk.com

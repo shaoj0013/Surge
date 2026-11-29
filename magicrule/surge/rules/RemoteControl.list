@@ -1,15 +1,17 @@
 # NAME: RemoteControl
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:34:06
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 6
+# DOMAIN-SUFFIX: 8
 
 DOMAIN,client-teamviewer-com.trafficmanager.net
 DOMAIN,teamviewer.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,anydesk.com
+DOMAIN-SUFFIX,client-teamviewer-com.trafficmanager.net
 DOMAIN-SUFFIX,nomachine.com
 DOMAIN-SUFFIX,rustdesk.com
 DOMAIN-SUFFIX,teamviewer.cn
 DOMAIN-SUFFIX,teamviewer.com
+DOMAIN-SUFFIX,teamviewer.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,teamviewer.us

@@ -1,10 +1,11 @@
 # NAME: Asobo
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:32:08
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 2
+# DOMAIN-SUFFIX: 3
 
 DOMAIN,flightsimulator.azureedge.net
 DOMAIN-SUFFIX,asobostudio.com
+DOMAIN-SUFFIX,flightsimulator.azureedge.net
 DOMAIN-SUFFIX,flightsimulator.com

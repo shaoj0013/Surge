@@ -1,9 +1,9 @@
 # NAME: TakeTwo
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:34:23
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 14
+# DOMAIN-SUFFIX: 17
 
 DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 DOMAIN,media-rockstargames-com.akamaized.net
@@ -14,11 +14,14 @@ DOMAIN-SUFFIX,2kct.onl
 DOMAIN-SUFFIX,2kgames.com
 DOMAIN-SUFFIX,2ksports.com
 DOMAIN-SUFFIX,2kweb.online
+DOMAIN-SUFFIX,gamedownloads-rockstargames-com.akamaized.net
+DOMAIN-SUFFIX,media-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,rockstargames.com
 DOMAIN-SUFFIX,rockstarnorth.com
 DOMAIN-SUFFIX,rsg.ms
 DOMAIN-SUFFIX,rsg.sc
 DOMAIN-SUFFIX,take2games.com
+DOMAIN-SUFFIX,videos-rockstargames-com.akamaized.net
 DOMAIN-SUFFIX,zynga.com
 DOMAIN-SUFFIX,zyngaplayersupport.com
 DOMAIN-SUFFIX,zyngapoker.com

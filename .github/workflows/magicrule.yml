@@ -35,6 +35,11 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: 刷新来源映射
+        run: |
+          set -o pipefail
+          python3 magicrule/tools/build_sources.py 2>&1 | tee /tmp/sources.log
+
       - name: 抓取规则
         run: |
           set -o pipefail
@@ -50,7 +55,7 @@ jobs:
             exit 0
           fi
 
-          SUMMARY=$(grep -E '^(更新|完成)' /tmp/fetch.log | tr '\n' ' ' | sed 's/  */ /g')
+          SUMMARY=$(grep -E '^(更新|完成|内容未变|保留旧内容)' /tmp/fetch.log | tr '\n' ' ' | sed 's/  */ /g')
           git config user.name "magicrule-bot"
           git config user.email "magicrule-bot@users.noreply.github.com"
           git add magicrule/surge
@@ -64,6 +69,11 @@ jobs:
             echo "### MagicRule 自动更新"
             echo ""
             echo '```'
-            grep -E '^(更新|完成|  )' /tmp/fetch.log | head -30 || true
+            grep -E '^(Surge:|来源映射|更新|完成|内容未变|保留旧内容|失败明细)' /tmp/fetch.log | head -20 || true
+            echo '```'
+            echo ""
+            echo '来源映射:'
+            echo '```'
+            grep -E '^(来源统计|未完全解析)' /tmp/sources.log | head -5 || true
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"

@@ -1,9 +1,9 @@
 # NAME: Antivirus
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:32:56
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 98
-# DOMAIN-SUFFIX: 68
+# DOMAIN-SUFFIX: 166
 
 DOMAIN,activate.activation-v2.kaspersky.com
 DOMAIN,activation-v2.geo.kaspersky.com
@@ -103,6 +103,9 @@ DOMAIN,s16.upd.kaspersky.com
 DOMAIN,s17.upd.kaspersky.com
 DOMAIN,s18.upd.kaspersky.com
 DOMAIN,s19.upd.kaspersky.com
+DOMAIN-SUFFIX,activate.activation-v2.kaspersky.com
+DOMAIN-SUFFIX,activation-v2.geo.kaspersky.com
+DOMAIN-SUFFIX,activation-v2.kaspersky.com
 DOMAIN-SUFFIX,avast.com
 DOMAIN-SUFFIX,avg.com
 DOMAIN-SUFFIX,avira.com
@@ -111,6 +114,32 @@ DOMAIN-SUFFIX,clamwin.com
 DOMAIN-SUFFIX,cn.eset.com
 DOMAIN-SUFFIX,comodo.com
 DOMAIN-SUFFIX,comodo.net
+DOMAIN-SUFFIX,crl.kaspersky.com
+DOMAIN-SUFFIX,dc1-cert.ksn.kaspersky-labs.com
+DOMAIN-SUFFIX,dc1-file.ksn.kaspersky-labs.com
+DOMAIN-SUFFIX,dc1-pp.ksn.kaspersky-labs.com
+DOMAIN-SUFFIX,dc1-st.ksn.kaspersky-labs.com
+DOMAIN-SUFFIX,dc1.ksn.kaspersky-labs.com
+DOMAIN-SUFFIX,dnl-00.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-01.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-02.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-03.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-04.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-05.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-06.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-07.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-08.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-09.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-10.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-11.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-12.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-13.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-14.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-15.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-16.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-17.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-18.geo.kaspersky.com
+DOMAIN-SUFFIX,dnl-19.geo.kaspersky.com
 DOMAIN-SUFFIX,drweb-av.de
 DOMAIN-SUFFIX,drweb-av.es
 DOMAIN-SUFFIX,drweb-av.it
@@ -124,6 +153,9 @@ DOMAIN-SUFFIX,drweb.kz
 DOMAIN-SUFFIX,drweb.ru
 DOMAIN-SUFFIX,drweb.uz
 DOMAIN-SUFFIX,e5.sk
+DOMAIN-SUFFIX,edge.geo.kaspersky.com
+DOMAIN-SUFFIX,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com
+DOMAIN-SUFFIX,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com
 DOMAIN-SUFFIX,eset.com
 DOMAIN-SUFFIX,eset.eu
 DOMAIN-SUFFIX,eset.sk
@@ -166,8 +198,74 @@ DOMAIN-SUFFIX,kaspersky.ro
 DOMAIN-SUFFIX,kaspersky.rs
 DOMAIN-SUFFIX,kaspersky.ru
 DOMAIN-SUFFIX,kaspersky.se
+DOMAIN-SUFFIX,ksn-cinfo-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-cinfo.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-crypto-info-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-kas-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-tcert-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-url-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-verdict-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-wifiplus-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-crypto-wifiplus.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-dc1-cert.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-dc1-file.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-dc1.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-file-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-file.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-info-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-info.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-kas.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-mdr.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-tcert-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-tcert.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-url-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-url.geoksn.kaspersky.com
+DOMAIN-SUFFIX,ksn-verdict-geo.kaspersky-labs.com
+DOMAIN-SUFFIX,ksn-verdict.geoksn.kaspersky.com
 DOMAIN-SUFFIX,mcafee.com
+DOMAIN-SUFFIX,mdr.ksn.kaspersky-labs.com
 DOMAIN-SUFFIX,norton.com
+DOMAIN-SUFFIX,p00.upd.kaspersky.com
+DOMAIN-SUFFIX,p01.upd.kaspersky.com
+DOMAIN-SUFFIX,p02.upd.kaspersky.com
+DOMAIN-SUFFIX,p03.upd.kaspersky.com
+DOMAIN-SUFFIX,p04.upd.kaspersky.com
+DOMAIN-SUFFIX,p05.upd.kaspersky.com
+DOMAIN-SUFFIX,p06.upd.kaspersky.com
+DOMAIN-SUFFIX,p07.upd.kaspersky.com
+DOMAIN-SUFFIX,p08.upd.kaspersky.com
+DOMAIN-SUFFIX,p09.upd.kaspersky.com
+DOMAIN-SUFFIX,p10.upd.kaspersky.com
+DOMAIN-SUFFIX,p11.upd.kaspersky.com
+DOMAIN-SUFFIX,p12.upd.kaspersky.com
+DOMAIN-SUFFIX,p13.upd.kaspersky.com
+DOMAIN-SUFFIX,p14.upd.kaspersky.com
+DOMAIN-SUFFIX,p15.upd.kaspersky.com
+DOMAIN-SUFFIX,p16.upd.kaspersky.com
+DOMAIN-SUFFIX,p17.upd.kaspersky.com
+DOMAIN-SUFFIX,p18.upd.kaspersky.com
+DOMAIN-SUFFIX,p19.upd.kaspersky.com
 DOMAIN-SUFFIX,pandasecurity.com
+DOMAIN-SUFFIX,refresh-bkg.activation-v2.kaspersky.com
+DOMAIN-SUFFIX,s00.upd.kaspersky.com
+DOMAIN-SUFFIX,s01.upd.kaspersky.com
+DOMAIN-SUFFIX,s02.upd.kaspersky.com
+DOMAIN-SUFFIX,s03.upd.kaspersky.com
+DOMAIN-SUFFIX,s04.upd.kaspersky.com
+DOMAIN-SUFFIX,s05.upd.kaspersky.com
+DOMAIN-SUFFIX,s06.upd.kaspersky.com
+DOMAIN-SUFFIX,s07.upd.kaspersky.com
+DOMAIN-SUFFIX,s08.upd.kaspersky.com
+DOMAIN-SUFFIX,s09.upd.kaspersky.com
+DOMAIN-SUFFIX,s10.upd.kaspersky.com
+DOMAIN-SUFFIX,s11.upd.kaspersky.com
+DOMAIN-SUFFIX,s12.upd.kaspersky.com
+DOMAIN-SUFFIX,s13.upd.kaspersky.com
+DOMAIN-SUFFIX,s14.upd.kaspersky.com
+DOMAIN-SUFFIX,s15.upd.kaspersky.com
+DOMAIN-SUFFIX,s16.upd.kaspersky.com
+DOMAIN-SUFFIX,s17.upd.kaspersky.com
+DOMAIN-SUFFIX,s18.upd.kaspersky.com
+DOMAIN-SUFFIX,s19.upd.kaspersky.com
 DOMAIN-SUFFIX,symantec.com
 DOMAIN-SUFFIX,symantecliveupdate.com

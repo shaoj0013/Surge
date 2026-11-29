@@ -1,9 +1,8 @@
 # NAME: Sina
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 21:19:28
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN-SUFFIX: 141
-# DOMAIN-KEYWORD: 1
 
 DOMAIN-SUFFIX,001wifi.com
 DOMAIN-SUFFIX,1kapp.com
@@ -146,4 +145,3 @@ DOMAIN-SUFFIX,xhaiwai.com
 DOMAIN-SUFFIX,xiaoka.tv
 DOMAIN-SUFFIX,xn--9krt00a
 DOMAIN-SUFFIX,yangfan.org.cn
-DOMAIN-KEYWORD,weibo

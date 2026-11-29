@@ -1,9 +1,9 @@
 # NAME: Bing
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:29:59
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 39
+# DOMAIN-SUFFIX: 41
 
 DOMAIN,bj1.api.bing.com
 DOMAIN,location.microsoft.com
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,bingsandbox.com
 DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,bingvisualsearch.com
 DOMAIN-SUFFIX,bingworld.com
+DOMAIN-SUFFIX,bj1.api.bing.com
 DOMAIN-SUFFIX,bluehatnights.com
 DOMAIN-SUFFIX,cn.bing.com
 DOMAIN-SUFFIX,cn.bing.net
@@ -32,6 +33,7 @@ DOMAIN-SUFFIX,copilot.microsoft.com
 DOMAIN-SUFFIX,dictate.ms
 DOMAIN-SUFFIX,ditu.live.com
 DOMAIN-SUFFIX,flipwithsurface.com
+DOMAIN-SUFFIX,location.microsoft.com
 DOMAIN-SUFFIX,masalladeloslimites.com
 DOMAIN-SUFFIX,microsoft-give.com
 DOMAIN-SUFFIX,microsoftcloudsummit.com

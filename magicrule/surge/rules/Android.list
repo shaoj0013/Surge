@@ -1,11 +1,12 @@
 # NAME: Android
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:34:33
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 3
+# DOMAIN-SUFFIX: 4
 
 DOMAIN,android.googlesource.com
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,android.googlesource.com
 DOMAIN-SUFFIX,androidify.com

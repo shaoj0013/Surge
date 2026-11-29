@@ -1,9 +1,9 @@
 # NAME: AppleMusic
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:33:47
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 7
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 17
 
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
@@ -12,6 +12,8 @@ DOMAIN,music.apple.com
 DOMAIN,musicstatus.music.apple.com
 DOMAIN,play.music.apple.com
 DOMAIN,speedysub.music.apple.com
+DOMAIN-SUFFIX,amp-api-edge.music.apple.com
+DOMAIN-SUFFIX,amp-api.music.apple.com
 DOMAIN-SUFFIX,applemusic.berlin
 DOMAIN-SUFFIX,applemusic.co
 DOMAIN-SUFFIX,applemusic.com
@@ -20,6 +22,10 @@ DOMAIN-SUFFIX,applemusic.hamburg
 DOMAIN-SUFFIX,applemusic.wang
 DOMAIN-SUFFIX,applemusicconnect.com
 DOMAIN-SUFFIX,applemusicfestival.com
+DOMAIN-SUFFIX,js-cdn.music.apple.com
 DOMAIN-SUFFIX,music.apple.com
 DOMAIN-SUFFIX,musickit.net
+DOMAIN-SUFFIX,musicstatus.music.apple.com
+DOMAIN-SUFFIX,play.music.apple.com
+DOMAIN-SUFFIX,speedysub.music.apple.com
 DOMAIN-SUFFIX,wwwapplemusic.com

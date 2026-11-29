@@ -1,9 +1,9 @@
 # NAME: ConnectivityCheck
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:24:41
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 17
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 28
 
 DOMAIN,conn1.oppomobile.com
 DOMAIN,conn2.oppomobile.com
@@ -23,8 +23,17 @@ DOMAIN,www.gstatic.com
 DOMAIN,www.qualcomm.cn
 DOMAIN,www.qualcomm.com
 DOMAIN-SUFFIX,captive.apple.com
+DOMAIN-SUFFIX,conn1.oppomobile.com
+DOMAIN-SUFFIX,conn2.oppomobile.com
+DOMAIN-SUFFIX,connect.rom.miui.com
+DOMAIN-SUFFIX,connectivity-check.ubuntu.com
+DOMAIN-SUFFIX,connectivity.samsung.com.cn
+DOMAIN-SUFFIX,connectivitycheck.gstatic.com
+DOMAIN-SUFFIX,connectivitycheck.platform.hicloud.com
+DOMAIN-SUFFIX,connectivitycheck.platform.hihonorcloud.com
 DOMAIN-SUFFIX,cp.cloudflare.com
 DOMAIN-SUFFIX,detectportal.firefox.com
+DOMAIN-SUFFIX,edge-http.microsoft.com
 DOMAIN-SUFFIX,firefox-portal-detection.com
 DOMAIN-SUFFIX,ipv6check-http.steamserver.net
 DOMAIN-SUFFIX,ipv6check-udp.steamserver.net
@@ -32,4 +41,12 @@ DOMAIN-SUFFIX,kuketz.de
 DOMAIN-SUFFIX,msftconnecttest.com
 DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,network-test.debian.org
+DOMAIN-SUFFIX,networkcheck.kde.org
+DOMAIN-SUFFIX,nmcheck.gnome.org
+DOMAIN-SUFFIX,ping.archlinux.org
+DOMAIN-SUFFIX,redirect.archlinux.org
 DOMAIN-SUFFIX,test.steampowered.com
+DOMAIN-SUFFIX,wifi.vivo.com.cn
+DOMAIN-SUFFIX,www.gstatic.com
+DOMAIN-SUFFIX,www.qualcomm.cn
+DOMAIN-SUFFIX,www.qualcomm.com

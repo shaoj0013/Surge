@@ -1,9 +1,9 @@
 # NAME: Supercell
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:34:17
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 23
 
 DOMAIN,supercell.helpshift.com
 DOMAIN,supercell.zendesk.com
@@ -22,7 +22,9 @@ DOMAIN-SUFFIX,mo.co
 DOMAIN-SUFFIX,seeurlpcl.com
 DOMAIN-SUFFIX,squadbusters.com
 DOMAIN-SUFFIX,supercell.com
+DOMAIN-SUFFIX,supercell.helpshift.com
 DOMAIN-SUFFIX,supercell.net
+DOMAIN-SUFFIX,supercell.zendesk.com
 DOMAIN-SUFFIX,supercellcreators.com
 DOMAIN-SUFFIX,supercellgames.com
 DOMAIN-SUFFIX,supercellid.com

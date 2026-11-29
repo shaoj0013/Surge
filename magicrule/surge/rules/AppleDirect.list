@@ -1,11 +1,12 @@
 # NAME: AppleDirect
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 20:21:28
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 21
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 22
 # IP-CIDR: 10
 
+DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 DOMAIN,api.smoot.apple.cn
 DOMAIN,apple.comscoreresearch.com
 DOMAIN,appleintelligencefeedback.care.apple.com
@@ -18,6 +19,7 @@ DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apple.news
 DOMAIN-SUFFIX,appstore.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,cn-ssl.ls.apple.com

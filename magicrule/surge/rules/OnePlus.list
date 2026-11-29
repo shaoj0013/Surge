@@ -1,11 +1,12 @@
 # NAME: OnePlus
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:31:10
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 7
+# DOMAIN-SUFFIX: 8
 
 DOMAIN,community.oneplus.com
+DOMAIN-SUFFIX,community.oneplus.com
 DOMAIN-SUFFIX,h2os.com
 DOMAIN-SUFFIX,oneplus.cn
 DOMAIN-SUFFIX,oneplus.com

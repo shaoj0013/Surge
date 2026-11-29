@@ -1,8 +1,9 @@
 # NAME: ApplePKI
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:26:29
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 8
+# DOMAIN-SUFFIX: 8
 
 DOMAIN,certs-lb.apple.com.akadns.net
 DOMAIN,certs.apple.com
@@ -12,3 +13,11 @@ DOMAIN,ocsp.apple.com
 DOMAIN,ocsp2.apple.com
 DOMAIN,valid.apple.com
 DOMAIN,valid.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,certs-lb.apple.com.akadns.net
+DOMAIN-SUFFIX,certs.apple.com
+DOMAIN-SUFFIX,crl-lb.apple.com.akadns.net
+DOMAIN-SUFFIX,crl.apple.com
+DOMAIN-SUFFIX,ocsp.apple.com
+DOMAIN-SUFFIX,ocsp2.apple.com
+DOMAIN-SUFFIX,valid.apple.com
+DOMAIN-SUFFIX,valid.origin-apple.com.akadns.net

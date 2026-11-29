@@ -1,9 +1,9 @@
 # NAME: HanYi
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:32:11
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 8
+# DOMAIN-SUFFIX: 10
 
 DOMAIN,hellofontpreview.oss-cn-beijing.aliyuncs.com
 DOMAIN,hellowebfonts.oss-cn-beijing.aliyuncs.com
@@ -12,6 +12,8 @@ DOMAIN-SUFFIX,fontstudio.cn
 DOMAIN-SUFFIX,hanyi.com
 DOMAIN-SUFFIX,hanyi.com.cn
 DOMAIN-SUFFIX,hellofont.cn
+DOMAIN-SUFFIX,hellofontpreview.oss-cn-beijing.aliyuncs.com
 DOMAIN-SUFFIX,hellowebfont.com
+DOMAIN-SUFFIX,hellowebfonts.oss-cn-beijing.aliyuncs.com
 DOMAIN-SUFFIX,ifont.cn
 DOMAIN-SUFFIX,joytype.com

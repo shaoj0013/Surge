@@ -1,13 +1,15 @@
 # NAME: WBGames
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:34:21
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 4
+# DOMAIN-SUFFIX: 6
 
 DOMAIN,datarouter.apps.netherrealm.com
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+DOMAIN-SUFFIX,datarouter.apps.netherrealm.com
 DOMAIN-SUFFIX,warnerbrosgames.com
+DOMAIN-SUFFIX,wb-agora-hydra-file-storage-k1.s3.amazonaws.com
 DOMAIN-SUFFIX,wbagora.com
 DOMAIN-SUFFIX,wbgames.com
 DOMAIN-SUFFIX,wbinsights.com

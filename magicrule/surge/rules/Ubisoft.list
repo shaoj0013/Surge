@@ -1,9 +1,9 @@
 # NAME: Ubisoft
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:33:32
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 27
-# DOMAIN-SUFFIX: 4
+# DOMAIN-SUFFIX: 31
 
 DOMAIN,ubisoft-orbit-savegames.s3.amazonaws.com
 DOMAIN,ubisoft-uplay-savegames.s3.amazonaws.com
@@ -33,6 +33,33 @@ DOMAIN,ubistatic7-a.akamaihd.net
 DOMAIN,ubistatic8-a.akamaihd.net
 DOMAIN,ubistatic9-a.akamaihd.net
 DOMAIN-SUFFIX,ubi.com
+DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com
+DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com
 DOMAIN-SUFFIX,ubisoft.com
+DOMAIN-SUFFIX,ubisoft.siteintercept.qualtrics.com
 DOMAIN-SUFFIX,ubisoftconnect.com
+DOMAIN-SUFFIX,ubistatic1-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic10-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic11-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic12-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic13-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic14-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic15-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic16-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic17-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic18-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic19-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic2-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic20-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic21-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic22-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic23-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic24-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic3-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic4-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic5-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic6-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic7-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic8-a.akamaihd.net
+DOMAIN-SUFFIX,ubistatic9-a.akamaihd.net
 DOMAIN-SUFFIX,uplay.com

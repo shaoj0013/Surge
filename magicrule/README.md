@@ -4,34 +4,68 @@
 
 | 目录 | 客户端 | 规则数 | 有效行数 | 体积 |
 | --- | --- | --- | --- | --- |
-| `surge/` | Surge | 1,185 | 855,364 | 26.2 MB |
+| `surge/` | Surge | 1,185 | 178,017 | 24.7 MB |
 
 详细说明见 [`surge/README.md`](surge/README.md)。
 
-Surge 的规则文件在抓取时会剔除它不认的三种类型 (`URL-REGEX` / `PROCESS-NAME` / `GEOIP`, 共 199 行),
-否则整份规则集会被 Surge 拒绝加载; 头部注释里的类型计数同步重算。
+Surge 的规则文件在抓取时会只保留 Surge 认得的行类型
+(白名单取自上游 `/data/meta/capabilities.json` 里 Surge 的 `line_type_options`),
+另外 `URL-REGEX` / `PROCESS-NAME` / `GEOIP` 三种虽然 Surge 认, 但放在规则集里不合适, 一样剔除;
+头部注释里的类型计数同步重算。
+
+## 上游改版后的抓取原理
+
+2026-11-28 上游改版, 站点结构变了:
+
+| 接口 | 状态 |
+| --- | --- |
+| `GET /data/index/<客户端>.json` | 公开 —— 规则清单(名称、类型、行数、时间戳)照常可读 |
+| `POST /api/rule-manifest` | **需人机校验** —— 领单条规则的 manifest 要先过 Cloudflare Turnstile |
+| `GET /data/_shared/artifacts/<名称>` | 规则文件本体, 但地址只在 manifest 里, 拿不到 |
+| `GET /data/rules/<客户端>/<hash>/manifest.json` | 旧路径, 已 404 |
+
+也就是说**规则文件本体没法在 CI 里直接抓了**。所以抓取改成:
+
+1. **清单**走公开的 `/data/index/<客户端>.json`, 规则叫什么、有多少行、上游什么时候更新的, 照旧;
+2. **内容**回到各家原始来源直接拉 —— `v2fly/domain-list-community` 的分类文件, 以及各规则仓库的 raw 文件;
+3. 每个规则到底用了哪几个来源, 记在 [`surge/sources.json`](surge/sources.json) 里, 由工具反推出来。
+
+`sources.json` 的推导方式: 拿上一次落地的规则内容当基准, 逐个来源算「它有多少比例真的出现在规则里」,
+只有基本对得上的才算这条规则真的用了它 —— 上游对每条规则是挑来源用的, 不是把 manifest 里列的来源全灌进去。
+v2fly 那部分上游只记了仓库根地址, 这里按内容比对反推出具体是哪个分类文件。
+
+### 三个工具
+
+| 工具 | 作用 |
+| --- | --- |
+| `tools/build_sources.py` | 重建 `surge/sources.json`。已有映射先校验还能不能用, 覆盖得住就沿用; 只对新增或失效的规则重新推导 |
+| `tools/fetch_magicrule.py` | 按来源重抓规则、重建 `catalog.json` / `catalog.csv` |
+| `tools/install_launchd.sh` | 本机定时任务的安装脚本 |
 
 ## 重新抓取
 
     cd magicrule
+    python3 tools/build_sources.py
     python3 tools/fetch_magicrule.py Surge
 
-脚本会增量补齐缺失文件并重建索引。`.work/` 是抓取过程中的 manifest 缓存, 不入库。
+`.work/` 是下载缓存 (按来源 URL 存), 不入库。
 
 ### 增量是怎么判定的
 
-上游 manifest 里的 `bytes_sha256` 是**去重归一化后的哈希, 不是原始文件的校验和**——实测它和落地文件的原始 sha256 对不上。artifact 的 URL 里虽然带一串指纹, 也不随内容严格变化。两者都不能用来判断「内容更新了没有」。
+每份来源都拉下来, 归一化之后和本地文件正文逐条比对, **只有真的变了才写盘**。本地文件本身就是状态, 不依赖任何启发式判断。
 
-所以脚本采用最朴素也最可靠的做法: **每份 artifact 都拉下来, 用原始 sha256 与本地文件比对, 只有真正变了才写盘**。本地文件本身就是状态, 不依赖任何启发式判断, 也不会因为上游元数据不规范而漏更新。写盘前还会校验内容形态(不是 HTML、至少有一行有效规则)。
+还有一道保险: 重建结果必须盖住上次的内容 —— 少了超过 1% 的条目, 这条规则就**保留旧文件不写**, 宁可让它停在旧版本, 也不让规则集凭空缩水。
+目前有 78 条规则走的是这条保底路径(上游是多家来源拼的, 没法从单个来源还原), 30 条规则暂时没有来源映射, 同样保留旧内容。
 
 另外两个可选项:
 
 | 参数 | 作用 |
 | --- | --- |
-| `--fast` | 按索引里的 `rule_updated_at` 预筛, 跳过自上次以来没动过的规则。流量从 26MB 降到约 2MB, 耗时 1m43s → 44s, 但可能漏掉「内容变了而时间戳没变」的少数情况 |
-| `--force` | 忽略全部状态, 全量重抓 |
+| `--fast` | 条件请求: 带 `ETag` / `Last-Modified` 问一次, 服务器说没变就不重下正文。流量从 25MB 降到 1MB 以内 |
+| `--force` | 忽略缓存, 全量重抓 |
+| `--dry-run` | 只报告将要发生的变更, 不写盘 |
 
-实测: 默认模式 1m43s, `--fast` 44s, 两者在内容未变时都报告「更新 0 条」且不改动任何文件; 本地文件被破坏时, 默认模式能精确检出并还原。
+实测: 内容未变时报告「更新 0 条」, 不产生任何提交。
 
 ## 站点接口备忘
 
@@ -40,12 +74,13 @@ MagicRule 是纯前端站点, 数据通过以下静态路径获取:
 | 路径 | 内容 |
 | --- | --- |
 | `/data/index/<客户端>.json` | 该客户端的全部规则索引 |
-| `/data/rules/<客户端>/<hash>/manifest.json` | 单条规则的元数据与 artifact 列表 |
-| `/data/_shared/artifacts/<名称>.<ext>` | 规则文件本体 |
 | `/data/meta/clients.json` | 支持的客户端列表 |
 | `/data/meta/capabilities.json` | 各客户端支持的行类型与渲染选项 |
+| `/data/meta/config.json` | 站点配置(图标目录等) |
+| `/api/rule-manifest` | 单条规则的 manifest, **需 Turnstile 人机校验**, 脚本用不到 |
+| `/data/_shared/artifacts/<名称>.<ext>` | 规则文件本体, 地址只在 manifest 里 |
 
-站点无批量打包端点, 未知路径会回落到 SPA 的 `index.html` (HTTP 200 但内容是 HTML), 所以批量抓取时必须校验内容类型。
+站点无批量打包端点, 未知路径会回落到 SPA 的 `index.html` (HTTP 200 但内容是 HTML), 所以抓取时必须校验内容类型。
 
 ## 定时更新
 

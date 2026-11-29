@@ -1,9 +1,9 @@
 # NAME: Ozon
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:35:06
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 18
-# DOMAIN-SUFFIX: 45
+# DOMAIN-SUFFIX: 63
 
 DOMAIN,ad.ozone.ru
 DOMAIN,adv.ozon.ru
@@ -23,7 +23,15 @@ DOMAIN,xapi.ozon.com.kz
 DOMAIN,xapi.ozon.kz
 DOMAIN,xapi.ozon.ru
 DOMAIN,xapi.ozonru.me
+DOMAIN-SUFFIX,ad.ozone.ru
+DOMAIN-SUFFIX,adv.ozon.ru
+DOMAIN-SUFFIX,agency-adv.ozon.ru
+DOMAIN-SUFFIX,analytics-adv.ozon.ru
+DOMAIN-SUFFIX,beginners-adv.ozon.ru
 DOMAIN-SUFFIX,ewisdom.us.kg
+DOMAIN-SUFFIX,google-analytics-suite.ozon.ru
+DOMAIN-SUFFIX,loyalnost-adv.ozon.ru
+DOMAIN-SUFFIX,new-adv.ozon.ru
 DOMAIN-SUFFIX,o-courier.ru
 DOMAIN-SUFFIX,o3.ru
 DOMAIN-SUFFIX,o3t.ru
@@ -64,7 +72,17 @@ DOMAIN-SUFFIX,ozonru.me
 DOMAIN-SUFFIX,ozonsport.ru
 DOMAIN-SUFFIX,ozonstatus.ru
 DOMAIN-SUFFIX,ozonusercontent.com
+DOMAIN-SUFFIX,prodvizhenie-adv.ozon.ru
+DOMAIN-SUFFIX,questions-adv.ozon.ru
 DOMAIN-SUFFIX,rocketozon.by
+DOMAIN-SUFFIX,sentry.ozon.ru
+DOMAIN-SUFFIX,xapi.ozon.by
+DOMAIN-SUFFIX,xapi.ozon.com
+DOMAIN-SUFFIX,xapi.ozon.com.by
+DOMAIN-SUFFIX,xapi.ozon.com.kz
+DOMAIN-SUFFIX,xapi.ozon.kz
+DOMAIN-SUFFIX,xapi.ozon.ru
+DOMAIN-SUFFIX,xapi.ozonru.me
 DOMAIN-SUFFIX,xn----8sbahiqzthbd0bn.xn--p1ai
 DOMAIN-SUFFIX,xn--80aafgovrgbc7am.xn--p1ai
 DOMAIN-SUFFIX,xn--e1adjldbbpv.xn--90ais

@@ -1,9 +1,9 @@
 # NAME: Binance
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:30:47
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 46
+# DOMAIN-SUFFIX: 48
 
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
@@ -53,3 +53,5 @@ DOMAIN-SUFFIX,saasexch.co
 DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.info
 DOMAIN-SUFFIX,saasexch.io
+DOMAIN-SUFFIX,zftksc.cdn-settings.appsflyersdk.com
+DOMAIN-SUFFIX,zftksc.launches.appsflyersdk.com

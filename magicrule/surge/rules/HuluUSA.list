@@ -1,9 +1,11 @@
 # NAME: HuluUSA
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:24:46
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 57
 
+DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
 DOMAIN-SUFFIX,callhulu.com

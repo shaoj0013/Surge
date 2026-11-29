@@ -1,9 +1,9 @@
 # NAME: Scholar
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 21:12:17
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 76
-# DOMAIN-SUFFIX: 244
+# DOMAIN-SUFFIX: 321
 
 DOMAIN,scholar.google.ae
 DOMAIN,scholar.google.at
@@ -219,6 +219,7 @@ DOMAIN-SUFFIX,mathworks.nl
 DOMAIN-SUFFIX,mathworks.se
 DOMAIN-SUFFIX,matlab.com
 DOMAIN-SUFFIX,mdpi.com
+DOMAIN-SUFFIX,mit
 DOMAIN-SUFFIX,mit.edu
 DOMAIN-SUFFIX,mit.net
 DOMAIN-SUFFIX,mitpressjournals.org
@@ -268,6 +269,82 @@ DOMAIN-SUFFIX,routledgehandbooks.com
 DOMAIN-SUFFIX,royalsocietypublishing.org
 DOMAIN-SUFFIX,rsc.org
 DOMAIN-SUFFIX,sagepub.com
+DOMAIN-SUFFIX,scholar.google.ae
+DOMAIN-SUFFIX,scholar.google.at
+DOMAIN-SUFFIX,scholar.google.be
+DOMAIN-SUFFIX,scholar.google.bg
+DOMAIN-SUFFIX,scholar.google.ca
+DOMAIN-SUFFIX,scholar.google.cat
+DOMAIN-SUFFIX,scholar.google.ch
+DOMAIN-SUFFIX,scholar.google.cl
+DOMAIN-SUFFIX,scholar.google.cn
+DOMAIN-SUFFIX,scholar.google.co.cr
+DOMAIN-SUFFIX,scholar.google.co.id
+DOMAIN-SUFFIX,scholar.google.co.il
+DOMAIN-SUFFIX,scholar.google.co.in
+DOMAIN-SUFFIX,scholar.google.co.jp
+DOMAIN-SUFFIX,scholar.google.co.kr
+DOMAIN-SUFFIX,scholar.google.co.nz
+DOMAIN-SUFFIX,scholar.google.co.th
+DOMAIN-SUFFIX,scholar.google.co.uk
+DOMAIN-SUFFIX,scholar.google.co.ve
+DOMAIN-SUFFIX,scholar.google.co.za
+DOMAIN-SUFFIX,scholar.google.com
+DOMAIN-SUFFIX,scholar.google.com.ar
+DOMAIN-SUFFIX,scholar.google.com.au
+DOMAIN-SUFFIX,scholar.google.com.bo
+DOMAIN-SUFFIX,scholar.google.com.br
+DOMAIN-SUFFIX,scholar.google.com.co
+DOMAIN-SUFFIX,scholar.google.com.cu
+DOMAIN-SUFFIX,scholar.google.com.do
+DOMAIN-SUFFIX,scholar.google.com.ec
+DOMAIN-SUFFIX,scholar.google.com.eg
+DOMAIN-SUFFIX,scholar.google.com.gt
+DOMAIN-SUFFIX,scholar.google.com.hk
+DOMAIN-SUFFIX,scholar.google.com.ly
+DOMAIN-SUFFIX,scholar.google.com.mx
+DOMAIN-SUFFIX,scholar.google.com.my
+DOMAIN-SUFFIX,scholar.google.com.ni
+DOMAIN-SUFFIX,scholar.google.com.pa
+DOMAIN-SUFFIX,scholar.google.com.pe
+DOMAIN-SUFFIX,scholar.google.com.ph
+DOMAIN-SUFFIX,scholar.google.com.pk
+DOMAIN-SUFFIX,scholar.google.com.pr
+DOMAIN-SUFFIX,scholar.google.com.py
+DOMAIN-SUFFIX,scholar.google.com.sg
+DOMAIN-SUFFIX,scholar.google.com.sv
+DOMAIN-SUFFIX,scholar.google.com.tr
+DOMAIN-SUFFIX,scholar.google.com.tw
+DOMAIN-SUFFIX,scholar.google.com.ua
+DOMAIN-SUFFIX,scholar.google.com.uy
+DOMAIN-SUFFIX,scholar.google.com.vn
+DOMAIN-SUFFIX,scholar.google.cz
+DOMAIN-SUFFIX,scholar.google.de
+DOMAIN-SUFFIX,scholar.google.dk
+DOMAIN-SUFFIX,scholar.google.es
+DOMAIN-SUFFIX,scholar.google.fi
+DOMAIN-SUFFIX,scholar.google.fr
+DOMAIN-SUFFIX,scholar.google.gr
+DOMAIN-SUFFIX,scholar.google.hn
+DOMAIN-SUFFIX,scholar.google.hr
+DOMAIN-SUFFIX,scholar.google.hu
+DOMAIN-SUFFIX,scholar.google.is
+DOMAIN-SUFFIX,scholar.google.it
+DOMAIN-SUFFIX,scholar.google.li
+DOMAIN-SUFFIX,scholar.google.lt
+DOMAIN-SUFFIX,scholar.google.lu
+DOMAIN-SUFFIX,scholar.google.lv
+DOMAIN-SUFFIX,scholar.google.nl
+DOMAIN-SUFFIX,scholar.google.no
+DOMAIN-SUFFIX,scholar.google.pl
+DOMAIN-SUFFIX,scholar.google.pt
+DOMAIN-SUFFIX,scholar.google.ro
+DOMAIN-SUFFIX,scholar.google.ru
+DOMAIN-SUFFIX,scholar.google.se
+DOMAIN-SUFFIX,scholar.google.si
+DOMAIN-SUFFIX,scholar.google.sk
+DOMAIN-SUFFIX,scholar.googleusercontent.com
+DOMAIN-SUFFIX,scholar.l.google.com
 DOMAIN-SUFFIX,scholarpedia.org
 DOMAIN-SUFFIX,sci-hub.tw
 DOMAIN-SUFFIX,science.org

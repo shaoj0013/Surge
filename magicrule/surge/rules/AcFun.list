@@ -1,9 +1,9 @@
 # NAME: AcFun
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:34:28
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 9
+# DOMAIN-SUFFIX: 10
 # USER-AGENT: 1
 
 DOMAIN,apilog-web.acfun.cn
@@ -16,4 +16,5 @@ DOMAIN-SUFFIX,acfunchina.cn
 DOMAIN-SUFFIX,acfunchina.com
 DOMAIN-SUFFIX,acfunchina.net
 DOMAIN-SUFFIX,aixifan.com
+DOMAIN-SUFFIX,apilog-web.acfun.cn
 USER-AGENT,AcFun*

@@ -1,9 +1,9 @@
 # NAME: Mailru
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:30:07
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 48
-# DOMAIN-SUFFIX: 252
+# DOMAIN-SUFFIX: 300
 
 DOMAIN,1l-hit.mail.ru
 DOMAIN,1l-hit.vkplay.ru
@@ -53,13 +53,33 @@ DOMAIN,target.vk.com
 DOMAIN,top-staging.mail.ru
 DOMAIN,whiteline.mail.ru
 DOMAIN,xray.mail.ru
+DOMAIN-SUFFIX,1l-hit.mail.ru
+DOMAIN-SUFFIX,1l-hit.vkplay.ru
 DOMAIN-SUFFIX,ad.mail.ru
+DOMAIN-SUFFIX,ad4.mail.ru
+DOMAIN-SUFFIX,adblogger.vk.com
+DOMAIN-SUFFIX,adblogger.vk.ru
+DOMAIN-SUFFIX,ads-integration.rustore.ru
+DOMAIN-SUFFIX,ads.dahlmessenger.com
+DOMAIN-SUFFIX,ads.icq.com
+DOMAIN-SUFFIX,ads.rustore.ru
 DOMAIN-SUFFIX,ads.viqeo.tv
+DOMAIN-SUFFIX,ads.vk.com
+DOMAIN-SUFFIX,ads.vk.ru
 DOMAIN-SUFFIX,adsadvisor.io
+DOMAIN-SUFFIX,adsapp.dahlmessenger.com
+DOMAIN-SUFFIX,adsapp.stage.telega.info
+DOMAIN-SUFFIX,adsapp.telega.info
+DOMAIN-SUFFIX,adv.rustore.ru
 DOMAIN-SUFFIX,adv.vk.com
+DOMAIN-SUFFIX,adv.vk.ru
+DOMAIN-SUFFIX,advk.vk.ru
 DOMAIN-SUFFIX,algoritmika.org
 DOMAIN-SUFFIX,alt-ad.mail.ru
+DOMAIN-SUFFIX,alt-r.my.com
+DOMAIN-SUFFIX,an.mail.ru
 DOMAIN-SUFFIX,analytics.vk.com
+DOMAIN-SUFFIX,analytics.vk.ru
 DOMAIN-SUFFIX,aodahl.com
 DOMAIN-SUFFIX,apiok.ru
 DOMAIN-SUFFIX,appsmail.ru
@@ -67,15 +87,18 @@ DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,armgs.team
 DOMAIN-SUFFIX,attachmail.ru
 DOMAIN-SUFFIX,attachmy.com
+DOMAIN-SUFFIX,b2.mail.ru
 DOMAIN-SUFFIX,bargipsy.com
 DOMAIN-SUFFIX,bizmrg.com
 DOMAIN-SUFFIX,bk.ru
 DOMAIN-SUFFIX,boom.ru
 DOMAIN-SUFFIX,boosty.to
+DOMAIN-SUFFIX,bs.mail.ru
 DOMAIN-SUFFIX,cdn-vk.net
 DOMAIN-SUFFIX,cdn-vk.ru
 DOMAIN-SUFFIX,cdnmail.ru
 DOMAIN-SUFFIX,ciciq.net
+DOMAIN-SUFFIX,click.rustore.ru
 DOMAIN-SUFFIX,code-class.ru
 DOMAIN-SUFFIX,cups.online
 DOMAIN-SUFFIX,cxhub.ru
@@ -192,18 +215,29 @@ DOMAIN-SUFFIX,okcdn.ru
 DOMAIN-SUFFIX,okl.lt
 DOMAIN-SUFFIX,oktech.ru
 DOMAIN-SUFFIX,oneme.ru
+DOMAIN-SUFFIX,pixel.rustore.ru
 DOMAIN-SUFFIX,pixonic.com
 DOMAIN-SUFFIX,prod-my.games
 DOMAIN-SUFFIX,r.mail.ru
+DOMAIN-SUFFIX,r0.mail.ru
+DOMAIN-SUFFIX,r0.mradx.net
+DOMAIN-SUFFIX,r1.mail.ru
 DOMAIN-SUFFIX,rabbitcounter.com
 DOMAIN-SUFFIX,radar.imgsmail.ru
+DOMAIN-SUFFIX,reklama.mail.ru
 DOMAIN-SUFFIX,relap.mail.ru
+DOMAIN-SUFFIX,rs.mail.ru
 DOMAIN-SUFFIX,ruhub.tv
 DOMAIN-SUFFIX,russiandesigncup.ru
 DOMAIN-SUFFIX,rustore.ru
 DOMAIN-SUFFIX,rustore.team
 DOMAIN-SUFFIX,rustore.tv
 DOMAIN-SUFFIX,sayeasy.eu
+DOMAIN-SUFFIX,sentry-ng.g.smailru.net
+DOMAIN-SUFFIX,sentry.dev-my.com
+DOMAIN-SUFFIX,sentry.dev-my.games
+DOMAIN-SUFFIX,sentry.rustore.ru
+DOMAIN-SUFFIX,sentry.viqeo.tv
 DOMAIN-SUFFIX,sferum-dev.ru
 DOMAIN-SUFFIX,sferum.ru
 DOMAIN-SUFFIX,skbx.pro
@@ -212,18 +246,30 @@ DOMAIN-SUFFIX,skillbox.ru
 DOMAIN-SUFFIX,skillfactory.ru
 DOMAIN-SUFFIX,smailru.net
 DOMAIN-SUFFIX,sportmail.ru
+DOMAIN-SUFFIX,srch-telemeter10.g.smailru.net
+DOMAIN-SUFFIX,st-ok-pts.cdn-vk.ru
+DOMAIN-SUFFIX,st-ok.cdn-vk.ru
+DOMAIN-SUFFIX,stacks.vk-portal.net
 DOMAIN-SUFFIX,staticmy.com
+DOMAIN-SUFFIX,stats.dahlmessenger.com
+DOMAIN-SUFFIX,stats.dev.telega.info
+DOMAIN-SUFFIX,stats.rustore.ru
+DOMAIN-SUFFIX,stats.telega.info
+DOMAIN-SUFFIX,stats.vk-portal.net
 DOMAIN-SUFFIX,summerstage.ru
+DOMAIN-SUFFIX,t.mail.ru
 DOMAIN-SUFFIX,tamtam.chat
 DOMAIN-SUFFIX,tarantool.io
 DOMAIN-SUFFIX,tarantoolplus.ru
 DOMAIN-SUFFIX,target.my.com
+DOMAIN-SUFFIX,target.vk.com
 DOMAIN-SUFFIX,target.vk.ru
 DOMAIN-SUFFIX,tech-mail.ru
 DOMAIN-SUFFIX,telega.info
 DOMAIN-SUFFIX,telega.me
 DOMAIN-SUFFIX,tetrika-school.ru
 DOMAIN-SUFFIX,top-fwz1.mail.ru
+DOMAIN-SUFFIX,top-staging.mail.ru
 DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,tracker-api.my.com
 DOMAIN-SUFFIX,tracker.my.com
@@ -289,6 +335,7 @@ DOMAIN-SUFFIX,vkuservideo.ru
 DOMAIN-SUFFIX,vkvideo.ru
 DOMAIN-SUFFIX,vkworkspace.kz
 DOMAIN-SUFFIX,vmailru.net
+DOMAIN-SUFFIX,whiteline.mail.ru
 DOMAIN-SUFFIX,xmail.ru
 DOMAIN-SUFFIX,xn-----6kc7adj0c9esa.com
 DOMAIN-SUFFIX,xn----7sbaba0dc6cdn7cxcj.com
@@ -301,6 +348,7 @@ DOMAIN-SUFFIX,xn----otbzjdu.xn--p1ai
 DOMAIN-SUFFIX,xn--80aqcf7a6do.com
 DOMAIN-SUFFIX,xn--80asgb.xn--p1ai
 DOMAIN-SUFFIX,xn--e1aigb.xn--p1ai
+DOMAIN-SUFFIX,xray.mail.ru
 DOMAIN-SUFFIX,yaklass.ru
 DOMAIN-SUFFIX,yclients.com
 DOMAIN-SUFFIX,youla.io

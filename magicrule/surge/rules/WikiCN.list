@@ -1,13 +1,14 @@
 # NAME: WikiCN
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:33:57
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 13
+# DOMAIN-SUFFIX: 15
 
 DOMAIN,app.moegirl.org.cn
 DOMAIN,storage.moegirl.org.cn
 DOMAIN-SUFFIX,allhistory.com
+DOMAIN-SUFFIX,app.moegirl.org.cn
 DOMAIN-SUFFIX,chaz.fun
 DOMAIN-SUFFIX,fgo.wiki
 DOMAIN-SUFFIX,huijistatic.com
@@ -19,4 +20,5 @@ DOMAIN-SUFFIX,qiuwen.wiki
 DOMAIN-SUFFIX,qiuwenbaike.cn
 DOMAIN-SUFFIX,sec-wiki.com
 DOMAIN-SUFFIX,shidianbaike.com
+DOMAIN-SUFFIX,storage.moegirl.org.cn
 DOMAIN-SUFFIX,zdic.net

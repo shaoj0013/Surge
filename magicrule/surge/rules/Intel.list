@@ -1,8 +1,8 @@
 # NAME: Intel
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:39:34
-# DOMAIN-SUFFIX: 296
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN-SUFFIX: 298
 
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,acpica.com
@@ -46,6 +46,7 @@ DOMAIN-SUFFIX,hyperscan.io
 DOMAIN-SUFFIX,insidefilms.com
 DOMAIN-SUFFIX,insight.tech
 DOMAIN-SUFFIX,intc.com
+DOMAIN-SUFFIX,intel
 DOMAIN-SUFFIX,intel-research.net
 DOMAIN-SUFFIX,intel-university-collaboration.net
 DOMAIN-SUFFIX,intel.ac
@@ -217,7 +218,7 @@ DOMAIN-SUFFIX,intellinuxgraphics.com
 DOMAIN-SUFFIX,intellinuxgraphics.net
 DOMAIN-SUFFIX,intellinuxwireless.net
 DOMAIN-SUFFIX,intelnervana.com
-DOMAIN-SUFFIX,intelnet.component
+DOMAIN-SUFFIX,intelnet.Component
 DOMAIN-SUFFIX,intelplay.com
 DOMAIN-SUFFIX,intelquark.com
 DOMAIN-SUFFIX,intelrealsense.cn
@@ -300,3 +301,4 @@ DOMAIN-SUFFIX,vpro.net
 DOMAIN-SUFFIX,xeon.com
 DOMAIN-SUFFIX,xn--ztsq84g.cn
 DOMAIN-SUFFIX,xscale.com
+DOMAIN-SUFFIX,奔腾.cn

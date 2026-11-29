@@ -1,13 +1,15 @@
 # NAME: Gog
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:04:38
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 11
+# DOMAIN-SUFFIX: 13
 
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,gog-cdn.akamaized.net
 DOMAIN,gog.qtlglb.com
+DOMAIN-SUFFIX,gog-cdn-lumen.secure2.footprint.net
+DOMAIN-SUFFIX,gog-cdn.akamaized.net
 DOMAIN-SUFFIX,gog-services.com
 DOMAIN-SUFFIX,gog-statics.com
 DOMAIN-SUFFIX,gog.com

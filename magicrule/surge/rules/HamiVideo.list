@@ -1,9 +1,9 @@
 # NAME: HamiVideo
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:12:10
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 6
+# DOMAIN-SUFFIX: 19
 
 DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,chatscc-hamivideo2.cdn.hinet.net
@@ -25,8 +25,21 @@ DOMAIN,weblive-hamivideo.cdn.hinet.net
 DOMAIN,weblivea-hamivideo.cdn.hinet.net
 DOMAIN,webvodad-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,chatscc-hamivideo2.cdn.hinet.net
+DOMAIN-SUFFIX,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net
+DOMAIN-SUFFIX,favoritescc-hamivideo2.cdn.hinet.net
 DOMAIN-SUFFIX,hamivideo.hinet.net
+DOMAIN-SUFFIX,hls-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,lgcscc-hamivideo2.cdn.hinet.net
 DOMAIN-SUFFIX,mobilelive-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,pvr-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,scc-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,scc.ott.hinet.net
 DOMAIN-SUFFIX,static-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,t.ssp.hinet.net
+DOMAIN-SUFFIX,thumbnail-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,tlmr-hamivideo2.cdn.hinet.net
+DOMAIN-SUFFIX,tvcastlive-hamivideo.cdn.hinet.net
 DOMAIN-SUFFIX,weblive-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,weblivea-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,webvodad-hamivideo.cdn.hinet.net

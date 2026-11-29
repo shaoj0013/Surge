@@ -1,13 +1,17 @@
 # NAME: Viu
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:24:35
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 2
+# DOMAIN-SUFFIX: 6
 
 DOMAIN,api.viu.now.com
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d2anahhhmp1ffz.cloudfront.net
 DOMAIN,dfp6rglgjqszk.cloudfront.net
+DOMAIN-SUFFIX,api.viu.now.com
+DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net
+DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net
+DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
 DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv

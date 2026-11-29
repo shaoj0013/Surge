@@ -1,9 +1,9 @@
 # NAME: Entrust
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-27 09:36:18
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 9
+# DOMAIN-SUFFIX: 10
 
 DOMAIN,www.entrust.cn
 DOMAIN-SUFFIX,affirmtrust.com
@@ -15,3 +15,4 @@ DOMAIN-SUFFIX,entrust.net
 DOMAIN-SUFFIX,entrustdatacard.com
 DOMAIN-SUFFIX,myatos.net
 DOMAIN-SUFFIX,trendmicro.com
+DOMAIN-SUFFIX,www.entrust.cn

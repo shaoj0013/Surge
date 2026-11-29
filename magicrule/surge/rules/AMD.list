@@ -1,13 +1,14 @@
 # NAME: AMD
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:29:18
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 5
+# DOMAIN-SUFFIX: 6
 
 DOMAIN,drivers.amd.com
 DOMAIN-SUFFIX,amd.com
 DOMAIN-SUFFIX,amd.com.cn
 DOMAIN-SUFFIX,amdfanstore.com
 DOMAIN-SUFFIX,amdgaming.com
+DOMAIN-SUFFIX,drivers.amd.com
 DOMAIN-SUFFIX,radeon.com

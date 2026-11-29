@@ -1,8 +1,8 @@
 # NAME: Rarbg
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:29:24
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN-SUFFIX: 23
 
 DOMAIN-SUFFIX,dyncdn.me
 DOMAIN-SUFFIX,proxyrarbg.org
@@ -25,4 +25,5 @@ DOMAIN-SUFFIX,rarbgs.com
 DOMAIN-SUFFIX,rarbgto.org
 DOMAIN-SUFFIX,rarbgunblock.com
 DOMAIN-SUFFIX,rarbgunblock.org
+DOMAIN-SUFFIX,rarbgunblocked.org
 DOMAIN-SUFFIX,rarbgway.org

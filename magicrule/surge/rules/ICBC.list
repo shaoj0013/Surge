@@ -1,12 +1,13 @@
 # NAME: ICBC
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 19:30:12
-# DOMAIN-SUFFIX: 57
+# UPDATED: 2026-11-29 10:16:33
+# DOMAIN-SUFFIX: 58
 
 DOMAIN-SUFFIX,95588.com
 DOMAIN-SUFFIX,95588.com.cn
 DOMAIN-SUFFIX,dccnet.com.cn
+DOMAIN-SUFFIX,icbc
 DOMAIN-SUFFIX,icbc-at.com
 DOMAIN-SUFFIX,icbc-cz.com
 DOMAIN-SUFFIX,icbc-ltd.com

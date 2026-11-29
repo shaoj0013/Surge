@@ -1,9 +1,9 @@
 # NAME: VK
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:35:10
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 43
+# DOMAIN-SUFFIX: 52
 
 DOMAIN,adblogger.vk.com
 DOMAIN,adblogger.vk.ru
@@ -14,13 +14,22 @@ DOMAIN,advk.vk.ru
 DOMAIN,analytics.vk.ru
 DOMAIN,stats.vk-portal.net
 DOMAIN,target.vk.com
+DOMAIN-SUFFIX,adblogger.vk.com
+DOMAIN-SUFFIX,adblogger.vk.ru
+DOMAIN-SUFFIX,ads.vk.com
+DOMAIN-SUFFIX,ads.vk.ru
 DOMAIN-SUFFIX,adv.vk.com
+DOMAIN-SUFFIX,adv.vk.ru
+DOMAIN-SUFFIX,advk.vk.ru
 DOMAIN-SUFFIX,analytics.vk.com
+DOMAIN-SUFFIX,analytics.vk.ru
 DOMAIN-SUFFIX,cdn-vk.net
 DOMAIN-SUFFIX,cdn-vk.ru
 DOMAIN-SUFFIX,ms.vk.com
 DOMAIN-SUFFIX,ms.vk.ru
 DOMAIN-SUFFIX,mvk.com
+DOMAIN-SUFFIX,stats.vk-portal.net
+DOMAIN-SUFFIX,target.vk.com
 DOMAIN-SUFFIX,target.vk.ru
 DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru

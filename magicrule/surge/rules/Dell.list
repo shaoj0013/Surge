@@ -1,9 +1,9 @@
 # NAME: Dell
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-17 15:32:01
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 313
+# DOMAIN-SUFFIX: 314
 
 DOMAIN,dell.my.site.com
 DOMAIN-SUFFIX,air-watch.com
@@ -185,6 +185,7 @@ DOMAIN-SUFFIX,dell.ma
 DOMAIN-SUFFIX,dell.mq
 DOMAIN-SUFFIX,dell.mu
 DOMAIN-SUFFIX,dell.mw
+DOMAIN-SUFFIX,dell.my.site.com
 DOMAIN-SUFFIX,dell.net
 DOMAIN-SUFFIX,dell.ng
 DOMAIN-SUFFIX,dell.nl

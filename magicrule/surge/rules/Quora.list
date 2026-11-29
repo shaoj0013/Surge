@@ -1,9 +1,9 @@
 # NAME: Quora
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-17 15:37:16
+# UPDATED: 2026-11-29 10:16:33
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 5
+# DOMAIN-SUFFIX: 6
 
 DOMAIN,www.quora.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,poe.com
@@ -11,3 +11,4 @@ DOMAIN-SUFFIX,poecdn.net
 DOMAIN-SUFFIX,qr.ae
 DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,quoracdn.net
+DOMAIN-SUFFIX,www.quora.com.cdn.cloudflare.net
