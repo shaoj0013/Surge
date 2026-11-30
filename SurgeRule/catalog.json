@@ -1,6 +1,6 @@
 {
  "rule_count": 795,
- "total_entry_count": 1276260,
+ "total_entry_count": 1277381,
  "sources": [
   {
    "name": "GetSomeFries",
@@ -10,17 +10,17 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 358232
+   "entry_count": 358582
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 12,
-   "entry_count": 358232
+   "entry_count": 358582
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 404892
+   "entry_count": 405324
   },
   {
    "name": "blackmatrix7",
@@ -35,7 +35,7 @@
   {
    "name": "手工维护",
    "file_count": 4,
-   "entry_count": 102
+   "entry_count": 91
   }
  ],
  "rules": [
@@ -6388,8 +6388,8 @@
    "path": "rules/Loyalsoldier/domainset/proxy.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 27293,
-   "size": 431527,
+   "entry_count": 27294,
+   "size": 431543,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
    "unsupported_types": []
   },
@@ -6397,8 +6397,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 205156,
-   "size": 4506781,
+   "entry_count": 205505,
+   "size": 4513929,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -6496,8 +6496,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 27293,
-   "size": 781680,
+   "entry_count": 27294,
+   "size": 781709,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -6505,8 +6505,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 205156,
-   "size": 7173809,
+   "entry_count": 205505,
+   "size": 7185494,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -6532,13 +6532,13 @@
    "path": "rules/manual/Apple-Push.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 19,
-   "size": 958,
+   "entry_count": 8,
+   "size": 652,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN": 10,
-    "DOMAIN-SUFFIX": 9
+    "DOMAIN-SUFFIX": 4,
+    "DOMAIN": 4
    }
   },
   {
@@ -6630,8 +6630,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 146305,
-   "size": 3308936,
+   "entry_count": 146491,
+   "size": 3312845,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -6639,8 +6639,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 93898,
-   "size": 1820386,
+   "entry_count": 94070,
+   "size": 1823847,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -6648,8 +6648,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 141463,
-   "size": 3138592,
+   "entry_count": 141543,
+   "size": 3136028,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -6702,8 +6702,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3890,
-   "size": 92043,
+   "entry_count": 3891,
+   "size": 92066,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -6711,8 +6711,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3452,
-   "size": 89090,
+   "entry_count": 3445,
+   "size": 88895,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
