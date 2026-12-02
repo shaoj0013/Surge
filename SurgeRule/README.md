@@ -6,20 +6,21 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 795 个 |
-| 规则条数 | 1,276,260 条 |
-| 体积 | 34 MB |
+| 规则文件 | 794 个 |
+| 规则条数 | 1,275,158 条 |
+| 体积 | 30.8 MB (实时统计以 `catalog.json` 为准) |
 
 ## 上游来源
 
 | 源 | 上游仓库 | 文件数 | 条数 | 定位 |
 | --- | --- | --- | --- | --- |
-| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 404,892 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
+| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 407,309 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
 | **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **全量分区**。按单个 App / 服务切分, 覆盖最细 |
-| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 24 | 716,464 | 中等覆盖自维护, 两种格式各一份 |
+| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 361,344 | 中等覆盖自维护 (`ruleset/` 格式) |
+| **Loyalsoldier-DS** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 10 | 351,597 | Loyalsoldier 的 `DOMAIN-SET` 版本 (排除仅含 `IP-CIDR` 的 `cncidr.txt`、`telegramcidr.txt`) |
 | **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
 | **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
-| **手工维护** | 仓库根目录 | 4 | 102 | 没有上游来源, 自己维护的规则集 (见下) |
+| **手工维护** | 仓库根目录 | 5 | 106 | 没有上游来源, 自己维护的规则集 (见下) |
 
 ### 选型思路
 
@@ -32,7 +33,8 @@
 - blackmatrix7 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` 大合集:
   单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
 - blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
-- Loyalsoldier / iRingo / GetSomeFries 的 `.yaml` 文件: Clash 格式, Surge 用不了。
+- Loyalsoldier / iRingo / GetSomeFries 的 `.yaml` 文件: Clash 格式, Surge 用不了;
+- Loyalsoldier 根目录的 `cncidr.txt` / `telegramcidr.txt`: 实为 `IP-CIDR` 规则集而非 `DOMAIN-SET`, 已收在 `Loyalsoldier/ruleset/` 下, 不重复放入 `domainset/`。
 
 ## 目录结构
 
@@ -105,12 +107,13 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ## 手工维护的规则集
 
-`rules/manual/` 下这 4 个文件没有上游来源, 是自己维护的:
+`rules/manual/` 下这 5 个文件没有上游来源, 是自己维护的:
 
 | 文件 | 规则数 | 内容 |
 | --- | --- | --- |
 | `jp-media.list` | 36 | 日本节点 |
-| `Apple-Push.list` | 19 | Apple 全球推送与基础服务 |
+| `Apple-Push.list` | 8 | Apple 全球推送与基础服务 |
+| `Apple-AI.list` | 15 | Apple Intelligence & Siri 分流 |
 | `rex-media.list` | 7 | rex |
 | `emby-media.list` | 40 | emby |
 
@@ -125,29 +128,33 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ### GitHub Actions (在用)
 
-`.github/workflows/surgerule.yml` 每天 **18:23 UTC**(北京时间 02:23)自动跑一次:
+`.github/workflows/surgerule.yml` 每天 **04:37 UTC**(北京时间 12:37)和 **12:19 UTC**(北京时间 20:19)错峰跑两次:
 
+- 避开整点与欧美白天高峰, 降低调度排队延迟; 第二班兼作兜底
 - 抓取 → 内容变了才 commit + push, 没变就不产生提交
-- 也可以在 Actions 页面手动触发
+- 也可以在 Actions 页面手动触发 (支持选择单个源)
 - 每次运行的摘要写进该次 workflow 的 Summary
 
 ### 本机手动跑
 
     cd SurgeRule
-    python3 tools/fetch_surgerule.py              # 抓取并写盘
+    python3 tools/fetch_surgerule.py              # 抓取并写盘 (走 blob-SHA 缓存)
+    python3 tools/fetch_surgerule.py --no-cache   # 忽略本地缓存, 全量新鲜拉取
     python3 tools/fetch_surgerule.py --dry-run    # 只报告将要发生的变更
     python3 tools/fetch_surgerule.py --source Sukka   # 只处理某一个源
 
-`.work/` 是下载缓存 (按来源 URL 存) 和 GitHub 目录树缓存, 不入库。
+`.work/` 是按 Git blob SHA 内容寻址的下载缓存和 GitHub 目录树缓存, 不入库。
 
 抓取器做的几件事:
 
 - 目录树用 GitHub API 列, **缓存 6 小时** —— 未认证时 tree API 只有 60 次/小时,
   每个仓库都重新列很快就用光了;
-- 带 token 请求 (CI 用 `GITHUB_TOKEN`, 本机用 `gh` 登录的凭据);
+- 下载缓存按 **Git blob SHA** 内容寻址 (上游文件一变 SHA 即变), 并支持 `--no-cache` 强制绕过缓存重拉;
+- 带 token 请求 (CI 用 `GITHUB_TOKEN`, 本机用 `gh` 登录的凭据), **仅在进程内存中缓存, 不再向磁盘写入明文凭据**;
 - **内容没变就不动文件**, 免得每次都产生一次无意义的时间戳 diff;
+- `--source` 局部更新或某上游拉树失败/被截断时, 只清理对应正常源的子目录, **不会误删其它源或临时下载失败的本地文件**;
 - 仓库根目录的手工规则集自动同步到 `rules/manual/`, 且清理上游文件时不会误删;
-- 路径映射撞名检查 —— 两个上游文件写到同一个本地路径会直接报错,
+- 路径映射撞名检查 —— 两个上游文件写到同一个本地路径会直接报错并跳过覆盖,
   不会让规则集悄悄少一半;
 - 抓完核对索引与磁盘是否对得上。
 

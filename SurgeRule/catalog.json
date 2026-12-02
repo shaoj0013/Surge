@@ -1,6 +1,6 @@
 {
- "rule_count": 795,
- "total_entry_count": 1284891,
+ "rule_count": 794,
+ "total_entry_count": 1275158,
  "sources": [
   {
    "name": "GetSomeFries",
@@ -14,13 +14,13 @@
   },
   {
    "name": "Loyalsoldier-DS",
-   "file_count": 12,
-   "entry_count": 361344
+   "file_count": 10,
+   "entry_count": 351597
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 407310
+   "entry_count": 407309
   },
   {
    "name": "blackmatrix7",
@@ -34,8 +34,8 @@
   },
   {
    "name": "手工维护",
-   "file_count": 4,
-   "entry_count": 91
+   "file_count": 5,
+   "entry_count": 106
   }
  ],
  "rules": [
@@ -6322,15 +6322,6 @@
    "unsupported_types": []
   },
   {
-   "path": "rules/Loyalsoldier/domainset/cncidr.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 9735,
-   "size": 236742,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/cncidr.txt",
-   "unsupported_types": []
-  },
-  {
    "path": "rules/Loyalsoldier/domainset/direct.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
@@ -6400,15 +6391,6 @@
    "entry_count": 208263,
    "size": 4580288,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/telegramcidr.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 12,
-   "size": 293,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/telegramcidr.txt",
    "unsupported_types": []
   },
   {
@@ -6527,6 +6509,18 @@
    "size": 16785,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/tld-not-cn.txt",
    "unsupported_types": []
+  },
+  {
+   "path": "rules/manual/Apple-AI.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 15,
+   "size": 1112,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN-SUFFIX": 15
+   }
   },
   {
    "path": "rules/manual/Apple-Push.list",
@@ -6666,7 +6660,7 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3519,
+   "entry_count": 3518,
    "size": 90515,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []

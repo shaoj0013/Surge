@@ -2,16 +2,25 @@ name: 定时更新 SurgeRule 规则集
 
 on:
   schedule:
-    # 每天 18:23 UTC = 北京时间 02:23。
-    # 选在凌晨低峰: 避开整点 (GitHub 定时任务在整点最容易排队),
-    # 也避开欧美白天的工作时段 —— 实测故障积压的调度会延后数小时才跑。
-    - cron: "23 18 * * *"
+    # 每天两次错峰抓取 (04:37 UTC = 北京时间 12:37; 12:19 UTC = 北京时间 20:19):
+    # 避开整点与 18:xx UTC 欧美白天高峰 (实测 18:23 UTC 曾排队延迟 6~14+ 小时甚至丢槽),
+    # 04:37 UTC 承接夜间主流上游更新, 12:19 UTC 承接 Sukka 日间更新并兼作兜底; 无变化不提交。
+    - cron: "37 4 * * *"
+    - cron: "19 12 * * *"
   workflow_dispatch:
     inputs:
       source:
-        description: 只更新指定的源 (留空 = 全部)
-        type: string
-        default: ""
+        description: 只更新指定的源 (all = 全部)
+        type: choice
+        default: all
+        options:
+          - all
+          - Sukka
+          - blackmatrix7
+          - Loyalsoldier
+          - Loyalsoldier-DS
+          - iRingo
+          - GetSomeFries
 
 permissions:
   contents: write
@@ -35,11 +44,14 @@ jobs:
         env:
           # tree API 未认证时限流 60 次/小时, 几个仓库就吃光了
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_SOURCE: ${{ inputs.source }}
         run: |
           set -o pipefail
-          ARGS=""
-          if [ -n "${{ inputs.source }}" ]; then ARGS="$ARGS --source ${{ inputs.source }}"; fi
-          python3 SurgeRule/tools/fetch_surgerule.py $ARGS 2>&1 | tee /tmp/fetch.log
+          ARGS=()
+          if [ -n "$INPUT_SOURCE" ] && [ "$INPUT_SOURCE" != "all" ]; then
+            ARGS+=(--source "$INPUT_SOURCE")
+          fi
+          python3 SurgeRule/tools/fetch_surgerule.py "${ARGS[@]}" 2>&1 | tee /tmp/fetch.log
 
       - name: 提交变更
         run: |
@@ -53,6 +65,7 @@ jobs:
           git config user.email "surgerule-bot@users.noreply.github.com"
           git add SurgeRule
           git commit -m "chore(surgerule): 自动更新规则集" -m "$SUMMARY"
+          git pull --rebase origin main
           git push
 
       - name: 变更摘要
@@ -62,7 +75,6 @@ jobs:
             echo "### SurgeRule 自动更新"
             echo ""
             echo '```'
-            grep -E '^(完成|catalog|  [A-Za-z])' /tmp/fetch.log | head -20 || true
+            grep -E '^(完成|catalog|手工规则集|清理了|失败|警告|  )' /tmp/fetch.log | head -30 || true
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-
