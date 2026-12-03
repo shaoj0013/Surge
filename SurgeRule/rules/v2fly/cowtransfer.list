@@ -1,0 +1,7 @@
+# NAME: cowtransfer
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/cowtransfer
+
+DOMAIN-SUFFIX,c-t.work
+DOMAIN-SUFFIX,cowcs.com
+DOMAIN-SUFFIX,cowtransfer.com

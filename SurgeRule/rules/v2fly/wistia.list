@@ -1,0 +1,7 @@
+# NAME: wistia
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wistia
+
+DOMAIN-SUFFIX,embedwistia-a.akamaihd.net
+DOMAIN-SUFFIX,wistia.com
+DOMAIN-SUFFIX,wistia.net

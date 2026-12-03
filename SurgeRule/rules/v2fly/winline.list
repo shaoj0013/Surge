@@ -1,0 +1,7 @@
+# NAME: winline
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/winline
+
+DOMAIN-SUFFIX,win-line.ru
+DOMAIN-SUFFIX,winline.ru
+DOMAIN-SUFFIX,winlinebet.ru

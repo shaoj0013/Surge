@@ -1,0 +1,7 @@
+# NAME: nexitally
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nexitally
+
+DOMAIN-SUFFIX,nexitally.com
+DOMAIN-SUFFIX,nexitallysafe.com
+DOMAIN-SUFFIX,nexitcore.com

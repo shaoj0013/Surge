@@ -1,0 +1,9 @@
+# NAME: springer
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/springer
+
+DOMAIN-SUFFIX,apress.com
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,springerlink.com
+DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,wkap.nl

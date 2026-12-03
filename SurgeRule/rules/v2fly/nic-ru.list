@@ -1,0 +1,8 @@
+# NAME: nic-ru
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nic-ru
+
+DOMAIN-SUFFIX,nic.ru
+DOMAIN-SUFFIX,nichost.ru
+DOMAIN-SUFFIX,r01.ru
+DOMAIN-SUFFIX,sweb.ru

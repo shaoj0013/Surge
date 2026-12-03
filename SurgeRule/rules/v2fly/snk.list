@@ -1,0 +1,8 @@
+# NAME: snk
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/snk
+
+DOMAIN-SUFFIX,snk-corp.co.jp
+DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
+DOMAIN-SUFFIX,snkplaymore.info

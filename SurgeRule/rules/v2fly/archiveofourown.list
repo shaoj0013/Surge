@@ -1,0 +1,8 @@
+# NAME: archiveofourown
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/archiveofourown
+
+DOMAIN-SUFFIX,ao3.org
+DOMAIN-SUFFIX,archiveofourown.com
+DOMAIN-SUFFIX,archiveofourown.net
+DOMAIN-SUFFIX,archiveofourown.org

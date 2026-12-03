@@ -1,0 +1,11 @@
+# NAME: mega
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/mega
+
+DOMAIN-SUFFIX,mega.co.nz
+DOMAIN-SUFFIX,mega.io
+DOMAIN-SUFFIX,mega.nz
+DOMAIN-SUFFIX,megaad.nz
+DOMAIN-SUFFIX,megapay.nz
+DOMAIN-SUFFIX,megas4.com
+DOMAIN-SUFFIX,transfer.it

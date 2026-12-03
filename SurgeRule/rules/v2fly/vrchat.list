@@ -1,0 +1,7 @@
+# NAME: vrchat
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/vrchat
+
+DOMAIN-SUFFIX,vrchat.cloud
+DOMAIN-SUFFIX,vrchat.com
+DOMAIN-SUFFIX,vrchat.net

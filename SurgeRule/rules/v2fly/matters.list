@@ -1,0 +1,8 @@
+# NAME: matters
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/matters
+
+DOMAIN-SUFFIX,matters.news
+DOMAIN-SUFFIX,matters.one
+DOMAIN-SUFFIX,matters.town
+DOMAIN-SUFFIX,mattersprotocol.io

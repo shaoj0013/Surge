@@ -1,0 +1,10 @@
+# NAME: sto-express
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/sto-express
+
+DOMAIN-SUFFIX,sto-express.cn
+DOMAIN-SUFFIX,sto-express.com
+DOMAIN-SUFFIX,sto-express.com.cn
+DOMAIN-SUFFIX,sto.cn
+DOMAIN-SUFFIX,stointl.com
+DOMAIN-SUFFIX,stosolution.com

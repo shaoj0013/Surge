@@ -1,0 +1,7 @@
+# NAME: imgbb
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/imgbb
+
+DOMAIN-SUFFIX,ibb.co
+DOMAIN-SUFFIX,imgbb.com
+DOMAIN-SUFFIX,simgbb.com

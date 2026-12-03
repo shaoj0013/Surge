@@ -1,0 +1,6 @@
+# NAME: meduza
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/meduza
+
+DOMAIN-SUFFIX,meduza-flutter.firebaseapp.com
+DOMAIN-SUFFIX,meduza.io

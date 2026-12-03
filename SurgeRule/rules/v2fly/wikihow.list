@@ -1,0 +1,5 @@
+# NAME: wikihow
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wikihow
+
+DOMAIN-SUFFIX,wikihow.com

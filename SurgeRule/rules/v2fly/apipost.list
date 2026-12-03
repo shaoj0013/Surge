@@ -1,0 +1,6 @@
+# NAME: apipost
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/apipost
+
+DOMAIN-SUFFIX,apipost.cn
+DOMAIN-SUFFIX,apipost.net

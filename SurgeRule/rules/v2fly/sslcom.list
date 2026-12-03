@@ -1,0 +1,6 @@
+# NAME: sslcom
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/sslcom
+
+DOMAIN-SUFFIX,ssl.com
+DOMAIN-SUFFIX,sslcom.cn

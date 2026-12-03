@@ -1,0 +1,6 @@
+# > encoreTVB
+
+DOMAIN,content.jwplatform.com
+DOMAIN,videos-f.jwpsrv.com
+DOMAIN-SUFFIX,encoretvb.com
+USER-AGENT,encoreTVB*

@@ -1,0 +1,6 @@
+# NAME: illusion
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/illusion
+
+DOMAIN-SUFFIX,illusion.co.jp
+DOMAIN-SUFFIX,illusion.jp

@@ -1,0 +1,5 @@
+# > PayPal
+
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypalobjects.com
+USER-AGENT,PayPal*

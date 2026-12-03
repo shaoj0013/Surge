@@ -1,0 +1,13 @@
+# NAME: thetimes
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/thetimes
+
+DOMAIN-SUFFIX,driving.co.uk
+DOMAIN-SUFFIX,mytimesplus.co.uk
+DOMAIN-SUFFIX,sportswomanoftheyear.co.uk
+DOMAIN-SUFFIX,sportswomenoftheyear.co.uk
+DOMAIN-SUFFIX,the-tls.co.uk
+DOMAIN-SUFFIX,thesundaytimes.co.uk
+DOMAIN-SUFFIX,thetimes.co.uk
+DOMAIN-SUFFIX,thetimes.ie
+DOMAIN-SUFFIX,timesmembership.com

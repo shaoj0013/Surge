@@ -1,0 +1,7 @@
+# NAME: hcaptcha
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/hcaptcha
+
+DOMAIN-SUFFIX,botstop.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hcaptchastatus.com

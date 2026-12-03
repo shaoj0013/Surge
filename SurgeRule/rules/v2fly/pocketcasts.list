@@ -1,0 +1,6 @@
+# NAME: pocketcasts
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/pocketcasts
+
+DOMAIN-SUFFIX,pca.st
+DOMAIN-SUFFIX,pocketcasts.com

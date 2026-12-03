@@ -1,0 +1,8 @@
+# NAME: asus
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/asus
+
+DOMAIN-SUFFIX,asus.com
+DOMAIN-SUFFIX,asus.com.cn
+DOMAIN-SUFFIX,asuscloud.com
+DOMAIN-SUFFIX,asuswebstorage.com

@@ -1,0 +1,7 @@
+## > JOOX
+
+DOMAIN-KEYWORD,jooxweb-api
+DOMAIN-SUFFIX,joox.com
+PROCESS-NAME,com.tencent.ibg.joox
+USER-AGENT,JOOX*
+USER-AGENT,WeMusic*

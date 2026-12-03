@@ -1,0 +1,6 @@
+# NAME: edx
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/edx
+
+DOMAIN-SUFFIX,edx-cdn.org
+DOMAIN-SUFFIX,edx.org

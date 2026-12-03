@@ -1,0 +1,9 @@
+# NAME: remnawave
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/remnawave
+
+DOMAIN-SUFFIX,docs.rw
+DOMAIN-SUFFIX,log.rw
+DOMAIN-SUFFIX,remna.dev
+DOMAIN-SUFFIX,remna.st
+DOMAIN-SUFFIX,try.rw

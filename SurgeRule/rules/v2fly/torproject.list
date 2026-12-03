@@ -1,0 +1,5 @@
+# NAME: torproject
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/torproject
+
+DOMAIN-SUFFIX,torproject.org

@@ -1,0 +1,6 @@
+# NAME: usersdrive
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/usersdrive
+
+DOMAIN-SUFFIX,userdrive.org
+DOMAIN-SUFFIX,usersdrive.com

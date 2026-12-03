@@ -1,0 +1,7 @@
+# NAME: nicegram
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nicegram
+
+DOMAIN-SUFFIX,adsgram.ai
+DOMAIN-SUFFIX,nicegram.app
+DOMAIN-SUFFIX,nicegram.cloud

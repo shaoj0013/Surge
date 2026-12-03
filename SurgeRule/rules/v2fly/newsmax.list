@@ -1,0 +1,8 @@
+# NAME: newsmax
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/newsmax
+
+DOMAIN-SUFFIX,andysparis.com
+DOMAIN-SUFFIX,newsmax.com
+DOMAIN-SUFFIX,newsmax.in
+DOMAIN-SUFFIX,newsmaxtv.com

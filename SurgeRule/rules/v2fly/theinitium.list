@@ -1,0 +1,6 @@
+# NAME: theinitium
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/theinitium
+
+DOMAIN-SUFFIX,init.shop
+DOMAIN-SUFFIX,theinitium.com

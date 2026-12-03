@@ -1,0 +1,7 @@
+# NAME: tonec
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/tonec
+
+DOMAIN-SUFFIX,internetdownloadmanager.com
+DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,tonec.com

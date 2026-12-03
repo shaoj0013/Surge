@@ -1,0 +1,6 @@
+# NAME: konachan
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/konachan
+
+DOMAIN-SUFFIX,konachan.com
+DOMAIN-SUFFIX,konachan.net

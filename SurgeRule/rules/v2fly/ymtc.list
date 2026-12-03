@@ -1,0 +1,7 @@
+# NAME: ymtc
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ymtc
+
+DOMAIN-SUFFIX,ymtc.cn
+DOMAIN-SUFFIX,ymtc.com
+DOMAIN-SUFFIX,ymtc.com.cn

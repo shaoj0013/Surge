@@ -1,0 +1,9 @@
+# NAME: polyu
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/polyu
+
+DOMAIN-SUFFIX,cpce-polyu.edu.hk
+DOMAIN-SUFFIX,hkcc-polyu.edu.hk
+DOMAIN-SUFFIX,polyu.edu.hk
+DOMAIN-SUFFIX,polyu.hk
+DOMAIN-SUFFIX,speed-polyu.edu.hk

@@ -1,0 +1,6 @@
+# NAME: nexo
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nexo
+
+DOMAIN-SUFFIX,nexo.com
+DOMAIN-SUFFIX,nexo.io

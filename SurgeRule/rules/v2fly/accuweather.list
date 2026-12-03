@@ -1,0 +1,6 @@
+# NAME: accuweather
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/accuweather
+
+DOMAIN-SUFFIX,accuweather.com
+DOMAIN-SUFFIX,awxcdn.com

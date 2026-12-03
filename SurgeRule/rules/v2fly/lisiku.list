@@ -1,0 +1,6 @@
+# NAME: lisiku
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/lisiku
+
+DOMAIN-SUFFIX,lisiku.com
+DOMAIN-SUFFIX,lisiku1.com

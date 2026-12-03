@@ -1,0 +1,6 @@
+# NAME: dribbble
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/dribbble
+
+DOMAIN-SUFFIX,drbl.in
+DOMAIN-SUFFIX,dribbble.com

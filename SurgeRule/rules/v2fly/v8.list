@@ -1,0 +1,6 @@
+# NAME: v8
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/v8
+
+DOMAIN-SUFFIX,v8.dev
+DOMAIN-SUFFIX,v8project.org

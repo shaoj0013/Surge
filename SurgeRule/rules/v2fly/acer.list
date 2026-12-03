@@ -1,0 +1,7 @@
+# NAME: acer
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/acer
+
+DOMAIN-SUFFIX,acer-group.com
+DOMAIN-SUFFIX,acer.com
+DOMAIN-SUFFIX,acer.com.cn

@@ -1,0 +1,7 @@
+# NAME: cnbeta
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/cnbeta
+
+DOMAIN-SUFFIX,cnbeta.com
+DOMAIN-SUFFIX,cnbeta.com.tw
+DOMAIN-SUFFIX,cnbetacdn.com

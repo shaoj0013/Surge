@@ -1,0 +1,6 @@
+# NAME: rthk
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/rthk
+
+DOMAIN-SUFFIX,etvonline.hk
+DOMAIN-SUFFIX,rthk.hk

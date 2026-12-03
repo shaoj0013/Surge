@@ -1,0 +1,5 @@
+# NAME: anandtech
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/anandtech
+
+DOMAIN-SUFFIX,anandtech.com

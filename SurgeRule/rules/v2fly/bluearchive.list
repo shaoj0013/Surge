@@ -1,0 +1,7 @@
+# NAME: bluearchive
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/bluearchive
+
+DOMAIN-SUFFIX,bluearchive-cn.com
+DOMAIN-SUFFIX,bluearchive.jp
+DOMAIN-SUFFIX,bluearchive.nexon.com

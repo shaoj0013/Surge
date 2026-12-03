@@ -1,31 +1,39 @@
 #!/usr/bin/env python3
 """抓取并重建 SurgeRule 规则集。
 
-上游有五个, 各有各的形态, 这里统一成一份自托管的规则库:
+接入以下上游并统一收归为自托管规则库:
 
-    Sukkaw/Surge               主力。DOMAIN-SET (裸域名) / non_ip / ip 三分,
-                               分开存放 —— 顺序错了会失去 DNS 污染保护。
-    blackmatrix7               按 App / 服务分区, 几百个独立规则集, 覆盖最细。
-    Loyalsoldier/surge-rules   中等覆盖, 自维护。
-    NSRingo/iRingo             Apple 生态 (Private Relay / News / Siri)。
-    VirgilClyne/GetSomeFries  ASN 分流 + HTTPDNS 拦截。
+    Sukkaw/Surge                    主力。DOMAIN-SET / non_ip / ip 三分。
+    v2fly/domain-list-community     社区按 App / 公司细分域名库 (展开转 RULE-SET)。
+    LM-Firefly/Rules                按 Apple / Global / Domestic / Game 等细分的原生 .list。
+    ACL4SSR/ACL4SSR                 通用分流规则集。
+    Repcz/Tool                      面向 Surge 持续维护的现代规则集。
+    dler-io/Rules                   Dler 原生 Surge 规则集。
+    Loyalsoldier/surge-rules        中等覆盖, 自维护 (ruleset + domainset)。
+    NSRingo/iRingo                  Apple 生态 (Private Relay / News / Siri)。
+    VirgilClyne/GetSomeFries        ASN 分流 + HTTPDNS 拦截。
+    blackmatrix7/ios_rule_script    按 App / 服务分区 (已归档于 2026-10-28, 默认跳过重抓)。
 
 用法:
-    python3 fetch_surgerule.py                    # 抓取并写盘 (走 blob-SHA 缓存)
+    python3 fetch_surgerule.py                    # 抓取活跃源并写盘 (走缓存)
     python3 fetch_surgerule.py --no-cache         # 忽略本地缓存, 全量新鲜拉取
+    python3 fetch_surgerule.py --include-archived # 连同已归档上游一起重抓
     python3 fetch_surgerule.py --dry-run          # 只报告将要发生的变更
-    python3 fetch_surgerule.py --source Sukka     # 只处理某一个源
+    python3 fetch_surgerule.py --source v2fly     # 只处理某一个源
 """
 import argparse
 import concurrent.futures
 import functools
+import io
 import json
 import os
 import subprocess
 import sys
+import tarfile
 import tempfile
 import threading
 import time
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,10 +41,11 @@ WORK = ROOT / ".work"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 WORKERS = 12
-# 目录树缓存的有效期。GitHub 的 tree API 未认证时限流 60 次/小时,
-# 每个仓库都重新列目录很快就用完了 —— 缓存几小时足够。
+# 目录树 / ref 缓存的有效期。GitHub API 未认证时限流 60 次/小时,
+# 每个仓库都重新请求很快就用完了 —— 缓存几小时足够。
 TREE_TTL = 6 * 3600
 _TREE_MEMO = {}
+_REF_MEMO = {}
 
 # 手工维护的规则集: 文件放在仓库根目录 (用户的 Surge 配置按那个路径引用),
 # 这里每次抓取都同步一份到 rules/manual/。
@@ -85,23 +94,30 @@ class Source:
     """一个上游规则源。
 
     repos        仓库坐标列表 [(仓库, 分支, 路径前缀)]
-                 路径前缀为 None 表示只收仓库根目录下的文件
+                 路径前缀为 None 表示只收仓库根目录下的文件, "" 表示全仓库
     dest_prefix  本地输出目录 (相对 SurgeRule/), 用于限定 prune 作用域
     exclude      排除的路径片段
+    extensions   仅收录指定后缀的文件 (空元组表示不限)
+    archived     上游是否已归档 (默认跳过重复拉取, 保留本地文件与索引)
+    kind         抓取方式: "github" (逐文件) 或 "v2fly" (单 tarball 展开)
     fmt          文件格式: domainset (裸域名) / ruleset (TYPE,value) / mixed
     """
 
-    def __init__(self, name, repos, fmt, dest_prefix, exclude=(), note=""):
+    def __init__(self, name, repos, fmt, dest_prefix, exclude=(),
+                 extensions=(), archived=False, kind="github", note=""):
         self.name = name
         self.repos = tuple(repos)
         self.fmt = fmt
         self.dest_prefix = dest_prefix
         self.exclude = tuple(exclude)
+        self.extensions = tuple(extensions)
+        self.archived = archived
+        self.kind = kind
         self.note = note
 
 
 def build_sources():
-    """五个上游源的登记信息。
+    """上游源的登记信息。
 
     Sukka 取官方镜像 SukkaLab/ruleset.skk.moe —— 那是构建后的产物 (带去重、
     校验和元信息头), ruleset.skk.moe 官方 CDN 在国内访问极不稳定。
@@ -121,7 +137,8 @@ def build_sources():
                      "_Resolve.list", "_MITM.sgmodule", "README.md"),
             fmt="ruleset",
             dest_prefix=Path("rules/blackmatrix7"),
-            note="按 App / 服务分区, 覆盖最细",
+            archived=True,
+            note="按 App / 服务分区, 覆盖最细 (已归档于 2026-10-28)",
         ),
         Source(
             name="Loyalsoldier",
@@ -160,6 +177,49 @@ def build_sources():
             dest_prefix=Path("rules/GetSomeFries"),
             note="ASN 分流 + HTTPDNS 拦截",
         ),
+        Source(
+            name="v2fly",
+            repos=[("v2fly/domain-list-community", "master", "data/")],
+            fmt="ruleset",
+            dest_prefix=Path("rules/v2fly"),
+            kind="v2fly",
+            note="社区按 App/公司细分域名库 (展开 include 与 @attr 转 Surge RULE-SET)",
+        ),
+        Source(
+            name="LM-Firefly",
+            repos=[("LM-Firefly/Rules", "master", "")],
+            exclude=("Clash-RuleSet-Classical/", "Clash-RuleSet-MRS/",
+                     "Subconverter-base/", "Special/sources.list",
+                     "Special/qBittorrent Search Plugin/"),
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/LM-Firefly"),
+            note="按 Apple / Global / Domestic / Game / Adblock 等细分的原生 .list",
+        ),
+        Source(
+            name="ACL4SSR",
+            repos=[("ACL4SSR/ACL4SSR", "master", "Clash/Ruleset/")],
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/ACL4SSR"),
+            note="ACL4SSR 通用分流规则集",
+        ),
+        Source(
+            name="Repcz",
+            repos=[("Repcz/Tool", "X", "Surge/")],
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/Repcz"),
+            note="面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告)",
+        ),
+        Source(
+            name="dler-io",
+            repos=[("dler-io/Rules", "main", "Surge/Surge 3/Provider/")],
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/dler-io"),
+            note="Dler 原生 Surge 规则集 (AI Suite / Apple Push / Discord 等)",
+        ),
     ]
 
 
@@ -179,6 +239,28 @@ def curl_bytes(url, retries=4, timeout=120):
             last = str(exc)
         time.sleep(1.2 * (attempt + 1))
     raise RuntimeError(f"{url}: {last or '下载失败'}")
+
+
+def _github_api_json(api, retries=3):
+    """请求 GitHub API 并返回解析后的 JSON。"""
+    token = github_token()
+    last = None
+    for attempt in range(retries):
+        try:
+            command = ["curl", "-sSL", "--fail", "--max-time", "120",
+                       "-A", UA, "-H", "Accept: application/vnd.github+json"]
+            if token:
+                command += ["-H", f"Authorization: Bearer {token}"]
+            command.append(api)
+            result = subprocess.run(command, capture_output=True, timeout=150)
+            if result.returncode != 0:
+                raise RuntimeError(
+                    result.stderr.decode("utf-8", "ignore")[:200])
+            return json.loads(result.stdout)
+        except Exception as exc:
+            last = exc
+        time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(str(last))
 
 
 def _read_tree_cache(cache):
@@ -209,50 +291,74 @@ def github_tree(repo, branch, retries=3, use_cache=True):
         except Exception:
             pass
 
-    token = github_token()
-    last = None
-    for attempt in range(retries):
-        try:
-            command = ["curl", "-sSL", "--fail", "--max-time", "120",
-                       "-A", UA, "-H", "Accept: application/vnd.github+json"]
-            if token:
-                command += ["-H", f"Authorization: Bearer {token}"]
-            command.append(api)
-            result = subprocess.run(command, capture_output=True, timeout=150)
-            if result.returncode != 0:
-                raise RuntimeError(
-                    result.stderr.decode("utf-8", "ignore")[:200])
-            data = json.loads(result.stdout)
-            if "tree" not in data:
-                raise RuntimeError(str(data.get("message"))[:120])
-            truncated = bool(data.get("truncated"))
-            if truncated:
-                log(f"警告: {repo} 的目录树被 GitHub 截断了, 文件可能不全")
-            blobs = [x for x in data["tree"] if x.get("type") == "blob"]
-            out = [[x["path"], x.get("size", 0), x.get("sha", "")] for x in blobs]
-            cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text(
-                json.dumps({"truncated": truncated, "blobs": out}),
-                encoding="utf-8",
-            )
-            result_pair = (out, truncated)
-            _TREE_MEMO[memo_key] = result_pair
-            return result_pair
-        except Exception as exc:
-            last = exc
-        time.sleep(1.5 * (attempt + 1))
+    try:
+        data = _github_api_json(api, retries=retries)
+        if "tree" not in data:
+            raise RuntimeError(str(data.get("message"))[:120])
+        truncated = bool(data.get("truncated"))
+        if truncated:
+            log(f"警告: {repo} 的目录树被 GitHub 截断了, 文件可能不全")
+        blobs = [x for x in data["tree"] if x.get("type") == "blob"]
+        out = [[x["path"], x.get("size", 0), x.get("sha", "")] for x in blobs]
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(
+            json.dumps({"truncated": truncated, "blobs": out}),
+            encoding="utf-8",
+        )
+        result_pair = (out, truncated)
+        _TREE_MEMO[memo_key] = result_pair
+        return result_pair
+    except Exception as exc:
+        # 拉不到就用缓存的旧目录树 —— 上游当天没动的话内容是一样的。
+        if cache.exists():
+            try:
+                cached = _read_tree_cache(cache)
+                if cached is not None:
+                    log(f"{repo}: 用缓存的目录树兜底")
+                    _TREE_MEMO[memo_key] = cached
+                    return cached
+            except Exception:
+                pass
+        raise RuntimeError(f"{repo}@{branch}: {exc}") from exc
 
-    # 拉不到就用缓存的旧目录树 —— 上游当天没动的话内容是一样的。
-    if cache.exists():
+
+def github_ref_sha(repo, branch, retries=3, use_cache=True):
+    """获取分支最新的 commit SHA, 结果缓存几小时。"""
+    memo_key = (repo, branch)
+    if memo_key in _REF_MEMO:
+        return _REF_MEMO[memo_key]
+
+    api = f"https://api.github.com/repos/{repo}/git/ref/heads/{branch}"
+    cache = WORK / "trees" / f"{repo.replace('/', '__')}@{branch}.ref.json"
+    if use_cache and cache.exists() and time.time() - cache.stat().st_mtime < TREE_TTL:
         try:
-            cached = _read_tree_cache(cache)
-            if cached is not None:
-                log(f"{repo}: 用缓存的目录树兜底")
-                _TREE_MEMO[memo_key] = cached
-                return cached
+            sha = json.loads(cache.read_text(encoding="utf-8")).get("sha", "")
+            if sha:
+                _REF_MEMO[memo_key] = sha
+                return sha
         except Exception:
             pass
-    raise RuntimeError(f"{repo}@{branch}: {last}")
+
+    try:
+        data = _github_api_json(api, retries=retries)
+        sha = data.get("object", {}).get("sha", "")
+        if not sha:
+            raise RuntimeError(str(data.get("message"))[:120] or "缺少 commit sha")
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps({"sha": sha}), encoding="utf-8")
+        _REF_MEMO[memo_key] = sha
+        return sha
+    except Exception as exc:
+        if cache.exists():
+            try:
+                sha = json.loads(cache.read_text(encoding="utf-8")).get("sha", "")
+                if sha:
+                    log(f"{repo}: 用缓存的分支 SHA 兜底")
+                    _REF_MEMO[memo_key] = sha
+                    return sha
+            except Exception:
+                pass
+        raise RuntimeError(f"{repo}@{branch}: {exc}") from exc
 
 
 class Downloader:
@@ -386,7 +492,9 @@ def source_files(source, use_cache=True):
             if prefix is None:
                 if "/" in path:
                     continue
-            elif not path.startswith(prefix):
+            elif prefix and not path.startswith(prefix):
+                continue
+            if source.extensions and not path.endswith(source.extensions):
                 continue
             if any(bad in path for bad in source.exclude):
                 continue
@@ -398,8 +506,8 @@ def local_path(source, repo, upstream_path):
     """上游路径 -> 本地路径。
 
     目录层级保留来源信息: Sukka 的 domainset / non_ip / ip 要分开放
-    (顺序错了会失去 DNS 污染保护); blackmatrix7 有嵌套目录
-    (Cloud/NeteaseCloud/NeteaseCloud.list), 必须原样保留, 拍平会撞名。
+    (顺序错了会失去 DNS 污染保护); blackmatrix7 / LM-Firefly / Repcz
+    均有子目录结构, 必须原样保留, 拍平会撞名。
     """
     parts = upstream_path.split("/")
     if source.name == "Sukka":
@@ -407,7 +515,6 @@ def local_path(source, repo, upstream_path):
         return Path("rules") / source.name / Path(*parts[1:])
     if source.name == "blackmatrix7":
         # rule/Surge/<...> -> rules/blackmatrix7/<...>
-        # rule/Surge/Cloud/NeteaseCloud/NeteaseCloud.list -> 原样保留嵌套
         return Path("rules") / source.name / Path(*parts[2:])
     if source.name == "Loyalsoldier-DS":
         # 仓库根目录的 apple.txt -> rules/Loyalsoldier/domainset/apple.txt
@@ -418,6 +525,21 @@ def local_path(source, repo, upstream_path):
     if source.name == "iRingo":
         # rulesets/News.list -> rules/iRingo/News/News.list
         return Path("rules") / source.name / repo.split("/")[1] / Path(*parts[1:])
+    if source.name == "v2fly":
+        # data/google -> rules/v2fly/google.list
+        return Path("rules") / source.name / f"{parts[-1]}.list"
+    if source.name == "LM-Firefly":
+        # Apple/AppleDev.list -> rules/LM-Firefly/Apple/AppleDev.list
+        return Path("rules") / source.name / Path(*parts)
+    if source.name == "ACL4SSR":
+        # Clash/Ruleset/AI.list -> rules/ACL4SSR/AI.list
+        return Path("rules") / source.name / Path(*parts[2:])
+    if source.name == "Repcz":
+        # Surge/Custom/AI.list -> rules/Repcz/Custom/AI.list
+        return Path("rules") / source.name / Path(*parts[1:])
+    if source.name == "dler-io":
+        # Surge/Surge 3/Provider/AI Suite.list -> rules/dler-io/AI Suite.list
+        return Path("rules") / source.name / Path(*parts[3:])
     # GetSomeFries: ruleset/ASN.Telegram.list -> rules/GetSomeFries/ASN.Telegram.list
     return Path("rules") / source.name / Path(*parts[1:])
 
@@ -446,7 +568,8 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
 
     def handle(item):
         repo, branch, upstream_path, _size, sha = item
-        url = f"https://raw.githubusercontent.com/{repo}/{branch}/{upstream_path}"
+        encoded_path = urllib.parse.quote(upstream_path, safe="/")
+        url = f"https://raw.githubusercontent.com/{repo}/{branch}/{encoded_path}"
         payload = downloader.get(url, blob_sha=sha)
         fmt = source.fmt
         if fmt == "mixed":
@@ -492,13 +615,14 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
             body = sorted({(k, v) for k, v in parsed if k in SUPPORTED_SURGE})
         path = out_dir / rel
         content = render(header_of(payload), body, fmt)
+        encoded_path = urllib.parse.quote(upstream_path, safe="/")
         entries.append({
             "path": str(rel),
             "source": source.name,
             "format": fmt,
             "entry_count": len(body),
             "size": len(content),
-            "upstream": f"https://github.com/{repo}/blob/{branch}/{upstream_path}",
+            "upstream": f"https://github.com/{repo}/blob/{branch}/{encoded_path}",
             "unsupported_types": unsupported,
         })
         if not dry_run:
@@ -507,6 +631,159 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
             if not path.exists() or path.read_bytes() != content:
                 path.write_bytes(content)
     return entries, errors, expected_paths, truncated
+
+
+def fetch_v2fly(source, downloader, out_dir, dry_run=False, use_cache=True):
+    """从 v2fly/domain-list-community 单次拉取 tarball 并按官方语义展开。"""
+    repo, branch, _prefix = source.repos[0]
+    commit_sha = github_ref_sha(repo, branch, use_cache=use_cache)
+    tar_url = f"https://codeload.github.com/{repo}/tar.gz/{commit_sha}"
+    payload = downloader.get(tar_url, blob_sha=f"tarball-{commit_sha}", timeout=180)
+
+    raw_files = {}
+    with tarfile.open(fileobj=io.BytesIO(payload), mode="r:gz") as tar:
+        for member in tar.getmembers():
+            if not member.isfile() or "/data/" not in member.name:
+                continue
+            orig_name = member.name.split("/data/", 1)[1]
+            if not orig_name:
+                continue
+            extracted = tar.extractfile(member)
+            if extracted is None:
+                continue
+            raw_files[orig_name] = extracted.read().decode("utf-8-sig", "ignore")
+
+    log(f"{source.name}: 上游 {len(raw_files)} 个分类文件")
+
+    # 1) 装载阶段: 按官方 main.go 语义解析 entries, inclusions 和 &affiliation
+    parsed_lists = {}
+    orig_names = {}
+
+    def ensure_list(key):
+        if key not in parsed_lists:
+            parsed_lists[key] = {"entries": [], "inclusions": []}
+        return parsed_lists[key]
+
+    for orig_name, content in raw_files.items():
+        key = orig_name.upper()
+        orig_names[key] = orig_name
+        plist = ensure_list(key)
+        for raw in content.splitlines():
+            clean = raw.split("#", 1)[0].strip()
+            if not clean:
+                continue
+            if ":" in clean:
+                typ, rest = clean.split(":", 1)
+                typ = typ.lower()
+            else:
+                typ, rest = "domain", clean
+            parts = rest.split()
+            if not parts:
+                continue
+            if typ == "include":
+                target = parts[0].upper()
+                must_attrs = set()
+                ban_attrs = set()
+                for part in parts[1:]:
+                    if not part.startswith("@"):
+                        continue
+                    attr = part[1:].lower()
+                    if attr.startswith("!"):
+                        ban_attrs.add(attr[1:])
+                    else:
+                        must_attrs.add(attr)
+                plist["inclusions"].append(
+                    (target, frozenset(must_attrs), frozenset(ban_attrs)))
+            elif typ in ("domain", "full", "keyword", "regexp"):
+                val = parts[0] if typ == "regexp" else parts[0].lower()
+                attrs = frozenset(
+                    p[1:].lower() for p in parts[1:] if p.startswith("@"))
+                affs = [
+                    p[1:].upper() for p in parts[1:] if p.startswith("&")]
+                entry = (typ, val, attrs)
+                plist["entries"].append(entry)
+                for aff in affs:
+                    ensure_list(aff)["entries"].append(entry)
+
+    # 2) 展开阶段: 带环检测与 memo, 与官方 resolveList / isMatchAttrFilters 对齐
+    memo = {}
+
+    def resolve(name_upper, visiting=None):
+        if name_upper in memo:
+            return memo[name_upper]
+        visiting = visiting or set()
+        if name_upper in visiting:
+            raise RuntimeError(f"v2fly 存在循环 include: {name_upper}")
+        if name_upper not in parsed_lists:
+            raise RuntimeError(f"v2fly 找不到被 include 的列表: {name_upper}")
+        next_visiting = visiting | {name_upper}
+        plist = parsed_lists[name_upper]
+        rough = set(plist["entries"])
+        for target, must_attrs, ban_attrs in plist["inclusions"]:
+            sub = resolve(target, next_visiting)
+            if not must_attrs and not ban_attrs:
+                rough.update(sub)
+                continue
+            for typ, val, e_attrs in sub:
+                if not e_attrs:
+                    if not must_attrs:
+                        rough.add((typ, val, e_attrs))
+                elif must_attrs.issubset(e_attrs) and ban_attrs.isdisjoint(e_attrs):
+                    rough.add((typ, val, e_attrs))
+        memo[name_upper] = rough
+        return rough
+
+    # 3) 渲染阶段: 输出 Surge RULE-SET 并构建索引
+    entries = []
+    errors = []
+    expected_paths = set()
+    for orig_name in sorted(raw_files):
+        key = orig_name.upper()
+        rel = local_path(source, repo, f"data/{orig_name}")
+        expected_paths.add(str(rel))
+        try:
+            rough = resolve(key)
+        except Exception as exc:
+            errors.append(f"{repo}/data/{orig_name}: {exc}")
+            continue
+
+        body_set = set()
+        has_regexp = False
+        for typ, val, _attrs in rough:
+            if typ == "domain":
+                body_set.add(("DOMAIN-SUFFIX", val))
+            elif typ == "full":
+                body_set.add(("DOMAIN", val))
+            elif typ == "keyword":
+                body_set.add(("DOMAIN-KEYWORD", val))
+            elif typ == "regexp":
+                has_regexp = True
+
+        body = sorted(body_set)
+        unsupported = ["REGEXP"] if has_regexp else []
+        encoded_orig = urllib.parse.quote(orig_name, safe="/")
+        header = [
+            f"# NAME: {orig_name}",
+            f"# SOURCE: https://github.com/{repo}",
+            f"# UPSTREAM: https://github.com/{repo}/blob/{branch}/data/{encoded_orig}",
+        ]
+        content = render(header, body, "ruleset")
+        path = out_dir / rel
+        entries.append({
+            "path": str(rel),
+            "source": source.name,
+            "format": "ruleset",
+            "entry_count": len(body),
+            "size": len(content),
+            "upstream": f"https://github.com/{repo}/blob/{branch}/data/{encoded_orig}",
+            "unsupported_types": unsupported,
+        })
+        if not dry_run:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            if not path.exists() or path.read_bytes() != content:
+                path.write_bytes(content)
+
+    return entries, errors, expected_paths, False
 
 
 def prune(out_dir, keep, prefixes=None):
@@ -631,6 +908,8 @@ def main():
                         help="只报告将要发生的变更, 不写盘")
     parser.add_argument("--no-cache", action="store_true",
                         help="忽略本地目录树与 blob 下载缓存, 全量新鲜拉取")
+    parser.add_argument("--include-archived", action="store_true",
+                        help="连同已归档上游一起重新拉取")
     parser.add_argument("--source", action="append",
                         help="只处理指定的源 (可重复)")
     parser.add_argument("--out", default=str(ROOT))
@@ -667,8 +946,20 @@ def main():
     tree_failed = False
 
     for source in sources:
+        if source.archived and not args.source and not args.include_archived:
+            dest_dir = out_dir / source.dest_prefix
+            existing_count = sum(
+                1 for e in existing_by_path.values()
+                if e.get("source") == source.name and (out_dir / e["path"]).exists()
+            )
+            if existing_count > 0 and dest_dir.exists():
+                log(f"{source.name}: 上游已归档, 跳过重复拉取 "
+                    f"(保留本地 {existing_count} 个文件)")
+                continue
+
+        fetcher = fetch_v2fly if source.kind == "v2fly" else fetch_source
         try:
-            source_entries, source_errors, expected_paths, truncated = fetch_source(
+            source_entries, source_errors, expected_paths, truncated = fetcher(
                 source, downloader, out_dir,
                 dry_run=args.dry_run, use_cache=use_cache)
         except Exception as exc:

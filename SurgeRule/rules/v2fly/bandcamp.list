@@ -1,0 +1,6 @@
+# NAME: bandcamp
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/bandcamp
+
+DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bcbits.com

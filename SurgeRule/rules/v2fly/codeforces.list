@@ -1,0 +1,5 @@
+# NAME: codeforces
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/codeforces
+
+DOMAIN-SUFFIX,codeforces.com

@@ -1,0 +1,7 @@
+# NAME: aerogard
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/aerogard
+
+DOMAIN-SUFFIX,aerogard.com.au
+DOMAIN-SUFFIX,aerogard.com.cn
+DOMAIN-SUFFIX,aerogardcn.com

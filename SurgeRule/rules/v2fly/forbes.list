@@ -1,0 +1,6 @@
+# NAME: forbes
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/forbes
+
+DOMAIN-SUFFIX,forbes.com
+DOMAIN-SUFFIX,forbesimg.com

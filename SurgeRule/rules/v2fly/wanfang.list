@@ -1,0 +1,6 @@
+# NAME: wanfang
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wanfang
+
+DOMAIN-SUFFIX,wanfangdata.com.cn
+DOMAIN-SUFFIX,wf.pub

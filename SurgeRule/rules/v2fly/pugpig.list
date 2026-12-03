@@ -1,0 +1,7 @@
+# NAME: pugpig
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/pugpig
+
+DOMAIN-SUFFIX,pugpig-dev.com
+DOMAIN-SUFFIX,pugpig-stage.com
+DOMAIN-SUFFIX,pugpig.com

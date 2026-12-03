@@ -1,0 +1,6 @@
+# NAME: renren
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/renren
+
+DOMAIN-SUFFIX,renren-inc.com
+DOMAIN-SUFFIX,renren.com

@@ -1,0 +1,11 @@
+# NAME: landian
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/landian
+
+DOMAIN-SUFFIX,lancdn.com
+DOMAIN-SUFFIX,landian.news
+DOMAIN-SUFFIX,landian.vip
+DOMAIN-SUFFIX,landian.xyz
+DOMAIN-SUFFIX,landiannews.com
+DOMAIN-SUFFIX,ourl.co
+DOMAIN-SUFFIX,wsoso.com

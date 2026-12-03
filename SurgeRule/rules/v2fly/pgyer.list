@@ -1,0 +1,7 @@
+# NAME: pgyer
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/pgyer
+
+DOMAIN-SUFFIX,frontjs.com
+DOMAIN-SUFFIX,pgyer.com
+DOMAIN-SUFFIX,tracup.com

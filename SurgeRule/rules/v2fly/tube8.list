@@ -1,0 +1,6 @@
+# NAME: tube8
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/tube8
+
+DOMAIN-SUFFIX,tube8.com
+DOMAIN-SUFFIX,tube8.fr

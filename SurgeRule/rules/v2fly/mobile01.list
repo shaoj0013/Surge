@@ -1,0 +1,6 @@
+# NAME: mobile01
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/mobile01
+
+DOMAIN-SUFFIX,5i01.com
+DOMAIN-SUFFIX,mobile01.com

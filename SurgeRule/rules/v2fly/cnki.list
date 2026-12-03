@@ -1,0 +1,7 @@
+# NAME: cnki
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/cnki
+
+DOMAIN-SUFFIX,chndoi.org
+DOMAIN-SUFFIX,cnki.com.cn
+DOMAIN-SUFFIX,cnki.net

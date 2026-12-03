@@ -1,0 +1,6 @@
+# NAME: wynd
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wynd
+
+DOMAIN-SUFFIX,wynd.network
+DOMAIN-SUFFIX,wyndlabs.ai

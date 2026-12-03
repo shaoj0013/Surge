@@ -1,0 +1,6 @@
+# NAME: itchio
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/itchio
+
+DOMAIN-SUFFIX,itch.io
+DOMAIN-SUFFIX,itch.zone

@@ -1,0 +1,6 @@
+# NAME: ipip
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ipip
+
+DOMAIN-SUFFIX,ipip.net
+DOMAIN-SUFFIX,myip.la

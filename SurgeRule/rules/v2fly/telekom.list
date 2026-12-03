@@ -1,0 +1,7 @@
+# NAME: telekom
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/telekom
+
+DOMAIN-SUFFIX,telekom.com
+DOMAIN-SUFFIX,telekom.de
+DOMAIN-SUFFIX,telesec.de

@@ -1,0 +1,7 @@
+# NAME: asobo
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/asobo
+
+DOMAIN,flightsimulator.azureedge.net
+DOMAIN-SUFFIX,asobostudio.com
+DOMAIN-SUFFIX,flightsimulator.com

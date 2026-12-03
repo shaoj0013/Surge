@@ -1,0 +1,9 @@
+# NAME: agora
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/agora
+
+DOMAIN-SUFFIX,agora.io
+DOMAIN-SUFFIX,agoraio.cn
+DOMAIN-SUFFIX,agoralab.co
+DOMAIN-SUFFIX,easemob.com
+DOMAIN-SUFFIX,shengwang.cn

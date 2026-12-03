@@ -1,0 +1,6 @@
+# NAME: ixsystems
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ixsystems
+
+DOMAIN-SUFFIX,ixsystems.com
+DOMAIN-SUFFIX,truenas.com

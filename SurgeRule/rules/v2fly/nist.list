@@ -1,0 +1,6 @@
+# NAME: nist
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nist
+
+DOMAIN-SUFFIX,nist.gov
+DOMAIN-SUFFIX,time.gov

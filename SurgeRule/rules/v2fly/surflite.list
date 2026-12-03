@@ -1,0 +1,6 @@
+# NAME: surflite
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/surflite
+
+DOMAIN-SUFFIX,surflite.co
+DOMAIN-SUFFIX,surflite.net

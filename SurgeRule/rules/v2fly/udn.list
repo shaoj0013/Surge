@@ -1,0 +1,8 @@
+# NAME: udn
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/udn
+
+DOMAIN-SUFFIX,udn.com
+DOMAIN-SUFFIX,udn.com.tw
+DOMAIN-SUFFIX,udndata.com
+DOMAIN-SUFFIX,udnfunlife.com

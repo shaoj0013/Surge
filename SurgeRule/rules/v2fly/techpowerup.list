@@ -1,0 +1,6 @@
+# NAME: techpowerup
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/techpowerup
+
+DOMAIN-SUFFIX,techpowerup.com
+DOMAIN-SUFFIX,tpucdn.com

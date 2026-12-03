@@ -1,0 +1,7 @@
+# NAME: snodehome
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/snodehome
+
+DOMAIN-SUFFIX,snodehome.cn
+DOMAIN-SUFFIX,snodehome.com
+DOMAIN-SUFFIX,szbdyd.com

@@ -1,0 +1,6 @@
+# NAME: books
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/books
+
+DOMAIN-SUFFIX,book.com.tw
+DOMAIN-SUFFIX,books.com.tw

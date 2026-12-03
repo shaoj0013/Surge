@@ -1,0 +1,6 @@
+# NAME: ceno
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ceno
+
+DOMAIN-SUFFIX,ceno.app
+DOMAIN-SUFFIX,censorship.no

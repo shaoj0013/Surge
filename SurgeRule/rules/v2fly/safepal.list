@@ -1,0 +1,6 @@
+# NAME: safepal
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/safepal
+
+DOMAIN-SUFFIX,isafepal.com
+DOMAIN-SUFFIX,safepal.com

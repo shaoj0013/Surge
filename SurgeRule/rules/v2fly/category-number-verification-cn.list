@@ -1,0 +1,10 @@
+# NAME: category-number-verification-cn
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/category-number-verification-cn
+
+DOMAIN,enrichgw.10010.com
+DOMAIN,hap.10010.com
+DOMAIN,hs.wosms.cn
+DOMAIN,id6.me
+DOMAIN,opencloud.wostore.cn
+DOMAIN-SUFFIX,cmpassport.com

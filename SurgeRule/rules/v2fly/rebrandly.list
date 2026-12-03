@@ -1,0 +1,6 @@
+# NAME: rebrandly
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/rebrandly
+
+DOMAIN-SUFFIX,rb.gy
+DOMAIN-SUFFIX,rebrandly.com

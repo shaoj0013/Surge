@@ -1,0 +1,6 @@
+# NAME: typekit
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/typekit
+
+DOMAIN-SUFFIX,typekit.com
+DOMAIN-SUFFIX,typekit.net

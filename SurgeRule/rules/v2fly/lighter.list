@@ -1,0 +1,7 @@
+# NAME: lighter
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/lighter
+
+DOMAIN-SUFFIX,lighter.exchange
+DOMAIN-SUFFIX,lighter.xyz
+DOMAIN-SUFFIX,zklighter.elliot.ai

@@ -1,0 +1,7 @@
+# NAME: mvideo
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/mvideo
+
+DOMAIN,mvideo.edna.io
+DOMAIN-SUFFIX,acmvid.com
+DOMAIN-SUFFIX,mvideo.ru

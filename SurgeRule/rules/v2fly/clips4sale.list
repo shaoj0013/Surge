@@ -1,0 +1,7 @@
+# NAME: clips4sale
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/clips4sale
+
+DOMAIN-SUFFIX,c4slive.com
+DOMAIN-SUFFIX,clips4sale.com
+DOMAIN-SUFFIX,videos4sale.com

@@ -1,0 +1,5 @@
+# NAME: zotero
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/zotero
+
+DOMAIN-SUFFIX,zotero.org

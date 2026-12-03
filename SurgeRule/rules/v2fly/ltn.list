@@ -1,0 +1,6 @@
+# NAME: ltn
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ltn
+
+DOMAIN-SUFFIX,ltn.com.tw
+DOMAIN-SUFFIX,yes123.com.tw

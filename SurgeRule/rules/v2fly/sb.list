@@ -1,0 +1,12 @@
+# NAME: sb
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/sb
+
+DOMAIN-SUFFIX,dns.sb
+DOMAIN-SUFFIX,ip.gs
+DOMAIN-SUFFIX,ip.sb
+DOMAIN-SUFFIX,loli.net
+DOMAIN-SUFFIX,sb.sb
+DOMAIN-SUFFIX,sm.ms
+DOMAIN-SUFFIX,u.nu
+DOMAIN-SUFFIX,www.sb

@@ -1,0 +1,7 @@
+# NAME: embedly
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/embedly
+
+DOMAIN-SUFFIX,embed.ly
+DOMAIN-SUFFIX,embedly.com
+DOMAIN-SUFFIX,playerjs.io

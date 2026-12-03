@@ -1,0 +1,6 @@
+# NAME: nutaku
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/nutaku
+
+DOMAIN-SUFFIX,nutaku.com
+DOMAIN-SUFFIX,nutaku.net

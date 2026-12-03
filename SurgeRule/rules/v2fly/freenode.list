@@ -1,0 +1,5 @@
+# NAME: freenode
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/freenode
+
+DOMAIN-SUFFIX,freenode.net

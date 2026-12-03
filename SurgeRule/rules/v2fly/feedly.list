@@ -1,0 +1,5 @@
+# NAME: feedly
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/feedly
+
+DOMAIN-SUFFIX,feedly.com

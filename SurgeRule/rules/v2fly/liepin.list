@@ -1,0 +1,7 @@
+# NAME: liepin
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/liepin
+
+DOMAIN-SUFFIX,liepin.com
+DOMAIN-SUFFIX,lietou-static.com
+DOMAIN-SUFFIX,lietou.com

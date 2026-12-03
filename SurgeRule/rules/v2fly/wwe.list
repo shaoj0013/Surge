@@ -1,0 +1,6 @@
+# NAME: wwe
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wwe
+
+DOMAIN-SUFFIX,wwe.com
+DOMAIN-SUFFIX,wwe9.com

@@ -1,0 +1,6 @@
+# NAME: narwal
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/narwal
+
+DOMAIN-SUFFIX,narwal.com
+DOMAIN-SUFFIX,narwaltech.com

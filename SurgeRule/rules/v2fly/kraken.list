@@ -1,0 +1,6 @@
+# NAME: kraken
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/kraken
+
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kraken.onl

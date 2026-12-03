@@ -1,0 +1,6 @@
+# NAME: poe
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/poe
+
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

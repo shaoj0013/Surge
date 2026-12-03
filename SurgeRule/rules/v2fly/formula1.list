@@ -1,0 +1,7 @@
+# NAME: formula1
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/formula1
+
+DOMAIN-SUFFIX,f1.com
+DOMAIN-SUFFIX,f1tv.com
+DOMAIN-SUFFIX,formula1.com

@@ -1,0 +1,16 @@
+# NAME: google-trust-services
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/google-trust-services
+
+DOMAIN,c.pki.goog
+DOMAIN,clients1.google.com
+DOMAIN,crl.pki.goog
+DOMAIN,crls.pki.goog
+DOMAIN,i.pki.goog
+DOMAIN,o.pki.goog
+DOMAIN,ocsp.pki.goog
+DOMAIN,pki-goog.l.google.com
+DOMAIN,pki.google.com
+DOMAIN,preprod-publicca.googleapis.com
+DOMAIN,publicca.googleapis.com
+DOMAIN-SUFFIX,pki.goog

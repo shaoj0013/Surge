@@ -1,0 +1,12 @@
+# NAME: libgen
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/libgen
+
+DOMAIN-SUFFIX,gen.lib.rus.ec
+DOMAIN-SUFFIX,libgen.fun
+DOMAIN-SUFFIX,libgen.is
+DOMAIN-SUFFIX,libgen.life
+DOMAIN-SUFFIX,libgen.me
+DOMAIN-SUFFIX,libgen.rs
+DOMAIN-SUFFIX,libgen.st
+DOMAIN-SUFFIX,library.lol

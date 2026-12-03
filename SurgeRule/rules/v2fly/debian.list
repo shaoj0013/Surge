@@ -1,0 +1,7 @@
+# NAME: debian
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/debian
+
+DOMAIN-SUFFIX,debian.map.fastlydns.net
+DOMAIN-SUFFIX,debian.org
+DOMAIN-SUFFIX,dotdeb.org

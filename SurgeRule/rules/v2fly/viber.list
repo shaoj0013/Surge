@@ -1,0 +1,10 @@
+# NAME: viber
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/viber
+
+DOMAIN-SUFFIX,s-bid.rmp.rakuten.com
+DOMAIN-SUFFIX,vbcdn.com
+DOMAIN-SUFFIX,vbcdn.net
+DOMAIN-SUFFIX,viber.co
+DOMAIN-SUFFIX,viber.com
+DOMAIN-SUFFIX,viber.me

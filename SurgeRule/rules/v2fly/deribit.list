@@ -1,0 +1,6 @@
+# NAME: deribit
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/deribit
+
+DOMAIN,deribit.cdn.prismic.io
+DOMAIN-SUFFIX,deribit.com

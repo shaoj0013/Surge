@@ -1,0 +1,6 @@
+# NAME: dmit
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/dmit
+
+DOMAIN-SUFFIX,dmit.io
+DOMAIN-SUFFIX,dmit.sh

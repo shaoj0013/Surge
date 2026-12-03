@@ -1,0 +1,7 @@
+# NAME: localizejs
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/localizejs
+
+DOMAIN-SUFFIX,localizecdn.com
+DOMAIN-SUFFIX,localizejs.com
+DOMAIN-SUFFIX,localizestatus.com

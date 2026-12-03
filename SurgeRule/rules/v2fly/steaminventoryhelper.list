@@ -1,0 +1,7 @@
+# NAME: steaminventoryhelper
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/steaminventoryhelper
+
+DOMAIN-SUFFIX,sih-db.com
+DOMAIN-SUFFIX,sih.app
+DOMAIN-SUFFIX,steaminventoryhelper.com

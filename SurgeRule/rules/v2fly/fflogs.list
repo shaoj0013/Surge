@@ -1,0 +1,7 @@
+# NAME: fflogs
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/fflogs
+
+DOMAIN-SUFFIX,fflogs.com
+DOMAIN-SUFFIX,rpglogs.cn
+DOMAIN-SUFFIX,rpglogs.com

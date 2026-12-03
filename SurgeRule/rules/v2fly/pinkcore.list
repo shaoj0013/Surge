@@ -1,0 +1,6 @@
+# NAME: pinkcore
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/pinkcore
+
+DOMAIN-SUFFIX,pinkcore.com
+DOMAIN-SUFFIX,pinkcore.net

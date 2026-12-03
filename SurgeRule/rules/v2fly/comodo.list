@@ -1,0 +1,6 @@
+# NAME: comodo
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/comodo
+
+DOMAIN-SUFFIX,comodo.com
+DOMAIN-SUFFIX,comodo.net

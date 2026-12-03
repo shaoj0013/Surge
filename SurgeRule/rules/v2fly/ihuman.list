@@ -1,0 +1,6 @@
+# NAME: ihuman
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/ihuman
+
+DOMAIN-SUFFIX,hongen.com
+DOMAIN-SUFFIX,ihuman.com

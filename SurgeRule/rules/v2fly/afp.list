@@ -1,0 +1,6 @@
+# NAME: afp
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/afp
+
+DOMAIN-SUFFIX,afp.com
+DOMAIN-SUFFIX,afpforum.com

@@ -1,0 +1,6 @@
+# NAME: musixmatch
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/musixmatch
+
+DOMAIN-SUFFIX,musixmatch.com
+DOMAIN-SUFFIX,mxmcdn.net

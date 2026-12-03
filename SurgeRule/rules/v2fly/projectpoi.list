@@ -1,0 +1,8 @@
+# NAME: projectpoi
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/projectpoi
+
+DOMAIN-SUFFIX,poi.icu
+DOMAIN-SUFFIX,poi6.net
+DOMAIN-SUFFIX,poihub.com
+DOMAIN-SUFFIX,project-poi.com

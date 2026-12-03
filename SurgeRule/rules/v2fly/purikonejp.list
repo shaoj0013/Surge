@@ -1,0 +1,8 @@
+# NAME: purikonejp
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/purikonejp
+
+DOMAIN,prd-priconne-redive.akamaized.net
+DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
+DOMAIN-SUFFIX,omotenashi.cygames.jp
+DOMAIN-SUFFIX,priconne-redive.jp

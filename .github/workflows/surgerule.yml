@@ -21,6 +21,11 @@ on:
           - Loyalsoldier-DS
           - iRingo
           - GetSomeFries
+          - v2fly
+          - LM-Firefly
+          - ACL4SSR
+          - Repcz
+          - dler-io
 
 permissions:
   contents: write

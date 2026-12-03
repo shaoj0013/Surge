@@ -1,32 +1,38 @@
 # SurgeRule — 自托管 Surge 规则集
 
-从五个主流上游同步下来的 Surge 规则集, 统一收在 `rules/` 下, 每天自动更新一次。
-和之前那份 MagicRule 聚合不同: 这里每个文件都是上游原生产物, 不做改写,
-只用目录结构区分「哪种格式、哪个来源」。
+从多个活跃开源上游同步并聚合的 Surge 规则集 (另保留已归档的 `blackmatrix7` 快照), 统一收在 `rules/` 下, 每天自动更新。
+大部分规则集直接保持上游原生规则行不变, `v2fly` 则在抓取时展开 `include:` 与 `@attr` 后转为标准 Surge `RULE-SET`,
+并用目录结构区分「哪种格式、哪个来源」。
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 794 个 |
-| 规则条数 | 1,275,158 条 |
-| 体积 | 30.8 MB (实时统计以 `catalog.json` 为准) |
+| 规则文件 | 3,153 个 |
+| 规则条数 | 1,854,556 条 |
+| 体积 | 48.5 MB (实时统计以 `catalog.json` 为准) |
 
 ## 上游来源
 
 | 源 | 上游仓库 | 文件数 | 条数 | 定位 |
 | --- | --- | --- | --- | --- |
-| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 407,309 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
-| **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **全量分区**。按单个 App / 服务切分, 覆盖最细 |
-| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 361,344 | 中等覆盖自维护 (`ruleset/` 格式) |
-| **Loyalsoldier-DS** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 10 | 351,597 | Loyalsoldier 的 `DOMAIN-SET` 版本 (排除仅含 `IP-CIDR` 的 `cncidr.txt`、`telegramcidr.txt`) |
+| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 407,565 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
+| **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,561 | 116,582 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
+| **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 481 | 155,133 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
+| **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,654 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
+| **Repcz** | [Repcz/Tool](https://github.com/Repcz/Tool/tree/X/Surge) | 91 | 280,749 | 面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告) |
+| **dler-io** | [dler-io/Rules](https://github.com/dler-io/Rules/tree/main/Surge/Surge%203/Provider) | 67 | 16,286 | Dler 原生 Surge 规则集 (`AI Suite` / `Apple Push` / `Discord` 等) |
+| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 361,713 | 中等覆盖自维护 (`ruleset/` 格式) |
+| **Loyalsoldier-DS** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 10 | 351,966 | Loyalsoldier 的 `DOMAIN-SET` 版本 (排除仅含 `IP-CIDR` 的 `cncidr.txt`、`telegramcidr.txt`) |
 | **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
 | **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
+| **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **静态快照**。按 App / 服务细分区 (**已归档于 2026-10-28, 默认跳过重复拉取**) |
 | **手工维护** | 仓库根目录 | 5 | 106 | 没有上游来源, 自己维护的规则集 (见下) |
 
 ### 选型思路
 
 主力用 Sukka: 它按 Surge 引擎特性深度优化, 拒绝类规则默认走 `DOMAIN-SET` 格式 ——
-只含域名、不触发 DNS 解析、内存占用低, 也不需要正则。blackmatrix7 负责补齐
-「某个 App 要单独走哪条线路」这种细粒度需求。iRingo 叠加在美区 Apple ID 场景上。
+只含域名、不触发 DNS 解析、内存占用低, 也不需要正则。`v2fly`、`LM-Firefly`、`Repcz`、
+`ACL4SSR`、`dler-io` 负责补齐 `blackmatrix7` 于 2026-10-28 归档停更后的 App / 服务细粒度持续更新需求
+(原 `blackmatrix7` 691 个规则文件作为冻结快照继续保留)。`iRingo` 叠加在美区 Apple ID 场景上。
 
 ### 没有收录的部分
 
@@ -34,7 +40,9 @@
   单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
 - blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
 - Loyalsoldier / iRingo / GetSomeFries 的 `.yaml` 文件: Clash 格式, Surge 用不了;
-- Loyalsoldier 根目录的 `cncidr.txt` / `telegramcidr.txt`: 实为 `IP-CIDR` 规则集而非 `DOMAIN-SET`, 已收在 `Loyalsoldier/ruleset/` 下, 不重复放入 `domainset/`。
+- Loyalsoldier 根目录的 `cncidr.txt` / `telegramcidr.txt`: 实为 `IP-CIDR` 规则集而非 `DOMAIN-SET`, 已收在 `Loyalsoldier/ruleset/` 下, 不重复放入 `domainset/`;
+- `v2fly` 中的 `regexp:` 规则: Surge 的 `RULE-SET` 没有对应的域名正则匹配类型, 展开时已忽略并在 `catalog.json` 记为 `REGEXP`;
+- `LM-Firefly` 中的 `Clash-RuleSet-Classical/`、`Clash-RuleSet-MRS/`、`Subconverter-base/` 目录, 以及 `Special/sources.list` (Ubuntu apt 源列表) 与 `Special/qBittorrent Search Plugin/` (插件脚本链接)。
 
 ## 目录结构
 
@@ -45,7 +53,12 @@
     │   │   ├── domainset/   # DOMAIN-SET 格式 (裸域名, 一行一个)
     │   │   ├── non_ip/      # RULE-SET 格式 (不含 IP, 不触发 DNS 解析)
     │   │   └── ip/          # RULE-SET 格式 (含 IP, 会触发 DNS 解析)
-    │   ├── blackmatrix7/   # 按 App / 服务分区, 目录层级与上游一致
+    │   ├── v2fly/           # v2fly/domain-list-community 展开后的 Surge 规则集
+    │   ├── LM-Firefly/      # 按分类子目录存放的原生 .list
+    │   ├── ACL4SSR/         # Clash/Ruleset/ 下的通用规则集
+    │   ├── Repcz/           # Custom/ 与 Rules/ 子目录
+    │   ├── dler-io/         # Dler Surge 3 Provider 规则集
+    │   ├── blackmatrix7/    # 已归档快照 (2026-10-28), 保留原嵌套目录
     │   ├── Loyalsoldier/
     │   │   ├── ruleset/     # RULE-SET 格式
     │   │   └── domainset/   # DOMAIN-SET 格式
@@ -138,18 +151,20 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 ### 本机手动跑
 
     cd SurgeRule
-    python3 tools/fetch_surgerule.py              # 抓取并写盘 (走 blob-SHA 缓存)
-    python3 tools/fetch_surgerule.py --no-cache   # 忽略本地缓存, 全量新鲜拉取
-    python3 tools/fetch_surgerule.py --dry-run    # 只报告将要发生的变更
-    python3 tools/fetch_surgerule.py --source Sukka   # 只处理某一个源
+    python3 tools/fetch_surgerule.py                    # 抓取活跃源并写盘 (走 blob-SHA / tarball 缓存)
+    python3 tools/fetch_surgerule.py --no-cache         # 忽略本地缓存, 全量新鲜拉取
+    python3 tools/fetch_surgerule.py --include-archived # 连同已归档的 blackmatrix7 一起重抓
+    python3 tools/fetch_surgerule.py --dry-run          # 只报告将要发生的变更
+    python3 tools/fetch_surgerule.py --source v2fly     # 只处理某一个源
 
-`.work/` 是按 Git blob SHA 内容寻址的下载缓存和 GitHub 目录树缓存, 不入库。
+`.work/` 是按 Git blob SHA / commit tarball 内容寻址的下载缓存和 GitHub 目录树缓存, 不入库。
 
 抓取器做的几件事:
 
-- 目录树用 GitHub API 列, **缓存 6 小时** —— 未认证时 tree API 只有 60 次/小时,
+- 目录树与分支 SHA 用 GitHub API 查询, **缓存 6 小时** —— 未认证时 API 只有 60 次/小时,
   每个仓库都重新列很快就用光了;
-- 下载缓存按 **Git blob SHA** 内容寻址 (上游文件一变 SHA 即变), 并支持 `--no-cache` 强制绕过缓存重拉;
+- 下载缓存按 **Git blob SHA** (`v2fly` 为整包 **commit tarball**) 内容寻址 (上游内容一变即自动失效), 并支持 `--no-cache` 强制绕过缓存重拉;
+- 已归档上游 (`blackmatrix7`) 在常规抓取中默认跳过重复拉取并保留本地文件与索引 (可用 `--include-archived` 或 `--source blackmatrix7` 显式重抓);
 - 带 token 请求 (CI 用 `GITHUB_TOKEN`, 本机用 `gh` 登录的凭据), **仅在进程内存中缓存, 不再向磁盘写入明文凭据**;
 - **内容没变就不动文件**, 免得每次都产生一次无意义的时间戳 diff;
 - `--source` 局部更新或某上游拉树失败/被截断时, 只清理对应正常源的子目录, **不会误删其它源或临时下载失败的本地文件**;
@@ -160,8 +175,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ## 说明
 
-- 规则内容全部来自上游各公开仓库, 本目录只做聚合; 唯一的加工是排序 + 去重 +
-  剔除 Surge 不认识的行类型 (当前 0 条)
+- 规则内容全部来自上游各公开仓库: 原生 Surge 源只做排序 + 去重 + 剔除不认识的行类型 (当前 0 条), `v2fly` 按官方 `include:` / `@attr` 语义展开为 Surge `RULE-SET` (忽略 `regexp:`)
 - 各上游的许可证跟随其仓库本身 (Sukka 是 AGPL-3.0, `List/ip/china_ip.conf` 是 CC BY-SA 2.0)
 - 上游新增 / 删除文件后, 下一次运行会自动同步 (目录树缓存过期后重新列)
 

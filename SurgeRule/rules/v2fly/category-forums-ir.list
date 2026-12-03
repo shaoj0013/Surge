@@ -1,0 +1,6 @@
+# NAME: category-forums-ir
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/category-forums-ir
+
+DOMAIN-SUFFIX,quera.ir
+DOMAIN-SUFFIX,quera.org

@@ -1,0 +1,6 @@
+# NAME: kingkonglive
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/kingkonglive
+
+DOMAIN-SUFFIX,kingkong.com.tw
+DOMAIN-SUFFIX,kingkongapp.com

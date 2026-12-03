@@ -1,0 +1,6 @@
+# NAME: boomerang
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/boomerang
+
+DOMAIN-SUFFIX,boomerang.com
+DOMAIN-SUFFIX,wbdnbo.net

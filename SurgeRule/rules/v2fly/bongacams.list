@@ -1,0 +1,9 @@
+# NAME: bongacams
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/bongacams
+
+DOMAIN-SUFFIX,bcicdn.com
+DOMAIN-SUFFIX,bcrncdn.com
+DOMAIN-SUFFIX,bcvcdn.com
+DOMAIN-SUFFIX,bgicdn.com
+DOMAIN-SUFFIX,bongacams.com
