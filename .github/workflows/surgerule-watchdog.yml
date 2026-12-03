@@ -1,0 +1,48 @@
+name: SurgeRule 定时补跑 (看门狗)
+
+on:
+  schedule:
+    # 主任务 surgerule.yml 每天 02:17 / 07:41 UTC 运行;
+    # 看门狗在 05:23 / 10:47 UTC (北京时间 13:23 / 18:47) 各检查一次:
+    # 最近 4 小时内没有成功运行就补触发一次 (GitHub 高峰丢槽兜底)。
+    - cron: "23 5 * * *"
+    - cron: "47 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write # 补触发 workflow_dispatch 需要
+  contents: read
+
+jobs:
+  ensure-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 检查最近 4 小时运行记录, 缺失则补跑
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          WORKFLOW: surgerule.yml
+          LOOKBACK_HOURS: 4
+        run: |
+          set -euo pipefail
+          since=$(date -u -d "${LOOKBACK_HOURS} hours ago" +%Y-%m-%dT%H:%M:%SZ)
+          echo "检查窗口: ${since} 之后"
+
+          active=$(gh api "repos/${REPO}/actions/workflows/${WORKFLOW}/runs?per_page=10" \
+            --jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued")] | length')
+          if [ "$active" -gt 0 ]; then
+            echo "已有 ${active} 个排队/运行中的任务, 无需补跑"
+            exit 0
+          fi
+
+          recent_ok=$(gh api "repos/${REPO}/actions/workflows/${WORKFLOW}/runs?per_page=30" \
+            --jq "[.workflow_runs[] | select(.created_at >= \"${since}\" and .status == \"completed\" and .conclusion == \"success\")] | length")
+          if [ "$recent_ok" -gt 0 ]; then
+            echo "最近 ${LOOKBACK_HOURS} 小时内已有 ${recent_ok} 次成功运行, 无需补跑"
+            exit 0
+          fi
+
+          echo "最近 ${LOOKBACK_HOURS} 小时内无成功运行, 补触发 ${WORKFLOW}"
+          gh workflow run "$WORKFLOW" --repo "$REPO"
+          echo "已补触发 (workflow_dispatch)"
