@@ -18,12 +18,15 @@ import argparse
 import json
 import sys
 import urllib.parse
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_BASE = "https://raw.githubusercontent.com/shaoj0013/Surge/refs/heads/main/SurgeRule/groups"
 DOMAIN_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD"}
 IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
+CN_TZ = timezone(timedelta(hours=8))
+UPDATED_PREFIX = "# UPDATED: "
 
 
 def load_source_entries(path, fmt):
@@ -71,6 +74,24 @@ def covered_by_domainset(kind, value, ds_exact, ds_suffix):
         return False
     parts = v.split(".")
     return any(".".join(parts[i:]) in ds_suffix for i in range(len(parts)))
+
+
+def now_stamp():
+    """返回 UTC+8 格式的时间字符串, 与仓库规则头保持一致。"""
+    return datetime.now(CN_TZ).strftime("%Y-%m-%d %H:%M:%S UTC+8")
+
+
+def split_updated(text):
+    """拆分现有文件中的 # UPDATED: 时间头与稳定主体, 以便仅在内容实质变化时刷新时间。"""
+    stamp = ""
+    kept = []
+    for line in text.splitlines():
+        if not stamp and line.startswith(UPDATED_PREFIX):
+            stamp = line[len(UPDATED_PREFIX):].strip()
+        else:
+            kept.append(line)
+    body = "\n".join(kept) + ("\n" if kept else "")
+    return stamp, body
 
 
 def write_if_changed(path, data):
@@ -233,10 +254,22 @@ def build(base_dir):
             f"# SOURCES: {', '.join(sources)}",
         ]
         out_lines = header + [""] + lines_body
-        payload = ("\n".join(out_lines) + "\n").encode("utf-8")
+        stable_text = "\n".join(out_lines) + "\n"
+        out_file = groups_dir / filename
+        existing_stamp = ""
+        existing_body = ""
+        if out_file.exists():
+            existing_stamp, existing_body = split_updated(out_file.read_text(encoding="utf-8"))
+
+        if existing_stamp and existing_body == stable_text:
+            updated_at = existing_stamp
+            payload = out_file.read_bytes()
+        else:
+            updated_at = now_stamp()
+            payload = f"{UPDATED_PREFIX}{updated_at}\n{stable_text}".encode("utf-8")
 
         expected_files.add(filename)
-        if write_if_changed(groups_dir / filename, payload):
+        if write_if_changed(out_file, payload):
             written_count += 1
 
         entry = {
@@ -247,6 +280,7 @@ def build(base_dir):
             "mode": mode,
             "entry_count": len(lines_body),
             "size": len(payload),
+            "updated_at": updated_at,
             "sources": sources,
         }
         manifest_entries.append(entry)
