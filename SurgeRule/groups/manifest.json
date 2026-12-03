@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 680394,
+ "total_entry_count": 679889,
  "groups": [
   {
    "name": "Apple-Push",
@@ -26,9 +26,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 436655,
-   "size": 9274926,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 436116,
+   "size": 9265963,
+   "updated_at": "2026-12-03 21:43:45 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -686,9 +686,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 117722,
-   "size": 3144539,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 117738,
+   "size": 3144996,
+   "updated_at": "2026-12-03 21:43:46 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",
@@ -714,9 +714,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 33961,
-   "size": 973663,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 33962,
+   "size": 973693,
+   "updated_at": "2026-12-03 21:43:46 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -791,9 +791,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 27716,
-   "size": 936281,
-   "updated_at": "2026-12-03 11:30:58 UTC+8",
+   "entry_count": 27733,
+   "size": 936959,
+   "updated_at": "2026-12-03 21:43:46 UTC+8",
    "sources": [
     "Sukka/ip/china_ip.conf",
     "Sukka/ip/china_ip_ipv6.conf",

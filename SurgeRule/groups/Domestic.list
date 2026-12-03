@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-03 21:43:46 UTC+8
 # NAME: Domestic
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 117722
+# COUNT: 117738
 # SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list
 
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -151,6 +151,7 @@ DOMAIN,cds.apple.com.akadns.net
 DOMAIN,cdsassets.apple.com
 DOMAIN,certs-lb.apple.com.akadns.net
 DOMAIN,certs.apple.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,checkin.gstatic.com
 DOMAIN,cl1-cdn.origin-apple.com.akadns.net
 DOMAIN,cl1.apple.com
@@ -28343,6 +28344,7 @@ DOMAIN-SUFFIX,cyclonemoto.com
 DOMAIN-SUFFIX,cycnet.com
 DOMAIN-SUFFIX,cycoo.com
 DOMAIN-SUFFIX,cycore.cn
+DOMAIN-SUFFIX,cyctapp.cn
 DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiaa.com
 DOMAIN-SUFFIX,cydiabc.top
@@ -31665,6 +31667,7 @@ DOMAIN-SUFFIX,donggaoshiye.com
 DOMAIN-SUFFIX,dongge.com
 DOMAIN-SUFFIX,dongguanguoyao.com
 DOMAIN-SUFFIX,dongguantoday.com
+DOMAIN-SUFFIX,dongguantong.com.cn
 DOMAIN-SUFFIX,donghaidl.com
 DOMAIN-SUFFIX,donghaifunds.com
 DOMAIN-SUFFIX,donghaileasing.com
@@ -44995,6 +44998,7 @@ DOMAIN-SUFFIX,gzycdy.com
 DOMAIN-SUFFIX,gzych.vip
 DOMAIN-SUFFIX,gzycsjgs.com
 DOMAIN-SUFFIX,gzyct.com
+DOMAIN-SUFFIX,gzyctyxgs.cn
 DOMAIN-SUFFIX,gzydnewmaterial.com
 DOMAIN-SUFFIX,gzydong.com
 DOMAIN-SUFFIX,gzyfjsjt.com
@@ -51893,7 +51897,10 @@ DOMAIN-SUFFIX,hzmctech.com
 DOMAIN-SUFFIX,hzmdch.com
 DOMAIN-SUFFIX,hzmeizhuo.com
 DOMAIN-SUFFIX,hzmest.com
+DOMAIN-SUFFIX,hzmetro.cn
 DOMAIN-SUFFIX,hzmetro.com
+DOMAIN-SUFFIX,hzmetro.com.cn
+DOMAIN-SUFFIX,hzmetro.net
 DOMAIN-SUFFIX,hzmgdj.com
 DOMAIN-SUFFIX,hzmixc.com
 DOMAIN-SUFFIX,hzmkdq.com
@@ -70382,8 +70389,10 @@ DOMAIN-SUFFIX,mtmyw.com
 DOMAIN-SUFFIX,mtnets.com
 DOMAIN-SUFFIX,mtnets.net
 DOMAIN-SUFFIX,mtoou.info
+DOMAIN-SUFFIX,mtr.bj.cn
 DOMAIN-SUFFIX,mtrace.qq.com
 DOMAIN-SUFFIX,mtrmart.com
+DOMAIN-SUFFIX,mtrsz.com.cn
 DOMAIN-SUFFIX,mtschina.com
 DOMAIN-SUFFIX,mtshare.cn
 DOMAIN-SUFFIX,mtsjgf.com
@@ -84610,6 +84619,7 @@ DOMAIN-SUFFIX,shanghaimuseum.net
 DOMAIN-SUFFIX,shanghaining.com
 DOMAIN-SUFFIX,shanghaionstar.com
 DOMAIN-SUFFIX,shanghaiparker.com
+DOMAIN-SUFFIX,shanghaipass.com.cn
 DOMAIN-SUFFIX,shanghaipower.com
 DOMAIN-SUFFIX,shanghaiqihu.cn
 DOMAIN-SUFFIX,shanghaiqihu.com
@@ -84662,6 +84672,7 @@ DOMAIN-SUFFIX,shangpuzhan.com
 DOMAIN-SUFFIX,shangquanquan.com
 DOMAIN-SUFFIX,shangque.com
 DOMAIN-SUFFIX,shangrao-marathon.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,shangshaban.com
 DOMAIN-SUFFIX,shangshancm.com
 DOMAIN-SUFFIX,shangshang.com
@@ -105867,6 +105878,9 @@ DOMAIN-SUFFIX,xmfls.net
 DOMAIN-SUFFIX,xmfunny.com
 DOMAIN-SUFFIX,xmfxgjzx.com
 DOMAIN-SUFFIX,xmgd.com
+DOMAIN-SUFFIX,xmgdjt.com.cn
+DOMAIN-SUFFIX,xmgdjt.net
+DOMAIN-SUFFIX,xmgdjt.net.cn
 DOMAIN-SUFFIX,xmgouemc.com
 DOMAIN-SUFFIX,xmgps.com
 DOMAIN-SUFFIX,xmgsd.com
@@ -106045,6 +106059,7 @@ DOMAIN-SUFFIX,xn--b0tp7p3met2a.net
 DOMAIN-SUFFIX,xn--bjq584at06c.shop
 DOMAIN-SUFFIX,xn--btvs3aw8fhtbms310k.com
 DOMAIN-SUFFIX,xn--bxyy83e.net
+DOMAIN-SUFFIX,xn--ces58mzziik1c.com
 DOMAIN-SUFFIX,xn--cesw6hd3s99f.com
 DOMAIN-SUFFIX,xn--cesx3oukw29l.com
 DOMAIN-SUFFIX,xn--chq84itwgrb674blm6f.com
@@ -107676,6 +107691,7 @@ DOMAIN-SUFFIX,yangcong.com
 DOMAIN-SUFFIX,yangcong345.com
 DOMAIN-SUFFIX,yangcongchufang.com
 DOMAIN-SUFFIX,yangcongxueyuan.com
+DOMAIN-SUFFIX,yangct.cn
 DOMAIN-SUFFIX,yangdongjia.com
 DOMAIN-SUFFIX,yangfan.org.cn
 DOMAIN-SUFFIX,yangfannie.com
