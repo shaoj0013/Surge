@@ -1,0 +1,772 @@
+{
+ "group_count": 38,
+ "total_entry_count": 680394,
+ "groups": [
+  {
+   "name": "Apple-Push",
+   "file": "Apple-Push.list",
+   "policy": "Apple Push",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 21,
+   "size": 943,
+   "sources": [
+    "manual/Apple-Push.list",
+    "iRingo/PrivateRelay/iCloud.PrivateRelay.list",
+    "Sukka/domainset/icloud_private_relay.conf",
+    "dler-io/Apple Push.list",
+    "Repcz/Rules/APNs.list",
+    "v2fly/icloudprivaterelay.list"
+   ]
+  },
+  {
+   "name": "AdBlock-DomainSet",
+   "file": "AdBlock-DomainSet.conf",
+   "policy": "AdBlock",
+   "format": "domainset",
+   "mode": "non_ip",
+   "entry_count": 436655,
+   "size": 9274889,
+   "sources": [
+    "Sukka/domainset/reject.conf",
+    "Sukka/domainset/reject_extra.conf",
+    "Sukka/domainset/reject_phishing.conf",
+    "dler-io/AdBlock.list",
+    "LM-Firefly/Adblock/Adblock.list",
+    "Repcz/Rules/Ads_AWAvenue.list",
+    "Repcz/Rules/Ads_DiDiChuXing.list"
+   ]
+  },
+  {
+   "name": "AdBlock",
+   "file": "AdBlock.list",
+   "policy": "AdBlock",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 228,
+   "size": 8170,
+   "sources": [
+    "Sukka/non_ip/reject.conf",
+    "dler-io/AdBlock.list",
+    "LM-Firefly/Adblock/Adblock.list",
+    "Repcz/Rules/Ads_AWAvenue.list",
+    "Repcz/Rules/Ads_DiDiChuXing.list"
+   ]
+  },
+  {
+   "name": "AntiTrack-DomainSet",
+   "file": "AntiTrack-DomainSet.conf",
+   "policy": "AntiTrack",
+   "format": "domainset",
+   "mode": "non_ip",
+   "entry_count": 43861,
+   "size": 1001968,
+   "sources": [
+    "GetSomeFries/HTTPDNS.Block.list",
+    "dler-io/HTTPDNS.list",
+    "v2fly/category-httpdns-cn.list",
+    "v2fly/category-telemetry.list",
+    "ACL4SSR/MIUIPrivacy.list",
+    "Repcz/Rules/Ads_EasyListPrivacy.list"
+   ]
+  },
+  {
+   "name": "AntiTrack",
+   "file": "AntiTrack.list",
+   "policy": "AntiTrack",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 0,
+   "size": 275,
+   "sources": [
+    "GetSomeFries/HTTPDNS.Block.list",
+    "dler-io/HTTPDNS.list",
+    "v2fly/category-httpdns-cn.list",
+    "v2fly/category-telemetry.list",
+    "ACL4SSR/MIUIPrivacy.list",
+    "Repcz/Rules/Ads_EasyListPrivacy.list"
+   ]
+  },
+  {
+   "name": "AI-Suite",
+   "file": "AI-Suite.list",
+   "policy": "AI Suite",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 379,
+   "size": 12446,
+   "sources": [
+    "manual/Apple-AI.list",
+    "Sukka/non_ip/ai.conf",
+    "Sukka/non_ip/apple_intelligence.conf",
+    "dler-io/AI Suite.list",
+    "Repcz/Rules/AI.list",
+    "Repcz/Custom/AI.list",
+    "Repcz/Custom/DeepSeek.list",
+    "Repcz/Rules/OpenAI.list",
+    "Repcz/Rules/Claude.list",
+    "Repcz/Rules/xAI.list",
+    "ACL4SSR/AI.list",
+    "v2fly/openai.list",
+    "v2fly/anthropic.list",
+    "v2fly/google-gemini.list",
+    "v2fly/github-copilot.list",
+    "v2fly/perplexity.list",
+    "v2fly/deepseek.list",
+    "v2fly/category-ai-!cn.list"
+   ]
+  },
+  {
+   "name": "emby",
+   "file": "emby.list",
+   "policy": "emby",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 251,
+   "size": 6819,
+   "sources": [
+    "Repcz/Rules/Emby.list",
+    "v2fly/category-emby.list"
+   ]
+  },
+  {
+   "name": "TikTok",
+   "file": "TikTok.list",
+   "policy": "TikTok",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 115,
+   "size": 3653,
+   "sources": [
+    "Repcz/Rules/TikTok.list",
+    "LM-Firefly/Global-Services/TikTok.list",
+    "dler-io/TikTok.list",
+    "ACL4SSR/TikTok.list",
+    "v2fly/tiktok.list"
+   ]
+  },
+  {
+   "name": "Direct",
+   "file": "Direct.list",
+   "policy": "DIRECT",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 246,
+   "size": 6913,
+   "sources": [
+    "Sukka/non_ip/direct.conf",
+    "Sukka/non_ip/apple_cn.conf",
+    "Repcz/Rules/DownloadCDN_CN.list"
+   ]
+  },
+  {
+   "name": "Netflix",
+   "file": "Netflix.list",
+   "policy": "Netflix",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 35,
+   "size": 1326,
+   "sources": [
+    "LM-Firefly/Global-Services/Netflix.list",
+    "Repcz/Rules/Netflix.list",
+    "dler-io/Media/Netflix.list",
+    "ACL4SSR/Netflix.list",
+    "v2fly/netflix.list"
+   ]
+  },
+  {
+   "name": "Disney-Plus",
+   "file": "Disney-Plus.list",
+   "policy": "Disney Plus",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 259,
+   "size": 8268,
+   "sources": [
+    "LM-Firefly/Global-Services/Disney.list",
+    "Repcz/Rules/Disney.list",
+    "dler-io/Media/Disney Plus.list",
+    "ACL4SSR/DisneyPlus.list",
+    "v2fly/disney.list"
+   ]
+  },
+  {
+   "name": "YouTube",
+   "file": "YouTube.list",
+   "policy": "YouTube",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 190,
+   "size": 5477,
+   "sources": [
+    "LM-Firefly/Global-Services/YouTube.list",
+    "dler-io/Media/YouTube.list",
+    "dler-io/Media/YouTube Music.list",
+    "Repcz/Rules/YouTube.list",
+    "ACL4SSR/YouTube.list",
+    "ACL4SSR/YouTubeMusic.list",
+    "v2fly/youtube.list"
+   ]
+  },
+  {
+   "name": "Max",
+   "file": "Max.list",
+   "policy": "Max",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 122,
+   "size": 3973,
+   "sources": [
+    "LM-Firefly/Global-Services/HBO.list",
+    "Repcz/Rules/HBO.list",
+    "dler-io/Media/Max.list",
+    "ACL4SSR/HBO.list",
+    "ACL4SSR/HBO_GO_HKG.list",
+    "v2fly/hbo.list"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "file": "Spotify.list",
+   "policy": "Spotify",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 39,
+   "size": 1501,
+   "sources": [
+    "dler-io/Media/Spotify.list",
+    "LM-Firefly/Global-Services/Spotify.list",
+    "Repcz/Rules/Spotify.list",
+    "ACL4SSR/Spotify.list",
+    "v2fly/spotify.list"
+   ]
+  },
+  {
+   "name": "Asian-TV",
+   "file": "Asian-TV.list",
+   "policy": "Asian TV",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 218,
+   "size": 7802,
+   "sources": [
+    "Sukka/non_ip/stream_jp.conf",
+    "Sukka/non_ip/stream_hk.conf",
+    "Sukka/non_ip/stream_tw.conf",
+    "Sukka/non_ip/stream_kr.conf",
+    "Sukka/non_ip/stream_biliintl.conf",
+    "dler-io/Media/Abema TV.list",
+    "dler-io/Media/Bahamut.list",
+    "dler-io/Media/DMM.list",
+    "dler-io/Media/Fox+.list",
+    "dler-io/Media/Hulu Japan.list",
+    "dler-io/Media/IQ.list",
+    "dler-io/Media/JOOX.list",
+    "dler-io/Media/Japonx.list",
+    "dler-io/Media/KKBOX.list",
+    "dler-io/Media/KKTV.list",
+    "dler-io/Media/Line TV.list",
+    "dler-io/Media/Niconico.list",
+    "dler-io/Media/ViuTV.list",
+    "dler-io/Media/myTV SUPER.list",
+    "LM-Firefly/Global-Services/AbemaTV.list",
+    "LM-Firefly/Global-Services/Bahamut.list",
+    "LM-Firefly/Global-Services/BiliBiliHMT.list",
+    "LM-Firefly/Global-Services/JOOX.list",
+    "LM-Firefly/Global-Services/KKBOX.list",
+    "LM-Firefly/Global-Services/LineTV.list",
+    "LM-Firefly/Global-Services/Niconico.list",
+    "LM-Firefly/Global-Services/ViuTV.list",
+    "LM-Firefly/PROXY/DMM.list",
+    "ACL4SSR/AbemaTV.list",
+    "ACL4SSR/Bahamut.list",
+    "ACL4SSR/BilibiliHMT.list",
+    "ACL4SSR/Dmm.list",
+    "ACL4SSR/HuluJapan.list",
+    "ACL4SSR/IqiyiHMT.list",
+    "ACL4SSR/Japonx.list",
+    "ACL4SSR/JOOX.list",
+    "ACL4SSR/KKBOX.list",
+    "ACL4SSR/KKTV.list",
+    "ACL4SSR/LineTV.list",
+    "ACL4SSR/MyTVSuper.list",
+    "ACL4SSR/Niconico.list",
+    "ACL4SSR/ViuTV.list",
+    "v2fly/abema.list",
+    "v2fly/bahamut.list",
+    "v2fly/dmm.list",
+    "v2fly/kkbox.list",
+    "v2fly/kktv.list",
+    "v2fly/mytvsuper.list",
+    "v2fly/niconico.list"
+   ]
+  },
+  {
+   "name": "Global-TV",
+   "file": "Global-TV.list",
+   "policy": "Global TV",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 311,
+   "size": 10882,
+   "sources": [
+    "Sukka/non_ip/stream_us.conf",
+    "Sukka/non_ip/stream_eu.conf",
+    "Repcz/Rules/PrimeVideo.list",
+    "dler-io/Media/ABC.list",
+    "dler-io/Media/Amazon.list",
+    "dler-io/Media/BBC iPlayer.list",
+    "dler-io/Media/DAZN.list",
+    "dler-io/Media/Discovery Plus.list",
+    "dler-io/Media/F1 TV.list",
+    "dler-io/Media/Fox Now.list",
+    "dler-io/Media/Hulu.list",
+    "dler-io/Media/PBS.list",
+    "dler-io/Media/Pandora.list",
+    "dler-io/Media/Soundcloud.list",
+    "dler-io/Media/encoreTVB.list",
+    "LM-Firefly/Global-Services/AmazonPrimeVideo.list",
+    "LM-Firefly/Global-Services/BBC.list",
+    "LM-Firefly/Global-Services/DAZN.list",
+    "LM-Firefly/Global-Services/DiscoveryPlus.list",
+    "LM-Firefly/Global-Services/Hulu.list",
+    "LM-Firefly/Global-Services/PBS.list",
+    "LM-Firefly/Global-Services/Pandora.list",
+    "LM-Firefly/Global-Services/SoundCloud.list",
+    "LM-Firefly/Global-Services/TVB.list",
+    "ACL4SSR/ABC.list",
+    "ACL4SSR/BBC.list",
+    "ACL4SSR/BBCiPlayer.list",
+    "ACL4SSR/DAZN.list",
+    "ACL4SSR/DiscoveryPlus.list",
+    "ACL4SSR/EncoreTVB.list",
+    "ACL4SSR/FoxNow.list",
+    "ACL4SSR/Hulu.list",
+    "ACL4SSR/PBS.list",
+    "ACL4SSR/Pandora.list",
+    "ACL4SSR/SoundCloud.list",
+    "v2fly/bbc.list",
+    "v2fly/dazn.list",
+    "v2fly/discoveryplus.list",
+    "v2fly/hulu.list",
+    "v2fly/pbs.list",
+    "v2fly/primevideo.list",
+    "v2fly/soundcloud.list",
+    "v2fly/tvb.list",
+    "v2fly/twitch.list"
+   ]
+  },
+  {
+   "name": "CN-Mainland-TV",
+   "file": "CN-Mainland-TV.list",
+   "policy": "CN Mainland TV",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 281,
+   "size": 9485,
+   "sources": [
+    "Sukka/non_ip/neteasemusic.conf",
+    "Repcz/Rules/Bilibili.list",
+    "dler-io/Media/Bilibili.list",
+    "dler-io/Media/IQIYI.list",
+    "dler-io/Media/Letv.list",
+    "dler-io/Media/Netease Music.list",
+    "dler-io/Media/Tencent Video.list",
+    "dler-io/Media/WeTV.list",
+    "dler-io/Media/Youku.list",
+    "LM-Firefly/Domestic-Services/BiliBili.list",
+    "LM-Firefly/Domestic-Services/iQIYI.list",
+    "LM-Firefly/Domestic-Services/LeTV.list",
+    "LM-Firefly/Domestic-Services/NeteaseMusic.list",
+    "LM-Firefly/Domestic-Services/Youku&Tudou.list",
+    "LM-Firefly/Global-Services/WeTV.list",
+    "ACL4SSR/Bilibili.list",
+    "ACL4SSR/Iqiyi.list",
+    "ACL4SSR/LeTV.list",
+    "ACL4SSR/NetEaseMusic.list",
+    "ACL4SSR/TencentVideo.list",
+    "ACL4SSR/Youku.list",
+    "v2fly/bilibili.list",
+    "v2fly/iqiyi.list",
+    "v2fly/youku.list"
+   ]
+  },
+  {
+   "name": "Apple-TV",
+   "file": "Apple-TV.list",
+   "policy": "Apple TV",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 81,
+   "size": 2866,
+   "sources": [
+    "iRingo/News/News.list",
+    "dler-io/Media/Apple TV.list",
+    "dler-io/Media/Apple Music.list",
+    "dler-io/Media/Apple News.list",
+    "Repcz/Rules/AppleMedia.list",
+    "ACL4SSR/AppleNews.list",
+    "ACL4SSR/AppleTV.list",
+    "v2fly/apple-tvplus.list",
+    "v2fly/apple-music.list"
+   ]
+  },
+  {
+   "name": "Apple-Services",
+   "file": "Apple-Services.list",
+   "policy": "Apple Services",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 2066,
+   "size": 67605,
+   "sources": [
+    "iRingo/Siri/LookUp.Wikipedia.list",
+    "Sukka/non_ip/apple_services.conf",
+    "Sukka/domainset/apple_cdn.conf",
+    "Loyalsoldier/ruleset/apple.txt",
+    "Loyalsoldier/ruleset/icloud.txt",
+    "Repcz/Rules/Apple.list",
+    "dler-io/Apple.list",
+    "LM-Firefly/Apple.list",
+    "v2fly/apple.list",
+    "v2fly/icloud.list"
+   ]
+  },
+  {
+   "name": "Crypto",
+   "file": "Crypto.list",
+   "policy": "Crypto",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 440,
+   "size": 12207,
+   "sources": [
+    "dler-io/Crypto.list",
+    "Repcz/Rules/Crypto.list",
+    "ACL4SSR/Crypto.list",
+    "ACL4SSR/Binance.list",
+    "v2fly/category-cryptocurrency.list",
+    "v2fly/binance.list",
+    "v2fly/okx.list"
+   ]
+  },
+  {
+   "name": "Discord",
+   "file": "Discord.list",
+   "policy": "Discord",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 31,
+   "size": 1204,
+   "sources": [
+    "LM-Firefly/PROXY/Discord.list",
+    "dler-io/Discord.list",
+    "ACL4SSR/Discord.list",
+    "v2fly/discord.list"
+   ]
+  },
+  {
+   "name": "Google-FCM",
+   "file": "Google-FCM.list",
+   "policy": "Google FCM",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 24,
+   "size": 962,
+   "sources": [
+    "dler-io/Google FCM.list",
+    "ACL4SSR/GoogleFCM.list",
+    "v2fly/googlefcm.list"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "file": "Microsoft.list",
+   "policy": "Microsoft",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 968,
+   "size": 32098,
+   "sources": [
+    "Sukka/non_ip/microsoft.conf",
+    "Sukka/non_ip/microsoft_cdn.conf",
+    "Repcz/Rules/Microsoft.list",
+    "Repcz/Rules/OneDrive.list",
+    "dler-io/Microsoft.list",
+    "LM-Firefly/Microsoft.list",
+    "ACL4SSR/Microsoft.list",
+    "ACL4SSR/OneDrive.list",
+    "v2fly/microsoft.list",
+    "v2fly/onedrive.list"
+   ]
+  },
+  {
+   "name": "PayPal",
+   "file": "PayPal.list",
+   "policy": "PayPal",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 248,
+   "size": 7853,
+   "sources": [
+    "Repcz/Rules/PayPal.list",
+    "LM-Firefly/PROXY/PayPal.list",
+    "dler-io/PayPal.list",
+    "v2fly/paypal.list"
+   ]
+  },
+  {
+   "name": "Scholar",
+   "file": "Scholar.list",
+   "policy": "Scholar",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 535,
+   "size": 15366,
+   "sources": [
+    "LM-Firefly/PROXY/Scholar.list",
+    "dler-io/Scholar.list",
+    "ACL4SSR/Scholar.list",
+    "v2fly/category-scholar-!cn.list",
+    "v2fly/google-scholar.list"
+   ]
+  },
+  {
+   "name": "Speedtest",
+   "file": "Speedtest.list",
+   "policy": "Speedtest",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 9698,
+   "size": 288430,
+   "sources": [
+    "Sukka/domainset/speedtest.conf",
+    "LM-Firefly/SpeedTest.list",
+    "dler-io/Speedtest.list",
+    "v2fly/category-speedtest.list"
+   ]
+  },
+  {
+   "name": "Steam",
+   "file": "Steam.list",
+   "policy": "Steam",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 86,
+   "size": 3177,
+   "sources": [
+    "LM-Firefly/Game/Steam.list",
+    "Repcz/Rules/Steam.list",
+    "dler-io/Steam.list",
+    "ACL4SSR/Steam.list",
+    "v2fly/steam.list"
+   ]
+  },
+  {
+   "name": "Telegram",
+   "file": "Telegram.list",
+   "policy": "Telegram",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 40,
+   "size": 1345,
+   "sources": [
+    "Sukka/non_ip/telegram.conf",
+    "Repcz/Rules/Telegram_NoIP.list",
+    "dler-io/Telegram.list",
+    "LM-Firefly/PROXY/Telegram.list",
+    "ACL4SSR/Telegram.list",
+    "v2fly/telegram.list"
+   ]
+  },
+  {
+   "name": "Twitter",
+   "file": "Twitter.list",
+   "policy": "Twitter",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 32,
+   "size": 1053,
+   "sources": [
+    "Repcz/Rules/Twitter.list",
+    "LM-Firefly/PROXY/Twitter.list",
+    "ACL4SSR/Twitter.list",
+    "v2fly/twitter.list",
+    "v2fly/x.list"
+   ]
+  },
+  {
+   "name": "miHoYo",
+   "file": "miHoYo.list",
+   "policy": "miHoYo",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 28,
+   "size": 1022,
+   "sources": [
+    "LM-Firefly/Game/HoYoverse.list",
+    "LM-Firefly/Domestic-Services/MiHoYo.list",
+    "dler-io/miHoYo.list",
+    "v2fly/hoyoverse.list",
+    "v2fly/mihoyo.list"
+   ]
+  },
+  {
+   "name": "Proxy-Services",
+   "file": "Proxy-Services.list",
+   "policy": "Proxy",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 2120,
+   "size": 63669,
+   "sources": [
+    "Loyalsoldier/ruleset/google.txt",
+    "LM-Firefly/PROXY/Google.list",
+    "Repcz/Rules/Google.list",
+    "v2fly/google.list",
+    "LM-Firefly/PROXY/Github.list",
+    "Repcz/Rules/Github.list",
+    "v2fly/github.list",
+    "LM-Firefly/PROXY/Docker.list",
+    "ACL4SSR/Docker.list",
+    "v2fly/docker.list",
+    "v2fly/pikpak.list",
+    "LM-Firefly/PROXY/Dropbox.list",
+    "v2fly/dropbox.list",
+    "ACL4SSR/Whatsapp.list",
+    "v2fly/whatsapp.list",
+    "ACL4SSR/Line.list",
+    "v2fly/line.list",
+    "ACL4SSR/KakaoTalk.list",
+    "LM-Firefly/PROXY/Facebook.list",
+    "Repcz/Rules/Facebook.list",
+    "v2fly/facebook.list",
+    "LM-Firefly/PROXY/Tesla.list",
+    "v2fly/tesla.list",
+    "LM-Firefly/Game/Blizzard.list",
+    "Repcz/Rules/Blizzard.list",
+    "v2fly/blizzard.list"
+   ]
+  },
+  {
+   "name": "Domestic",
+   "file": "Domestic.list",
+   "policy": "Domestic",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 117722,
+   "size": 3144502,
+   "sources": [
+    "Sukka/non_ip/domestic.conf",
+    "Sukka/non_ip/domestic_cdn.conf",
+    "Loyalsoldier/ruleset/direct.txt",
+    "Repcz/Rules/ChinaDomain.list",
+    "dler-io/Domestic.list",
+    "ACL4SSR/Alibaba.list",
+    "ACL4SSR/Baidu.list",
+    "ACL4SSR/ByteDance.list",
+    "ACL4SSR/Kuaishou.list",
+    "ACL4SSR/Tencent.list",
+    "v2fly/alibaba.list",
+    "v2fly/baidu.list",
+    "v2fly/bytedance.list",
+    "v2fly/kuaishou.list",
+    "v2fly/tencent.list",
+    "v2fly/geolocation-cn.list"
+   ]
+  },
+  {
+   "name": "Proxy-Global",
+   "file": "Proxy-Global.list",
+   "policy": "Proxy",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "entry_count": 33961,
+   "size": 973626,
+   "sources": [
+    "Sukka/non_ip/global.conf",
+    "Loyalsoldier/ruleset/proxy.txt",
+    "Loyalsoldier/ruleset/gfw.txt",
+    "Repcz/Rules/Proxy.list",
+    "Repcz/Rules/ProxyGFW.list",
+    "dler-io/Proxy.list",
+    "ACL4SSR/ProxyGFWlist.list",
+    "v2fly/geolocation-!cn.list"
+   ]
+  },
+  {
+   "name": "AdBlock-IP",
+   "file": "AdBlock-IP.list",
+   "policy": "AdBlock",
+   "format": "ruleset",
+   "mode": "ip_only",
+   "entry_count": 778,
+   "size": 28174,
+   "sources": [
+    "Sukka/ip/reject.conf"
+   ]
+  },
+  {
+   "name": "Apple-Push-IP",
+   "file": "Apple-Push-IP.list",
+   "policy": "Apple Push",
+   "format": "ruleset",
+   "mode": "ip_only",
+   "entry_count": 9,
+   "size": 469,
+   "sources": [
+    "dler-io/Apple Push.list",
+    "Repcz/Rules/APNs.list"
+   ]
+  },
+  {
+   "name": "AI-Suite-IP",
+   "file": "AI-Suite-IP.list",
+   "policy": "AI Suite",
+   "format": "ruleset",
+   "mode": "ip_only",
+   "entry_count": 574,
+   "size": 20759,
+   "sources": [
+    "Sukka/ip/ai.conf"
+   ]
+  },
+  {
+   "name": "Telegram-IP",
+   "file": "Telegram-IP.list",
+   "policy": "Telegram",
+   "format": "ruleset",
+   "mode": "ip_only",
+   "entry_count": 26,
+   "size": 1111,
+   "sources": [
+    "Sukka/ip/telegram.conf",
+    "Sukka/ip/telegram_asn.conf",
+    "GetSomeFries/ASN.Telegram.list",
+    "Loyalsoldier/ruleset/telegramcidr.txt",
+    "Repcz/Rules/Telegram.list"
+   ]
+  },
+  {
+   "name": "Domestic-IP",
+   "file": "Domestic-IP.list",
+   "policy": "Domestic",
+   "format": "ruleset",
+   "mode": "ip_only",
+   "entry_count": 27716,
+   "size": 936244,
+   "sources": [
+    "Sukka/ip/china_ip.conf",
+    "Sukka/ip/china_ip_ipv6.conf",
+    "Sukka/ip/domestic.conf",
+    "GetSomeFries/ASN.China.list",
+    "LM-Firefly/CN-IP.list",
+    "Loyalsoldier/ruleset/cncidr.txt",
+    "Repcz/Rules/ChinaIP.list",
+    "Repcz/Rules/ChinaASN.list",
+    "dler-io/Domestic IPs.list"
+   ]
+  }
+ ]
+}

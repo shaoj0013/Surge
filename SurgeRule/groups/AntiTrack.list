@@ -1,0 +1,7 @@
+# NAME: AntiTrack
+# POLICY: AntiTrack
+# FORMAT: ruleset
+# MODE: non_ip
+# COUNT: 0
+# SOURCES: GetSomeFries/HTTPDNS.Block.list, dler-io/HTTPDNS.list, v2fly/category-httpdns-cn.list, v2fly/category-telemetry.list, ACL4SSR/MIUIPrivacy.list, Repcz/Rules/Ads_EasyListPrivacy.list
+

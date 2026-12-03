@@ -48,6 +48,8 @@
 
     SurgeRule/
     ├── catalog.json    # 结构化索引 (每个文件的来源、格式、条数、上游地址)
+    ├── groups.json     # 策略组汇总清单 (声明各策略组聚合的活跃上游)
+    ├── groups/         # 按策略组汇总好的规则集 + manifest.json + DMIT-Rules.conf
     ├── rules/
     │   ├── Sukka/
     │   │   ├── domainset/   # DOMAIN-SET 格式 (裸域名, 一行一个)
@@ -66,7 +68,16 @@
     │   ├── GetSomeFries/    # ASN.China / ASN.Telegram / HTTPDNS.Block
     │   └── manual/          # 手工维护的规则集 (抓取器每次自动同步)
     └── tools/
-        └── fetch_surgerule.py
+        ├── fetch_surgerule.py
+        └── build_groups.py
+
+## 按策略组汇总 (`groups/`)
+
+基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**38 个汇总文件, 680,394 条规则, 约 15.2 MB**), 完全不依赖已归档的 `blackmatrix7`:
+
+- `groups/manifest.json`: 记录各策略组的规则条数、体积与来源清单
+- `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 37 条非空汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 37 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)
+- 去重优化: `AdBlock` 与 `AntiTrack` 已从 `AdBlock-DomainSet.conf` / `AntiTrack-DomainSet.conf` 中扣除全部纯域名重复条目, 非域名残留极少; 全部 `ip_only` 规则集统一追加 `no-resolve` 并排在末尾
 
 ## 在 Surge 中使用
 
@@ -152,6 +163,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
     cd SurgeRule
     python3 tools/fetch_surgerule.py                    # 抓取活跃源并写盘 (走 blob-SHA / tarball 缓存)
+    python3 tools/build_groups.py                       # 按 groups.json 重建策略组汇总与 DMIT-Rules.conf
     python3 tools/fetch_surgerule.py --no-cache         # 忽略本地缓存, 全量新鲜拉取
     python3 tools/fetch_surgerule.py --include-archived # 连同已归档的 blackmatrix7 一起重抓
     python3 tools/fetch_surgerule.py --dry-run          # 只报告将要发生的变更

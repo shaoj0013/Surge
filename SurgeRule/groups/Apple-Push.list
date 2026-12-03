@@ -1,0 +1,28 @@
+# NAME: Apple-Push
+# POLICY: Apple Push
+# FORMAT: ruleset
+# MODE: non_ip
+# COUNT: 21
+# SOURCES: manual/Apple-Push.list, iRingo/PrivateRelay/iCloud.PrivateRelay.list, Sukka/domainset/icloud_private_relay.conf, dler-io/Apple Push.list, Repcz/Rules/APNs.list, v2fly/icloudprivaterelay.list
+
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+DOMAIN,calendars.icloud.com
+DOMAIN,canary.mask.apple-dns.net
+DOMAIN,doh.dns.apple.com
+DOMAIN,gateway.icloud.com
+DOMAIN,identity.apple.com
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-canary.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN,mask-t.apple-dns.net
+DOMAIN,mask.apple-dns.net
+DOMAIN,mask.icloud.com
+DOMAIN,metrics.icloud.com
+DOMAIN-SUFFIX,apple.com.edgekey.net
+DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,push-apple.com.akadns.net
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,stats.pushthesat.com
