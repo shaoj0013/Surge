@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-05 07:57:22 UTC+8
 # NAME: AI-Suite-IP
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 574
+# COUNT: 576
 # SOURCES: Sukka/ip/ai.conf
 
 IP-ASN,399358,no-resolve
@@ -70,6 +70,7 @@ IP-CIDR,172.132.24.11/32,no-resolve
 IP-CIDR,172.166.108.88/32,no-resolve
 IP-CIDR,172.167.99.101/32,no-resolve
 IP-CIDR,172.169.250.133/32,no-resolve
+IP-CIDR,172.171.96.166/32,no-resolve
 IP-CIDR,172.172.179.197/32,no-resolve
 IP-CIDR,172.173.91.17/32,no-resolve
 IP-CIDR,172.176.115.233/32,no-resolve
@@ -315,6 +316,7 @@ IP-CIDR,20.29.109.127/32,no-resolve
 IP-CIDR,20.29.73.138/32,no-resolve
 IP-CIDR,20.29.78.164/32,no-resolve
 IP-CIDR,20.29.94.5/32,no-resolve
+IP-CIDR,20.3.97.14/32,no-resolve
 IP-CIDR,20.37.248.26/32,no-resolve
 IP-CIDR,20.37.47.202/32,no-resolve
 IP-CIDR,20.38.171.133/32,no-resolve

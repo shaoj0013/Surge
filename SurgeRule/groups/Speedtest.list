@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-05 07:57:21 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9698
+# COUNT: 9705
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
 
 DOMAIN,07internet.ro
@@ -680,6 +680,7 @@ DOMAIN,duncan1.cabospeed.com
 DOMAIN,durand.sonicpcs.com
 DOMAIN,durban.spdtst.saix.net
 DOMAIN,durres.albtelecom.al
+DOMAIN,dus-rtr1.guwin.us
 DOMAIN,dus.wsqm.telekom-dienste.de
 DOMAIN,dzerghinsk.com
 DOMAIN,dzerghinsk.com.ua
@@ -1050,6 +1051,7 @@ DOMAIN,hz15.aratwifi.com.tr
 DOMAIN,i-c-n.ru
 DOMAIN,i3d.net
 DOMAIN,iad-eqx10-ookla-1.99.network
+DOMAIN,iad-rtr1.guwin.us
 DOMAIN,iad2sp1.qtsdatacenters.com
 DOMAIN,ibok.glogowek.net
 DOMAIN,icase.com.br
@@ -1186,6 +1188,7 @@ DOMAIN,itest.nubenet.com.ar
 DOMAIN,ivry.testdebit.info
 DOMAIN,iw-net.com.br
 DOMAIN,ixcsoft.grtelecom.net.br
+DOMAIN,ixr01.ams.guwin.us
 DOMAIN,izm1speedtest.turktelekom.com.tr
 DOMAIN,izmit-speed.tbtnet.com.tr
 DOMAIN,izmt01.hizinitestet.com
@@ -1469,6 +1472,7 @@ DOMAIN,login.gnatelecom.com.br
 DOMAIN,logspt.conectinfo.net.br
 DOMAIN,lon-hex-speedtest.cloudconnx.net
 DOMAIN,lon-ix1-tptest1.31173.se
+DOMAIN,lon-rtr1.guwin.us
 DOMAIN,lon.as214402.net
 DOMAIN,los-angeles-speedtest.reliablesite.net
 DOMAIN,lotus.cpe.rmutt.ac.th
@@ -5511,6 +5515,7 @@ DOMAIN,speedtest.dacomfibra.com
 DOMAIN,speedtest.dakshbroadband.com
 DOMAIN,speedtest.dal.hivelocity.net
 DOMAIN,speedtest.dal1.nitelusa.net
+DOMAIN,speedtest.dallas.xiber.net
 DOMAIN,speedtest.dashcloudly.com
 DOMAIN,speedtest.datafex.com.tr
 DOMAIN,speedtest.dataspindle.com
@@ -6007,6 +6012,7 @@ DOMAIN,speedtest.nocix.net
 DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
+DOMAIN,speedtest.novatelekom.com.tr
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
@@ -9143,6 +9149,7 @@ DOMAIN,ware.ost.myvzw.com
 DOMAIN,warp.cronon.net
 DOMAIN,warsaw.netia.pl
 DOMAIN,warylex.dynamic-dns.net
+DOMAIN,waw-rtr1.guwin.us
 DOMAIN,waw1.t-mobile.pl
 DOMAIN,waw2.t-mobile.pl
 DOMAIN,waw3.t-mobile.pl
