@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 677373,
+ "total_entry_count": 821667,
  "groups": [
   {
    "name": "Apple-Push",
@@ -26,9 +26,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 435572,
-   "size": 9257150,
-   "updated_at": "2026-12-04 17:38:27 UTC+8",
+   "entry_count": 579854,
+   "size": 11979625,
+   "updated_at": "2026-12-05 00:24:50 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -62,9 +62,9 @@
    "policy": "AntiTrack",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 43861,
-   "size": 1002005,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 43863,
+   "size": 1002058,
+   "updated_at": "2026-12-05 00:24:50 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -98,9 +98,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 379,
-   "size": 12483,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 382,
+   "size": 12576,
+   "updated_at": "2026-12-05 00:24:50 UTC+8",
    "sources": [
     "manual/Apple-AI.list",
     "Sukka/non_ip/ai.conf",
@@ -714,9 +714,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 33962,
-   "size": 973693,
-   "updated_at": "2026-12-03 21:43:46 UTC+8",
+   "entry_count": 33969,
+   "size": 973909,
+   "updated_at": "2026-12-05 00:24:51 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",

@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-03 21:43:46 UTC+8
+# UPDATED: 2026-12-05 00:24:51 UTC+8
 # NAME: Proxy-Global
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 33962
+# COUNT: 33969
 # SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list
 
 DOMAIN,1l-hit.mail.ru
@@ -826,6 +826,8 @@ DOMAIN,nvidia.custhelp.com
 DOMAIN,nvidia.tt.omtrdc.net
 DOMAIN,o.pki.goog
 DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,o4504926511693824.ingest.sentry.io
@@ -22799,6 +22801,7 @@ DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,openapi-quote.longbridge.cn
@@ -24804,6 +24807,7 @@ DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qdiehzz7.me
 DOMAIN-SUFFIX,qdmomentum.com
+DOMAIN-SUFFIX,qgcmz.com
 DOMAIN-SUFFIX,qgirl.com.tw
 DOMAIN-SUFFIX,qhigh.com
 DOMAIN-SUFFIX,qi-gong.me
@@ -26182,6 +26186,7 @@ DOMAIN-SUFFIX,search.aol.com
 DOMAIN-SUFFIX,search.com
 DOMAIN-SUFFIX,search.xxx
 DOMAIN-SUFFIX,search.yahoo.co.jp
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,searchtruth.com
 DOMAIN-SUFFIX,searx.me
@@ -31409,6 +31414,7 @@ DOMAIN-SUFFIX,wadax.ne.jp
 DOMAIN-SUFFIX,waffle1999.com
 DOMAIN-SUFFIX,wahas.com
 DOMAIN-SUFFIX,waifu2x.net
+DOMAIN-SUFFIX,waifulabs.com
 DOMAIN-SUFFIX,waigaobu.com
 DOMAIN-SUFFIX,waikeung.org
 DOMAIN-SUFFIX,wailaike.net
@@ -32611,6 +32617,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sjqr38j.com
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 DOMAIN-SUFFIX,xn--tkry91n.com
 DOMAIN-SUFFIX,xn--u2u927b.com
 DOMAIN-SUFFIX,xn--ubt498knmf.com
