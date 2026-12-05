@@ -1,6 +1,6 @@
 {
  "rule_count": 3153,
- "total_entry_count": 2098745,
+ "total_entry_count": 2098909,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -35,7 +35,7 @@
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 655861
+   "entry_count": 656007
   },
   {
    "name": "blackmatrix7",
@@ -55,7 +55,7 @@
   {
    "name": "v2fly",
    "file_count": 1561,
-   "entry_count": 116642
+   "entry_count": 116660
   },
   {
    "name": "手工维护",
@@ -13795,8 +13795,8 @@
    "path": "rules/Sukka/domainset/cdn.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 4700,
-   "size": 90156,
+   "entry_count": 4701,
+   "size": 90175,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/cdn.conf",
    "unsupported_types": []
   },
@@ -13831,8 +13831,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 149303,
-   "size": 3379320,
+   "entry_count": 149228,
+   "size": 3377804,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13840,8 +13840,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 359110,
-   "size": 7123755,
+   "entry_count": 359312,
+   "size": 7132249,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13849,8 +13849,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 126217,
-   "size": 2694475,
+   "entry_count": 126219,
+   "size": 2700881,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13876,8 +13876,8 @@
    "path": "rules/Sukka/ip/ai.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 577,
-   "size": 21281,
+   "entry_count": 593,
+   "size": 21857,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/ai.conf",
    "unsupported_types": []
   },
@@ -16145,8 +16145,8 @@
    "path": "rules/v2fly/bybit.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 16,
-   "size": 567,
+   "entry_count": 22,
+   "size": 765,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/bybit",
    "unsupported_types": []
   },
@@ -16591,8 +16591,8 @@
    "path": "rules/v2fly/category-cryptocurrency.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 241,
-   "size": 6770,
+   "entry_count": 247,
+   "size": 6968,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-cryptocurrency",
    "unsupported_types": []
   },
@@ -19839,8 +19839,8 @@
    "path": "rules/v2fly/geolocation-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 25921,
-   "size": 750421,
+   "entry_count": 25927,
+   "size": 750619,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-%21cn",
    "unsupported_types": [
     "REGEXP"

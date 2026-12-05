@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 822651,
+ "total_entry_count": 821452,
  "groups": [
   {
    "name": "Apple-Push",
@@ -26,9 +26,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 580829,
-   "size": 11987624,
-   "updated_at": "2026-12-05 07:57:21 UTC+8",
+   "entry_count": 579606,
+   "size": 11972357,
+   "updated_at": "2026-12-05 22:19:36 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -458,9 +458,9 @@
    "policy": "Crypto",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 440,
-   "size": 12244,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 442,
+   "size": 12295,
+   "updated_at": "2026-12-05 22:19:37 UTC+8",
    "sources": [
     "dler-io/Crypto.list",
     "Repcz/Rules/Crypto.list",
@@ -714,9 +714,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 33969,
-   "size": 973909,
-   "updated_at": "2026-12-05 00:24:51 UTC+8",
+   "entry_count": 33975,
+   "size": 974107,
+   "updated_at": "2026-12-05 22:19:37 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -761,9 +761,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 576,
-   "size": 20866,
-   "updated_at": "2026-12-05 07:57:22 UTC+8",
+   "entry_count": 592,
+   "size": 21442,
+   "updated_at": "2026-12-05 22:19:37 UTC+8",
    "sources": [
     "Sukka/ip/ai.conf"
    ]
