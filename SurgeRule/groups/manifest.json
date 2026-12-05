@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 821452,
+ "total_entry_count": 821826,
  "groups": [
   {
    "name": "Apple-Push",
@@ -26,9 +26,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 579606,
-   "size": 11972357,
-   "updated_at": "2026-12-05 22:19:36 UTC+8",
+   "entry_count": 579980,
+   "size": 11984088,
+   "updated_at": "2026-12-06 01:15:30 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -792,8 +792,8 @@
    "format": "ruleset",
    "mode": "ip_only",
    "entry_count": 25858,
-   "size": 866420,
-   "updated_at": "2026-12-04 17:38:28 UTC+8",
+   "size": 866424,
+   "updated_at": "2026-12-06 01:15:31 UTC+8",
    "sources": [
     "Sukka/ip/china_ip.conf",
     "Sukka/ip/china_ip_ipv6.conf",

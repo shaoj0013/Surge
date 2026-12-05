@@ -1,6 +1,6 @@
 {
  "rule_count": 3153,
- "total_entry_count": 2098909,
+ "total_entry_count": 2099081,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -30,12 +30,12 @@
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 280756
+   "entry_count": 281001
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 656007
+   "entry_count": 655934
   },
   {
    "name": "blackmatrix7",
@@ -13156,8 +13156,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6067,
-   "size": 173375,
+   "entry_count": 6076,
+   "size": 173636,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -13219,8 +13219,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 149361,
-   "size": 5313907,
+   "entry_count": 149594,
+   "size": 5321737,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -13318,8 +13318,8 @@
    "path": "rules/Repcz/Rules/CDN.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 4778,
-   "size": 132933,
+   "entry_count": 4780,
+   "size": 132990,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/CDN.list",
    "unsupported_types": []
   },
@@ -13345,8 +13345,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5165,
-   "size": 125693,
+   "entry_count": 5166,
+   "size": 125726,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -13795,8 +13795,8 @@
    "path": "rules/Sukka/domainset/cdn.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 4701,
-   "size": 90175,
+   "entry_count": 4704,
+   "size": 90228,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/cdn.conf",
    "unsupported_types": []
   },
@@ -13831,8 +13831,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 149228,
-   "size": 3377804,
+   "entry_count": 149398,
+   "size": 3381262,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13841,7 +13841,7 @@
    "source": "Sukka",
    "format": "domainset",
    "entry_count": 359312,
-   "size": 7132249,
+   "size": 7132212,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13849,8 +13849,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 126219,
-   "size": 2700881,
+   "entry_count": 125970,
+   "size": 2700785,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13903,8 +13903,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3881,
-   "size": 91826,
+   "entry_count": 3880,
+   "size": 91802,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -13912,8 +13912,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1285,
-   "size": 34853,
+   "entry_count": 1288,
+   "size": 34932,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
@@ -14146,8 +14146,8 @@
    "path": "rules/Sukka/non_ip/domestic_cdn.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 46,
-   "size": 1770,
+   "entry_count": 47,
+   "size": 1798,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/non_ip/domestic_cdn.conf",
    "unsupported_types": []
   },
