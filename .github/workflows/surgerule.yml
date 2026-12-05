@@ -3,8 +3,10 @@ run-name: SurgeRule 自动更新
 
 on:
   schedule:
-    # 每天北京时间 01:15 (UTC 17:15) 运行
-    - cron: "15 17 * * *"
+    # 兜底通道, 与 VPS cron (每天北京时间 01:15) 错开, 避免两路同时命中。
+    # 槽位: 北京时间 13:15 (UTC 05:15)。实测 GitHub schedule 派发延迟 4~14 小时,
+    # 故该槽位实际落在北京时间 17:15 ~ 次日 03:15 之间, 覆盖 VPS 那次之后的半天。
+    - cron: "15 5 * * *"
   workflow_dispatch:
     inputs:
       source:
