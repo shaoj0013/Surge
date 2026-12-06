@@ -1,6 +1,6 @@
 {
  "rule_count": 3153,
- "total_entry_count": 2099081,
+ "total_entry_count": 2099836,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -20,12 +20,12 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 357458
+   "entry_count": 357831
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 10,
-   "entry_count": 352044
+   "entry_count": 352417
   },
   {
    "name": "Repcz",
@@ -35,7 +35,7 @@
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 655934
+   "entry_count": 655943
   },
   {
    "name": "blackmatrix7",
@@ -12767,8 +12767,8 @@
    "path": "rules/Loyalsoldier/domainset/proxy.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 27299,
-   "size": 431570,
+   "entry_count": 27305,
+   "size": 431690,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
    "unsupported_types": []
   },
@@ -12776,8 +12776,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 208802,
-   "size": 4593955,
+   "entry_count": 209169,
+   "size": 4601404,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -12866,8 +12866,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 27299,
-   "size": 781825,
+   "entry_count": 27305,
+   "size": 782023,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -12875,8 +12875,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 208802,
-   "size": 7308381,
+   "entry_count": 209169,
+   "size": 7320601,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -13831,8 +13831,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 149398,
-   "size": 3381262,
+   "entry_count": 149498,
+   "size": 3383312,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13840,8 +13840,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 359312,
-   "size": 7132212,
+   "entry_count": 359241,
+   "size": 7130543,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13849,8 +13849,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 125970,
-   "size": 2700785,
+   "entry_count": 125939,
+   "size": 2698210,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13867,8 +13867,8 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3528,
-   "size": 90752,
+   "entry_count": 3531,
+   "size": 90826,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []
   },
@@ -13876,8 +13876,8 @@
    "path": "rules/Sukka/ip/ai.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 593,
-   "size": 21857,
+   "entry_count": 600,
+   "size": 22115,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/ai.conf",
    "unsupported_types": []
   },
@@ -13903,8 +13903,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3880,
-   "size": 91802,
+   "entry_count": 3881,
+   "size": 91826,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
