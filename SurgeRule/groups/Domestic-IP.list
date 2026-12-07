@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-06 01:15:31 UTC+8
+# UPDATED: 2026-12-08 01:15:34 UTC+8
 # NAME: Domestic-IP
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 25858
+# COUNT: 25862
 # SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list
 
 IP-ASN,10111 // Zeofast Network （现上海吉实信息技术有限公司）,no-resolve
@@ -13590,6 +13590,7 @@ IP-CIDR,113.31.0.0/16,no-resolve
 IP-CIDR,113.31.144.0/20,no-resolve
 IP-CIDR,113.31.160.0/19,no-resolve
 IP-CIDR,113.31.192.0/18,no-resolve
+IP-CIDR,113.31.192.0/20,no-resolve
 IP-CIDR,113.31.96.0/19,no-resolve
 IP-CIDR,113.44.0.0/14,no-resolve
 IP-CIDR,113.44.0.0/16,no-resolve
@@ -19427,6 +19428,8 @@ IP-CIDR,43.231.46.0/23,no-resolve
 IP-CIDR,43.231.80.0/20,no-resolve
 IP-CIDR,43.231.96.0/20,no-resolve
 IP-CIDR,43.231.96.0/22,no-resolve
+IP-CIDR,43.231.96.0/24,no-resolve
+IP-CIDR,43.231.99.0/24,no-resolve
 IP-CIDR,43.236.0.0/16,no-resolve
 IP-CIDR,43.236.0.0/18,no-resolve
 IP-CIDR,43.236.104.0/24,no-resolve
@@ -22013,6 +22016,7 @@ IP-CIDR6,2404:4080::/32,no-resolve
 IP-CIDR6,2404:41c0::/32,no-resolve
 IP-CIDR6,2404:440::/32,no-resolve
 IP-CIDR6,2404:4540::/32,no-resolve
+IP-CIDR6,2404:4540::/48,no-resolve
 IP-CIDR6,2404:4740::/32,no-resolve
 IP-CIDR6,2404:480::/32,no-resolve
 IP-CIDR6,2404:4bc0::/32,no-resolve

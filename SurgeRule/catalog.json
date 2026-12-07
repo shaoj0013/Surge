@@ -1,6 +1,6 @@
 {
  "rule_count": 3153,
- "total_entry_count": 2099010,
+ "total_entry_count": 2099368,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -35,7 +35,7 @@
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 655699
+   "entry_count": 656057
   },
   {
    "name": "blackmatrix7",
@@ -13831,8 +13831,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 149577,
-   "size": 3383391,
+   "entry_count": 149822,
+   "size": 3387622,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13840,8 +13840,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 359144,
-   "size": 7131564,
+   "entry_count": 358622,
+   "size": 7122998,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13849,8 +13849,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 125713,
-   "size": 2688508,
+   "entry_count": 126346,
+   "size": 2707008,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13903,8 +13903,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3881,
-   "size": 91826,
+   "entry_count": 3879,
+   "size": 91777,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -13912,8 +13912,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1288,
-   "size": 34932,
+   "entry_count": 1289,
+   "size": 34956,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
@@ -13957,8 +13957,8 @@
    "path": "rules/Sukka/ip/reject.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 779,
-   "size": 22225,
+   "entry_count": 782,
+   "size": 22304,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/reject.conf",
    "unsupported_types": []
   },
