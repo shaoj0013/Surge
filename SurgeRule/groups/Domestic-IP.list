@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-08 01:15:34 UTC+8
+# UPDATED: 2026-12-09 00:39:30 UTC+8
 # NAME: Domestic-IP
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 25862
+# COUNT: 25858
 # SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list
 
 IP-ASN,10111 // Zeofast Network （现上海吉实信息技术有限公司）,no-resolve
@@ -17872,10 +17872,6 @@ IP-CIDR,204.55.160.0/24,no-resolve
 IP-CIDR,204.74.96.0/24,no-resolve
 IP-CIDR,204.77.130.0/24,no-resolve
 IP-CIDR,205.198.19.0/24,no-resolve
-IP-CIDR,207.57.167.0/24,no-resolve
-IP-CIDR,207.57.168.0/24,no-resolve
-IP-CIDR,207.57.174.0/24,no-resolve
-IP-CIDR,207.57.182.0/24,no-resolve
 IP-CIDR,210.12.0.0/15,no-resolve
 IP-CIDR,210.12.0.0/16,no-resolve
 IP-CIDR,210.13.0.0/17,no-resolve

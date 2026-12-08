@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-06 22:23:25 UTC+8
+# UPDATED: 2026-12-09 00:39:30 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9708
+# COUNT: 9711
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
 
 DOMAIN,07internet.ro
@@ -1555,6 +1555,7 @@ DOMAIN,maysnetfibra.com.br
 DOMAIN,mc-building.ca
 DOMAIN,mc.ariacraft.net
 DOMAIN,mc.lundbergsit.se
+DOMAIN,mci-rtr1.guwin.us
 DOMAIN,mci.broadwave.com
 DOMAIN,mco.testepower.com.br
 DOMAIN,mcp1.smartisp.com.br
@@ -2210,6 +2211,7 @@ DOMAIN,ookla.pye.as6453.net
 DOMAIN,ookla.radishnetworks.net
 DOMAIN,ookla.rbn.gr
 DOMAIN,ookla.securehost.com
+DOMAIN,ookla.services.proxad.net
 DOMAIN,ookla.sh.com.tr
 DOMAIN,ookla.siditelecom-isp.com.br
 DOMAIN,ookla.skyband.mw
@@ -7373,6 +7375,7 @@ DOMAIN,st01.vodafone.com.tr
 DOMAIN,st02.fynncloud.net
 DOMAIN,st02.mtnsat.net
 DOMAIN,st02.mynet.it
+DOMAIN,st02.speedtest.techminds.ca
 DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
 DOMAIN,st06.mynet.it
