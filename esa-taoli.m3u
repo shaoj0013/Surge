@@ -1,31 +1,45 @@
 #EXTM3U url-tvg="https://fy.188766.xyz/e.xml"
 #EXT-X-APP APTV
 #EXT-X-APTV-TYPE local
- 
+
 # --- 4K/超清精品区 ---
 #EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png" group-title="4K/超清精品区",CCTV-4K 超高清
 http://rtp4.shaoj0013.top/rtp/238.1.79.23:4296?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png" group-title="4K/超清精品区",CCTV-4K (50帧)
+http://rtp4.shaoj0013.top/rtp/238.1.78.136:6960?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="4K/超清精品区",CCTV-16 4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.138:6976?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",北京卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.79.24:4304?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://live.fanmingming.com/tv/东方卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",东方卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.79.39:4428?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/浙江卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",浙江卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.79.28:4336?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/江苏卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",江苏卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.78.37:4088?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",广东卫视4K
-http://rtp4.shaoj0013.top/rtp/238.1.79.25:4312?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",四川卫视4K
-http://rtp4.shaoj0013.top/rtp/238.1.79.51:4520?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/湖南卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",湖南卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.79.38:4416?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://live.fanmingming.com/tv/广东卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",广东卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.79.25:4312?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/深圳卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",深圳卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.79.26:4320?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://live.fanmingming.com/tv/山东卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",山东卫视4K
 http://rtp4.shaoj0013.top/rtp/238.1.79.29:4344?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",北京卫视4K
-http://rtp4.shaoj0013.top/rtp/238.1.79.24:4304?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="华数4K" tvg-logo="https://live.fanmingming.com/tv/华数4K.png" group-title="4K/超清精品区",华数·4K
+#EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://live.fanmingming.com/tv/四川卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",四川卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.79.51:4520?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://live.fanmingming.com/tv/天津卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",天津卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.85:6552?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/重庆卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",重庆卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.82:6528?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/辽宁卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",辽宁卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.84:6544?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://live.fanmingming.com/tv/江西卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",江西卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.83:6536?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/贵州卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="4K/超清精品区",贵州卫视4K
+http://rtp4.shaoj0013.top/rtp/238.1.78.81:6520?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="爱上4K" tvg-logo="https://live.fanmingming.com/tv/爱上4K.png" group-title="4K/超清精品区",爱上4K
 http://rtp4.shaoj0013.top/rtp/238.1.78.23:6112?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 中央电视台 (CCTV) ---
 #EXTINF:-1 tvg-id="CCTV-1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="中央电视台 (CCTV)",CCTV-1 综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.166:7200?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -59,13 +73,13 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.35:4392?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.78.243:7816?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="CCTV-15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="中央电视台 (CCTV)",CCTV-15 音乐
 http://rtp4.shaoj0013.top/rtp/238.1.78.222:7648?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="CCTV-16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="中央电视台 (CCTV)",CCTV-16 奥林匹克
-http://ahbczp.live.ahct.lv1.vcache.cn:9090/live/program/live/cctv16hd8m/8000000/mnf.m3u8
+#EXTINF:-1 tvg-id="CCTV-16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="中央电视台 (CCTV)",CCTV-16 奥林匹克
+http://rtp4.shaoj0013.top/rtp/238.1.78.140:6992?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="CCTV-17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="中央电视台 (CCTV)",CCTV-17 农业农村
 http://rtp4.shaoj0013.top/rtp/238.1.78.178:7296?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="中央电视台 (CCTV)",CGTN
 http://rtp4.shaoj0013.top/rtp/238.1.78.50:6272?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 安徽省级频道 ---
 #EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/安徽卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="安徽省级频道",安徽卫视
 http://rtp4.shaoj0013.top/rtp/238.1.79.27:4328?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -85,7 +99,9 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.45:4472?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.78.61:6360?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="安徽导视频道" tvg-logo="https://live.fanmingming.com/tv/安徽导视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="安徽省级频道",安徽导视
 http://rtp4.shaoj0013.top/rtp/238.1.79.66:4664?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+#EXTINF:-1 tvg-id="徽生活" tvg-logo="https://live.fanmingming.com/tv/徽生活.png" group-title="安徽省级频道",徽生活HD
+http://rtp4.shaoj0013.top/rtp/238.1.79.37:4408?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+
 # --- 各省卫视 (高清) ---
 #EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://live.fanmingming.com/tv/北京卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",北京卫视
 http://rtp4.shaoj0013.top/rtp/238.1.78.162:7168?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -132,7 +148,7 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.169:7224?fcc=117.71.18.200:15970&r2h-toke
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/甘肃卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",甘肃卫视
 http://rtp4.shaoj0013.top/rtp/238.1.79.36:4400?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/陕西卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",陕西卫视
-http://rtp4.shaoj0013.top/rtp/238.1.78.88:6576?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+http://rtp4.shaoj0013.top/rtp/238.1.78.157:7128?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://live.fanmingming.com/tv/云南卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",云南卫视
 http://rtp4.shaoj0013.top/rtp/238.1.78.89:6584?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="山西卫视" tvg-logo="https://live.fanmingming.com/tv/山西卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",山西卫视
@@ -142,7 +158,7 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.102:6688?fcc=117.71.18.200:15970&r2h-toke
 #EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://live.fanmingming.com/tv/广西卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",广西卫视
 http://rtp4.shaoj0013.top/rtp/238.1.78.70:6432?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/内蒙古卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",内蒙古卫视
-http://rtp4.shaoj0013.top/rtp/238.1.78.103:6696?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+http://rtp4.shaoj0013.top/rtp/238.1.78.153:7096?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",宁夏卫视HD
 http://rtp4.shaoj0013.top/rtp/238.1.79.4:4144?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/新疆卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",新疆卫视HD
@@ -157,7 +173,7 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.3:4136?fcc=117.71.18.200:15970&r2h-token=
 http://rtp4.shaoj0013.top/rtp/238.1.78.27:6144?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",厦门卫视
 http://rtp4.shaoj0013.top/rtp/238.1.78.246:7840?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 安徽地市、县频道 ---
 #EXTINF:-1 tvg-id="合肥新闻频道" tvg-logo="https://live.fanmingming.com/tv/合肥新闻.png" group-title="安徽地市、县频道",合肥新闻频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.111:6760?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -217,12 +233,12 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.192:7408?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.78.28:6152?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="太湖新闻综合" tvg-logo="https://live.fanmingming.com/tv/太湖新闻综合.png" group-title="安徽地市、县频道",太湖新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.79.12:4208?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="岳西新闻综合" tvg-logo="https://live.fanmingming.com/tv/岳西新闻综合.png" group-title="安徽地市、县频道",岳西新闻综合
+http://rtp4.shaoj0013.top/rtp/238.1.79.70:4676?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="黄山新闻综合" tvg-logo="https://live.fanmingming.com/tv/黄山新闻综合.png" group-title="安徽地市、县频道",黄山新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.130:6912?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="黄山公共频道" tvg-logo="https://live.fanmingming.com/tv/黄山公共.png" group-title="安徽地市、县频道",黄山公共频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.131:6920?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="徽州新闻频道" tvg-logo="https://live.fanmingming.com/tv/徽州新闻.png" group-title="安徽地市、县频道",徽州新闻频道
-http://rtp4.shaoj0013.top/rtp/238.1.78.138:6976?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="太平电视台" tvg-logo="https://live.fanmingming.com/tv/太平电视台.png" group-title="安徽地市、县频道",太平电视台
 http://rtp4.shaoj0013.top/rtp/238.1.78.199:7464?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="歙县综合频道" tvg-logo="https://live.fanmingming.com/tv/歙县综合.png" group-title="安徽地市、县频道",歙县综合频道
@@ -247,6 +263,8 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.214:7584?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.78.215:7592?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="宁国新闻综合" tvg-logo="https://live.fanmingming.com/tv/宁国新闻综合.png" group-title="安徽地市、县频道",宁国新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.216:7600?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="泾县新闻综合" tvg-logo="https://live.fanmingming.com/tv/泾县新闻综合.png" group-title="安徽地市、县频道",泾县新闻综合
+http://rtp4.shaoj0013.top/rtp/238.1.78.217:7608?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="绩溪新闻频道" tvg-logo="https://live.fanmingming.com/tv/绩溪新闻.png" group-title="安徽地市、县频道",绩溪新闻频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.218:7616?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="池州新闻综合" tvg-logo="https://live.fanmingming.com/tv/池州新闻综合.png" group-title="安徽地市、县频道",池州新闻综合
@@ -259,8 +277,6 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.221:7640?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.79.13:4216?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="铜陵新闻综合" tvg-logo="https://live.fanmingming.com/tv/铜陵新闻综合.png" group-title="安徽地市、县频道",铜陵新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.139:6984?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="铜陵公共频道" tvg-logo="https://live.fanmingming.com/tv/铜陵公共.png" group-title="安徽地市、县频道",铜陵公共频道
-http://rtp4.shaoj0013.top/rtp/238.1.78.140:6992?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="铜陵科教频道" tvg-logo="https://live.fanmingming.com/tv/铜陵科教.png" group-title="安徽地市、县频道",铜陵科教频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.141:7000?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="义安新闻综合" tvg-logo="https://live.fanmingming.com/tv/义安新闻综合.png" group-title="安徽地市、县频道",义安新闻综合
@@ -285,10 +301,6 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.114:6784?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.78.146:7040?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="淮北新闻综合" tvg-logo="https://live.fanmingming.com/tv/淮北新闻综合.png" group-title="安徽地市、县频道",淮北新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.135:6952?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="淮北公共频道" tvg-logo="https://live.fanmingming.com/tv/淮北公共.png" group-title="安徽地市、县频道",淮北公共频道
-http://rtp4.shaoj0013.top/rtp/238.1.78.136:6960?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="淮北教育频道" tvg-logo="https://live.fanmingming.com/tv/淮北教育.png" group-title="安徽地市、县频道",淮北教育频道
-http://rtp4.shaoj0013.top/rtp/238.1.78.137:6968?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="濉溪新闻频道" tvg-logo="https://live.fanmingming.com/tv/濉溪新闻.png" group-title="安徽地市、县频道",濉溪新闻频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.209:7544?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="宿州新闻综合" tvg-logo="https://live.fanmingming.com/tv/宿州新闻综合.png" group-title="安徽地市、县频道",宿州新闻综合
@@ -301,10 +313,14 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.123:6856?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.79.46:4480?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="泗县新闻频道" tvg-logo="https://live.fanmingming.com/tv/泗县新闻.png" group-title="安徽地市、县频道",泗县新闻频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.193:7416?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="灵璧新闻综合" tvg-logo="https://live.fanmingming.com/tv/灵璧新闻综合.png" group-title="安徽地市、县频道",灵璧新闻综合
+http://rtp4.shaoj0013.top/rtp/238.1.79.68:4680?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="蚌埠新闻综合" tvg-logo="https://live.fanmingming.com/tv/蚌埠新闻综合.png" group-title="安徽地市、县频道",蚌埠新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.78.180:7312?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="蚌埠公共频道" tvg-logo="https://live.fanmingming.com/tv/蚌埠公共.png" group-title="安徽地市、县频道",蚌埠公共频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.181:7320?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 tvg-id="怀远综合" tvg-logo="https://live.fanmingming.com/tv/怀远综合.png" group-title="安徽地市、县频道",怀远综合
+http://rtp4.shaoj0013.top/rtp/238.1.78.201:7480?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="五河新闻综合" tvg-logo="https://live.fanmingming.com/tv/五河新闻综合.png" group-title="安徽地市、县频道",五河新闻综合
 http://rtp4.shaoj0013.top/rtp/238.1.79.52:4528?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="固镇新闻综合" tvg-logo="https://live.fanmingming.com/tv/固镇新闻综合.png" group-title="安徽地市、县频道",固镇新闻综合
@@ -335,15 +351,7 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.196:7440?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.78.197:7448?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="蒙城新闻频道" tvg-logo="https://live.fanmingming.com/tv/蒙城新闻.png" group-title="安徽地市、县频道",蒙城新闻频道
 http://rtp4.shaoj0013.top/rtp/238.1.79.19:4264?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="灵璧新闻综合" tvg-logo="https://live.fanmingming.com/tv/灵璧新闻综合.png" group-title="安徽地市、县频道",灵璧新闻综合
-http://rtp4.shaoj0013.top/rtp/238.1.79.68:4680?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="灵璧文旅经济" tvg-logo="https://live.fanmingming.com/tv/灵璧文旅经济.png" group-title="安徽地市、县频道",灵璧文旅经济
-http://rtp4.shaoj0013.top/rtp/238.1.78.29:6160?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="岳西新闻综合" tvg-logo="https://live.fanmingming.com/tv/岳西新闻综合.png" group-title="安徽地市、县频道",岳西新闻综合
-http://rtp4.shaoj0013.top/rtp/238.1.79.70:4676?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 tvg-id="怀远综合" tvg-logo="https://live.fanmingming.com/tv/怀远综合.png" group-title="安徽地市、县频道",怀远综合
-http://rtp4.shaoj0013.top/rtp/238.1.78.201:7480?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 数字·影视剧场 ---
 #EXTINF:-1 group-title="数字·影视剧场",CHC·影迷电影
 http://rtp4.shaoj0013.top/rtp/238.1.79.17:4248?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -361,41 +369,47 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.61:4624?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.78.5:7944?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·影视剧场",海豚影视
 http://rtp4.shaoj0013.top/rtp/238.1.79.34:4384?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·影视剧场",华数·经典电影
-http://rtp4.shaoj0013.top/rtp/238.1.78.252:7888?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·影视剧场",华数·谍战剧场
+#EXTINF:-1 group-title="数字·影视剧场",IPTV经典电影
+http://rtp4.shaoj0013.top/rtp/238.1.78.10:7984?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·影视剧场",IPTV热播剧场
+http://rtp4.shaoj0013.top/rtp/238.1.78.9:7976?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·影视剧场",IPTV谍战剧场
 http://rtp4.shaoj0013.top/rtp/238.1.78.2:7920?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·影视剧场",华数·古装剧场
 http://rtp4.shaoj0013.top/rtp/238.1.78.12:4000?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·影视剧场",华数·军旅剧场
 http://rtp4.shaoj0013.top/rtp/238.1.78.11:7992?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·影视剧场",动作影院
+http://rtp4.shaoj0013.top/rtp/238.1.78.13:4008?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·影视剧场",武侠剧场
+http://rtp4.shaoj0013.top/rtp/238.1.78.16:4032?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·影视剧场",华数·星影
 http://rtp4.shaoj0013.top/rtp/238.1.79.7:4168?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·影视剧场",华数·家庭影院
 http://rtp4.shaoj0013.top/rtp/238.1.78.14:4016?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 数字·体育竞技 ---
 #EXTINF:-1 group-title="数字·体育竞技",CCTV-风云足球
 http://rtp4.shaoj0013.top/rtp/238.1.79.57:4592?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",CCTV-高尔夫·网球
 http://rtp4.shaoj0013.top/rtp/238.1.79.58:4600?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·体育竞技",高网
+http://rtp4.shaoj0013.top/rtp/238.1.78.252:7888?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",CCTV-央视台球
 http://rtp4.shaoj0013.top/rtp/238.1.79.59:4608?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",央视网·台球
 http://rtp4.shaoj0013.top/rtp/238.1.78.251:7880?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",央视网·足球
 http://rtp4.shaoj0013.top/rtp/238.1.78.250:7872?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·体育竞技",体育赛事
-http://rtp4.shaoj0013.top/rtp/238.1.78.33:6192?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·体育竞技",中甲联赛
-http://rtp4.shaoj0013.top/rtp/238.1.79.39:4424?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",快乐垂钓
 http://rtp4.shaoj0013.top/rtp/238.1.79.31:4360?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·体育竞技",四海钓鱼
+http://rtp4.shaoj0013.top/rtp/238.1.78.18:4048?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",武术世界
 http://rtp4.shaoj0013.top/rtp/238.1.79.8:4176?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·体育竞技",游戏风云
 http://rtp4.shaoj0013.top/rtp/238.1.78.4:7936?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+
 # --- 数字·少儿动漫 ---
 #EXTINF:-1 group-title="数字·少儿动漫",海豚少儿
 http://rtp4.shaoj0013.top/rtp/238.1.79.32:4368?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -403,32 +417,26 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.32:4368?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.78.154:7104?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·少儿动漫",卡酷少儿
 http://rtp4.shaoj0013.top/rtp/238.1.78.97:6648?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·少儿动漫",哈哈炫动
-http://rtp4.shaoj0013.top/rtp/238.1.78.82:6528?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·少儿动漫",金鹰卡通
 http://rtp4.shaoj0013.top/rtp/238.1.78.100:6672?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+#EXTINF:-1 group-title="数字·少儿动漫",早教
+http://rtp4.shaoj0013.top/rtp/238.1.78.36:4080?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+
 # --- 数字·纪实百科 ---
 #EXTINF:-1 group-title="数字·纪实百科",CCTV-世界地理
 http://rtp4.shaoj0013.top/rtp/238.1.79.60:4616?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",CCTV-兵器科技
 http://rtp4.shaoj0013.top/rtp/238.1.79.56:4584?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·纪实百科",央视网·地理
-http://rtp4.shaoj0013.top/rtp/238.1.79.4:4144?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",央视网·解密
 http://rtp4.shaoj0013.top/rtp/238.1.79.6:4160?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·纪实百科",央视网·军事
-http://rtp4.shaoj0013.top/rtp/238.1.79.3:4136?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·纪实百科",全纪实
+#EXTINF:-1 group-title="数字·纪实百科",乐游
 http://rtp4.shaoj0013.top/rtp/238.1.78.151:7080?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·纪实百科",纪实人文
-http://rtp4.shaoj0013.top/rtp/238.1.78.153:7096?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·纪实百科",环球旅行
+http://rtp4.shaoj0013.top/rtp/238.1.78.24:6120?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",金鹰纪实
 http://rtp4.shaoj0013.top/rtp/238.1.79.9:4184?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",文物宝库
 http://rtp4.shaoj0013.top/rtp/238.1.79.16:4240?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·纪实百科",陶瓷
-http://rtp4.shaoj0013.top/rtp/238.1.78.157:7128?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",法治天地
 http://rtp4.shaoj0013.top/rtp/238.1.78.7:7960?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",东方财经
@@ -439,13 +447,17 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.25:6128?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.78.254:7904?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",金色学堂
 http://rtp4.shaoj0013.top/rtp/238.1.78.6:7952?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·纪实百科",云上老年大学
+http://rtp4.shaoj0013.top/rtp/238.1.78.33:6192?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·纪实百科",空中课堂
+http://rtp4.shaoj0013.top/rtp/238.1.78.107:6728?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",CETV-1
 http://rtp4.shaoj0013.top/rtp/238.1.78.158:7136?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",CETV-2
 http://rtp4.shaoj0013.top/rtp/238.1.78.106:6720?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·纪实百科",CETV-4
-http://rtp4.shaoj0013.top/rtp/238.1.78.107:6728?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
- 
+http://rtp4.shaoj0013.top/rtp/238.1.78.253:7896?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+
 # --- 数字·生活综艺 ---
 #EXTINF:-1 group-title="数字·生活综艺",CCTV-风云音乐
 http://rtp4.shaoj0013.top/rtp/238.1.79.64:4648?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
@@ -455,6 +467,8 @@ http://rtp4.shaoj0013.top/rtp/238.1.79.54:4568?fcc=117.71.18.200:15970&r2h-token
 http://rtp4.shaoj0013.top/rtp/238.1.79.55:4576?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",CCTV-电视指南
 http://rtp4.shaoj0013.top/rtp/238.1.79.53:4560?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+#EXTINF:-1 group-title="数字·生活综艺",IPTV收视指南
+http://rtp4.shaoj0013.top/rtp/238.1.78.8:7968?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",央视网·相声小品
 http://rtp4.shaoj0013.top/rtp/238.1.78.3:7928?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",央视网·爱生活
@@ -479,11 +493,9 @@ http://rtp4.shaoj0013.top/rtp/238.1.78.155:7112?fcc=117.71.18.200:15970&r2h-toke
 http://rtp4.shaoj0013.top/rtp/238.1.79.30:4352?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",梨园
 http://rtp4.shaoj0013.top/rtp/238.1.79.10:4192?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
-#EXTINF:-1 group-title="数字·生活综艺",七彩戏剧
-http://rtp4.shaoj0013.top/rtp/238.1.78.85:6552?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",金色频道
 http://rtp4.shaoj0013.top/rtp/238.1.78.76:6480?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",家家购物
 http://rtp4.shaoj0013.top/rtp/238.1.78.32:6184?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
 #EXTINF:-1 group-title="数字·生活综艺",聚鲨环球精选
-http://rtp4.shaoj0013.top/rtp/238.1.79.37:4408?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
+http://rtp4.shaoj0013.top/rtp/238.1.78.15:4024?fcc=117.71.18.200:15970&r2h-token=shaojun19810723
