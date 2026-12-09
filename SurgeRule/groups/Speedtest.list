@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-09 00:39:30 UTC+8
+# UPDATED: 2026-12-10 01:15:30 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9711
+# COUNT: 9729
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
 
 DOMAIN,07internet.ro
@@ -4081,6 +4081,7 @@ DOMAIN,speed.alienlabs.in.ua
 DOMAIN,speed.alliedcorporation.co.in
 DOMAIN,speed.alsalamnet.net
 DOMAIN,speed.amazonett.com.br
+DOMAIN,speed.ambalanet.com
 DOMAIN,speed.americainternet.net.br
 DOMAIN,speed.amigalink.com.br
 DOMAIN,speed.apelsin-it.com
@@ -5381,6 +5382,7 @@ DOMAIN,speedtest.as215296.net
 DOMAIN,speedtest.as38915.net
 DOMAIN,speedtest.as53597.net
 DOMAIN,speedtest.asbn.va.wtsky.net
+DOMAIN,speedtest.ash.rolltide.network
 DOMAIN,speedtest.asimonetworks.com
 DOMAIN,speedtest.asmfibra.es
 DOMAIN,speedtest.asvt.ru
@@ -7376,9 +7378,13 @@ DOMAIN,st02.fynncloud.net
 DOMAIN,st02.mtnsat.net
 DOMAIN,st02.mynet.it
 DOMAIN,st02.speedtest.techminds.ca
+DOMAIN,st03.speedtest.techminds.ca
 DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
+DOMAIN,st05.speedtest.techminds.ca
 DOMAIN,st06.mynet.it
+DOMAIN,st07.speedtest.techminds.ca
+DOMAIN,st09.speedtest.techminds.ca
 DOMAIN,st1-cy.ghofi.com
 DOMAIN,st1-lax.panaops.com
 DOMAIN,st1-miami.weststar.net.ky
@@ -7530,11 +7536,16 @@ DOMAIN,st1.zain.sd
 DOMAIN,st1.zamix.com.br
 DOMAIN,st10.tele2.kz
 DOMAIN,st11.tele2.kz
+DOMAIN,st12.speedtest.techminds.ca
 DOMAIN,st12.tele2.kz
+DOMAIN,st13.speedtest.techminds.ca
 DOMAIN,st13.tele2.kz
+DOMAIN,st14.speedtest.techminds.ca
 DOMAIN,st14.tele2.kz
+DOMAIN,st15.speedtest.techminds.ca
 DOMAIN,st15.tele2.kz
 DOMAIN,st16.tele2.kz
+DOMAIN,st17.speedtest.techminds.ca
 DOMAIN,st17.tele2.kz
 DOMAIN,st18.tele2.kz
 DOMAIN,st1alguazas.borecom.com
@@ -7576,8 +7587,10 @@ DOMAIN,st20.netspeed.tr
 DOMAIN,st20.tele2.kz
 DOMAIN,st21.fasttelco.com
 DOMAIN,st21.ooredoo.com.kw
+DOMAIN,st22.speedtest.techminds.ca
 DOMAIN,st22.tele2.kz
 DOMAIN,st23.tele2.kz
+DOMAIN,st24.speedtest.techminds.ca
 DOMAIN,st24.tele2.kz
 DOMAIN,st25.tele2.kz
 DOMAIN,st26.tele2.kz
@@ -7601,12 +7614,17 @@ DOMAIN,st3.wcta.net
 DOMAIN,st3.wificanarias.com
 DOMAIN,st30.tele2.kz
 DOMAIN,st31.tele2.kz
+DOMAIN,st32.speedtest.techminds.ca
 DOMAIN,st32.tele2.kz
+DOMAIN,st33.speedtest.techminds.ca
 DOMAIN,st33.tele2.kz
 DOMAIN,st34.tele2.kz
 DOMAIN,st34ata.netspeed.tr
+DOMAIN,st35.speedtest.techminds.ca
 DOMAIN,st35.tele2.kz
+DOMAIN,st36.speedtest.techminds.ca
 DOMAIN,st36.tele2.kz
+DOMAIN,st37.speedtest.techminds.ca
 DOMAIN,st37.tele2.kz
 DOMAIN,st38.tele2.kz
 DOMAIN,st39.tele2.kz

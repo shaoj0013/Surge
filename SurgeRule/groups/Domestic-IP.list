@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-09 00:39:30 UTC+8
+# UPDATED: 2026-12-10 01:15:31 UTC+8
 # NAME: Domestic-IP
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 25858
+# COUNT: 25861
 # SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list
 
 IP-ASN,10111 // Zeofast Network （现上海吉实信息技术有限公司）,no-resolve
@@ -18145,6 +18145,7 @@ IP-CIDR,211.155.128.0/17,no-resolve
 IP-CIDR,211.155.128.0/19,no-resolve
 IP-CIDR,211.155.16.0/20,no-resolve
 IP-CIDR,211.155.160.0/20,no-resolve
+IP-CIDR,211.155.168.0/21,no-resolve
 IP-CIDR,211.155.176.0/22,no-resolve
 IP-CIDR,211.155.184.0/21,no-resolve
 IP-CIDR,211.155.224.0/21,no-resolve
@@ -18321,6 +18322,7 @@ IP-CIDR,218.240.160.0/21,no-resolve
 IP-CIDR,218.240.168.0/22,no-resolve
 IP-CIDR,218.240.168.0/24,no-resolve
 IP-CIDR,218.240.176.0/20,no-resolve
+IP-CIDR,218.241.112.0/22,no-resolve
 IP-CIDR,218.241.113.0/24,no-resolve
 IP-CIDR,218.241.114.0/23,no-resolve
 IP-CIDR,218.241.116.0/23,no-resolve
@@ -18509,6 +18511,7 @@ IP-CIDR,220.154.147.0/24,no-resolve
 IP-CIDR,220.154.16.0/22,no-resolve
 IP-CIDR,220.154.64.0/20,no-resolve
 IP-CIDR,220.154.80.0/22,no-resolve
+IP-CIDR,220.154.84.0/23,no-resolve
 IP-CIDR,220.155.0.0/21,no-resolve
 IP-CIDR,220.155.10.0/23,no-resolve
 IP-CIDR,220.155.12.0/22,no-resolve

@@ -1,6 +1,6 @@
 {
  "rule_count": 3153,
- "total_entry_count": 2104431,
+ "total_entry_count": 2104050,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -20,22 +20,22 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 358928
+   "entry_count": 358640
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 10,
-   "entry_count": 353514
+   "entry_count": 353226
   },
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 281486
+   "entry_count": 279656
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 657859
+   "entry_count": 659890
   },
   {
    "name": "blackmatrix7",
@@ -55,7 +55,7 @@
   {
    "name": "v2fly",
    "file_count": 1561,
-   "entry_count": 116660
+   "entry_count": 116654
   },
   {
    "name": "手工维护",
@@ -12713,8 +12713,8 @@
    "path": "rules/Loyalsoldier/domainset/direct.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 109481,
-   "size": 1495385,
+   "entry_count": 108802,
+   "size": 1482459,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt",
    "unsupported_types": []
   },
@@ -12776,8 +12776,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 210950,
-   "size": 4642305,
+   "entry_count": 211341,
+   "size": 4650158,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -12812,8 +12812,8 @@
    "path": "rules/Loyalsoldier/ruleset/direct.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 109481,
-   "size": 2915266,
+   "entry_count": 108802,
+   "size": 2893513,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/direct.txt",
    "unsupported_types": []
   },
@@ -12875,8 +12875,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 210950,
-   "size": 7384655,
+   "entry_count": 211341,
+   "size": 7397591,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -13156,8 +13156,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6100,
-   "size": 174332,
+   "entry_count": 6113,
+   "size": 174709,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -13219,8 +13219,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 150052,
-   "size": 5334724,
+   "entry_count": 148210,
+   "size": 5257078,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -13345,8 +13345,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5166,
-   "size": 125725,
+   "entry_count": 5165,
+   "size": 125698,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -13831,8 +13831,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 147973,
-   "size": 3333827,
+   "entry_count": 148117,
+   "size": 3336754,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13840,8 +13840,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 361159,
-   "size": 7172574,
+   "entry_count": 362376,
+   "size": 7198620,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13849,8 +13849,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 127205,
-   "size": 2727203,
+   "entry_count": 127860,
+   "size": 2732484,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13867,8 +13867,8 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3534,
-   "size": 90898,
+   "entry_count": 3552,
+   "size": 91397,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []
   },
@@ -13903,8 +13903,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3879,
-   "size": 91777,
+   "entry_count": 3876,
+   "size": 91706,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -16349,8 +16349,8 @@
    "path": "rules/v2fly/category-ai-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 227,
-   "size": 7110,
+   "entry_count": 229,
+   "size": 7156,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -16360,8 +16360,8 @@
    "path": "rules/v2fly/category-ai-chat-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 227,
-   "size": 7120,
+   "entry_count": 229,
+   "size": 7166,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-chat-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -16371,8 +16371,8 @@
    "path": "rules/v2fly/category-ai-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 133,
-   "size": 3780,
+   "entry_count": 131,
+   "size": 3734,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-cn",
    "unsupported_types": []
   },
@@ -17080,8 +17080,8 @@
    "path": "rules/v2fly/category-ntp.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 116,
-   "size": 3292,
+   "entry_count": 113,
+   "size": 3175,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ntp",
    "unsupported_types": []
   },
@@ -17871,8 +17871,8 @@
    "path": "rules/v2fly/cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5835,
-   "size": 154693,
+   "entry_count": 5833,
+   "size": 154647,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/cn",
    "unsupported_types": [
     "REGEXP"
@@ -19839,8 +19839,8 @@
    "path": "rules/v2fly/geolocation-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 25927,
-   "size": 750619,
+   "entry_count": 25926,
+   "size": 750548,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -19850,8 +19850,8 @@
    "path": "rules/v2fly/geolocation-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5792,
-   "size": 153665,
+   "entry_count": 5790,
+   "size": 153619,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn",
    "unsupported_types": [
     "REGEXP"

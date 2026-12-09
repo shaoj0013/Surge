@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-05 00:24:50 UTC+8
+# UPDATED: 2026-12-10 01:15:30 UTC+8
 # NAME: AI-Suite
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 382
+# COUNT: 384
 # SOURCES: manual/Apple-AI.list, Sukka/non_ip/ai.conf, Sukka/non_ip/apple_intelligence.conf, dler-io/AI Suite.list, Repcz/Rules/AI.list, Repcz/Custom/AI.list, Repcz/Custom/DeepSeek.list, Repcz/Rules/OpenAI.list, Repcz/Rules/Claude.list, Repcz/Rules/xAI.list, ACL4SSR/AI.list, v2fly/openai.list, v2fly/anthropic.list, v2fly/google-gemini.list, v2fly/github-copilot.list, v2fly/perplexity.list, v2fly/deepseek.list, v2fly/category-ai-!cn.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -353,6 +353,8 @@ DOMAIN-SUFFIX,portal101.cn
 DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-SUFFIX,qoder.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,seed-sequoia.siri.apple.com
