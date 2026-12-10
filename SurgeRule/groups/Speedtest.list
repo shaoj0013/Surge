@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-10 01:15:30 UTC+8
+# UPDATED: 2026-12-11 01:15:35 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9729
+# COUNT: 9738
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
 
 DOMAIN,07internet.ro
@@ -2101,6 +2101,7 @@ DOMAIN,ookla-in.mercuryfiber.com
 DOMAIN,ookla-ita.asanet.tec.br
 DOMAIN,ookla-ks.mercuryfiber.com
 DOMAIN,ookla-lax.extentit.com
+DOMAIN,ookla-lhr.as36231.net
 DOMAIN,ookla-llw.skyband.mw
 DOMAIN,ookla-london.briantbroadband.com
 DOMAIN,ookla-london01.tropicalgames.net
@@ -7383,7 +7384,9 @@ DOMAIN,st04.mtnsat.net
 DOMAIN,st04.mynet.it
 DOMAIN,st05.speedtest.techminds.ca
 DOMAIN,st06.mynet.it
+DOMAIN,st06.speedtest.techminds.ca
 DOMAIN,st07.speedtest.techminds.ca
+DOMAIN,st08.speedtest.techminds.ca
 DOMAIN,st09.speedtest.techminds.ca
 DOMAIN,st1-cy.ghofi.com
 DOMAIN,st1-lax.panaops.com
@@ -7535,6 +7538,7 @@ DOMAIN,st1.yar-tt.ru
 DOMAIN,st1.zain.sd
 DOMAIN,st1.zamix.com.br
 DOMAIN,st10.tele2.kz
+DOMAIN,st11.speedtest.techminds.ca
 DOMAIN,st11.tele2.kz
 DOMAIN,st12.speedtest.techminds.ca
 DOMAIN,st12.tele2.kz
@@ -7547,6 +7551,7 @@ DOMAIN,st15.tele2.kz
 DOMAIN,st16.tele2.kz
 DOMAIN,st17.speedtest.techminds.ca
 DOMAIN,st17.tele2.kz
+DOMAIN,st18.speedtest.techminds.ca
 DOMAIN,st18.tele2.kz
 DOMAIN,st1alguazas.borecom.com
 DOMAIN,st1laplata.personal.com.ar
@@ -7593,8 +7598,11 @@ DOMAIN,st23.tele2.kz
 DOMAIN,st24.speedtest.techminds.ca
 DOMAIN,st24.tele2.kz
 DOMAIN,st25.tele2.kz
+DOMAIN,st26.speedtest.techminds.ca
 DOMAIN,st26.tele2.kz
+DOMAIN,st27.speedtest.techminds.ca
 DOMAIN,st27.tele2.kz
+DOMAIN,st28.speedtest.techminds.ca
 DOMAIN,st28.tele2.kz
 DOMAIN,st29.tele2.kz
 DOMAIN,st2a.les.net
@@ -7613,6 +7621,7 @@ DOMAIN,st3.utelecom.com.ua
 DOMAIN,st3.wcta.net
 DOMAIN,st3.wificanarias.com
 DOMAIN,st30.tele2.kz
+DOMAIN,st31.speedtest.techminds.ca
 DOMAIN,st31.tele2.kz
 DOMAIN,st32.speedtest.techminds.ca
 DOMAIN,st32.tele2.kz

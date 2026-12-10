@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-10 01:15:31 UTC+8
+# UPDATED: 2026-12-11 01:15:36 UTC+8
 # NAME: Domestic
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 116317
+# COUNT: 116323
 # SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list
 
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
@@ -10159,6 +10159,8 @@ DOMAIN-SUFFIX,acwing.com
 DOMAIN-SUFFIX,acwlkj.com
 DOMAIN-SUFFIX,acxk.net
 DOMAIN-SUFFIX,acxxg.com
+DOMAIN-SUFFIX,ad-cdn.qingting.fm
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn
 DOMAIN-SUFFIX,ad-cn.net
 DOMAIN-SUFFIX,ad-diamond.cn
 DOMAIN-SUFFIX,ad-diamond.com
@@ -10173,7 +10175,9 @@ DOMAIN-SUFFIX,ad.api.moji.com
 DOMAIN-SUFFIX,ad.browser.qq.com
 DOMAIN-SUFFIX,ad.cctv.com
 DOMAIN-SUFFIX,ad.mobile.youku.com
+DOMAIN-SUFFIX,ad.qingting.fm
 DOMAIN-SUFFIX,ad.qq.com
+DOMAIN-SUFFIX,ad.qtfm.cn
 DOMAIN-SUFFIX,ad.qun.qq.com
 DOMAIN-SUFFIX,ad.tencentmusic.com
 DOMAIN-SUFFIX,ad.toutiao.com
@@ -10272,6 +10276,8 @@ DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,adl163.com
 DOMAIN-SUFFIX,adl888.com
 DOMAIN-SUFFIX,adlainortye.com
+DOMAIN-SUFFIX,adlaunch.qingting.fm
+DOMAIN-SUFFIX,adlaunch.qtfm.cn
 DOMAIN-SUFFIX,adlefee.com
 DOMAIN-SUFFIX,adlefei.com
 DOMAIN-SUFFIX,adlingsi.com

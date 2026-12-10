@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 822289,
+ "total_entry_count": 823748,
  "groups": [
   {
    "name": "Apple-Push",
@@ -26,9 +26,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 581467,
-   "size": 11989714,
-   "updated_at": "2026-12-10 01:15:30 UTC+8",
+   "entry_count": 582902,
+   "size": 12023145,
+   "updated_at": "2026-12-11 01:15:35 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -563,9 +563,9 @@
    "policy": "Speedtest",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 9729,
-   "size": 289476,
-   "updated_at": "2026-12-10 01:15:30 UTC+8",
+   "entry_count": 9738,
+   "size": 289785,
+   "updated_at": "2026-12-11 01:15:35 UTC+8",
    "sources": [
     "Sukka/domainset/speedtest.conf",
     "LM-Firefly/SpeedTest.list",
@@ -686,9 +686,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 116317,
-   "size": 3102634,
-   "updated_at": "2026-12-10 01:15:31 UTC+8",
+   "entry_count": 116323,
+   "size": 3102816,
+   "updated_at": "2026-12-11 01:15:36 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",
@@ -714,9 +714,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 33984,
-   "size": 974296,
-   "updated_at": "2026-12-10 01:15:31 UTC+8",
+   "entry_count": 33974,
+   "size": 974036,
+   "updated_at": "2026-12-11 01:15:36 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -761,9 +761,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 844,
-   "size": 30511,
-   "updated_at": "2026-12-09 00:39:30 UTC+8",
+   "entry_count": 866,
+   "size": 31306,
+   "updated_at": "2026-12-11 01:15:36 UTC+8",
    "sources": [
     "Sukka/ip/ai.conf"
    ]
@@ -791,9 +791,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 25861,
-   "size": 866529,
-   "updated_at": "2026-12-10 01:15:31 UTC+8",
+   "entry_count": 25858,
+   "size": 866424,
+   "updated_at": "2026-12-11 01:15:36 UTC+8",
    "sources": [
     "Sukka/ip/china_ip.conf",
     "Sukka/ip/china_ip_ipv6.conf",

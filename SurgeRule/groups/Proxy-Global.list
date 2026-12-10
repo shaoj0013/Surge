@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-10 01:15:31 UTC+8
+# UPDATED: 2026-12-11 01:15:36 UTC+8
 # NAME: Proxy-Global
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 33984
+# COUNT: 33974
 # SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list
 
 DOMAIN,1l-hit.mail.ru
@@ -789,10 +789,6 @@ DOMAIN,ntdofifreemobile-tgc.cdn.hinet.net
 DOMAIN,ntdofifreepc-tgc.cdn.hinet.net
 DOMAIN,ntdofifreetv-tgc.cdn.hinet.net
 DOMAIN,ntdofifreevcpc-tgc.cdn.hinet.net
-DOMAIN,ntp-b.nist.gov
-DOMAIN,ntp-c.colorado.edu
-DOMAIN,ntp-d.nist.gov
-DOMAIN,ntp-wwv.nist.gov
 DOMAIN,ntp.aliyun.com
 DOMAIN,ntp.tencent.com
 DOMAIN,ntp.time.nl
@@ -1316,11 +1312,7 @@ DOMAIN,updates-http.cdn-apple.com
 DOMAIN,updates-http.cdn-apple.com.akadns.net
 DOMAIN,updates.cdn-apple.com
 DOMAIN,upp.itunes.apple.com
-DOMAIN,ut1-time.colorado.edu
 DOMAIN,ut1-wwv.nist.gov
-DOMAIN,utcnist.colorado.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
 DOMAIN,uts-api.itunes.apple.com
 DOMAIN,valid.apple.com
 DOMAIN,valid.origin-apple.com.akadns.net
@@ -22248,7 +22240,6 @@ DOMAIN-SUFFIX,ntp.se
 DOMAIN-SUFFIX,ntp.t.ring.gr.jp
 DOMAIN-SUFFIX,ntp.tohoku.ac.jp
 DOMAIN-SUFFIX,ntp.tut.ac.jp
-DOMAIN-SUFFIX,ntp.ufe.cz
 DOMAIN-SUFFIX,ntp0.ring.gr.jp
 DOMAIN-SUFFIX,ntp1.jst.mfeed.ad.jp
 DOMAIN-SUFFIX,ntp1.plala.or.jp
@@ -29080,7 +29071,6 @@ DOMAIN-SUFFIX,timdir.com
 DOMAIN-SUFFIX,time-messenger.ru
 DOMAIN-SUFFIX,time.com
 DOMAIN-SUFFIX,time.gov
-DOMAIN-SUFFIX,time.nrc.ca
 DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timeinc.net
 DOMAIN-SUFFIX,timelinestoryteller.com
