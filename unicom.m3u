@@ -148,7 +148,7 @@ http://rtp5.shaoj0013.top:5140/http/10.255.126.3:8006/AHBKLIVE/00000001000000050
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/宁夏卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",宁夏卫视
 http://rtp5.shaoj0013.top:5140/http/10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000640?r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://live.fanmingming.com/tv/青海卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",青海卫视
-http://rtp5.shaoj0013.top:5140/http/10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000096?r2h-token=shaojun19810723
+http://rtp5.shaoj0013.top:5140/http/10.255.126.131:8112/AHBKLIVE/12000000000000000000000000000001?r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://live.fanmingming.com/tv/三沙卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",三沙卫视
 http://rtp5.shaoj0013.top:5140/http/10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000589?r2h-token=shaojun19810723
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/厦门卫视.png" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}" group-title="各省卫视 (高清)",厦门卫视
