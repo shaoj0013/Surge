@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 01:15:30 UTC+8
 # NAME: Microsoft
 # POLICY: Microsoft
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 968
+# COUNT: 965
 # SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -345,7 +345,6 @@ DOMAIN-SUFFIX,cn.bing.net
 DOMAIN-SUFFIX,cn.mm.bing.net
 DOMAIN-SUFFIX,codethemicrobit.com
 DOMAIN-SUFFIX,collaborate.download.prss.microsoft.com
-DOMAIN-SUFFIX,collaborateppe.download.prss.microsoft.com
 DOMAIN-SUFFIX,collector.github.com
 DOMAIN-SUFFIX,copilot-stg.com
 DOMAIN-SUFFIX,copilot.cloud.microsoft
@@ -663,7 +662,6 @@ DOMAIN-SUFFIX,msauthimages.net
 DOMAIN-SUFFIX,mschallenge2018.com
 DOMAIN-SUFFIX,mschcdn.com
 DOMAIN-SUFFIX,msdn.com
-DOMAIN-SUFFIX,msdn.download.prss.microsoft.com
 DOMAIN-SUFFIX,msdprod-ad.download.prss.microsoft.com
 DOMAIN-SUFFIX,msecnd.net
 DOMAIN-SUFFIX,msedge.net
@@ -866,7 +864,6 @@ DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
 DOMAIN-SUFFIX,storeedge.microsoft.com
 DOMAIN-SUFFIX,successwithteams.com
 DOMAIN-SUFFIX,surface.com
-DOMAIN-SUFFIX,surface.download.prss.microsoft.com
 DOMAIN-SUFFIX,surface.downloads.prss.microsoft.com
 DOMAIN-SUFFIX,svc.ms
 DOMAIN-SUFFIX,sway-cdn.com

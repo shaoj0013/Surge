@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-11 01:15:35 UTC+8
+# UPDATED: 2026-12-12 01:15:30 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9738
+# COUNT: 9740
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
 
 DOMAIN,07internet.ro
@@ -5870,6 +5870,7 @@ DOMAIN,speedtest.lon1.hivelocity.net
 DOMAIN,speedtest.longlines.com
 DOMAIN,speedtest.lorscheid-edv.de
 DOMAIN,speedtest.lrecok.net
+DOMAIN,speedtest.lsan.ca.ogital.ai
 DOMAIN,speedtest.lsvl.cooptel.ca
 DOMAIN,speedtest.lucas.company
 DOMAIN,speedtest.lumianetwork.it
@@ -7635,6 +7636,7 @@ DOMAIN,st36.speedtest.techminds.ca
 DOMAIN,st36.tele2.kz
 DOMAIN,st37.speedtest.techminds.ca
 DOMAIN,st37.tele2.kz
+DOMAIN,st38.speedtest.techminds.ca
 DOMAIN,st38.tele2.kz
 DOMAIN,st39.tele2.kz
 DOMAIN,st4.aashiweb.in
