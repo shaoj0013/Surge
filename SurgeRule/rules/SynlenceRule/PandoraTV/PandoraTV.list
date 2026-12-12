@@ -1,0 +1,12 @@
+# NAME: PandoraTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pandora TV
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,kmplayer.com
+DOMAIN-SUFFIX,pandora.tv

@@ -1,0 +1,12 @@
+# NAME: Github1s
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Github1s 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-24
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,github1s.com
+DOMAIN-SUFFIX,sourcegraph.com

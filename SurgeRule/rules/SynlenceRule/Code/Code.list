@@ -1,0 +1,11 @@
+# NAME: Code
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Code.org编程教育
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-12
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,code.org

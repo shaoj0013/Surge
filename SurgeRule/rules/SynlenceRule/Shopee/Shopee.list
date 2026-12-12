@@ -1,0 +1,32 @@
+# NAME: Shopee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Shopee 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/06/67/a406670c-f18f-d1f0-3b02-3d5fe043ec2a/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,shopee.cl
+DOMAIN-SUFFIX,shopee.cn
+DOMAIN-SUFFIX,shopee.co.id
+DOMAIN-SUFFIX,shopee.co.th
+DOMAIN-SUFFIX,shopee.com
+DOMAIN-SUFFIX,shopee.com.br
+DOMAIN-SUFFIX,shopee.com.co
+DOMAIN-SUFFIX,shopee.com.mx
+DOMAIN-SUFFIX,shopee.com.my
+DOMAIN-SUFFIX,shopee.es
+DOMAIN-SUFFIX,shopee.fr
+DOMAIN-SUFFIX,shopee.id
+DOMAIN-SUFFIX,shopee.in
+DOMAIN-SUFFIX,shopee.io
+DOMAIN-SUFFIX,shopee.ph
+DOMAIN-SUFFIX,shopee.sg
+DOMAIN-SUFFIX,shopee.tw
+DOMAIN-SUFFIX,shopee.vn
+DOMAIN-SUFFIX,shopeemobile.com
+DOMAIN-SUFFIX,shopeesz.com
+DOMAIN-SUFFIX,shp.ee

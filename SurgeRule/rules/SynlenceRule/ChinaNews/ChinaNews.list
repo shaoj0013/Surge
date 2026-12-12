@@ -1,0 +1,20 @@
+# NAME: ChinaNews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国新闻网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/ec/31/03ec3106-cbd0-22f5-8988-c0033f5d1c27/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,chinanews.com
+DOMAIN-SUFFIX,chinanews.com.cn
+DOMAIN-SUFFIX,chinaqw.com
+DOMAIN-SUFFIX,cns.com.cn
+DOMAIN-SUFFIX,cnsimg.net
+DOMAIN-SUFFIX,ecns.cn
+DOMAIN-SUFFIX,inewsweek.cn
+DOMAIN-SUFFIX,jwview.com
+DOMAIN-SUFFIX,xinmeng.info

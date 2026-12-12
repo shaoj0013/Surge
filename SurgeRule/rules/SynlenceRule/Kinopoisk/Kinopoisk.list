@@ -1,0 +1,16 @@
+# NAME: Kinopoisk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kinopoisk 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-19
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN,kp-config-smart-tv.akamaized.net
+DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
+DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net
+DOMAIN-SUFFIX,kinopoisk.ru
+DOMAIN-SUFFIX,kp.yandex.net

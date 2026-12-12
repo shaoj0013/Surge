@@ -1,0 +1,20 @@
+# NAME: ZhongYuanYiShang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中元易尚
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,bjesound.com
+DOMAIN-SUFFIX,earlymen.com.cn
+DOMAIN-SUFFIX,esound.cn
+DOMAIN-SUFFIX,esound.net.cn
+DOMAIN-SUFFIX,esound.vip
+DOMAIN-SUFFIX,flymodem.cn
+DOMAIN-SUFFIX,flymodem.com.cn
+DOMAIN-SUFFIX,flymodem.net
+DOMAIN-SUFFIX,iotboss.cn
+DOMAIN-SUFFIX,早行客.com

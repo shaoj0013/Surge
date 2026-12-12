@@ -1,0 +1,11 @@
+# NAME: Svp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SVP视频增强
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,svp-team.com

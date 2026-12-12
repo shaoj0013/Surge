@@ -1,0 +1,11 @@
+# NAME: Vgtime
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: VGTime游戏资讯
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,vgtime.com

@@ -1,0 +1,12 @@
+# NAME: Ceno
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Ceno 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-28
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ceno.app
+DOMAIN-SUFFIX,censorship.no

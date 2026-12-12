@@ -1,0 +1,59 @@
+# NAME: Samsung
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 三星
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/f6/66/8cf666c6-5b5c-b638-e1b3-e69736269b00/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 48
+# TOTAL: 48
+# SOURCES: acl4ssr, dlc, fork
+
+DOMAIN-SUFFIX,aibixby.com.cn
+DOMAIN-SUFFIX,anrdoezrs.net
+DOMAIN-SUFFIX,aspserver.cn
+DOMAIN-SUFFIX,bixbyai.cn
+DOMAIN-SUFFIX,bixbydevelopers.cn
+DOMAIN-SUFFIX,bixbyllm.com.cn
+DOMAIN-SUFFIX,cloudpifarms.cn
+DOMAIN-SUFFIX,coapciserver.cn
+DOMAIN-SUFFIX,cspserver.cn
+DOMAIN-SUFFIX,galaxyappstore.com
+DOMAIN-SUFFIX,galaxyclub.cn
+DOMAIN-SUFFIX,galaxymobile.jp
+DOMAIN-SUFFIX,game-platform.net
+DOMAIN-SUFFIX,knoxemm.com
+DOMAIN-SUFFIX,mdc-dev.cn
+DOMAIN-SUFFIX,mdc-prd.cn
+DOMAIN-SUFFIX,mdc-stg.cn
+DOMAIN-SUFFIX,ospserver.net
+DOMAIN-SUFFIX,samsung
+DOMAIN-SUFFIX,samsung.com
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsungadhub.com
+DOMAIN-SUFFIX,samsungads.com
+DOMAIN-SUFFIX,samsungapps.com
+DOMAIN-SUFFIX,samsungcloud.com
+DOMAIN-SUFFIX,samsungcloudcn.com
+DOMAIN-SUFFIX,samsungconsent.com
+DOMAIN-SUFFIX,samsungdm.com
+DOMAIN-SUFFIX,samsungeshop.com.cn
+DOMAIN-SUFFIX,samsunggalaxyfriends.com
+DOMAIN-SUFFIX,samsunghealth.com
+DOMAIN-SUFFIX,samsunghealthcn.com
+DOMAIN-SUFFIX,samsungiotcloud.com
+DOMAIN-SUFFIX,samsungiots.com
+DOMAIN-SUFFIX,samsungknox.com
+DOMAIN-SUFFIX,samsungosp.com
+DOMAIN-SUFFIX,samsungqbe.com
+DOMAIN-SUFFIX,samsungrs.com
+DOMAIN-SUFFIX,secb2b.com.cn
+DOMAIN-SUFFIX,smartthings.com
+DOMAIN-SUFFIX,smartthingstlm.cn
+DOMAIN-SUFFIX,srcbeijing.com
+DOMAIN-SUFFIX,srcgsre.com
+DOMAIN-SUFFIX,sreminder.cn
+DOMAIN-SUFFIX,stadmin.cn
+DOMAIN-SUFFIX,streleng.cn
+DOMAIN-SUFFIX,xn--cg4bki
+DOMAIN-SUFFIX,yogiio.cn

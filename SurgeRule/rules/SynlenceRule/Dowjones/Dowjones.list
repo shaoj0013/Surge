@@ -1,0 +1,15 @@
+# NAME: Dowjones
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 道琼斯
+# ICON: https://www.google.com/s2/favicons?domain_url=djreprints.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-01-30
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,djreprints.com
+DOMAIN-SUFFIX,dowjones.com
+DOMAIN-SUFFIX,dowjones.io
+DOMAIN-SUFFIX,dowjoneson.com

@@ -1,0 +1,19 @@
+# NAME: Le
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Le 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-10
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,leautolink.com
+DOMAIN-SUFFIX,lecloud.com
+DOMAIN-SUFFIX,lecloudapi.com
+DOMAIN-SUFFIX,lemall.com
+DOMAIN-SUFFIX,leso.cn
+DOMAIN-SUFFIX,letv.com
+DOMAIN-SUFFIX,letvcdn.com
+DOMAIN-SUFFIX,letvimg.com

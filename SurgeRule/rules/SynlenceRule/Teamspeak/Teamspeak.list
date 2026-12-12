@@ -1,0 +1,13 @@
+# NAME: Teamspeak
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TeamSpeak语音通讯
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-05-19
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,myteamspeak.com
+DOMAIN-SUFFIX,teamspeak-services.com
+DOMAIN-SUFFIX,teamspeak.com

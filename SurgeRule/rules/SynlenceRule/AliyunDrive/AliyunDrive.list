@@ -1,0 +1,17 @@
+# NAME: AliyunDrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 阿里云盘
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/42/be/6442bec3-b376-cf6c-018a-7cefb9506c9a/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-08-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,alicloudccp.com
+DOMAIN-SUFFIX,alipan.com
+DOMAIN-SUFFIX,aliyundrive.cloud
+DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,aliyundrive.net
+DOMAIN-SUFFIX,yunpan.aliyun.com

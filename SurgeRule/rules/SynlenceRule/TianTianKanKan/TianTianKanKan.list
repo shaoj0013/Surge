@@ -1,0 +1,15 @@
+# NAME: TianTianKanKan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 天天看看
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/f0/58/59/f0585930-0b65-0c3f-e6b1-3b15dd7916b4/AppIcon_Main-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,ibangtiao.com
+DOMAIN-SUFFIX,kankanpro.cn
+DOMAIN-SUFFIX,kkstudy.cn
+DOMAIN-SUFFIX,taogepian.com

@@ -1,0 +1,14 @@
+# NAME: Maocloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 猫云
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/f9/b4/f2f9b431-bf24-8412-6898-ed1e4f593357/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,maoyun.com
+DOMAIN-SUFFIX,maoyuncloud.cn
+DOMAIN-SUFFIX,maoyuncloud.com

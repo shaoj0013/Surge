@@ -1,0 +1,18 @@
+# NAME: BytedanceAi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 原 BytedanceAi!cn（DLC @cn 属性分类）
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/a3/ef/eea3efca-bf5c-fe5f-aa79-089d8ba72390/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-10
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cici.com
+DOMAIN-SUFFIX,ciciai.com
+DOMAIN-SUFFIX,ciciaicdn.com
+DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,marscode.com
+DOMAIN-SUFFIX,trae.ai

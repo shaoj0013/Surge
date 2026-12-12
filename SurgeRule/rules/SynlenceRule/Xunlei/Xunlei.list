@@ -1,0 +1,49 @@
+# NAME: Xunlei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 迅雷
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/9a/df/279adf7a-b880-66f8-b4d2-992498644eff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 35
+# PROCESS-NAME: 2
+# TOTAL: 37
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,00cdn.com
+DOMAIN-SUFFIX,155.com
+DOMAIN-SUFFIX,2sonar.com
+DOMAIN-SUFFIX,88cdn.com
+DOMAIN-SUFFIX,8uri.cn
+DOMAIN-SUFFIX,falconalliance.cn
+DOMAIN-SUFFIX,fontong.com
+DOMAIN-SUFFIX,geilijiasu.com
+DOMAIN-SUFFIX,geilijiasu.net
+DOMAIN-SUFFIX,gigaget.com
+DOMAIN-SUFFIX,guangyacdn.com
+DOMAIN-SUFFIX,guangyapan.com
+DOMAIN-SUFFIX,kanimg.com
+DOMAIN-SUFFIX,kankan.com
+DOMAIN-SUFFIX,kuaipan.cn
+DOMAIN-SUFFIX,n0808.com
+DOMAIN-SUFFIX,neoimaging.cn
+DOMAIN-SUFFIX,newvr.com
+DOMAIN-SUFFIX,p2cdn.com
+DOMAIN-SUFFIX,sandai.net
+DOMAIN-SUFFIX,sjzhushou.com
+DOMAIN-SUFFIX,szxlxzb.com
+DOMAIN-SUFFIX,thundercdn.com
+DOMAIN-SUFFIX,thunderurl.com
+DOMAIN-SUFFIX,xbase.cloud
+DOMAIN-SUFFIX,xbase.xyz
+DOMAIN-SUFFIX,xcloudbase.com
+DOMAIN-SUFFIX,xlisp.net
+DOMAIN-SUFFIX,xlpan.com
+DOMAIN-SUFFIX,xlyouxi.net
+DOMAIN-SUFFIX,xunlei.cn
+DOMAIN-SUFFIX,xunlei.com
+DOMAIN-SUFFIX,xunlei.net
+DOMAIN-SUFFIX,xycdn.com
+DOMAIN-SUFFIX,xycloud.com
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe

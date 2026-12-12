@@ -1,0 +1,15 @@
+# NAME: Imperialcollege
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 帝国理工
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-22
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN,imperial.insendi.com
+DOMAIN-SUFFIX,ic.ac.uk
+DOMAIN-SUFFIX,imperial.ac.uk
+DOMAIN-SUFFIX,imperialbusiness.school

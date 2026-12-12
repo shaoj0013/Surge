@@ -1,0 +1,14 @@
+# NAME: Bangumi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bangumi番组
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/64/59/51/6459514d-acd4-ea09-e76b-7d8d46711f85/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-06
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,bangumi.tv
+DOMAIN-SUFFIX,bgm.tv
+DOMAIN-SUFFIX,chii.in

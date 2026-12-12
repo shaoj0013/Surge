@@ -1,0 +1,12 @@
+# NAME: Books
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 博客来
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-04-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,book.com.tw
+DOMAIN-SUFFIX,books.com.tw

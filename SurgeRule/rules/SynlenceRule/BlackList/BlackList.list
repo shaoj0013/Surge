@@ -1,0 +1,16 @@
+# NAME: BlackList
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: BlackList 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-12-01
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+# SOURCES: handmade
+
+DOMAIN,taboola.com
+DOMAIN-SUFFIX,adnxs.com
+DOMAIN-SUFFIX,criteo.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,googlesyndication.com

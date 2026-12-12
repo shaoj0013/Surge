@@ -1,0 +1,13 @@
+# NAME: SurugaYa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 駿河屋
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/78/a9/5278a9c4-e3f7-943b-a9af-66f03c07b531/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-07-28
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,suruga-ya.com
+DOMAIN-SUFFIX,suruga-ya.jp

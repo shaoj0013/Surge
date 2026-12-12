@@ -1,0 +1,16 @@
+# NAME: ChuangKeTie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 创客贴
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/63/9f/72639fc7-01ed-bd97-87c4-216da96507b4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,byfan.cn
+DOMAIN-SUFFIX,chuangkit.com
+DOMAIN-SUFFIX,ckt.cn
+DOMAIN-SUFFIX,huoziyin.cn
+DOMAIN-SUFFIX,huoziyin.com

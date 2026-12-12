@@ -1,0 +1,16 @@
+# NAME: Zhubajie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 猪八戒
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/c8/08/1cc80842-88b5-4eb8-6631-399de6af8b96/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-26
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,tianpeng.com
+DOMAIN-SUFFIX,zbj.com
+DOMAIN-SUFFIX,zbjdev.com
+DOMAIN-SUFFIX,zbjimg.com
+DOMAIN-SUFFIX,zhubajie.com

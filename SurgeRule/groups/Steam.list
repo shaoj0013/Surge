@@ -1,36 +1,20 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Steam
 # POLICY: Steam
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 86
-# SOURCES: LM-Firefly/Game/Steam.list, Repcz/Rules/Steam.list, dler-io/Steam.list, ACL4SSR/Steam.list, v2fly/steam.list
+# COUNT: 69
+# SOURCES: LM-Firefly/Game/Steam.list, Repcz/Rules/Steam.list, dler-io/Steam.list, ACL4SSR/Steam.list, v2fly/steam.list, SynlenceRule/Steam/Steam.list
 
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
-DOMAIN,alibaba.cdn.steampipe.steamcontent.com
-DOMAIN,f3b7q2p3.ssl.hwcdn.net
 DOMAIN,lv.queniujq.cn
-DOMAIN,steambroadcast.akamaized.net
-DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN,steamcloudsweden.blob.core.windows.net
-DOMAIN,steamcommunity-a.akamaihd.net
 DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net
-DOMAIN,steammobile.akamaized.net
-DOMAIN,steampipe-kr.akamaized.net
-DOMAIN,steampipe-partner.akamaized.net
-DOMAIN,steampipe.akamaized.net
-DOMAIN,steamstore-a.akamaihd.net
 DOMAIN,steamugcquincy.blob.core.windows.net
-DOMAIN,steamusercontent-a.akamaihd.net
-DOMAIN,steamuserimages-a.akamaihd.net
-DOMAIN,steamvideo-a.akamaihd.net
 DOMAIN,xz.pphimalayanrt.com
 DOMAIN-KEYWORD,steambroadcast
 DOMAIN-KEYWORD,steamstore
 DOMAIN-KEYWORD,steamuserimages
-DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
-DOMAIN-SUFFIX,cdn-qc.content.steamchina.com
-DOMAIN-SUFFIX,cdn-ws.content.steamchina.com
 DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,csgo.com.cn
 DOMAIN-SUFFIX,csgo.wmsj.cn
@@ -75,7 +59,6 @@ DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampipe-partner.akamaized.net
 DOMAIN-SUFFIX,steampipe.akamaized.net
-DOMAIN-SUFFIX,steampipe.steamcontent.tnkjmec.com
 DOMAIN-SUFFIX,steampowered.com
 DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,steamserver.net

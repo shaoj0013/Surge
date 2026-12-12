@@ -1,0 +1,20 @@
+# NAME: Dlsite
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dlsite 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-03-03
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,chobit.cc
+DOMAIN-SUFFIX,ci-en.jp
+DOMAIN-SUFFIX,ci-en.net
+DOMAIN-SUFFIX,dlaf.jp
+DOMAIN-SUFFIX,dlsite.com
+DOMAIN-SUFFIX,dlsite.com.tw
+DOMAIN-SUFFIX,dlsite.jp
+DOMAIN-SUFFIX,dlsitestudio.com
+DOMAIN-SUFFIX,nijiyome.jp
+DOMAIN-SUFFIX,triokini.com

@@ -1,0 +1,16 @@
+# NAME: Lianjia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 链家
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/a1/f2/dca1f239-9929-0b2c-822f-eafd51b624eb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-12
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,beckyroom.com
+DOMAIN-SUFFIX,bkzhibo.com
+DOMAIN-SUFFIX,ke.com
+DOMAIN-SUFFIX,lianjia.com
+DOMAIN-SUFFIX,ljcdn.com

@@ -1,0 +1,15 @@
+# NAME: Windsurf
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Windsurf AI 编程
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/cc/b0/63ccb030-d920-3a2d-4c02-c67ffd496884/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-07
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,windsurf.build
+DOMAIN-SUFFIX,windsurf.com

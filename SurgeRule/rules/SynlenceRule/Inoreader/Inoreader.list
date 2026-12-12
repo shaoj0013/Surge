@@ -1,0 +1,12 @@
+# NAME: Inoreader
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Inoreader阅读器
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/78/8c/86/788c86d1-c834-7062-5f9d-12146a6ead55/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,inoreader.com

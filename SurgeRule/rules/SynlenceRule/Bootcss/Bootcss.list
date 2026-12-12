@@ -1,0 +1,14 @@
+# NAME: Bootcss
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Bootcdn（内容相同，仅保留 Bootcss）
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-10-20
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,bootcdn.cn
+DOMAIN-SUFFIX,bootcdn.net
+DOMAIN-SUFFIX,bootcss.com
+DOMAIN-SUFFIX,phpcomposer.com

@@ -1,0 +1,16 @@
+# NAME: LvMiLianChuang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 绿米联创
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,aqara.cn
+DOMAIN-SUFFIX,aqara.com
+DOMAIN-SUFFIX,aqara.com.cn
+DOMAIN-SUFFIX,lumiunited.cn
+DOMAIN-SUFFIX,lumiunited.com
+DOMAIN-SUFFIX,lumiunited.com.cn

@@ -1,0 +1,15 @@
+# NAME: Remnawave
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Remnawave 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-15
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,docs.rw
+DOMAIN-SUFFIX,log.rw
+DOMAIN-SUFFIX,remna.dev
+DOMAIN-SUFFIX,remna.st
+DOMAIN-SUFFIX,try.rw

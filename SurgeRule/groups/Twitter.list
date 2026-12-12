@@ -1,16 +1,15 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Twitter
 # POLICY: Twitter
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 32
-# SOURCES: Repcz/Rules/Twitter.list, LM-Firefly/PROXY/Twitter.list, ACL4SSR/Twitter.list, v2fly/twitter.list, v2fly/x.list
+# COUNT: 31
+# SOURCES: Repcz/Rules/Twitter.list, LM-Firefly/PROXY/Twitter.list, ACL4SSR/Twitter.list, v2fly/twitter.list, v2fly/x.list, SynlenceRule/Twitter/Twitter.list
 
 DOMAIN-KEYWORD,twitter
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,grok.x.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,periscope.tv

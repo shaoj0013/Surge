@@ -1,0 +1,27 @@
+# NAME: Insider
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Insider商业
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/12/29/f01229cb-d5f5-74d9-996c-f53c8f54e70f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-27
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,businessinsider.co.za
+DOMAIN-SUFFIX,businessinsider.com
+DOMAIN-SUFFIX,businessinsider.com.au
+DOMAIN-SUFFIX,businessinsider.com.pl
+DOMAIN-SUFFIX,businessinsider.de
+DOMAIN-SUFFIX,businessinsider.es
+DOMAIN-SUFFIX,businessinsider.fr
+DOMAIN-SUFFIX,businessinsider.in
+DOMAIN-SUFFIX,businessinsider.jp
+DOMAIN-SUFFIX,businessinsider.mx
+DOMAIN-SUFFIX,businessinsider.my
+DOMAIN-SUFFIX,businessinsider.nl
+DOMAIN-SUFFIX,businessinsider.sg
+DOMAIN-SUFFIX,insider-intelligence.com
+DOMAIN-SUFFIX,insider.com
+DOMAIN-SUFFIX,insiderintelligence.com

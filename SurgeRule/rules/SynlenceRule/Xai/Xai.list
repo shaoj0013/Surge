@@ -1,0 +1,15 @@
+# NAME: Xai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Xai 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-08
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai

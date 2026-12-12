@@ -1,0 +1,19 @@
+# NAME: HashiCorp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: HashiCorp 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/4d/68/384d681e-cf72-e4aa-1cf4-c0c28a60c3d7/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,consul.io
+DOMAIN-SUFFIX,hashicorp.com
+DOMAIN-SUFFIX,nomadproject.io
+DOMAIN-SUFFIX,packer.io
+DOMAIN-SUFFIX,terraform.io
+DOMAIN-SUFFIX,vagrantcloud.com
+DOMAIN-SUFFIX,vagrantup.com
+DOMAIN-SUFFIX,vaultproject.io

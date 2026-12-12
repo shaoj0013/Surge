@@ -1,0 +1,12 @@
+# NAME: Kubakuba
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kubakuba 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-12-06
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kubakuba.global
+DOMAIN-SUFFIX,kubakuba1996.com

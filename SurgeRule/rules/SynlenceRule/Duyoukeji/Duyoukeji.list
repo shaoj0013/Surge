@@ -1,0 +1,14 @@
+# NAME: Duyoukeji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Duyoukeji 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: lmfirefly
+
+DOMAIN-SUFFIX,antpcdn.com
+DOMAIN-SUFFIX,dyp365.com
+DOMAIN-SUFFIX,pan-ics.com
+DOMAIN-SUFFIX,wangpan.com

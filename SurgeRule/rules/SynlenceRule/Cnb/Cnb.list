@@ -1,0 +1,12 @@
+# NAME: Cnb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CNB代码托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cnb.cool
+DOMAIN-SUFFIX,cnb.space

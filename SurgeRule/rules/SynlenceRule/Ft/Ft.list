@@ -1,0 +1,33 @@
+# NAME: Ft
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 金融时报
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/82/0d/79820d6c-9313-1572-2b15-1297981b932f/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,agendaweek.com
+DOMAIN-SUFFIX,excedo.com
+DOMAIN-SUFFIX,exec-appointments.com
+DOMAIN-SUFFIX,fdiintelligence.com
+DOMAIN-SUFFIX,financialadvisoriq.com
+DOMAIN-SUFFIX,ft.com
+DOMAIN-SUFFIX,ftadviser.com
+DOMAIN-SUFFIX,ftchinese.com
+DOMAIN-SUFFIX,ftiecla.com
+DOMAIN-SUFFIX,fundfire.com
+DOMAIN-SUFFIX,gisplanning.com
+DOMAIN-SUFFIX,globalriskregulator.com
+DOMAIN-SUFFIX,ignites.com
+DOMAIN-SUFFIX,ignitesasia.com
+DOMAIN-SUFFIX,igniteseurope.com
+DOMAIN-SUFFIX,investorschronicle.co.uk
+DOMAIN-SUFFIX,mandatewire.com
+DOMAIN-SUFFIX,pensions-expert.com
+DOMAIN-SUFFIX,pwmnet.com
+DOMAIN-SUFFIX,thebanker.com
+DOMAIN-SUFFIX,thebankerdatabase.com
+DOMAIN-SUFFIX,thenextweb.com

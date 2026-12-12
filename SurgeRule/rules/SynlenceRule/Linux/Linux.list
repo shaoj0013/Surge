@@ -1,0 +1,12 @@
+# NAME: Linux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Linux操作系统
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/b7/6d/85b76d12-f894-1f10-a82f-d30b353c223d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,linux.org

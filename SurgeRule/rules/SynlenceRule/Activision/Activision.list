@@ -1,0 +1,31 @@
+# NAME: Activision
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Activision 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-11
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,activision.com
+DOMAIN-SUFFIX,callofduty.com
+DOMAIN-SUFFIX,callofdutyendowment.com
+DOMAIN-SUFFIX,callofdutyendowment.org
+DOMAIN-SUFFIX,callofdutyleague.com
+DOMAIN-SUFFIX,callofdutymobile.com
+DOMAIN-SUFFIX,crashbandicoot.com
+DOMAIN-SUFFIX,demonware.net
+DOMAIN-SUFFIX,highmoonstudios.com
+DOMAIN-SUFFIX,infinityward.com
+DOMAIN-SUFFIX,ravensoftware.com
+DOMAIN-SUFFIX,sekirothegame.com
+DOMAIN-SUFFIX,sierragames.com
+DOMAIN-SUFFIX,skylanders.com
+DOMAIN-SUFFIX,sledgehammergames.com
+DOMAIN-SUFFIX,solidstate.com
+DOMAIN-SUFFIX,spyrothedragon.com
+DOMAIN-SUFFIX,tonyhawk.com
+DOMAIN-SUFFIX,tonyhawkthegame.com
+DOMAIN-SUFFIX,treyarch.com
+DOMAIN-SUFFIX,worldseriesofwarzone.com

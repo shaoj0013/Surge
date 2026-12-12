@@ -1,0 +1,14 @@
+# NAME: Escapefromtarkov
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 逃离塔科夫
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/21/e2/1721e204-6091-dadf-8ea8-ada005592527/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-24
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,eft-store.com
+DOMAIN-SUFFIX,escapefromtarkov.com
+DOMAIN-SUFFIX,tarkov.com

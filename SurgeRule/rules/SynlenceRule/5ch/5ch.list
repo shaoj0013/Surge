@@ -1,0 +1,13 @@
+# NAME: 5ch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 5ch 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-19
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,2ch.net
+DOMAIN-SUFFIX,5ch.io
+DOMAIN-SUFFIX,5ch.net

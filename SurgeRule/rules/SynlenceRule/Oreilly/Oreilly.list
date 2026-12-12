@@ -1,0 +1,17 @@
+# NAME: Oreilly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: O'Reilly
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/31/92/16319267-aabf-11ff-59db-f205518cf53c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,oreil.ly
+DOMAIN-SUFFIX,oreilly.com
+DOMAIN-SUFFIX,oreilly.com.cn
+DOMAIN-SUFFIX,oreilly.review
+DOMAIN-SUFFIX,oreillystatic.com
+DOMAIN-SUFFIX,orl.ly

@@ -1,0 +1,20 @@
+# NAME: Changyou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 畅游
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/f0/74/f5f074ca-8218-fc29-0795-7f009b4b2263/AppIcon-2-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-18
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,17173.com
+DOMAIN-SUFFIX,17173cdn.com
+DOMAIN-SUFFIX,1y.com
+DOMAIN-SUFFIX,1ycdn.com
+DOMAIN-SUFFIX,changyou.com
+DOMAIN-SUFFIX,cy.com
+DOMAIN-SUFFIX,playcool.com
+DOMAIN-SUFFIX,yeyou.com
+DOMAIN-SUFFIX,yeyoucdn.com

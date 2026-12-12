@@ -1,0 +1,44 @@
+# NAME: LastFM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Last.fm
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/cc/be/0eccbedb-8b20-bb90-92d6-055cce747b73/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 29
+# TOTAL: 32
+# SOURCES: dlc, fork
+
+DOMAIN,last.us11.list-manage.com
+DOMAIN,lastfm-img.freetls.fastly.net
+DOMAIN,lastfm-img2.akamaized.net
+DOMAIN-SUFFIX,audioscrobbler.com
+DOMAIN-SUFFIX,bbfc1.tk
+DOMAIN-SUFFIX,bc9oa.tk
+DOMAIN-SUFFIX,bvuno.tk
+DOMAIN-SUFFIX,cqyos.tk
+DOMAIN-SUFFIX,fuckyeahtfx.com
+DOMAIN-SUFFIX,halkz.tk
+DOMAIN-SUFFIX,itnnl.tk
+DOMAIN-SUFFIX,jdw1v.tk
+DOMAIN-SUFFIX,kn5ak.tk
+DOMAIN-SUFFIX,kwcnn.tk
+DOMAIN-SUFFIX,last.fm
+DOMAIN-SUFFIX,lastfm.cn
+DOMAIN-SUFFIX,lastfm.de
+DOMAIN-SUFFIX,lastfm.es
+DOMAIN-SUFFIX,lastfm.eu
+DOMAIN-SUFFIX,lastfm.freetls.fastly.net
+DOMAIN-SUFFIX,lastfm.ph
+DOMAIN-SUFFIX,lastfm.pl
+DOMAIN-SUFFIX,lastfm.ru
+DOMAIN-SUFFIX,lastfmpresents.com
+DOMAIN-SUFFIX,mwrel.tk
+DOMAIN-SUFFIX,oilofhaemony.com
+DOMAIN-SUFFIX,ouchmonkey.com
+DOMAIN-SUFFIX,pqqx2.tk
+DOMAIN-SUFFIX,rfnva.tk
+DOMAIN-SUFFIX,rmohl.tk
+DOMAIN-SUFFIX,tnjqk.tk
+DOMAIN-SUFFIX,wznka.tk

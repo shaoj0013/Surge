@@ -1,0 +1,104 @@
+# NAME: Naver
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Naver 相关域名与 IP规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b0/35/3f/b0353ff6-40e4-cce1-ec5f-106b0ee516ea/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 51
+# IP-CIDR: 32
+# IP-CIDR6: 1
+# PROCESS-NAME: 1
+# USER-AGENT: 1
+# TOTAL: 88
+# SOURCES: dlc, fork
+
+DOMAIN,d17lx9ucc6k9fc.cloudfront.net
+DOMAIN,d3c7rimkq79yfu.cloudfront.net
+DOMAIN-SUFFIX,band.us
+DOMAIN-SUFFIX,chocotv.com.tw
+DOMAIN-SUFFIX,clova.ai
+DOMAIN-SUFFIX,gcld-line.com
+DOMAIN-SUFFIX,grafolio.com
+DOMAIN-SUFFIX,lin.ee
+DOMAIN-SUFFIX,line-apps-beta.com
+DOMAIN-SUFFIX,line-apps-rc.com
+DOMAIN-SUFFIX,line-apps.com
+DOMAIN-SUFFIX,line-beta.me
+DOMAIN-SUFFIX,line-cdn.net
+DOMAIN-SUFFIX,line-scdn.net
+DOMAIN-SUFFIX,line.biz
+DOMAIN-SUFFIX,line.me
+DOMAIN-SUFFIX,linecorp.com
+DOMAIN-SUFFIX,linefriends.com
+DOMAIN-SUFFIX,linefriends.com.tw
+DOMAIN-SUFFIX,linegame.jp
+DOMAIN-SUFFIX,linemobile.com
+DOMAIN-SUFFIX,linemyshop.com
+DOMAIN-SUFFIX,lineshoppingseller.com
+DOMAIN-SUFFIX,linetv.tw
+DOMAIN-SUFFIX,modoo.at
+DOMAIN-SUFFIX,naver.com
+DOMAIN-SUFFIX,naver.com.akadns.net
+DOMAIN-SUFFIX,naver.jp
+DOMAIN-SUFFIX,naver.me
+DOMAIN-SUFFIX,naver.net
+DOMAIN-SUFFIX,naverads.com
+DOMAIN-SUFFIX,naverads.com.akadns.net
+DOMAIN-SUFFIX,navercloudcorp.com
+DOMAIN-SUFFIX,navercorp.com
+DOMAIN-SUFFIX,naverfincorp.com
+DOMAIN-SUFFIX,naverlabs.com
+DOMAIN-SUFFIX,naverncp.com
+DOMAIN-SUFFIX,ncloud.com
+DOMAIN-SUFFIX,nheos.com
+DOMAIN-SUFFIX,nhncorp.jp
+DOMAIN-SUFFIX,plug.game
+DOMAIN-SUFFIX,prismlive.com
+DOMAIN-SUFFIX,pstatic.net
+DOMAIN-SUFFIX,smartmediarep.com
+DOMAIN-SUFFIX,snow.me
+DOMAIN-SUFFIX,snowcorp.com
+DOMAIN-SUFFIX,studiolico.com
+DOMAIN-SUFFIX,studioncorp.com
+DOMAIN-SUFFIX,vday.io
+DOMAIN-SUFFIX,wattpad.com
+DOMAIN-SUFFIX,webtoons.com
+DOMAIN-SUFFIX,webtoonscorp.com
+DOMAIN-SUFFIX,worksmobile.com
+IP-CIDR,101.101.160.0/20,no-resolve
+IP-CIDR,103.2.28.0/24,no-resolve
+IP-CIDR,103.2.30.0/23,no-resolve
+IP-CIDR,103.6.172.0/24,no-resolve
+IP-CIDR,103.6.174.0/23,no-resolve
+IP-CIDR,106.10.32.0/19,no-resolve
+IP-CIDR,110.165.16.0/20,no-resolve
+IP-CIDR,110.234.236.0/22,no-resolve
+IP-CIDR,110.234.240.0/22,no-resolve
+IP-CIDR,110.234.244.0/24,no-resolve
+IP-CIDR,110.234.246.0/23,no-resolve
+IP-CIDR,110.234.248.0/21,no-resolve
+IP-CIDR,110.234.64.0/18,no-resolve
+IP-CIDR,110.93.144.0/20,no-resolve
+IP-CIDR,111.91.128.0/20,no-resolve
+IP-CIDR,114.111.32.0/20,no-resolve
+IP-CIDR,119.235.224.0/24,no-resolve
+IP-CIDR,119.235.232.0/24,no-resolve
+IP-CIDR,119.235.235.0/24,no-resolve
+IP-CIDR,119.235.236.0/23,no-resolve
+IP-CIDR,125.209.192.0/18,no-resolve
+IP-CIDR,125.6.190.0/24,no-resolve
+IP-CIDR,147.92.128.0/17,no-resolve
+IP-CIDR,175.158.0.0/19,no-resolve
+IP-CIDR,203.104.103.0/24,no-resolve
+IP-CIDR,203.104.128.0/20,no-resolve
+IP-CIDR,203.104.144.0/21,no-resolve
+IP-CIDR,203.104.152.0/22,no-resolve
+IP-CIDR,203.104.156.0/23,no-resolve
+IP-CIDR,203.104.158.0/24,no-resolve
+IP-CIDR,203.174.66.64/26,no-resolve
+IP-CIDR,203.174.77.0/24,no-resolve
+IP-CIDR6,2400:dcc0::/32,no-resolve
+PROCESS-NAME,com.linecorp.linetv
+USER-AGENT,LINE%20TV*

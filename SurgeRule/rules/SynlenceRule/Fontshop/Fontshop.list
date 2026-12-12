@@ -1,0 +1,15 @@
+# NAME: Fontshop
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: FontShop字体
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-25
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN,fontshop-prod-responsive-images.s3.amazonaws.com
+DOMAIN-SUFFIX,fontbook.com
+DOMAIN-SUFFIX,fontshop.com
+DOMAIN-SUFFIX,fstopimages.com

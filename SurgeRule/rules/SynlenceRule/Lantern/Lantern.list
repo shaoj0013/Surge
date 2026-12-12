@@ -1,0 +1,12 @@
+# NAME: Lantern
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Lantern 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-01-12
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,getlantern.org
+DOMAIN-SUFFIX,lantern.io

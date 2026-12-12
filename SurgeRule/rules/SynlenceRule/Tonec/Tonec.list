@@ -1,0 +1,14 @@
+# NAME: Tonec
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: IDM下载器
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/b2/15/6db2155d-7d1c-b484-8d97-e6328ca24d37/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-11-03
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,internetdownloadmanager.com
+DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,tonec.com

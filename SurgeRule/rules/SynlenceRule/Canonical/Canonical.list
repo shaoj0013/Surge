@@ -1,0 +1,22 @@
+# NAME: Canonical
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Canonical 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-20
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,canonical.com
+DOMAIN-SUFFIX,launchpad.net
+DOMAIN-SUFFIX,launchpadcontent.net
+DOMAIN-SUFFIX,launchpadlibrarian.com
+DOMAIN-SUFFIX,launchpadlibrarian.net
+DOMAIN-SUFFIX,launchpadlibrarian.org
+DOMAIN-SUFFIX,snapcraft.io
+DOMAIN-SUFFIX,snapstore.io
+DOMAIN-SUFFIX,ubuntu-touch.io
+DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,ubuntu.net
+DOMAIN-SUFFIX,ubuntuforums.org

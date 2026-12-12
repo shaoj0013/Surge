@@ -1,0 +1,20 @@
+# NAME: CHT
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中华电信 HiNet 与 Litv 合集
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/4e/a0/c04ea0f6-2914-d548-e95f-ffc5e5cd2784/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,cht.com.tw
+DOMAIN-SUFFIX,chtf.org.tw
+DOMAIN-SUFFIX,emome.net
+DOMAIN-SUFFIX,gtlsca.nat.gov.tw
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,litv.tv
+DOMAIN-SUFFIX,litvfreepc.akamaized.net
+DOMAIN-SUFFIX,ofiii.com
+DOMAIN-SUFFIX,xuite.net

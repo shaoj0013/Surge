@@ -1,0 +1,16 @@
+# NAME: TaiWanGood
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 台湾好
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple71/v4/58/99/87/589987df-8d5d-0993-bc52-80a010b914ed/mzl.gfeghblm.jpg/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork, lmfirefly
+
+DOMAIN,hamifans.emome.net
+DOMAIN-SUFFIX,skyking.com.tw
+USER-AGENT,TaiwanGood*

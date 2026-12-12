@@ -1,0 +1,12 @@
+# NAME: Chegg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Chegg学习平台
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-07-25
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,chegg.com
+DOMAIN-SUFFIX,cheggcdn.com

@@ -1,0 +1,14 @@
+# NAME: Dlercloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dlercloud 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-02-05
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,dlercloud.com
+DOMAIN-SUFFIX,dlercloud.me
+DOMAIN-SUFFIX,dlercloud.org
+DOMAIN-SUFFIX,dleris.best

@@ -1,0 +1,20 @@
+# NAME: Notion
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Notion 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/7a/30/ee7a3009-f3d6-3574-0f65-3580c3bb5c46/AppIconProd-0-0-1x_U007epad-0-0-0-1-0-0-P3-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 7
+# TOTAL: 8
+# SOURCES: dlc, fork
+
+DOMAIN,http-inputs-notion.splunkcloud.com
+DOMAIN-SUFFIX,notion-static.com
+DOMAIN-SUFFIX,notion-status.com
+DOMAIN-SUFFIX,notion.com
+DOMAIN-SUFFIX,notion.new
+DOMAIN-SUFFIX,notion.site
+DOMAIN-SUFFIX,notion.so
+DOMAIN-SUFFIX,notionusercontent.com

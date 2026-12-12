@@ -1,0 +1,12 @@
+# NAME: Curseforge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CurseForge游戏模组
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-07-18
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,curseforge.com
+DOMAIN-SUFFIX,forgecdn.net

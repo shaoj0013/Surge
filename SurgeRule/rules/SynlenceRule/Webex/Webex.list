@@ -1,0 +1,27 @@
+# NAME: Webex
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: WebEx会议
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/f2/0e/edf20eb9-1cf6-0821-060b-9c072b198f9c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-17
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,webex.ca
+DOMAIN-SUFFIX,webex.co.in
+DOMAIN-SUFFIX,webex.co.it
+DOMAIN-SUFFIX,webex.co.jp
+DOMAIN-SUFFIX,webex.co.kr
+DOMAIN-SUFFIX,webex.co.nz
+DOMAIN-SUFFIX,webex.co.uk
+DOMAIN-SUFFIX,webex.com
+DOMAIN-SUFFIX,webex.com.au
+DOMAIN-SUFFIX,webex.com.br
+DOMAIN-SUFFIX,webex.com.cn
+DOMAIN-SUFFIX,webex.com.hk
+DOMAIN-SUFFIX,webex.com.mx
+DOMAIN-SUFFIX,webex.de
+DOMAIN-SUFFIX,webex.es
+DOMAIN-SUFFIX,webex.fr

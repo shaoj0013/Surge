@@ -1,0 +1,24 @@
+# NAME: YiXiaKeJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 一下科技
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,huangka.com
+DOMAIN-SUFFIX,iyuezhang.net
+DOMAIN-SUFFIX,miaokan.com
+DOMAIN-SUFFIX,miaopai.com
+DOMAIN-SUFFIX,vbbobo.com
+DOMAIN-SUFFIX,vitamio.net
+DOMAIN-SUFFIX,vitamio.org
+DOMAIN-SUFFIX,vitamio.tv
+DOMAIN-SUFFIX,vplayer.net
+DOMAIN-SUFFIX,weishipin.com
+DOMAIN-SUFFIX,xiaoka.tv
+DOMAIN-SUFFIX,xiaokaxiu.com
+DOMAIN-SUFFIX,yixia.com
+DOMAIN-SUFFIX,yixiatong.com

@@ -1,0 +1,13 @@
+# NAME: Musixmatch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Musixmatch歌词
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/05/24/6a0524e8-1f1e-249a-22ca-5fa6e04eafc5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,musixmatch.com
+DOMAIN-SUFFIX,mxmcdn.net

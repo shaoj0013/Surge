@@ -1,0 +1,24 @@
+# NAME: ShenMa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 神马
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/73/17/50731767-6efe-932f-e985-c24f94ea54fc/AppIcon-1x_U007emarketing-0-7-0-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,shenma-inc.com
+DOMAIN-SUFFIX,sm.cn
+DOMAIN-SUFFIX,smapi.cn
+DOMAIN-SUFFIX,uczzd.cn
+DOMAIN-SUFFIX,uczzd.com
+DOMAIN-SUFFIX,uczzd.com.cn
+DOMAIN-SUFFIX,uczzd.net
+DOMAIN-SUFFIX,xiaoshuo1-sm.com
+DOMAIN-SUFFIX,xiaoshuo2-sm.com
+DOMAIN-SUFFIX,xiaoshuo3-sm.com
+DOMAIN-SUFFIX,xiaoshuo4-sm.com
+DOMAIN-SUFFIX,xiaoshuo5-sm.com
+DOMAIN-SUFFIX,yisou.com

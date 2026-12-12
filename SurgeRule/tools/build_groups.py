@@ -15,7 +15,9 @@
     SurgeRule/groups/DMIT-Rules.conf   可直接替换 DMIT 配置第 8~10 节的规则段
 """
 import argparse
+import ipaddress
 import json
+import re
 import sys
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -27,6 +29,12 @@ DOMAIN_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD"}
 IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
 CN_TZ = timezone(timedelta(hours=8))
 UPDATED_PREFIX = "# UPDATED: "
+_PURE_IP_OR_RE = re.compile(
+    r"^\(\((?:(?:IP-ASN|IP-CIDR|IP-CIDR6),[^()]+)\)"
+    r"(?:,\((?:(?:IP-ASN|IP-CIDR|IP-CIDR6),[^()]+)\))*\)$"
+)
+_INNER_IP_RE = re.compile(r"\((IP-ASN|IP-CIDR|IP-CIDR6),([^(),]+)")
+_HAS_IP_TOKEN_RE = re.compile(r"\b(?:IP-CIDR6?|IP-ASN|GEOIP)\b", re.IGNORECASE)
 
 
 def load_source_entries(path, fmt):
@@ -56,12 +64,61 @@ def load_source_entries(path, fmt):
         value = value.strip()
         if not kind or not value or kind == "GEOIP":
             continue
+        if kind == "OR" and _PURE_IP_OR_RE.match(value):
+            for sub_kind, sub_val in _INNER_IP_RE.findall(value):
+                sub_val = sub_val.strip()
+                if sub_val:
+                    entries.append((sub_kind.upper(), sub_val))
+            continue
         if kind in DOMAIN_TYPES:
             value = value.split(",", 1)[0].strip().lower()
         elif kind in IP_TYPES:
             value = value.split(",", 1)[0].strip()
         entries.append((kind, value))
     return entries
+
+
+def prune_redundant_domains(exact_set, suffix_set):
+    """移除被父级 DOMAIN-SUFFIX 完全覆盖的子级 DOMAIN-SUFFIX 与精确 DOMAIN。"""
+    kept_suffix = set()
+    for suf in suffix_set:
+        parts = suf.split(".")
+        if not any(".".join(parts[i:]) in suffix_set for i in range(1, len(parts))):
+            kept_suffix.add(suf)
+
+    kept_exact = set()
+    for dom in exact_set:
+        parts = dom.split(".")
+        if not any(".".join(parts[i:]) in kept_suffix for i in range(len(parts))):
+            kept_exact.add(dom)
+    return kept_exact, kept_suffix
+
+
+def collapse_ip_rules(entries):
+    """合并重叠/相邻 IPv4/IPv6 网段并对 IP-ASN 去重, 统一附加 ,no-resolve。"""
+    v4_nets = []
+    v6_nets = []
+    body_set = set()
+    for kind, val in entries:
+        if kind == "IP-CIDR":
+            try:
+                v4_nets.append(ipaddress.IPv4Network(val, strict=False))
+                continue
+            except ValueError:
+                pass
+        elif kind == "IP-CIDR6":
+            try:
+                v6_nets.append(ipaddress.IPv6Network(val, strict=False))
+                continue
+            except ValueError:
+                pass
+        body_set.add(f"{kind},{val},no-resolve")
+
+    for net in ipaddress.collapse_addresses(v4_nets):
+        body_set.add(f"IP-CIDR,{net},no-resolve")
+    for net in ipaddress.collapse_addresses(v6_nets):
+        body_set.add(f"IP-CIDR6,{net},no-resolve")
+    return sorted(body_set)
 
 
 def covered_by_domainset(kind, value, ds_exact, ds_suffix):
@@ -209,7 +266,11 @@ def build(base_dir):
 
         filtered = []
         for kind, val in raw_entries:
-            if mode == "non_ip" and (kind in IP_TYPES or kind == "GEOIP"):
+            if mode == "non_ip" and (
+                kind in IP_TYPES
+                or kind == "GEOIP"
+                or (kind in ("AND", "OR", "NOT") and _HAS_IP_TOKEN_RE.search(val))
+            ):
                 continue
             if mode == "ip_only" and kind not in IP_TYPES:
                 continue
@@ -227,21 +288,34 @@ def build(base_dir):
                     exact_set.add(val)
                 elif kind == "DOMAIN-SUFFIX":
                     suffix_set.add(val)
-            exact_set -= suffix_set
+            exact_set, suffix_set = prune_redundant_domains(exact_set, suffix_set)
             domainsets[name] = (exact_set, suffix_set)
             lines_body = sorted({f".{v}" for v in suffix_set} | exact_set)
             filename = f"{name}.conf"
+        elif mode == "ip_only":
+            lines_body = collapse_ip_rules(filtered)
+            filename = f"{name}.list"
         else:
             sub_name = spec.get("subtract_domainset")
             ds_exact, ds_suffix = domainsets.get(sub_name, (set(), set()))
-            body_set = set()
+            exact_set = set()
+            suffix_set = set()
+            other_set = set()
             for kind, val in filtered:
-                if sub_name and covered_by_domainset(kind, val, ds_exact, ds_suffix):
-                    continue
-                if mode == "ip_only":
-                    body_set.add(f"{kind},{val},no-resolve")
+                if kind == "DOMAIN":
+                    exact_set.add(val)
+                elif kind == "DOMAIN-SUFFIX":
+                    suffix_set.add(val)
                 else:
-                    body_set.add(f"{kind},{val}")
+                    other_set.add((kind, val))
+            exact_set, suffix_set = prune_redundant_domains(exact_set, suffix_set)
+            body_set = {f"{k},{v}" for k, v in other_set}
+            for val in exact_set:
+                if not (sub_name and covered_by_domainset("DOMAIN", val, ds_exact, ds_suffix)):
+                    body_set.add(f"DOMAIN,{val}")
+            for val in suffix_set:
+                if not (sub_name and covered_by_domainset("DOMAIN-SUFFIX", val, ds_exact, ds_suffix)):
+                    body_set.add(f"DOMAIN-SUFFIX,{val}")
             lines_body = sorted(body_set)
             filename = f"{name}.list"
 

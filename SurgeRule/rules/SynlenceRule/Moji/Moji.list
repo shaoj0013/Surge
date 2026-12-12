@@ -1,0 +1,17 @@
+# NAME: Moji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 墨迹天气
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/d5/17/d0d51728-1ba1-04a3-1a8b-7fec09366700/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-11
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,airnut.com
+DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,moji001.com
+DOMAIN-SUFFIX,moji002.com
+DOMAIN-SUFFIX,mojicdn.com
+DOMAIN-SUFFIX,mojichina.com

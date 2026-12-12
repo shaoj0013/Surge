@@ -1,0 +1,12 @@
+# NAME: Tube8
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Tube8 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-28
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,tube8.com
+DOMAIN-SUFFIX,tube8.fr

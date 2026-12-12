@@ -1,0 +1,12 @@
+# NAME: Kodi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kodi 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kodi.tv
+DOMAIN-SUFFIX,kodi.wiki

@@ -1,0 +1,14 @@
+# NAME: Archiveofourown
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: AO3同人作品存档
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-03-06
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ao3.org
+DOMAIN-SUFFIX,archiveofourown.com
+DOMAIN-SUFFIX,archiveofourown.net
+DOMAIN-SUFFIX,archiveofourown.org

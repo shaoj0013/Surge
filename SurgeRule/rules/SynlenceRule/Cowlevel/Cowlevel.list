@@ -1,0 +1,12 @@
+# NAME: Cowlevel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CowLevel游戏社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-21
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cdncl.net
+DOMAIN-SUFFIX,cowlevel.net

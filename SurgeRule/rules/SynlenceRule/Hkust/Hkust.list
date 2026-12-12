@@ -1,0 +1,14 @@
+# NAME: Hkust
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 香港科技大学
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-06
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hkust.edu.hk
+DOMAIN-SUFFIX,hkust.hk
+DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.hk
+DOMAIN-SUFFIX,xn--pssu7ci2j23mp9ny48b.xn--j6w193g

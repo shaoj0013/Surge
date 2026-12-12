@@ -1,0 +1,14 @@
+# NAME: Rutube
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rutube 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-04
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,rtbcdn.ru
+DOMAIN-SUFFIX,rutube.ru
+DOMAIN-SUFFIX,rutube.sport
+DOMAIN-SUFFIX,rutubelist.ru

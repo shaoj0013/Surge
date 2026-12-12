@@ -1,0 +1,19 @@
+# NAME: Firefox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Firefox 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-20
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN,mozilla-ohttp.fastly-edge.com
+DOMAIN,mozilla.map.fastly.net
+DOMAIN-SUFFIX,extendfirefox.com
+DOMAIN-SUFFIX,firefox-portal-detection.com
+DOMAIN-SUFFIX,firefox.com
+DOMAIN-SUFFIX,firefox.hu
+DOMAIN-SUFFIX,firefoxtweetmachine.com
+DOMAIN-SUFFIX,firefoxusercontent.com

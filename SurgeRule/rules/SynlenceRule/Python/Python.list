@@ -1,0 +1,17 @@
+# NAME: Python
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Python 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/90/8e/c8908e3b-209a-0ba3-de5e-4c1b86f4516f/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,pycon.org
+DOMAIN-SUFFIX,pypa.io
+DOMAIN-SUFFIX,pypi.io
+DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,python.org
+DOMAIN-SUFFIX,pythonhosted.org

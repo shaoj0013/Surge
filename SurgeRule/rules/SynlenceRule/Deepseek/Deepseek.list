@@ -1,0 +1,13 @@
+# NAME: Deepseek
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: DeepSeek AI
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/c2/86/49c286c3-6b3e-c900-9fde-94cb06fa4c33/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-31
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com

@@ -1,12 +1,12 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: PayPal
 # POLICY: PayPal
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 248
-# SOURCES: Repcz/Rules/PayPal.list, LM-Firefly/PROXY/PayPal.list, dler-io/PayPal.list, v2fly/paypal.list
+# COUNT: 249
+# SOURCES: Repcz/Rules/PayPal.list, LM-Firefly/PROXY/PayPal.list, dler-io/PayPal.list, v2fly/paypal.list, SynlenceRule/PayPal/PayPal.list
 
-DOMAIN,venmo.s3.amazonaws.com
+DOMAIN-KEYWORD,paypal
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org
@@ -117,6 +117,7 @@ DOMAIN-SUFFIX,paypal-mainstreet.net
 DOMAIN-SUFFIX,paypal-marketing.com
 DOMAIN-SUFFIX,paypal-media.com
 DOMAIN-SUFFIX,paypal-merchantloyalty.com
+DOMAIN-SUFFIX,paypal-mktg.com
 DOMAIN-SUFFIX,paypal-mobilemoney.com
 DOMAIN-SUFFIX,paypal-network.org
 DOMAIN-SUFFIX,paypal-notice.com

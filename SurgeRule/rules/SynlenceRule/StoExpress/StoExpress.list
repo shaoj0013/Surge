@@ -1,0 +1,17 @@
+# NAME: StoExpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 申通快递
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/5a/b2/cf5ab2ca-6a0e-fa6a-1ec2-54528f55d184/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-03-26
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,sto-express.cn
+DOMAIN-SUFFIX,sto-express.com
+DOMAIN-SUFFIX,sto-express.com.cn
+DOMAIN-SUFFIX,sto.cn
+DOMAIN-SUFFIX,stointl.com
+DOMAIN-SUFFIX,stosolution.com

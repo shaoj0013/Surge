@@ -1,0 +1,14 @@
+# NAME: Mit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 麻省理工
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-04-23
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,mit
+DOMAIN-SUFFIX,mit.edu
+DOMAIN-SUFFIX,mit.net
+DOMAIN-SUFFIX,mitpressjournals.org

@@ -1,0 +1,19 @@
+# NAME: Jiemian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 界面新闻
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e8/f4/4b/e8f44b44-1583-ab16-8b3c-41c9a30024ed/normal-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-14
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cailianpress.com
+DOMAIN-SUFFIX,chinastarmarket.cn
+DOMAIN-SUFFIX,cls.cn
+DOMAIN-SUFFIX,jiemian.com
+DOMAIN-SUFFIX,jiemian.com.cn
+DOMAIN-SUFFIX,jingpt.com
+DOMAIN-SUFFIX,lanjinger.com
+DOMAIN-SUFFIX,moer.cn

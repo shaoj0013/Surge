@@ -1,0 +1,23 @@
+# NAME: Fandom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Fandom百科
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-07-02
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 11
+# TOTAL: 12
+# SOURCES: dlc
+
+DOMAIN,fandom.zendesk.com
+DOMAIN-SUFFIX,cortexrpg.com
+DOMAIN-SUFFIX,cursecdn.com
+DOMAIN-SUFFIX,dndbeyond.com
+DOMAIN-SUFFIX,fanatical.com
+DOMAIN-SUFFIX,fandom.com
+DOMAIN-SUFFIX,futhead.com
+DOMAIN-SUFFIX,gamepedia.com
+DOMAIN-SUFFIX,muthead.com
+DOMAIN-SUFFIX,wikia.com
+DOMAIN-SUFFIX,wikia.nocookie.net
+DOMAIN-SUFFIX,wikia.org

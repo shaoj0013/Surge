@@ -1,0 +1,12 @@
+# NAME: Segmentfault
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 思否开发者社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,segmentfault.com
+DOMAIN-SUFFIX,sifou.com

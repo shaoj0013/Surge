@@ -1,0 +1,13 @@
+# NAME: Duolingo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 多邻国
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/a6/78/8ea6788a-4927-aedf-8186-ac213127368e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,duolingo.cn
+DOMAIN-SUFFIX,duolingo.com

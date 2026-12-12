@@ -1,0 +1,12 @@
+# NAME: TempMail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 临时邮箱
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/79/c1/7979c1a4-cd61-e6c4-0977-8260d7088aa5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,temp-mail.org

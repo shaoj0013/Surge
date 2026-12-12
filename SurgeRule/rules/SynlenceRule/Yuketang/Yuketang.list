@@ -1,0 +1,13 @@
+# NAME: Yuketang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 雨课堂
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/ba/fe/a2bafe7e-4a4e-1eec-56a8-9d1a01b65a9a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-06-19
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,rainclassroom.com
+DOMAIN-SUFFIX,yuketang.cn

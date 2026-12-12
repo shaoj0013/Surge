@@ -1,0 +1,16 @@
+# NAME: Upai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Upai 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-04-25
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,aicdn.com
+DOMAIN-SUFFIX,oncdp.com
+DOMAIN-SUFFIX,upai.com
+DOMAIN-SUFFIX,upaiyun.com
+DOMAIN-SUFFIX,upcdn.net
+DOMAIN-SUFFIX,upyun.com

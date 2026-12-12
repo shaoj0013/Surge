@@ -1,0 +1,43 @@
+# NAME: Anexia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Anexia云
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-10-21
+# DOMAIN-SUFFIX: 33
+# TOTAL: 33
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,anexia-engine.com
+DOMAIN-SUFFIX,anexia-it.com
+DOMAIN-SUFFIX,anexia.at
+DOMAIN-SUFFIX,anexia.com
+DOMAIN-SUFFIX,bestsrv.de
+DOMAIN-SUFFIX,customercontrolpanel.de
+DOMAIN-SUFFIX,dnsserver1.de
+DOMAIN-SUFFIX,dnsserver2.de
+DOMAIN-SUFFIX,fifthns.com
+DOMAIN-SUFFIX,firstns.cc
+DOMAIN-SUFFIX,fourthns.systems
+DOMAIN-SUFFIX,goodsrv.de
+DOMAIN-SUFFIX,happysrv.de
+DOMAIN-SUFFIX,hotsrv.de
+DOMAIN-SUFFIX,luckysrv.de
+DOMAIN-SUFFIX,megasrv.de
+DOMAIN-SUFFIX,netcup-news.de
+DOMAIN-SUFFIX,netcup-sonderangebote.de
+DOMAIN-SUFFIX,netcup-wiki.de
+DOMAIN-SUFFIX,netcup.cafe
+DOMAIN-SUFFIX,netcup.com
+DOMAIN-SUFFIX,netcup.de
+DOMAIN-SUFFIX,netcup.eu
+DOMAIN-SUFFIX,netcup.net
+DOMAIN-SUFFIX,nicesrv.de
+DOMAIN-SUFFIX,powersrv.de
+DOMAIN-SUFFIX,quicksrv.de
+DOMAIN-SUFFIX,secondns.at
+DOMAIN-SUFFIX,servercontrolpanel.de
+DOMAIN-SUFFIX,supersrv.de
+DOMAIN-SUFFIX,thirdns.de
+DOMAIN-SUFFIX,ultrasrv.de
+DOMAIN-SUFFIX,yourvserver.net

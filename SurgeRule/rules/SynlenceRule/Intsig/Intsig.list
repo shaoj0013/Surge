@@ -1,0 +1,16 @@
+# NAME: Intsig
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合合信息
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/91/ab/d591ab3d-4ba8-e197-0bd6-895917eda88c/AppIcon_au-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-03-26
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,camcard.com
+DOMAIN-SUFFIX,camscanner.com
+DOMAIN-SUFFIX,intsig.com
+DOMAIN-SUFFIX,intsig.net
+DOMAIN-SUFFIX,qixin.com

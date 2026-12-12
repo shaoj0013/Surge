@@ -1,0 +1,25 @@
+# NAME: Japonx
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Japonx 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 12
+# TOTAL: 14
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-KEYWORD,japonx
+DOMAIN-KEYWORD,japronx
+DOMAIN-SUFFIX,japonx.com
+DOMAIN-SUFFIX,japonx.net
+DOMAIN-SUFFIX,japonx.tv
+DOMAIN-SUFFIX,japonx.vip
+DOMAIN-SUFFIX,japronx.com
+DOMAIN-SUFFIX,japronx.net
+DOMAIN-SUFFIX,japronx.tv
+DOMAIN-SUFFIX,japronx.vip
+DOMAIN-SUFFIX,x18r.co
+DOMAIN-SUFFIX,x18r.com
+DOMAIN-SUFFIX,z18r.co
+DOMAIN-SUFFIX,z18r.com

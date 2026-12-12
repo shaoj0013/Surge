@@ -1,0 +1,16 @@
+# NAME: My5
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: My5 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 4
+# SOURCES: acl4ssr, fork, lmfirefly
+
+DOMAIN,d349g9zuie06uo.cloudfront.net
+DOMAIN-SUFFIX,channel5.com
+DOMAIN-SUFFIX,my5.tv
+USER-AGENT,My5*

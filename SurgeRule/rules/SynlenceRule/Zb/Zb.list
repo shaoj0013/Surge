@@ -1,0 +1,15 @@
+# NAME: Zb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 直播吧
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/c6/db/71c6dbf6-874e-d19a-81c9-c08217fb4c58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-16
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,zb.app
+DOMAIN-SUFFIX,zb.com
+DOMAIN-SUFFIX,zb.io
+DOMAIN-SUFFIX,zb.live

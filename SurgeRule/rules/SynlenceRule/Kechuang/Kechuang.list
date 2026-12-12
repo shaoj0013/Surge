@@ -1,0 +1,13 @@
+# NAME: Kechuang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 科创
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/af/26/25af2652-dfc2-e7cd-72b0-b82aaf599f38/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-20
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kechuang.org
+DOMAIN-SUFFIX,kexinshe.com

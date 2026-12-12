@@ -1,0 +1,16 @@
+# NAME: Jfrog
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Jfrog 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/cb/51/b6cb5166-1c4d-baa6-f794-0ca4ea8d0b5f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+DOMAIN,d29vzk4ow07wi7.cloudfront.net
+DOMAIN-SUFFIX,bintray.com
+DOMAIN-SUFFIX,jfrog.com
+DOMAIN-SUFFIX,jfrog.org

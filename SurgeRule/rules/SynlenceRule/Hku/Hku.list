@@ -1,0 +1,15 @@
+# NAME: Hku
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 香港大学
+# ICON: https://www.google.com/s2/favicons?domain_url=hku.edu.hk&sz=128
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-18
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hku.edu.hk
+DOMAIN-SUFFIX,hku.hk
+DOMAIN-SUFFIX,xn--pssu7cv61af44b.hk
+DOMAIN-SUFFIX,xn--pssu7cv61af44b.xn--j6w193g

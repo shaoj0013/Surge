@@ -1,0 +1,30 @@
+# NAME: 51Job
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 前程无忧
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/e5/05/52e5059b-a96f-6cfd-95f5-47fd3df9c595/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,51hr.com
+DOMAIN-SUFFIX,51ideal.com
+DOMAIN-SUFFIX,51jingying.com
+DOMAIN-SUFFIX,51job.com
+DOMAIN-SUFFIX,51jobcdn.com
+DOMAIN-SUFFIX,51laiqiang.com
+DOMAIN-SUFFIX,51mdd.com
+DOMAIN-SUFFIX,51miduoduo.com
+DOMAIN-SUFFIX,coolping.com
+DOMAIN-SUFFIX,correlation-one.cn
+DOMAIN-SUFFIX,ibmcampus.com
+DOMAIN-SUFFIX,maketion.com
+DOMAIN-SUFFIX,myyjs.com
+DOMAIN-SUFFIX,wuyoudagong.com
+DOMAIN-SUFFIX,xinghua.org.cn
+DOMAIN-SUFFIX,yingjiesheng.com
+DOMAIN-SUFFIX,yingjiesheng.net
+DOMAIN-SUFFIX,yingjiesheng.org
+DOMAIN-SUFFIX,zhiding.com.cn

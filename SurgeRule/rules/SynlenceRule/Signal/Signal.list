@@ -1,0 +1,19 @@
+# NAME: Signal
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Signal 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/74/25/377425c6-1658-14c9-6a8a-bd72579a37e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-04-07
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,signal.art
+DOMAIN-SUFFIX,signal.group
+DOMAIN-SUFFIX,signal.link
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,signal.tube
+DOMAIN-SUFFIX,signalusers.org
+DOMAIN-SUFFIX,whispersystems.org

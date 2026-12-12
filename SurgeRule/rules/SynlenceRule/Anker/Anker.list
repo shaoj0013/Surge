@@ -1,0 +1,23 @@
+# NAME: Anker
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Anker 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/d0/fd/fbd0fd42-6d76-e9f6-d093-6edc022675c7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-17
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,anker-in.com
+DOMAIN-SUFFIX,anker.com
+DOMAIN-SUFFIX,anker.com.cn
+DOMAIN-SUFFIX,ankersolix.com
+DOMAIN-SUFFIX,ankerwork.cn
+DOMAIN-SUFFIX,eufy.com
+DOMAIN-SUFFIX,eufycn.com
+DOMAIN-SUFFIX,eufylife.com
+DOMAIN-SUFFIX,eufymake.com
+DOMAIN-SUFFIX,eufymake.com.cn
+DOMAIN-SUFFIX,soundcore.com
+DOMAIN-SUFFIX,soundcore.com.cn

@@ -1,0 +1,12 @@
+# NAME: Rumble
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rumble视频
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-01-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,rmbl.ws
+DOMAIN-SUFFIX,rumble.com

@@ -1,0 +1,15 @@
+# NAME: Pandora
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pandora 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/ce/cc/36cecc85-8792-81ce-739f-fa87de3008d0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork, lmfirefly
+
+DOMAIN-SUFFIX,p-cdn.us
+DOMAIN-SUFFIX,pandora.com
+USER-AGENT,Pandora*

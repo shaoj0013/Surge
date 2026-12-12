@@ -1,0 +1,12 @@
+# NAME: MeWatch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MeWatch 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/e3/5c/01e35c61-e549-16f2-f808-10ec64623c8e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,mewatch.sg

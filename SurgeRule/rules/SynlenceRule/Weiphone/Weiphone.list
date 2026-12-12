@@ -1,0 +1,15 @@
+# NAME: Weiphone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 威锋网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/9f/9e/1a9f9e1f-8162-6069-cc71-cfa25003cbd9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-03-22
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,feng.com
+DOMAIN-SUFFIX,fengimg.com
+DOMAIN-SUFFIX,weiphone.net
+DOMAIN-SUFFIX,wfdata.club

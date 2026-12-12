@@ -1,0 +1,28 @@
+# NAME: Zscaler
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zscaler安全
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/ff/cd/bd/ffcdbd16-3081-7048-05db-cfb6d8c061eb/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-17
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,securecloudtransformation.com
+DOMAIN-SUFFIX,securitypreview.com
+DOMAIN-SUFFIX,threatlabz.com
+DOMAIN-SUFFIX,zdxbeta.net
+DOMAIN-SUFFIX,zdxcloud.net
+DOMAIN-SUFFIX,zpagov.net
+DOMAIN-SUFFIX,zpath.com
+DOMAIN-SUFFIX,zscaler.com
+DOMAIN-SUFFIX,zscaler.jp
+DOMAIN-SUFFIX,zscaler.net
+DOMAIN-SUFFIX,zscalerbeta.net
+DOMAIN-SUFFIX,zscalergov.net
+DOMAIN-SUFFIX,zscalerone.net
+DOMAIN-SUFFIX,zscalershift.com
+DOMAIN-SUFFIX,zscalerthree.net
+DOMAIN-SUFFIX,zscalertwo.net
+DOMAIN-SUFFIX,zscloud.net

@@ -1,0 +1,16 @@
+# NAME: AMP
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google AMP
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+# SOURCES: dlc, fork
+
+DOMAIN,amp.akamaized.net
+DOMAIN-SUFFIX,amp.dev
+DOMAIN-SUFFIX,ampproject.com
+DOMAIN-SUFFIX,ampproject.net
+DOMAIN-SUFFIX,ampproject.org

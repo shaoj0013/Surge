@@ -1,0 +1,13 @@
+# NAME: Pingsx
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pingsx 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-03-16
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN,public-us-pingsx.api.clonoth.com
+DOMAIN-SUFFIX,ping.sx

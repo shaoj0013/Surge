@@ -1,0 +1,24 @@
+# NAME: Midea
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 美的
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/15/91/bd1591cc-be6e-5341-df3b-c268806cebf6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-12-01
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hualingdq.com.cn
+DOMAIN-SUFFIX,irsnp.com
+DOMAIN-SUFFIX,littleswan.com
+DOMAIN-SUFFIX,mdcdn.cn
+DOMAIN-SUFFIX,meizgd.com
+DOMAIN-SUFFIX,midea.cn
+DOMAIN-SUFFIX,midea.com
+DOMAIN-SUFFIX,midea.com.cn
+DOMAIN-SUFFIX,mideaepayuat.com
+DOMAIN-SUFFIX,msmartlife.cn
+DOMAIN-SUFFIX,msmartlife.com
+DOMAIN-SUFFIX,smartmidea.net
+DOMAIN-SUFFIX,xiaomaigui.com

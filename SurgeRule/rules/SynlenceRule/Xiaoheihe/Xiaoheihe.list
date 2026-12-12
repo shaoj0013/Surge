@@ -1,0 +1,19 @@
+# NAME: Xiaoheihe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 小黑盒
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/ea/9f/96ea9f8e-86e2-74d9-0d62-3970389e91d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-10-18
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,1xhh.cn
+DOMAIN-SUFFIX,accxiaoheihe.com
+DOMAIN-SUFFIX,chat.top
+DOMAIN-SUFFIX,debugmode.cn
+DOMAIN-SUFFIX,max-c.com
+DOMAIN-SUFFIX,maxadmin.cn
+DOMAIN-SUFFIX,maxjia.com
+DOMAIN-SUFFIX,xiaoheihe.cn

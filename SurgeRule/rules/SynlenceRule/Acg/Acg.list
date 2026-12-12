@@ -1,0 +1,20 @@
+# NAME: Acg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 动漫游戏
+# ICON: https://www.google.com/s2/favicons?domain_url=bestdori.com&sz=128
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-03-20
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,bestdori.com
+DOMAIN-SUFFIX,bowlroll.net
+DOMAIN-SUFFIX,colorfulstage.com
+DOMAIN-SUFFIX,crypton.co.jp
+DOMAIN-SUFFIX,lapriere.jp
+DOMAIN-SUFFIX,magicalmirai.com
+DOMAIN-SUFFIX,mikuexpo.com
+DOMAIN-SUFFIX,piapro.net
+DOMAIN-SUFFIX,snowmiku.com

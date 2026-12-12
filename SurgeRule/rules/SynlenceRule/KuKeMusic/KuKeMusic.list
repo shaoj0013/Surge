@@ -1,0 +1,14 @@
+# NAME: KuKeMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 库客音乐
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b5/b9/a2/b5b9a211-e86d-6d3e-c3c6-cd5aac5e1f67/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,kuke.com
+DOMAIN-SUFFIX,kukey.com.cn
+DOMAIN-SUFFIX,naxos.cn

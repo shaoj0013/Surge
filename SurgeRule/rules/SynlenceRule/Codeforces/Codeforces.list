@@ -1,0 +1,11 @@
+# NAME: Codeforces
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Codeforces 编程竞赛
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-19
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,codeforces.com

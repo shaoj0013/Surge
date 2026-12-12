@@ -1,0 +1,12 @@
+# NAME: Camwhores
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Camwhores 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-01-30
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,camwhores.tv
+DOMAIN-SUFFIX,camwhores.video

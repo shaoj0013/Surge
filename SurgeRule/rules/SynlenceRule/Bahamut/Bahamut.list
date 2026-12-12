@@ -1,0 +1,20 @@
+# NAME: Bahamut
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 巴哈姆特
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/bf/bb/8abfbb48-a723-bf11-a414-2159bb6bb332/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# DOMAIN-SUFFIX: 7
+# USER-AGENT: 1
+# TOTAL: 8
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,bahamut.akamaized.net
+DOMAIN-SUFFIX,bahamut.com.tw
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,gamer.com.tw
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,viblast.com
+USER-AGENT,Anime*

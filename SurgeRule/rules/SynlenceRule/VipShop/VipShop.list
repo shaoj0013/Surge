@@ -1,0 +1,15 @@
+# NAME: VipShop
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Vip（内容相同，仅保留 VipShop）
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/ad/c8/1dadc856-06d1-f8ef-c12b-9ff548dda724/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2023-03-23
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: acl4ssr
+
+DOMAIN-SUFFIX,appsimg.com
+DOMAIN-SUFFIX,appvipshop.com
+DOMAIN-SUFFIX,vip.com
+DOMAIN-SUFFIX,vipstatic.com

@@ -1,0 +1,15 @@
+# NAME: Nowcoder
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 牛客网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/49/74/b74974fa-74c3-4743-5f0c-e97e13f4603c/AppIcon_normal-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-09-14
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,newcoder.com
+DOMAIN-SUFFIX,nowcoder.com
+DOMAIN-SUFFIX,nowcoder.net
+DOMAIN-SUFFIX,nowcoder.org

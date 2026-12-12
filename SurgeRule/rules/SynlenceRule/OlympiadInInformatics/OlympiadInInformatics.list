@@ -1,0 +1,29 @@
+# NAME: OlympiadInInformatics
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OlympiadInInformatics 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-06
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,51nod.com
+DOMAIN-SUFFIX,acwing.com
+DOMAIN-SUFFIX,adacpp.com
+DOMAIN-SUFFIX,hihocoder.com
+DOMAIN-SUFFIX,jisuanke.com
+DOMAIN-SUFFIX,kidsccshow.com
+DOMAIN-SUFFIX,leetcode-cn.com
+DOMAIN-SUFFIX,leetcode.cn
+DOMAIN-SUFFIX,lingkou.cn
+DOMAIN-SUFFIX,lingkou.com
+DOMAIN-SUFFIX,lingkou.xyz
+DOMAIN-SUFFIX,luogu.com.cn
+DOMAIN-SUFFIX,oi-wiki.com
+DOMAIN-SUFFIX,openjudge.cn
+DOMAIN-SUFFIX,rqnoj.cn
+DOMAIN-SUFFIX,uoj.ac
+DOMAIN-SUFFIX,vijos.org
+DOMAIN-SUFFIX,xmoj.tech
+DOMAIN-SUFFIX,yundouxueyuan.com

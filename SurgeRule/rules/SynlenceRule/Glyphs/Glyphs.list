@@ -1,0 +1,12 @@
+# NAME: Glyphs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Glyphs字体
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6a/a0/156aa046-6a30-01a0-9f9d-c5a6c830d568/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-25
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,glyphsapp.com

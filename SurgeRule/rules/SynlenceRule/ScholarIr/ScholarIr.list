@@ -1,0 +1,18 @@
+# NAME: ScholarIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗学术类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-06
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ac.ir
+DOMAIN-SUFFIX,edu.ir
+DOMAIN-SUFFIX,iranlms.ir
+DOMAIN-SUFFIX,jtt.ir
+DOMAIN-SUFFIX,sanjesh.org
+DOMAIN-SUFFIX,sharif.edu
+DOMAIN-SUFFIX,sharif.ir
+DOMAIN-SUFFIX,srttu.edu

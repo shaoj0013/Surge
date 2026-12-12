@@ -1,0 +1,13 @@
+# NAME: Formula1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Formula1 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-20
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,f1.com
+DOMAIN-SUFFIX,f1tv.com
+DOMAIN-SUFFIX,formula1.com

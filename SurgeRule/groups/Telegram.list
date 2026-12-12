@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Telegram
 # POLICY: Telegram
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 40
-# SOURCES: Sukka/non_ip/telegram.conf, Repcz/Rules/Telegram_NoIP.list, dler-io/Telegram.list, LM-Firefly/PROXY/Telegram.list, ACL4SSR/Telegram.list, v2fly/telegram.list
+# COUNT: 42
+# SOURCES: Sukka/non_ip/telegram.conf, Repcz/Rules/Telegram_NoIP.list, dler-io/Telegram.list, LM-Firefly/PROXY/Telegram.list, ACL4SSR/Telegram.list, v2fly/telegram.list, SynlenceRule/Telegram/Telegram.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,api.mixpanel.com
@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,imem.app
 DOMAIN-SUFFIX,iturrit.com
 DOMAIN-SUFFIX,legra.ph
 DOMAIN-SUFFIX,mbrx.app
+DOMAIN-SUFFIX,nicegram.app
 DOMAIN-SUFFIX,quiz.directory
 DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,swiftgram.app
@@ -35,6 +36,7 @@ DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,telegramdownload.com
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,tg.dev
+DOMAIN-SUFFIX,tgstat.com
 DOMAIN-SUFFIX,ton.org
 DOMAIN-SUFFIX,toncenter.com
 DOMAIN-SUFFIX,tx.me

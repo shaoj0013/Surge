@@ -1,0 +1,15 @@
+# NAME: Bilibili2
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bilibili2 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-09-19
+# DOMAIN-SUFFIX: 3
+# URL-REGEX: 1
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,bili2.cc
+DOMAIN-SUFFIX,bili888.com
+DOMAIN-SUFFIX,bili999.com
+URL-REGEX,^https?://[^/:]*(^|\.)bilibili3(0[1-9]|1[0-2])\.xyz(?::\d+)?(?:/|$)

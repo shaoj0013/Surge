@@ -1,0 +1,20 @@
+# NAME: Sumkoo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 数木科技
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,gongqingyun.cn
+DOMAIN-SUFFIX,jzfz.net
+DOMAIN-SUFFIX,sumkoo.cn
+DOMAIN-SUFFIX,sumkoo.com
+DOMAIN-SUFFIX,sumkoo.net
+DOMAIN-SUFFIX,veeqi.net
+DOMAIN-SUFFIX,wenmingban.com
+DOMAIN-SUFFIX,zhiyuanhe.cn
+DOMAIN-SUFFIX,zhiyuanyun.com.cn
+DOMAIN-SUFFIX,zyhe.com.cn

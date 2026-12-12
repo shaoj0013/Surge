@@ -1,0 +1,25 @@
+# NAME: Sberbank
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Sberbank 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-26
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,bps-sberbank.by
+DOMAIN-SUFFIX,cplsb.ru
+DOMAIN-SUFFIX,sber-bank.by
+DOMAIN-SUFFIX,sber.ru
+DOMAIN-SUFFIX,sberbank.com
+DOMAIN-SUFFIX,sberbank.ru
+DOMAIN-SUFFIX,sberspasibo.ru
+DOMAIN-SUFFIX,sbrf.ru
+DOMAIN-SUFFIX,spasibo.digital
+DOMAIN-SUFFIX,spasibo.market
+DOMAIN-SUFFIX,spasibobonus.ru
+DOMAIN-SUFFIX,spasibosb.ru
+DOMAIN-SUFFIX,spasibosberbank.ru
+DOMAIN-SUFFIX,yookassa.ru
+DOMAIN-SUFFIX,yoomoney.ru

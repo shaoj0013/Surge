@@ -1,17 +1,13 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: YouTube
 # POLICY: YouTube
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 190
-# SOURCES: LM-Firefly/Global-Services/YouTube.list, dler-io/Media/YouTube.list, dler-io/Media/YouTube Music.list, Repcz/Rules/YouTube.list, ACL4SSR/YouTube.list, ACL4SSR/YouTubeMusic.list, v2fly/youtube.list
+# COUNT: 191
+# SOURCES: LM-Firefly/Global-Services/YouTube.list, dler-io/Media/YouTube.list, dler-io/Media/YouTube Music.list, Repcz/Rules/YouTube.list, ACL4SSR/YouTube.list, ACL4SSR/YouTubeMusic.list, v2fly/youtube.list, SynlenceRule/YouTube/YouTube.list, SynlenceRule/YouTubeMusic/YouTubeMusic.list
 
-DOMAIN,music.youtube.com
-DOMAIN,youtubei.googleapis.com
-DOMAIN,yt3.ggpht.com
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-KEYWORD,youtube
-DOMAIN-SUFFIX,ads.youtube.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
@@ -190,9 +186,14 @@ DOMAIN-SUFFIX,youtubei.googleapis.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
 DOMAIN-SUFFIX,yt.be
-DOMAIN-SUFFIX,yt3.ggpht.com
 DOMAIN-SUFFIX,ytimg.com
+DOMAIN-WILDCARD,youtube.*
+DOMAIN-WILDCARD,youtube.*.*
+DOMAIN-WILDCARD,youtube.com.*
 USER-AGENT,*YouTubeMusic*
 USER-AGENT,*com.google.ios.youtubemusic*
 USER-AGENT,*youtube*
 USER-AGENT,YouTube*
+USER-AGENT,YouTubeMusic*
+USER-AGENT,com.google.ios.youtube*
+USER-AGENT,com.google.ios.youtubemusic*

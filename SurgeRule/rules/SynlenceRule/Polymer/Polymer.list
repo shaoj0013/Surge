@@ -1,0 +1,12 @@
+# NAME: Polymer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google Polymer
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,polymer-project.org
+DOMAIN-SUFFIX,polymerproject.org

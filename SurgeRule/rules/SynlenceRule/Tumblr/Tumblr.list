@@ -1,0 +1,14 @@
+# NAME: Tumblr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Tumblr 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/b4/0d/b0b40d7b-984e-73f6-aa27-d9ee47cf218e/TumblrIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,tmblr.co
+DOMAIN-SUFFIX,tumblr.co
+DOMAIN-SUFFIX,tumblr.com

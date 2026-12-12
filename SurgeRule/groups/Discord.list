@@ -1,13 +1,11 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Discord
 # POLICY: Discord
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 31
-# SOURCES: LM-Firefly/PROXY/Discord.list, dler-io/Discord.list, ACL4SSR/Discord.list, v2fly/discord.list
+# COUNT: 29
+# SOURCES: LM-Firefly/PROXY/Discord.list, dler-io/Discord.list, ACL4SSR/Discord.list, v2fly/discord.list, SynlenceRule/Discord/Discord.list
 
-DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
-DOMAIN,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
 DOMAIN-SUFFIX,bigbeans.solutions

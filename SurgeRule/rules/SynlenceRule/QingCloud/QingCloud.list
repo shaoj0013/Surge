@@ -1,0 +1,22 @@
+# NAME: QingCloud
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 青云QingCloud
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,anybox.com
+DOMAIN-SUFFIX,frontwize.com
+DOMAIN-SUFFIX,kubesphere.com.cn
+DOMAIN-SUFFIX,qingcache.com
+DOMAIN-SUFFIX,qingcloud.cn
+DOMAIN-SUFFIX,qingcloud.com
+DOMAIN-SUFFIX,qingcloud.com.cn
+DOMAIN-SUFFIX,qingstor.com
+DOMAIN-SUFFIX,qingstorage.com
+DOMAIN-SUFFIX,quanxiangyun.com
+DOMAIN-SUFFIX,routewize.com
+DOMAIN-SUFFIX,yunify.com

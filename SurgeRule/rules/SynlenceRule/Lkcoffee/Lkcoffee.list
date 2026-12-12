@@ -1,0 +1,13 @@
+# NAME: Lkcoffee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Lkcoffee 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-14
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,lkcoffee.com
+DOMAIN-SUFFIX,luckincoffeecdn.com
+DOMAIN-SUFFIX,yyds.co

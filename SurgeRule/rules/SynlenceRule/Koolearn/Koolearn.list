@@ -1,0 +1,14 @@
+# NAME: Koolearn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 新东方在线
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/4b/90/534b9049-ada0-c0f0-dc2b-8b640b606f1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-10-17
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,koocdn.com
+DOMAIN-SUFFIX,koolearn.com
+DOMAIN-SUFFIX,koopass.com

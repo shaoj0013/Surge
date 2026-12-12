@@ -1,0 +1,50 @@
+# NAME: F1
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: F1 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 37
+# TOTAL: 39
+# SOURCES: acl4ssr
+
+DOMAIN,d2n9h2wits23hf.cloudfront.net
+DOMAIN,f1prodlive.akamaized.net
+DOMAIN-SUFFIX,autodromoimola.it
+DOMAIN-SUFFIX,bahraingp.com
+DOMAIN-SUFFIX,bakucitycircuit.com
+DOMAIN-SUFFIX,bitmovin.com
+DOMAIN-SUFFIX,circuitcat.com
+DOMAIN-SUFFIX,circuitoftheamericas.com
+DOMAIN-SUFFIX,dutchgp.com
+DOMAIN-SUFFIX,f1.com
+DOMAIN-SUFFIX,f1austria.com
+DOMAIN-SUFFIX,f1authentics.com
+DOMAIN-SUFFIX,f1esports.com
+DOMAIN-SUFFIX,f1experiences.com
+DOMAIN-SUFFIX,f1lasvegasgrandprix.com
+DOMAIN-SUFFIX,f1manager.com
+DOMAIN-SUFFIX,f1miamigp.com
+DOMAIN-SUFFIX,f1play.com
+DOMAIN-SUFFIX,f1saopaulo.com.br
+DOMAIN-SUFFIX,fiaformula1.com
+DOMAIN-SUFFIX,fiaformula2.com
+DOMAIN-SUFFIX,fiaformula3.com
+DOMAIN-SUFFIX,formula1.com
+DOMAIN-SUFFIX,formula1monaco.com
+DOMAIN-SUFFIX,gpcanada.ca
+DOMAIN-SUFFIX,gpfrance.com
+DOMAIN-SUFFIX,grandprix.com.au
+DOMAIN-SUFFIX,hungaroring.hu
+DOMAIN-SUFFIX,mexicogp.mx
+DOMAIN-SUFFIX,monacograndprixticket.com
+DOMAIN-SUFFIX,montrealgrandprix.com
+DOMAIN-SUFFIX,monzanet.it
+DOMAIN-SUFFIX,rosgonki.ru
+DOMAIN-SUFFIX,saudiarabiangp.com
+DOMAIN-SUFFIX,silverstone.co.uk
+DOMAIN-SUFFIX,singaporegp.sg
+DOMAIN-SUFFIX,spagrandprix.com
+DOMAIN-SUFFIX,suzukacircuit.jp
+DOMAIN-SUFFIX,yasmarinacircuit.com

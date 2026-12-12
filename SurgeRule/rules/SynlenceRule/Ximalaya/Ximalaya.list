@@ -1,0 +1,27 @@
+# NAME: Ximalaya
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 喜马拉雅
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/2f/59/9a2f5944-61bd-e6d9-261b-3a4ee52e91dc/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: acl4ssr, dlc, lmfirefly
+
+DOMAIN-SUFFIX,9nali.com
+DOMAIN-SUFFIX,conchdate.com
+DOMAIN-SUFFIX,himalaya.cool
+DOMAIN-SUFFIX,qingxuetang.com
+DOMAIN-SUFFIX,soundconch.com
+DOMAIN-SUFFIX,tableauxmly.com
+DOMAIN-SUFFIX,xima.tv
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,ximalaya.fm
+DOMAIN-SUFFIX,ximalaya.tv
+DOMAIN-SUFFIX,ximalayadata.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,zhishif.com
+DOMAIN-SUFFIX,zhishinn.com
+DOMAIN-SUFFIX,zhishiu.com
+DOMAIN-SUFFIX,zhishiv.com

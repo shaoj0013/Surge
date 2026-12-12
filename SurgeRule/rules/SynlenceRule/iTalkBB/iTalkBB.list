@@ -1,0 +1,16 @@
+# NAME: iTalkBB
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: iTalkBB 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/7e/26/6e7e269c-c323-e203-8e31-4df6db863810/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 1
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,api.tv.colnv.com
+DOMAIN-SUFFIX,italkbb.com
+DOMAIN-SUFFIX,italkbbtv.com
+PROCESS-NAME,com.italkbbtv.phone

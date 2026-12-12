@@ -1,0 +1,22 @@
+# NAME: WanMeiShiJie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 完美世界
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/07/d7/1607d72c-2c13-ada8-ed3a-559e6785f139/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,counter-strike.cn
+DOMAIN-SUFFIX,counter-strike.com.cn
+DOMAIN-SUFFIX,csgo.com.cn
+DOMAIN-SUFFIX,laohu.com
+DOMAIN-SUFFIX,pwrdoverseagame.com
+DOMAIN-SUFFIX,pwrdoverseas.com
+DOMAIN-SUFFIX,wanmei.com
+DOMAIN-SUFFIX,wanmei.net
+DOMAIN-SUFFIX,wmupd.com
+DOMAIN-SUFFIX,wmupd.com.cn
+DOMAIN-SUFFIX,wmwm.com

@@ -1,0 +1,21 @@
+# NAME: Teambition
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Teambition 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/1b/e6/a91be671-ec7a-ce22-f4cb-cccf12628873/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,jianliao.com
+DOMAIN-SUFFIX,project.ai
+DOMAIN-SUFFIX,talk.ai
+DOMAIN-SUFFIX,tbapp.com
+DOMAIN-SUFFIX,tburl.in
+DOMAIN-SUFFIX,teambition.com
+DOMAIN-SUFFIX,teambition.io
+DOMAIN-SUFFIX,teambition.net
+DOMAIN-SUFFIX,teambitionapis.com
+DOMAIN-SUFFIX,today.ai

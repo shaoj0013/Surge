@@ -1,0 +1,16 @@
+# NAME: Dailymotion
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dailymotion 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/50/95/bb5095ef-3870-55d3-b568-b04b91c0c727/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,dai.ly
+DOMAIN-SUFFIX,dailymotion.com
+DOMAIN-SUFFIX,dm-event.net
+DOMAIN-SUFFIX,dmcdn.net
+DOMAIN-SUFFIX,dmxleo.com

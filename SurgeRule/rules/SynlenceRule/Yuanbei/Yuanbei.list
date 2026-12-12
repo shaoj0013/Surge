@@ -1,0 +1,16 @@
+# NAME: Yuanbei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 圆贝信息
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/22/3a/b3223a9a-21bb-8e9c-5701-5a5b74f2fe3c/AppIcon-1x_U007emarketing-0-6-0-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-07-26
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,i2oo.cn
+DOMAIN-SUFFIX,laoban100.com
+DOMAIN-SUFFIX,shengyi.ai
+DOMAIN-SUFFIX,shengyizhuanjia.com
+DOMAIN-SUFFIX,yuanbei.biz

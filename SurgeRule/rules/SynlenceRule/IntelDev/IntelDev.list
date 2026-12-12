@@ -1,0 +1,27 @@
+# NAME: IntelDev
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: IntelDev 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-10-23
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,01.org
+DOMAIN-SUFFIX,acpica.com
+DOMAIN-SUFFIX,clearlinux.org
+DOMAIN-SUFFIX,hyperscan.io
+DOMAIN-SUFFIX,intellinuxgraphics.com
+DOMAIN-SUFFIX,intellinuxgraphics.net
+DOMAIN-SUFFIX,oneapi.com
+DOMAIN-SUFFIX,oneapi.io
+DOMAIN-SUFFIX,opencas.io
+DOMAIN-SUFFIX,opendroneid.org
+DOMAIN-SUFFIX,openvino.ai
+DOMAIN-SUFFIX,openvinotoolkit.org
+DOMAIN-SUFFIX,ospray.net
+DOMAIN-SUFFIX,ospray.org
+DOMAIN-SUFFIX,renderingtoolkit.org
+DOMAIN-SUFFIX,snap-telemetry.io
+DOMAIN-SUFFIX,universalscalablefirmware.org

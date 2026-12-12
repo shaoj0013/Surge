@@ -1,0 +1,28 @@
+# NAME: ZhiYinManKe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 知音漫客
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d2/55/42/d25542f8-8358-5d59-4648-f3e85ebb793a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,51kanmanhua.com
+DOMAIN-SUFFIX,mkdata.top
+DOMAIN-SUFFIX,mkpush.com
+DOMAIN-SUFFIX,mkzcdn.com
+DOMAIN-SUFFIX,mkzhan.cn
+DOMAIN-SUFFIX,mkzhan.com
+DOMAIN-SUFFIX,mkzhan.com.cn
+DOMAIN-SUFFIX,mkzhan.net
+DOMAIN-SUFFIX,xiaomingtaiji.cc
+DOMAIN-SUFFIX,xiaomingtaiji.cn
+DOMAIN-SUFFIX,xiaomingtaiji.com
+DOMAIN-SUFFIX,xiaomingtaiji.com.cn
+DOMAIN-SUFFIX,xiaomingtaiji.net
+DOMAIN-SUFFIX,xiaoshuohui.com.cn
+DOMAIN-SUFFIX,xiaoshuohui.net
+DOMAIN-SUFFIX,zymk.cn
+DOMAIN-SUFFIX,zymkcdn.com

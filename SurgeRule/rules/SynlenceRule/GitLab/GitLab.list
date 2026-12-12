@@ -1,0 +1,18 @@
+# NAME: GitLab
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GitLab 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/46/34/1b/46341bcc-09c7-8f3e-7d2e-2d6b55826c90/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,gitlab-assets.oss-cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,gitlab-static.net
+DOMAIN-SUFFIX,gitlab.com
+DOMAIN-SUFFIX,gitlab.io
+DOMAIN-SUFFIX,gitlab.net
+DOMAIN-SUFFIX,gitter-static.net
+DOMAIN-SUFFIX,gitter.im

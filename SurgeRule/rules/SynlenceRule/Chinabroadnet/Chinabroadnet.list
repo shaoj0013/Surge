@@ -1,0 +1,20 @@
+# NAME: Chinabroadnet
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国广电
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/3f/74/e63f741e-bbcf-3dc6-d619-a2821e15e5e1/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-01
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,10099.com.cn
+DOMAIN-SUFFIX,ahitv.com
+DOMAIN-SUFFIX,cbn.cn
+DOMAIN-SUFFIX,cqccn.com
+DOMAIN-SUFFIX,gcable.com.cn
+DOMAIN-SUFFIX,isxtv.com
+DOMAIN-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org
+DOMAIN-SUFFIX,sc96655.com
+DOMAIN-SUFFIX,sdgdwljt.com

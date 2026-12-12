@@ -1,0 +1,26 @@
+# NAME: MeiZu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 魅族
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/84/44/5584444c-093e-f5df-b496-488814264c51/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,flyme.cn
+DOMAIN-SUFFIX,flyme.com
+DOMAIN-SUFFIX,flyme.net
+DOMAIN-SUFFIX,flymeauto.com
+DOMAIN-SUFFIX,lipro.com
+DOMAIN-SUFFIX,lipro.net
+DOMAIN-SUFFIX,mblu.com
+DOMAIN-SUFFIX,meiklife.cn
+DOMAIN-SUFFIX,meizu.cn
+DOMAIN-SUFFIX,meizu.com
+DOMAIN-SUFFIX,meizu.com.hk
+DOMAIN-SUFFIX,meizuapi.com
+DOMAIN-SUFFIX,mklink.com.cn
+DOMAIN-SUFFIX,mzres.com
+DOMAIN-SUFFIX,mzssp.cn

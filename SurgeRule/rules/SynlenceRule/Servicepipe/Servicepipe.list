@@ -1,0 +1,12 @@
+# NAME: Servicepipe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Servicepipe 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-02
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,servicepipe.ru
+DOMAIN-SUFFIX,servicepipe.tech

@@ -1,0 +1,12 @@
+# NAME: Scmp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 南华早报
+# UPDATED: 2026-12-01
+# UPSTREAM: 2019-08-14
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,i-scmp.com
+DOMAIN-SUFFIX,scmp.com

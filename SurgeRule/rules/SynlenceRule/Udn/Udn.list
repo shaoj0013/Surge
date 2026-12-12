@@ -1,0 +1,14 @@
+# NAME: Udn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Udn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-21
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,udn.com
+DOMAIN-SUFFIX,udn.com.tw
+DOMAIN-SUFFIX,udndata.com
+DOMAIN-SUFFIX,udnfunlife.com

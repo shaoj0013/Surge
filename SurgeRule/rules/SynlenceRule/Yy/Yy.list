@@ -1,0 +1,16 @@
+# NAME: Yy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: YY 直播
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/a7/f6/afa7f6b7-6c53-0ddb-e73f-3e8878f9476e/AppIcon-0-1x_U007epad-0-11-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-06
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,duowan.com
+DOMAIN-SUFFIX,dwstatic.com
+DOMAIN-SUFFIX,yy.com
+DOMAIN-SUFFIX,yyeshop.cn
+DOMAIN-SUFFIX,yystatic.com

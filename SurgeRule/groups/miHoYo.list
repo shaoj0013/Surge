@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: miHoYo
 # POLICY: miHoYo
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 28
-# SOURCES: LM-Firefly/Game/HoYoverse.list, LM-Firefly/Domestic-Services/MiHoYo.list, dler-io/miHoYo.list, v2fly/hoyoverse.list, v2fly/mihoyo.list
+# COUNT: 27
+# SOURCES: LM-Firefly/Game/HoYoverse.list, LM-Firefly/Domestic-Services/MiHoYo.list, dler-io/miHoYo.list, v2fly/hoyoverse.list, v2fly/mihoyo.list, SynlenceRule/Mihoyo/Mihoyo.list, SynlenceRule/HoYoverse/HoYoverse.list
 
 DOMAIN-SUFFIX,benghuai.com
 DOMAIN-SUFFIX,bh3.com
@@ -17,8 +17,6 @@ DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,hygxbgd.com
 DOMAIN-SUFFIX,juequling.com
-DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
-DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyurl.cn
 DOMAIN-SUFFIX,mihayo.com
@@ -34,3 +32,4 @@ DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,themisweeps.com
 DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,zenlesszonezero.com
+URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)

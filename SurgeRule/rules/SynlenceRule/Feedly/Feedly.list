@@ -1,0 +1,12 @@
+# NAME: Feedly
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Feedly阅读器
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b2/6b/09/b26b0941-5765-03c4-1e9f-3bddf9246edc/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-04-21
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,feedly.com

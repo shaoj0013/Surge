@@ -1,0 +1,12 @@
+# NAME: Translatewiki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Translatewiki 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,translatewiki.net
+DOMAIN-SUFFIX,translatewiki.org

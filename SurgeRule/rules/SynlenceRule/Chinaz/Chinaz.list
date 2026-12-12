@@ -1,0 +1,13 @@
+# NAME: Chinaz
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 站长之家
+# ICON: https://www.google.com/s2/favicons?domain_url=chinaz.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-24
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,chinaz.com
+DOMAIN-SUFFIX,chinaz.net

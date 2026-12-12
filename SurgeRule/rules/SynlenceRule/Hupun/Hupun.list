@@ -1,0 +1,15 @@
+# NAME: Hupun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 湖畔直播
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hupun.com
+DOMAIN-SUFFIX,hupun.com.cn
+DOMAIN-SUFFIX,kata.com.cn
+DOMAIN-SUFFIX,newniu.com
+DOMAIN-SUFFIX,wanliniu.com

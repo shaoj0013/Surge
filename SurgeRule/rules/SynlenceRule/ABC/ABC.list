@@ -1,0 +1,22 @@
+# NAME: ABC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 农业银行
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/7a/2b/d47a2bc1-d1ef-a447-e18a-1bfe384617e9/AppIcon-1x_U007emarketing-0-6-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,95599.cn
+DOMAIN-SUFFIX,abc-studios.com
+DOMAIN-SUFFIX,abc.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abcnews.com
+DOMAIN-SUFFIX,bscabank.com
+DOMAIN-SUFFIX,edgedatg.com
+DOMAIN-SUFFIX,go.com
+DOMAIN-SUFFIX,openaboc.cn
+DOMAIN-SUFFIX,openaboc.com
+DOMAIN-SUFFIX,openaboc.com.cn

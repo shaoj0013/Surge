@@ -1,0 +1,13 @@
+# NAME: Threads
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Threads社交
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/2e/20/f32e20a7-0c4f-a6c3-4a11-ce3e449572c1/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net

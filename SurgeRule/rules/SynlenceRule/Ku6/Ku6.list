@@ -1,0 +1,22 @@
+# NAME: Ku6
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 酷6
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/55/5a/db555a17-5f07-f78a-5cfc-9c0d2b1bb8dc/AppIcon-0-0-1x_U007emarketing-0-9-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,feedsp.com
+DOMAIN-SUFFIX,juchang.cn
+DOMAIN-SUFFIX,juchang.com.cn
+DOMAIN-SUFFIX,ku6.cn
+DOMAIN-SUFFIX,ku6.com
+DOMAIN-SUFFIX,ku6.com.cn
+DOMAIN-SUFFIX,ku6.net
+DOMAIN-SUFFIX,ku6cdn.com
+DOMAIN-SUFFIX,ku6img.com
+DOMAIN-SUFFIX,ku6vms.com
+DOMAIN-SUFFIX,weiguan.com

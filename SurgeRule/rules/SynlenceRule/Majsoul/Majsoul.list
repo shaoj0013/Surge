@@ -1,0 +1,21 @@
+# NAME: Majsoul
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Majsoul 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork
+
+DOMAIN-SUFFIX,game.maj-soul.com
+DOMAIN-SUFFIX,gateway-cdn.maj-soul.com
+DOMAIN-SUFFIX,gateway-hw.maj-soul.com
+DOMAIN-SUFFIX,gateway-sy.catmjstudio.com
+DOMAIN-SUFFIX,gateway-sy.maj-soul.com
+DOMAIN-SUFFIX,gateway-v2.maj-soul.com
+DOMAIN-SUFFIX,lb-cdn.maj-soul.com
+DOMAIN-SUFFIX,lb-hw.maj-soul.com
+DOMAIN-SUFFIX,lb-sy.maj-soul.com
+DOMAIN-SUFFIX,lb-v2.maj-soul.com
+DOMAIN-SUFFIX,majsoul-hk-client.cn-hongkong.log.aliyuncs.com

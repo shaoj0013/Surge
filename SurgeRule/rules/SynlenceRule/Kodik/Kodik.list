@@ -1,0 +1,15 @@
+# NAME: Kodik
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kodik 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-03
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kodik-storage.com
+DOMAIN-SUFFIX,kodik.biz
+DOMAIN-SUFFIX,kodik.cc
+DOMAIN-SUFFIX,kodik.info
+DOMAIN-SUFFIX,kodikplayer.com

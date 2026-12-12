@@ -1,0 +1,32 @@
+# NAME: Yuewen
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Yuewen 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-01
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,aireads.cn
+DOMAIN-SUFFIX,chatdrama.cn
+DOMAIN-SUFFIX,chatdrama.net
+DOMAIN-SUFFIX,chatqidian.cn
+DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chattext.cn
+DOMAIN-SUFFIX,chatwrite.net
+DOMAIN-SUFFIX,chatxiaoxiang.com
+DOMAIN-SUFFIX,chatyuewen.cn
+DOMAIN-SUFFIX,dishu3.com
+DOMAIN-SUFFIX,hongxiu.com
+DOMAIN-SUFFIX,qdmm.com
+DOMAIN-SUFFIX,qidian.com
+DOMAIN-SUFFIX,readnovel.com
+DOMAIN-SUFFIX,rongshuxia.com
+DOMAIN-SUFFIX,tingbook.com
+DOMAIN-SUFFIX,webnovel.com
+DOMAIN-SUFFIX,xs.cn
+DOMAIN-SUFFIX,xs8.cn
+DOMAIN-SUFFIX,xxsy.net
+DOMAIN-SUFFIX,xxsypro.com
+DOMAIN-SUFFIX,yuewen.com

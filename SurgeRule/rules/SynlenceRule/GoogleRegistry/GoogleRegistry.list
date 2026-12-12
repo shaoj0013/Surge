@@ -1,0 +1,24 @@
+# NAME: GoogleRegistry
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google 域名注册服务
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/b5/98/88b598a7-1636-0b12-30ad-70142d94e76d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-01-10
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,charlestonroadregistry.com
+DOMAIN-SUFFIX,crr.com
+DOMAIN-SUFFIX,get.app
+DOMAIN-SUFFIX,get.dev
+DOMAIN-SUFFIX,get.how
+DOMAIN-SUFFIX,get.new
+DOMAIN-SUFFIX,get.page
+DOMAIN-SUFFIX,get.rsvp
+DOMAIN-SUFFIX,hey.boo
+DOMAIN-SUFFIX,iam.soy
+DOMAIN-SUFFIX,new.day
+DOMAIN-SUFFIX,registry.google
+DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c

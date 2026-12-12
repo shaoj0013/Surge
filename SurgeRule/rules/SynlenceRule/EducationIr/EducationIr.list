@@ -1,0 +1,20 @@
+# NAME: EducationIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗教育类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,done.ir
+DOMAIN-SUFFIX,faradars.org
+DOMAIN-SUFFIX,git.ir
+DOMAIN-SUFFIX,iranlms.org
+DOMAIN-SUFFIX,learnby.ir
+DOMAIN-SUFFIX,maktabkhooneh.org
+DOMAIN-SUFFIX,melotar.com
+DOMAIN-SUFFIX,newdars.com
+DOMAIN-SUFFIX,toplearn.com
+DOMAIN-SUFFIX,webinarplus.online

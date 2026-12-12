@@ -1,0 +1,16 @@
+# NAME: AppleIntelligence
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple 智能服务
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-10
+# DOMAIN: 6
+# TOTAL: 6
+# SOURCES: dlc, quixoticheart
+
+DOMAIN,apple-relay.apple.com
+DOMAIN,apple-relay.cloudflare.com
+DOMAIN,apple-relay.fastly-edge.com
+DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com
+DOMAIN,gspe1-ssl.ls.apple.com

@@ -1,0 +1,12 @@
+# NAME: Morisawa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 森泽字体
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-25
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,morisawa.co.jp
+DOMAIN-SUFFIX,typesquare.com

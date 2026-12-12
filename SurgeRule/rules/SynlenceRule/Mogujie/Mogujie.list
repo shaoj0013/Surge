@@ -1,0 +1,21 @@
+# NAME: Mogujie
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 蘑菇街
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/e9/69/fee96913-21f3-f812-8772-075ba89831e5/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,juangua.com
+DOMAIN-SUFFIX,linkeye.net
+DOMAIN-SUFFIX,meili-inc.com
+DOMAIN-SUFFIX,mogu.com
+DOMAIN-SUFFIX,mogucdn.com
+DOMAIN-SUFFIX,mogujie.com
+DOMAIN-SUFFIX,mogujielive.com
+DOMAIN-SUFFIX,styledata.cn
+DOMAIN-SUFFIX,uniny.com
+DOMAIN-SUFFIX,xdgogogo.com

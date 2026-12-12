@@ -1,0 +1,13 @@
+# NAME: Forbes
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 福布斯
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/79/8e/36798e69-e24c-388f-9428-543ff35c8806/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,forbes.com
+DOMAIN-SUFFIX,forbesimg.com

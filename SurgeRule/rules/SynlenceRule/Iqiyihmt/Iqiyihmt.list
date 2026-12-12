@@ -1,0 +1,13 @@
+# NAME: Iqiyihmt
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Iqiyihmt 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: acl4ssr
+
+DOMAIN,cache.video.iqiyi.com
+DOMAIN-SUFFIX,iq.com

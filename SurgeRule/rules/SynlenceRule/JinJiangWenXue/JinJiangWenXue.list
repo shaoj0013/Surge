@@ -1,0 +1,20 @@
+# NAME: JinJiangWenXue
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 晋江文学
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/c1/33/12c13309-033f-0932-a6a5-5503a6c88636/AppIcon-0-0-1x_U007emarketing-0-5-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# PROCESS-NAME: 1
+# TOTAL: 8
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,chaba123.com
+DOMAIN-SUFFIX,jjwxc.cn
+DOMAIN-SUFFIX,jjwxc.com
+DOMAIN-SUFFIX,jjwxc.net
+DOMAIN-SUFFIX,jjwxc.org
+DOMAIN-SUFFIX,jjycw.net
+DOMAIN-SUFFIX,robook.com
+PROCESS-NAME,com.jjwxc.reader

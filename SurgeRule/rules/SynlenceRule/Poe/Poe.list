@@ -1,0 +1,12 @@
+# NAME: Poe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Poe AI
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-08-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

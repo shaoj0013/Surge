@@ -1,0 +1,13 @@
+# NAME: Apipost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apipost 相关域名规则
+# ICON: https://www.google.com/s2/favicons?domain_url=apipost.cn&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-09-05
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,apipost.cn
+DOMAIN-SUFFIX,apipost.net

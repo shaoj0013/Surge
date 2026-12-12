@@ -1,0 +1,15 @@
+# NAME: Shanling
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 山灵音响
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,onixhiend.com
+DOMAIN-SUFFIX,shanling.com
+DOMAIN-SUFFIX,山灵.com
+DOMAIN-SUFFIX,山灵数码.com
+DOMAIN-SUFFIX,山灵音响.com

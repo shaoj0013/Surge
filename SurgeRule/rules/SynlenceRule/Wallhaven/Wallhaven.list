@@ -1,0 +1,13 @@
+# NAME: Wallhaven
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wallhaven壁纸
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/5a/12/ba5a1233-9c52-a113-76a9-20524c0df28f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-06-08
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,wallhaven.cc
+DOMAIN-SUFFIX,whvn.cc

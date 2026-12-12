@@ -1,0 +1,16 @@
+# NAME: Standardchartered
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 渣打银行
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/8e/0e/568e0e91-18e3-7a20-f354-72e2cdf5762c/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-20
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 2
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN,standchartbank.sc.omtrdc.net
+DOMAIN,standchartbank.tt.omtrdc.net
+DOMAIN-SUFFIX,sc.com
+DOMAIN-SUFFIX,standardchartered.com

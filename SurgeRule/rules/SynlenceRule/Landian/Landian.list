@@ -1,0 +1,17 @@
+# NAME: Landian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Landian 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-10
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,lancdn.com
+DOMAIN-SUFFIX,landian.news
+DOMAIN-SUFFIX,landian.vip
+DOMAIN-SUFFIX,landian.xyz
+DOMAIN-SUFFIX,landiannews.com
+DOMAIN-SUFFIX,ourl.co
+DOMAIN-SUFFIX,wsoso.com

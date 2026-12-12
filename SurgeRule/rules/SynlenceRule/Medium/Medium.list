@@ -1,0 +1,13 @@
+# NAME: Medium
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Medium写作平台
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/a6/e7/9fa6e702-86a6-3da0-4f9e-21bb7332271d/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-26
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,medium.systems

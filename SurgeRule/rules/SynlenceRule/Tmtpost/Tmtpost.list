@@ -1,0 +1,19 @@
+# NAME: Tmtpost
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 钛媒体
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/50/47/4a504783-ea89-22f0-e37b-8d7765eae21e/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2018-12-20
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,72whys.com
+DOMAIN-SUFFIX,chaindd.com
+DOMAIN-SUFFIX,checkzeit.com
+DOMAIN-SUFFIX,tigeek.net.cn
+DOMAIN-SUFFIX,tivitv.com
+DOMAIN-SUFFIX,tmtpost.com
+DOMAIN-SUFFIX,tmtsmartlife.com
+DOMAIN-SUFFIX,tmtsmartrun.com

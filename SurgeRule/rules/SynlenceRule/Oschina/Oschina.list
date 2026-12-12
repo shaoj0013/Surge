@@ -1,0 +1,15 @@
+# NAME: Oschina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 开源中国
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/cb/69/4c/cb694c0e-624a-eea0-5551-36ddb0d82cec/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,gitee.com
+DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
+DOMAIN-SUFFIX,oschina.net

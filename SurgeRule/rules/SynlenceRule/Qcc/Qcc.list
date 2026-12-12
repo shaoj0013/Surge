@@ -1,0 +1,13 @@
+# NAME: Qcc
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 企查查
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/5b/17/715b1709-de14-eb94-2fb7-f9cfec5ee8e7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,qcc.com
+DOMAIN-SUFFIX,qichacha.com

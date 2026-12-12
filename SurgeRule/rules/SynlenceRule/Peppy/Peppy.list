@@ -1,0 +1,11 @@
+# NAME: Peppy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: peppy音游
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-11-05
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ppy.sh

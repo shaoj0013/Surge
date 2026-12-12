@@ -1,0 +1,13 @@
+# NAME: Actalis
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Actalis证书
+# ICON: https://www.google.com/s2/favicons?domain_url=actalis.com&sz=128
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,actalis.com
+DOMAIN-SUFFIX,actalis.it

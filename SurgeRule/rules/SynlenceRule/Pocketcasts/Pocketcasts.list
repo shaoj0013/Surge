@@ -1,0 +1,12 @@
+# NAME: Pocketcasts
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pocket Casts
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-06-23
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,pca.st
+DOMAIN-SUFFIX,pocketcasts.com

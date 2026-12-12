@@ -1,0 +1,35 @@
+# NAME: Jushuitan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 聚水潭ERP
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/6d/bb/0d6dbbde-b20f-b3a9-bce3-e5593e45f840/AppIcon-1-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-01-23
+# DOMAIN-SUFFIX: 24
+# TOTAL: 24
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,315dian.com
+DOMAIN-SUFFIX,doucang.cn
+DOMAIN-SUFFIX,doucang.com
+DOMAIN-SUFFIX,drp321.com
+DOMAIN-SUFFIX,erp.cn
+DOMAIN-SUFFIX,erp321.cn
+DOMAIN-SUFFIX,erp321.com
+DOMAIN-SUFFIX,erp321.net
+DOMAIN-SUFFIX,jsterp.cn
+DOMAIN-SUFFIX,jugongdan.com
+DOMAIN-SUFFIX,jushuitan-inc.com
+DOMAIN-SUFFIX,jushuitan.cn
+DOMAIN-SUFFIX,jushuitan.com
+DOMAIN-SUFFIX,jushuitan.net
+DOMAIN-SUFFIX,juxieyun.com
+DOMAIN-SUFFIX,scm121.cn
+DOMAIN-SUFFIX,scm121.com
+DOMAIN-SUFFIX,shopss.com
+DOMAIN-SUFFIX,shuiyaohuo.cn
+DOMAIN-SUFFIX,shuiyaohuo.com
+DOMAIN-SUFFIX,surerp.cn
+DOMAIN-SUFFIX,surerp.com
+DOMAIN-SUFFIX,sursung.cn
+DOMAIN-SUFFIX,sursung.com

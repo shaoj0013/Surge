@@ -1,0 +1,16 @@
+# NAME: Dingdatech
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 丁丁地图
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/8c/01/de8c01bf-3783-7676-97bb-8fb50e53767c/appIconLiquid-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-04-04
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,diiing.cn
+DOMAIN-SUFFIX,dingdachuxing.com
+DOMAIN-SUFFIX,dingdatech.com
+DOMAIN-SUFFIX,jintdev.com
+DOMAIN-SUFFIX,xiangbababus.com

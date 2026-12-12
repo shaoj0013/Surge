@@ -1,0 +1,16 @@
+# NAME: Pubg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: PUBG绝地求生
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/bd/19/4fbd194b-22ad-d0b5-3c86-5f20d6be258d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-17
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN,pubg1.battleye.com
+DOMAIN-SUFFIX,kraftonde.com
+DOMAIN-SUFFIX,playbattlegrounds.com
+DOMAIN-SUFFIX,pubg.com

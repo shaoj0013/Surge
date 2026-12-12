@@ -1,0 +1,13 @@
+# NAME: Stage1st
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Stage1st论坛
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/35/ed/a035ed37-1548-1840-16bf-168e16f082b4/AppIcon-0-0-1x_U007epad-0-9-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-12
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,saraba1st.com
+DOMAIN-SUFFIX,stage1st.com

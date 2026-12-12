@@ -1,0 +1,42 @@
+# NAME: SuNing
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 苏宁
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/27/7a/14277a1a-5665-d9f8-37a9-c7820cdb285d/AppIcon-1-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 31
+# TOTAL: 31
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,10035.com.cn
+DOMAIN-SUFFIX,chinadzfp.com
+DOMAIN-SUFFIX,cloudytrace.cn
+DOMAIN-SUFFIX,cloudytrace.com
+DOMAIN-SUFFIX,cloudytrace.org
+DOMAIN-SUFFIX,cnsuning.com
+DOMAIN-SUFFIX,laox.cn
+DOMAIN-SUFFIX,pinjiago.cn
+DOMAIN-SUFFIX,pinjiago.com
+DOMAIN-SUFFIX,redbaby.com.cn
+DOMAIN-SUFFIX,sndlj.cn
+DOMAIN-SUFFIX,snqrc.cn
+DOMAIN-SUFFIX,suning.cn
+DOMAIN-SUFFIX,suning.com
+DOMAIN-SUFFIX,suningcdn.cn
+DOMAIN-SUFFIX,suningcdn.com
+DOMAIN-SUFFIX,suningcdn.net
+DOMAIN-SUFFIX,suningcloud.com
+DOMAIN-SUFFIX,suningdns.cn
+DOMAIN-SUFFIX,suningdns.com
+DOMAIN-SUFFIX,suningdns.net
+DOMAIN-SUFFIX,suningestate.com
+DOMAIN-SUFFIX,suninggslb.cn
+DOMAIN-SUFFIX,suninggslb.net
+DOMAIN-SUFFIX,suningholdings.com
+DOMAIN-SUFFIX,suninghotel.com
+DOMAIN-SUFFIX,suningmail.com
+DOMAIN-SUFFIX,suningyunyou.cn
+DOMAIN-SUFFIX,suningyunyou.com
+DOMAIN-SUFFIX,wuliuyun.com
+DOMAIN-SUFFIX,yifubao.com

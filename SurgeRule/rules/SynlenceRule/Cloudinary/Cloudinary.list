@@ -1,0 +1,12 @@
+# NAME: Cloudinary
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cloudinary图片管理
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-12-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cloudinary.com
+DOMAIN-SUFFIX,cloudinary.net

@@ -1,0 +1,11 @@
+# NAME: Fontsinuse
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Fontsinuse 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-26
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,fontsinuse.com

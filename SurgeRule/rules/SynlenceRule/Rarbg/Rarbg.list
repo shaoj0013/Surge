@@ -1,0 +1,33 @@
+# NAME: Rarbg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rarbg 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,dyncdn.me
+DOMAIN-SUFFIX,proxyrarbg.org
+DOMAIN-SUFFIX,rarbg.bypassed.org
+DOMAIN-SUFFIX,rarbg.is
+DOMAIN-SUFFIX,rarbg.link
+DOMAIN-SUFFIX,rarbg.me
+DOMAIN-SUFFIX,rarbg.to
+DOMAIN-SUFFIX,rarbg.unblocked.vc
+DOMAIN-SUFFIX,rarbgaccess.org
+DOMAIN-SUFFIX,rarbgaccessed.org
+DOMAIN-SUFFIX,rarbgget.org
+DOMAIN-SUFFIX,rarbggo.org
+DOMAIN-SUFFIX,rarbgmirror.com
+DOMAIN-SUFFIX,rarbgmirror.org
+DOMAIN-SUFFIX,rarbgmirror.xyz
+DOMAIN-SUFFIX,rarbgproxy.org
+DOMAIN-SUFFIX,rarbgprx.org
+DOMAIN-SUFFIX,rarbgs.com
+DOMAIN-SUFFIX,rarbgto.org
+DOMAIN-SUFFIX,rarbgunblock.com
+DOMAIN-SUFFIX,rarbgunblock.org
+DOMAIN-SUFFIX,rarbgunblocked.org
+DOMAIN-SUFFIX,rarbgway.org

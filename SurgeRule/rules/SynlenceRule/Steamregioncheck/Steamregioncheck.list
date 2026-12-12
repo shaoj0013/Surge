@@ -1,0 +1,27 @@
+# NAME: Steamregioncheck
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Steamregioncheck 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-04-09
+# DOMAIN: 17
+# TOTAL: 17
+# SOURCES: acl4ssr
+
+DOMAIN,ext1-hkg1.steamserver.net
+DOMAIN,ext1-lax1.steamserver.net
+DOMAIN,ext1-sgp1.steamserver.net
+DOMAIN,ext1-tyo3.steamserver.net
+DOMAIN,ext2-hkg1.steamserver.net
+DOMAIN,ext2-lax1.steamserver.net
+DOMAIN,ext2-sgp1.steamserver.net
+DOMAIN,ext2-tyo3.steamserver.net
+DOMAIN,ext3-hkg1.steamserver.net
+DOMAIN,ext3-sgp1.steamserver.net
+DOMAIN,ext3-tyo3.steamserver.net
+DOMAIN,ext4-hkg1.steamserver.net
+DOMAIN,ext4-sgp1.steamserver.net
+DOMAIN,ext4-tyo3.steamserver.net
+DOMAIN,ext5-hkg1.steamserver.net
+DOMAIN,ext6-hkg1.steamserver.net
+DOMAIN,ext7-hkg1.steamserver.net

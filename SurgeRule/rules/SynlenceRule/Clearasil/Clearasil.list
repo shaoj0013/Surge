@@ -1,0 +1,13 @@
+# NAME: Clearasil
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Clearasil护肤
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,clearasil.cn
+DOMAIN-SUFFIX,clearasil.com.cn
+DOMAIN-SUFFIX,clearasil.us

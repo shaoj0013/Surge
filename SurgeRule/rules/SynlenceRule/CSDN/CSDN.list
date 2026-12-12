@@ -1,0 +1,34 @@
+# NAME: CSDN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CSDN 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/e4/a3/9fe4a3d6-a11e-af70-c6f7-ed1eb33014f5/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,atomgit.com
+DOMAIN-SUFFIX,codechina.net
+DOMAIN-SUFFIX,csdn.com
+DOMAIN-SUFFIX,csdn.net
+DOMAIN-SUFFIX,csdn.net.cn
+DOMAIN-SUFFIX,csdnimg.cn
+DOMAIN-SUFFIX,csto.com
+DOMAIN-SUFFIX,datasea.cn
+DOMAIN-SUFFIX,gitbook.cn
+DOMAIN-SUFFIX,gitchat.cn
+DOMAIN-SUFFIX,gitcode.com
+DOMAIN-SUFFIX,gitcode.net
+DOMAIN-SUFFIX,iteye.com
+DOMAIN-SUFFIX,kaifayun.com
+DOMAIN-SUFFIX,linuxpower.com.cn
+DOMAIN-SUFFIX,powerlinux.com.cn
+DOMAIN-SUFFIX,programmer.com.cn
+DOMAIN-SUFFIX,programmer.net.cn
+DOMAIN-SUFFIX,qualcomm-challenge.com
+DOMAIN-SUFFIX,tinymind.cn
+DOMAIN-SUFFIX,tinymind.com
+DOMAIN-SUFFIX,tinymind.com.cn
+DOMAIN-SUFFIX,topcto50.com

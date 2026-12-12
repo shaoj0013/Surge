@@ -26,6 +26,7 @@ on:
           - ACL4SSR
           - Repcz
           - dler-io
+          - SynlenceRule
 
 permissions:
   contents: write

@@ -1,0 +1,23 @@
+# NAME: MtsRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MtsRu 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-25
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,dbo-dengi.online
+DOMAIN-SUFFIX,kion.ru
+DOMAIN-SUFFIX,mgts.ru
+DOMAIN-SUFFIX,mts-link.ru
+DOMAIN-SUFFIX,mts-ws.net
+DOMAIN-SUFFIX,mts.ru
+DOMAIN-SUFFIX,mtsbank.ru
+DOMAIN-SUFFIX,mtsdengi.ru
+DOMAIN-SUFFIX,mtsmedia.ru
+DOMAIN-SUFFIX,mymts.ru
+DOMAIN-SUFFIX,on-media.ru
+DOMAIN-SUFFIX,spd-mgts.ru
+DOMAIN-SUFFIX,tvoyodbo.online

@@ -1,0 +1,15 @@
+# NAME: MicrosoftEdge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Microsoft Edge
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/f6/3b/51f63b89-52f5-184e-9808-80f22afbd8ac/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 4
+# TOTAL: 4
+# SOURCES: fork
+
+DOMAIN,edge.activity.windows.com
+DOMAIN,edge.microsoft.com
+DOMAIN,iecvlist.microsoft.com
+DOMAIN,msedge.api.cdp.microsoft.com

@@ -1,0 +1,14 @@
+# NAME: Booking
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Booking预订
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/e6/4a/cce64aa3-df5b-0c52-51c2-d8f346df13cc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-21
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,booking.cn
+DOMAIN-SUFFIX,booking.com
+DOMAIN-SUFFIX,bstatic.com

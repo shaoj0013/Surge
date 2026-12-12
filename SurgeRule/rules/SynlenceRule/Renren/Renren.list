@@ -1,0 +1,13 @@
+# NAME: Renren
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 人人网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/a4/5f/07a45f56-29f6-3571-d643-0ec34d174369/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,renren-inc.com
+DOMAIN-SUFFIX,renren.com

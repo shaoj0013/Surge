@@ -1,0 +1,12 @@
+# NAME: Wynd
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wynd 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,wynd.network
+DOMAIN-SUFFIX,wyndlabs.ai

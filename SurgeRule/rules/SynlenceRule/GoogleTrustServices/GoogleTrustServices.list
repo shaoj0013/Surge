@@ -1,0 +1,17 @@
+# NAME: GoogleTrustServices
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GoogleTrustServices 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-24
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN,clients1.google.com
+DOMAIN,pki-goog.l.google.com
+DOMAIN,pki.google.com
+DOMAIN,preprod-publicca.googleapis.com
+DOMAIN,publicca.googleapis.com
+DOMAIN-SUFFIX,pki.goog

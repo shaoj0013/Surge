@@ -1,0 +1,19 @@
+# NAME: TongCheng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 同程
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/26/f8/8726f80b-5a8c-41a0-6402-0a03ac7527b0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,17u.cn
+DOMAIN-SUFFIX,17u.net
+DOMAIN-SUFFIX,17usoft.com
+DOMAIN-SUFFIX,17usoft.net
+DOMAIN-SUFFIX,40017.cn
+DOMAIN-SUFFIX,elong.com
+DOMAIN-SUFFIX,elongstatic.com
+DOMAIN-SUFFIX,ly.com

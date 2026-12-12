@@ -1,0 +1,24 @@
+# NAME: Zoho
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zoho 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/dd/0f/61dd0fc7-6f53-8492-4f7b-ba989dc27736/AppIconStore-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,zoho.com
+DOMAIN-SUFFIX,zoho.com.au
+DOMAIN-SUFFIX,zoho.eu
+DOMAIN-SUFFIX,zoho.in
+DOMAIN-SUFFIX,zohocdn.com
+DOMAIN-SUFFIX,zohomeetups.com
+DOMAIN-SUFFIX,zohomerchandise.com
+DOMAIN-SUFFIX,zohopublic.com
+DOMAIN-SUFFIX,zohoschools.com
+DOMAIN-SUFFIX,zohostatic.com
+DOMAIN-SUFFIX,zohostatic.in
+DOMAIN-SUFFIX,zohouniversity.com
+DOMAIN-SUFFIX,zohowebstatic.com

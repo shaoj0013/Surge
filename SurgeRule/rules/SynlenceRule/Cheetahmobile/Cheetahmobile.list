@@ -1,0 +1,21 @@
+# NAME: Cheetahmobile
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cheetahmobile 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-08
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cheetahfun.com
+DOMAIN-SUFFIX,cmcm.com
+DOMAIN-SUFFIX,cmcmcdn.com
+DOMAIN-SUFFIX,drivergenius.com
+DOMAIN-SUFFIX,duba.com
+DOMAIN-SUFFIX,duba.net
+DOMAIN-SUFFIX,ijinshan.com
+DOMAIN-SUFFIX,keniu.com
+DOMAIN-SUFFIX,liebao.cn
+DOMAIN-SUFFIX,yuanqidesk.com
+DOMAIN-SUFFIX,zhhainiao.com

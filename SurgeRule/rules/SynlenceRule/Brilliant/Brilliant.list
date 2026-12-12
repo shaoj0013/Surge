@@ -1,0 +1,11 @@
+# NAME: Brilliant
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Brilliant 在线学习
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-12
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,brilliant.org

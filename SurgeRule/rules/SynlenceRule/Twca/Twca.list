@@ -1,0 +1,11 @@
+# NAME: Twca
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TWCA证书
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,twca.com.tw

@@ -1,0 +1,22 @@
+# NAME: SouFang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 搜房
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/fc/d0/0ffcd072-2204-2f70-1c8d-b08b3c71188a/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,fang.com
+DOMAIN-SUFFIX,hkproperty.com
+DOMAIN-SUFFIX,houselight.cn
+DOMAIN-SUFFIX,nree.cn
+DOMAIN-SUFFIX,soufun.com
+DOMAIN-SUFFIX,soufun.com.cn
+DOMAIN-SUFFIX,soufunimg.com
+DOMAIN-SUFFIX,txsf.com
+DOMAIN-SUFFIX,villachina.com
+DOMAIN-SUFFIX,villachina.com.cn
+DOMAIN-SUFFIX,社集网.com

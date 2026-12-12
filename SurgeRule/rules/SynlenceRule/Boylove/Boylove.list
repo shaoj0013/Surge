@@ -1,0 +1,15 @@
+# NAME: Boylove
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Boylove 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-10-15
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,boylove.cc
+DOMAIN-SUFFIX,boylove.live
+DOMAIN-SUFFIX,boylove1.cc
+DOMAIN-SUFFIX,boyloves.cc
+DOMAIN-SUFFIX,fuhouse.club

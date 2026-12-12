@@ -1,0 +1,12 @@
+# NAME: BluepochGames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 深蓝互动游戏
+# ICON: https://www.google.com/s2/favicons?domain_url=sl916.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-11
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,sl916.com

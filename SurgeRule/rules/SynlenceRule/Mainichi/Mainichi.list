@@ -1,0 +1,21 @@
+# NAME: Mainichi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 每日新闻
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/27/45/4d2745f8-c57e-2d35-0478-70eb42934405/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,machigoto.jp
+DOMAIN-SUFFIX,mainichi-athletepartners.jp
+DOMAIN-SUFFIX,mainichi.jp
+DOMAIN-SUFFIX,mainichibooks.com
+DOMAIN-SUFFIX,meijinsen.jp
+DOMAIN-SUFFIX,mirailab.tech
+DOMAIN-SUFFIX,mottainai.info
+DOMAIN-SUFFIX,newsgawakaru.com
+DOMAIN-SUFFIX,sponichi.co.jp
+DOMAIN-SUFFIX,weekly-economist.com

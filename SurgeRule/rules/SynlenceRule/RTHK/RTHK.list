@@ -1,0 +1,26 @@
+# NAME: RTHK
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 香港电台
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/4d/48/2b/4d482b8b-ba32-0c18-bba1-9488b729e26d/mzl.cesatvyd.jpg/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 3
+# TOTAL: 14
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN,rthklive2-lh.akamaihd.net
+DOMAIN,rthkradio1-live.akamaized.net
+DOMAIN,rthkradio2-live.akamaized.net
+DOMAIN,rthkradio3-live.akamaized.net
+DOMAIN,rthkradio4-live.akamaized.net
+DOMAIN,rthkradio5-live.akamaized.net
+DOMAIN,rthkradiocmgrgb-live.akamaized.net
+DOMAIN,rthkradiocnrhk-live.akamaized.net
+DOMAIN,rthkradiopth-live.akamaized.net
+DOMAIN,rthktv31-live.akamaized.net
+DOMAIN,rthktv32-live.akamaized.net
+DOMAIN-SUFFIX,etvonline.hk
+DOMAIN-SUFFIX,rthk.hk
+DOMAIN-SUFFIX,rthk.org.hk

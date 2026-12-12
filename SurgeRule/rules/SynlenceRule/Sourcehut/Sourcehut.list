@@ -1,0 +1,12 @@
+# NAME: Sourcehut
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SourceHut代码托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-12-31
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,sourcehut.org
+DOMAIN-SUFFIX,sr.ht

@@ -1,0 +1,11 @@
+# NAME: GoogleVoice
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google Voice
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# TOTAL: 1
+# SOURCES: fork
+
+DOMAIN,lens.l.google.com

@@ -1,0 +1,13 @@
+# NAME: ApplePodcasts
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple 播客
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c0/0b/85c00b80-1cb9-86af-34b0-9d5dd48282c2/podcasts-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-09
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,applepodcasts.com
+DOMAIN-SUFFIX,podcasts.apple.com

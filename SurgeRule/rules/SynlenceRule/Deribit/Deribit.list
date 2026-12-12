@@ -1,0 +1,13 @@
+# NAME: Deribit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Deribit期权
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-12-02
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN,deribit.cdn.prismic.io
+DOMAIN-SUFFIX,deribit.com

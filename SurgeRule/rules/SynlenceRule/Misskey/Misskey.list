@@ -1,0 +1,45 @@
+# NAME: Misskey
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Misskey社交
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/79/14/e4791432-85dd-1a1c-96d0-2b7c8e6bddb1/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-12-21
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,9ineverse.com
+DOMAIN-SUFFIX,buicha.social
+DOMAIN-SUFFIX,gyutte.site
+DOMAIN-SUFFIX,labo.wovs.tk
+DOMAIN-SUFFIX,maniakey.homes
+DOMAIN-SUFFIX,mfmf.club
+DOMAIN-SUFFIX,mi.kochudaho.me
+DOMAIN-SUFFIX,mi.mashiro.site
+DOMAIN-SUFFIX,mi.nakn.jp
+DOMAIN-SUFFIX,misskey-square.net
+DOMAIN-SUFFIX,misskey.04.si
+DOMAIN-SUFFIX,misskey.always-we-need.games
+DOMAIN-SUFFIX,misskey.art
+DOMAIN-SUFFIX,misskey.cloud
+DOMAIN-SUFFIX,misskey.design
+DOMAIN-SUFFIX,misskey.flowers
+DOMAIN-SUFFIX,misskey.gamelore.fun
+DOMAIN-SUFFIX,misskey.gg
+DOMAIN-SUFFIX,misskey.io
+DOMAIN-SUFFIX,misskey.noellabo.jp
+DOMAIN-SUFFIX,misskey.ranranhome.info
+DOMAIN-SUFFIX,misskey.stream
+DOMAIN-SUFFIX,misskey.yukineko.me
+DOMAIN-SUFFIX,misskeyusercontent.jp
+DOMAIN-SUFFIX,mk.shrimpia.network
+DOMAIN-SUFFIX,mk.yopo.work
+DOMAIN-SUFFIX,mof.kemomi.me
+DOMAIN-SUFFIX,msk.ilnk.info
+DOMAIN-SUFFIX,msk.kitazawa.me
+DOMAIN-SUFFIX,nijimiss.moe
+DOMAIN-SUFFIX,oekakiskey.com
+DOMAIN-SUFFIX,submarin.online
+DOMAIN-SUFFIX,sushi.ski
+DOMAIN-SUFFIX,trpger.us

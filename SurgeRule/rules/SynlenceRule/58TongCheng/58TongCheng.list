@@ -1,0 +1,86 @@
+# NAME: 58TongCheng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 58同城
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/38/6a/7a386a38-a977-6d21-5924-4f5c496accf6/AppIcon-0-0-1x_U007emarketing-0-8-0-0-P3-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-11-18
+# DOMAIN-SUFFIX: 75
+# TOTAL: 75
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,58.com
+DOMAIN-SUFFIX,58.com.cn
+DOMAIN-SUFFIX,5858.com
+DOMAIN-SUFFIX,58antenna.cn
+DOMAIN-SUFFIX,58antenna.com
+DOMAIN-SUFFIX,58cdn.com.cn
+DOMAIN-SUFFIX,58che.com
+DOMAIN-SUFFIX,58control.cn
+DOMAIN-SUFFIX,58corp.com
+DOMAIN-SUFFIX,58dns.org
+DOMAIN-SUFFIX,58ganji-corp.com
+DOMAIN-SUFFIX,58ganji.com
+DOMAIN-SUFFIX,58img.com.cn
+DOMAIN-SUFFIX,58lovepet.com
+DOMAIN-SUFFIX,58peilian.com
+DOMAIN-SUFFIX,58shangban.com
+DOMAIN-SUFFIX,58supin.com
+DOMAIN-SUFFIX,58uxd.com
+DOMAIN-SUFFIX,58v5.cn
+DOMAIN-SUFFIX,58wos.com.cn
+DOMAIN-SUFFIX,58xinghuo.cn
+DOMAIN-SUFFIX,58xinghuo.com
+DOMAIN-SUFFIX,58xueche.com
+DOMAIN-SUFFIX,ajkimg.com
+DOMAIN-SUFFIX,anjuke.com
+DOMAIN-SUFFIX,anjukestatic.com
+DOMAIN-SUFFIX,bangbang.com
+DOMAIN-SUFFIX,boxiaole.com
+DOMAIN-SUFFIX,caihongjia.com
+DOMAIN-SUFFIX,canbaojin.com
+DOMAIN-SUFFIX,chinahr.com
+DOMAIN-SUFFIX,chrstatic.com
+DOMAIN-SUFFIX,cnmo-img.com.cn
+DOMAIN-SUFFIX,cnmo.com
+DOMAIN-SUFFIX,daojia-inc.com
+DOMAIN-SUFFIX,daojia.com
+DOMAIN-SUFFIX,daojialianmeng.com
+DOMAIN-SUFFIX,ddimg.net
+DOMAIN-SUFFIX,diandao.org
+DOMAIN-SUFFIX,dj.tc
+DOMAIN-SUFFIX,djcdn.com.cn
+DOMAIN-SUFFIX,djtest.cn
+DOMAIN-SUFFIX,fang.com
+DOMAIN-SUFFIX,ganji.com
+DOMAIN-SUFFIX,ganjistatic1.com
+DOMAIN-SUFFIX,jiaoyibao.com
+DOMAIN-SUFFIX,jxedt.com
+DOMAIN-SUFFIX,jxksw.net
+DOMAIN-SUFFIX,kaoshibao.com
+DOMAIN-SUFFIX,kgdc.cn
+DOMAIN-SUFFIX,kgtest.cn
+DOMAIN-SUFFIX,kuche.com
+DOMAIN-SUFFIX,m91.com.cn
+DOMAIN-SUFFIX,nidiandaojia.com
+DOMAIN-SUFFIX,qpmcn.com
+DOMAIN-SUFFIX,rescdn.cn
+DOMAIN-SUFFIX,roomeet.cn
+DOMAIN-SUFFIX,sofun.com
+DOMAIN-SUFFIX,soufunimg.com
+DOMAIN-SUFFIX,wubashangban.com
+DOMAIN-SUFFIX,xgo-img.com.cn
+DOMAIN-SUFFIX,xgo.com.cn
+DOMAIN-SUFFIX,xinchong.com
+DOMAIN-SUFFIX,xueche.com
+DOMAIN-SUFFIX,yirenjiankang.cn
+DOMAIN-SUFFIX,zaixiankaoshi.com
+DOMAIN-SUFFIX,zhaoliangji.com
+DOMAIN-SUFFIX,zhaoliangjipc.com
+DOMAIN-SUFFIX,zhuan-zhuan.cn
+DOMAIN-SUFFIX,zhuancorp.com
+DOMAIN-SUFFIX,zhuaninc.com
+DOMAIN-SUFFIX,zhuanspirit.cn
+DOMAIN-SUFFIX,zhuanspirit.com
+DOMAIN-SUFFIX,zhuanstatic.com
+DOMAIN-SUFFIX,zhuanzhuan.com

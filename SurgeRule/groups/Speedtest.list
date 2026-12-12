@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 01:15:30 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9740
-# SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list
+# COUNT: 9699
+# SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
 DOMAIN,1-akt-st.2day.kz
@@ -57,7 +57,6 @@ DOMAIN,5gnetrv.com.br
 DOMAIN,5gtest.hl.chinamobile.com
 DOMAIN,5th-kan.tk
 DOMAIN,75b506abd3fa.sn.mynetname.net
-DOMAIN,77.testdebit.info
 DOMAIN,7facile.brsserver.com.br
 DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -103,18 +102,15 @@ DOMAIN,acmtelecom.net
 DOMAIN,acrenettecnologia.brsserver.com.br
 DOMAIN,adcpl.net
 DOMAIN,adinformaticatelecom.com.br
-DOMAIN,adiy02.hizinitestet.com
 DOMAIN,adn1speedtest.turktelekom.com.tr
 DOMAIN,adrenaline.as54509.net
 DOMAIN,advanceditservices.co.uk
 DOMAIN,aeronetpr.com
 DOMAIN,afkgroup-nn.ddns.net
 DOMAIN,aftermath.allpointsbroadband.net
-DOMAIN,afyo02.hizinitestet.com
 DOMAIN,afyonspeedtest.fixnet.com.tr
 DOMAIN,agpmedia.ro
 DOMAIN,agraspeed.swift-online.com
-DOMAIN,agri01.hizinitestet.com
 DOMAIN,aguiartelecom.net.br
 DOMAIN,ahs.myspeed.net.sa
 DOMAIN,ahvaz1.irancell.ir
@@ -172,7 +168,6 @@ DOMAIN,antbroadband.com
 DOMAIN,antbroadband.net
 DOMAIN,antdatalabs.net
 DOMAIN,anthostmaster.net
-DOMAIN,antl01.hizinitestet.com
 DOMAIN,ap1.asernet.com.br
 DOMAIN,aplicacion.speedy.com.ar
 DOMAIN,aplicacion4.speedy.com.ar
@@ -184,7 +179,6 @@ DOMAIN,ar1.wifibre.net.nz
 DOMAIN,aragonnetspeedtest.com.br
 DOMAIN,aranea.am
 DOMAIN,arbuz.ru
-DOMAIN,arda01.hizinitestet.com
 DOMAIN,argalasti.skoultsos.eu
 DOMAIN,ariaspeed.com
 DOMAIN,arm.vranetworks.mx
@@ -194,7 +188,6 @@ DOMAIN,arquivos.softdados.net
 DOMAIN,arrobanetbandalarga.net.br
 DOMAIN,arrowbroadband.in
 DOMAIN,artembre.de
-DOMAIN,artn01.hizinitestet.com
 DOMAIN,arttele.online
 DOMAIN,arttele.ru
 DOMAIN,arznet.ru
@@ -232,11 +225,9 @@ DOMAIN,awaelisp.premiumtechiot.com
 DOMAIN,aws-ny-bw-test.myghtyblock.com
 DOMAIN,axnet01.rbsti.com.br
 DOMAIN,aya-spn1.totbroadband.com
-DOMAIN,aydi02.hizinitestet.com
 DOMAIN,aytosnet.com
 DOMAIN,aztm.ost.myvzw.com
 DOMAIN,aztmp1.speed.vzwnet.com
-DOMAIN,b.cdnst.net
 DOMAIN,babeltik.com
 DOMAIN,backup.eralion.com
 DOMAIN,bacloud.com
@@ -296,7 +287,6 @@ DOMAIN,biggnet.mwf.net.br
 DOMAIN,biletskogo5.site
 DOMAIN,biramar.eng.br
 DOMAIN,bisv.ru
-DOMAIN,bitl02.hizinitestet.com
 DOMAIN,bj3.unicomtest.com
 DOMAIN,bjspeed.yiinet.net
 DOMAIN,bl.mycom.it
@@ -308,7 +298,6 @@ DOMAIN,block188-12.gnethn.com
 DOMAIN,blueskytele.com
 DOMAIN,bnapr.kiki.sk
 DOMAIN,bne-speed.overthewire.com.au
-DOMAIN,bngl01.hizinitestet.com
 DOMAIN,boa.datasvit.net
 DOMAIN,boardway.in.th
 DOMAIN,bombay-speedtest.ishancloud.com
@@ -323,15 +312,12 @@ DOMAIN,brac.toni-informatika.org
 DOMAIN,bragantina.fusaonet.com.br
 DOMAIN,bravaspeedpla.ddns.net
 DOMAIN,braxtel.com.br
-DOMAIN,brdr01.hizinitestet.com
 DOMAIN,brest.media.bn.by
 DOMAIN,brindb2speed1.wireline.com.au
 DOMAIN,brnet.net.br
-DOMAIN,brnv01.hizinitestet.com
 DOMAIN,broadbandbelize.com
 DOMAIN,bronxnet.ro
 DOMAIN,bronze.netweaver.co.uk
-DOMAIN,brsa01.hizinitestet.com
 DOMAIN,bruptelecom.com.br
 DOMAIN,bs-telecom.net
 DOMAIN,bsa.testepower.com.br
@@ -343,7 +329,6 @@ DOMAIN,btestblm.vocetelecom.net.br
 DOMAIN,btestmcp.vocetelecom.net.br
 DOMAIN,btestmcp.vocetelecom.vc
 DOMAIN,btlr-speedtest-02.brightspeed.com
-DOMAIN,btmn01.hizinitestet.com
 DOMAIN,bucharest.getstreamhosting.com
 DOMAIN,bucuresti.07internet.ro
 DOMAIN,buergel-it.de
@@ -396,6 +381,7 @@ DOMAIN,cbpuspeed.aspensmart.net
 DOMAIN,cco-sp01.mhnet.com.br
 DOMAIN,cconnect.net.br
 DOMAIN,cdn.rochut.com
+DOMAIN,cdn.ziffstatic.com
 DOMAIN,cebu.smart.com.ph
 DOMAIN,cellular-st.pttnz.com
 DOMAIN,cemka.org
@@ -434,7 +420,6 @@ DOMAIN,chvl-speedtest-02.brightspeed.com
 DOMAIN,ciscoserver.skif.tv
 DOMAIN,classic.com.np
 DOMAIN,clg-105-sptest.ncri.com
-DOMAIN,clgqaspd01.srvr.bell.ca
 DOMAIN,clicfacilitb.com.br
 DOMAIN,clicknetba.com.br
 DOMAIN,clicknetfacil.com.br
@@ -462,7 +447,6 @@ DOMAIN,cmtelecompe.com.br
 DOMAIN,cn03tlv-spdtst03.cbtops.net
 DOMAIN,cn_hz1.we.tm
 DOMAIN,cnk1speedtest.turktelekom.com.tr
-DOMAIN,cnkl01.hizinitestet.com
 DOMAIN,cns-speedtest.duckdns.org
 DOMAIN,cnspeed1.citynet.ps
 DOMAIN,cnspeed2.citynet.ps
@@ -504,7 +488,6 @@ DOMAIN,coresmg1.tri.co.id
 DOMAIN,coresoc1.tri.co.id
 DOMAIN,coresub1.tri.co.id
 DOMAIN,coreupg1.tri.co.id
-DOMAIN,corl01.hizinitestet.com
 DOMAIN,courtland.sardistel.com
 DOMAIN,coverage.mobicom.mn
 DOMAIN,cpanel.broadlink.com.np
@@ -614,7 +597,6 @@ DOMAIN,direct.lude.me
 DOMAIN,directondata.com
 DOMAIN,disneyspeed.ccisystems.com
 DOMAIN,diy1speedtest.turktelekom.com.tr
-DOMAIN,diyb01.hizinitestet.com
 DOMAIN,dk200speedtst1.dk.telia.net
 DOMAIN,dks.com.ua
 DOMAIN,dl1.taknet.ir
@@ -650,7 +632,6 @@ DOMAIN,dns2.toni-informatika.com
 DOMAIN,dns6.redeatel.com.br
 DOMAIN,dnsnld.cybercable.net.mx
 DOMAIN,dnssjr.cybercable.net.mx
-DOMAIN,dnzl01.hizinitestet.com
 DOMAIN,do-ny-bw-test.myghtyblock.com
 DOMAIN,doblon.gss.vtr.net
 DOMAIN,dotcomwork.com
@@ -699,10 +680,8 @@ DOMAIN,edatel.com.br
 DOMAIN,edgemark-chi.cust.edgemark.io
 DOMAIN,edgemark-lax.cust.edgemark.io
 DOMAIN,edlink18.net
-DOMAIN,edrn01.hizinitestet.com
 DOMAIN,efmspd2.mci.ir
 DOMAIN,ekt1.companion.tele2.ru
-DOMAIN,ela02.hizinitestet.com
 DOMAIN,elhot.slavisp.ru
 DOMAIN,ellsworth.from-ks.com
 DOMAIN,eltronik.net.pl
@@ -713,11 +692,9 @@ DOMAIN,equal.com.ar
 DOMAIN,equiknox.net
 DOMAIN,eregli.flix.net.tr
 DOMAIN,erz1speedtest.turktelekom.com.tr
-DOMAIN,erzm01.hizinitestet.com
 DOMAIN,escom.bg
 DOMAIN,esfahan1.irancell.ir
 DOMAIN,esilnet.com
-DOMAIN,esks01.hizinitestet.com
 DOMAIN,esn1speedtest.turktelekom.com.tr
 DOMAIN,esolution.dns1.us
 DOMAIN,esplanada.grvtelecom.com.br
@@ -875,7 +852,6 @@ DOMAIN,globalnetmmisp.com
 DOMAIN,globaltelecom.dns1.us
 DOMAIN,glogowek.net
 DOMAIN,gnetinfo.com.br
-DOMAIN,gntp01.hizinitestet.com
 DOMAIN,go.blic.net
 DOMAIN,go.infoarcostelecom.com.br
 DOMAIN,go1.gonzagatelecom.com.br
@@ -952,7 +928,6 @@ DOMAIN,hiz.aratwifi.com.tr
 DOMAIN,hizaydin.durunet.com.tr
 DOMAIN,hizbalikesir.durunet.com.tr
 DOMAIN,hizgaziantep.durunet.com.tr
-DOMAIN,hizinitestet.com
 DOMAIN,hizinitestet.kktcell.com
 DOMAIN,hiztest.gbhtelekom.com
 DOMAIN,hiztesti-ist.codit.com.tr
@@ -981,7 +956,6 @@ DOMAIN,hk.mymonitor.space
 DOMAIN,hk01.bigball.top
 DOMAIN,hk2sp1.qtsdatacenters.com
 DOMAIN,hkgspeedtest.cmctelecom.vn
-DOMAIN,hkkr01.hizinitestet.com
 DOMAIN,hkspeedtest.netvigator.com
 DOMAIN,hkt.hkspeedtest.com
 DOMAIN,hkthspeedtest02.telstraglobal.net
@@ -1062,7 +1036,6 @@ DOMAIN,iclicktelecom.net
 DOMAIN,iclicktelecom.net.br
 DOMAIN,ictvalleumbra.it
 DOMAIN,idahofalls1.cabospeed.com
-DOMAIN,igdr01.hizinitestet.com
 DOMAIN,igtelecom.com.br
 DOMAIN,ihgtelecom.brsserver.com.br
 DOMAIN,iig.testepower.com.br
@@ -1165,6 +1138,8 @@ DOMAIN,ipmcenter.ru
 DOMAIN,ipplan.softdados.net
 DOMAIN,iprov.com.br
 DOMAIN,iptv.pp.ua
+DOMAIN,ipv4.duiadns.net
+DOMAIN,ipv4.excathedra.co
 DOMAIN,iq-netspeed.nwtel.ca
 DOMAIN,iradionet.com.br
 DOMAIN,iradius.net
@@ -1176,7 +1151,6 @@ DOMAIN,iskendurum.veganet.com.tr
 DOMAIN,isnet.ddns.net
 DOMAIN,isp1.rb7telecom.com.br
 DOMAIN,ispmaistelecom.com.br
-DOMAIN,ispr01.hizinitestet.com
 DOMAIN,ist.home-nadym.ru
 DOMAIN,istanbul.sth.tr
 DOMAIN,it1.asernet.com.br
@@ -1187,13 +1161,11 @@ DOMAIN,itapenet.com.br
 DOMAIN,itdspeed1.nd.gov
 DOMAIN,itdspeed2.nd.gov
 DOMAIN,itest.nubenet.com.ar
-DOMAIN,ivry.testdebit.info
 DOMAIN,iw-net.com.br
 DOMAIN,ixcsoft.grtelecom.net.br
 DOMAIN,ixr01.ams.guwin.us
 DOMAIN,izm1speedtest.turktelekom.com.tr
 DOMAIN,izmit-speed.tbtnet.com.tr
-DOMAIN,izmt01.hizinitestet.com
 DOMAIN,j416dy.dip.jp
 DOMAIN,jachin.htnet.com.br
 DOMAIN,jade.wind.net.py
@@ -1248,7 +1220,6 @@ DOMAIN,karapinar.kentwifi.com.tr
 DOMAIN,karnal.sitibroadband.co.in
 DOMAIN,karnal.softechinfosol.com
 DOMAIN,kartepe.tbtnet.net
-DOMAIN,kast01.hizinitestet.com
 DOMAIN,kay1speedtest.turktelekom.com.tr
 DOMAIN,kaztransnet.kz
 DOMAIN,kc.speedtest.rustbanned.net
@@ -1268,7 +1239,6 @@ DOMAIN,kitesurf.lt
 DOMAIN,kl-speedtest.homeplus.net.tw
 DOMAIN,kleytiinho.ddns.net
 DOMAIN,kmlpbcnu-speedtest-01.telus.com
-DOMAIN,koca01.hizinitestet.com
 DOMAIN,kochi.blss.in
 DOMAIN,kochi1.denbroadband.in
 DOMAIN,kok-st-01.kcell.kz
@@ -1276,7 +1246,6 @@ DOMAIN,kok-st1.2day.kz
 DOMAIN,kolkata.sistemos.in
 DOMAIN,kolspeed.hathway.com
 DOMAIN,komnet24.eu
-DOMAIN,kony01.hizinitestet.com
 DOMAIN,konya.verinomidns.com
 DOMAIN,konyaspeed.fizynet.com.tr
 DOMAIN,korbast.isolnet.in
@@ -1292,11 +1261,9 @@ DOMAIN,kr2-speedtest-infra.lunaiz.com
 DOMAIN,kra1.t-mobile.pl
 DOMAIN,krg-st1.2day.kz
 DOMAIN,krj.myspeed.net.sa
-DOMAIN,krkl01.hizinitestet.com
 DOMAIN,krksistemi.com
 DOMAIN,krllooklaspeed1.jioconnect.com
 DOMAIN,kroell.gg
-DOMAIN,krtl01.hizinitestet.com
 DOMAIN,ks-speed.kbro.com.tw
 DOMAIN,ks-speedtest.homeplus.net.tw
 DOMAIN,ks-sptest.kbro.com.tw
@@ -1312,8 +1279,6 @@ DOMAIN,ktlnetwork.ro
 DOMAIN,ktv-net.ru
 DOMAIN,kuklaserver.co.uk
 DOMAIN,kursk-st.mtu.ru
-DOMAIN,kuta02.hizinitestet.com
-DOMAIN,kysr01.hizinitestet.com
 DOMAIN,kyz-st-01.kcell.kz
 DOMAIN,kzl-st1.2day.kz
 DOMAIN,kzspeedtest01.aunalytics.com
@@ -1364,7 +1329,6 @@ DOMAIN,lg-dfw.fdcservers.net
 DOMAIN,lg-dme.fdcservers.net
 DOMAIN,lg-ffm.aeza.net
 DOMAIN,lg-fra.fdcservers.net
-DOMAIN,lg-hkg.fdcservers.net
 DOMAIN,lg-hnd.fdcservers.net
 DOMAIN,lg-hou.fdcservers.net
 DOMAIN,lg-iad.fdcservers.net
@@ -1430,7 +1394,6 @@ DOMAIN,lifitelecom.brsserver.com.br
 DOMAIN,lightning-ldn.bofinet.co.bw
 DOMAIN,lightning.bofinet.co.bw
 DOMAIN,lille3.d2m.c2d.liveservices.fr
-DOMAIN,limoges.testdebit.info
 DOMAIN,linespeed.nms.tele.dk
 DOMAIN,linespeed3.nms.tele.dk
 DOMAIN,linetest.erp.wpp.com
@@ -1517,13 +1480,11 @@ DOMAIN,mail.intercommtech.com.br
 DOMAIN,mail.n-chelny.ru
 DOMAIN,mail.zipnet.com.pl
 DOMAIN,maistele.com.br
-DOMAIN,malat02.hizinitestet.com
 DOMAIN,male.dhivehinet.net.mv
 DOMAIN,malitel1.dyndns-server.com
 DOMAIN,mammoth.largnet.ca
 DOMAIN,manesr.orionoptibeam.com
 DOMAIN,mangalore.ganeshcable.net
-DOMAIN,mani02.hizinitestet.com
 DOMAIN,map.xtremebroadband.net
 DOMAIN,maquina.govfacilbrasil.com.br
 DOMAIN,maracanau.navegamais.com.br
@@ -1532,10 +1493,8 @@ DOMAIN,maroon.netweaver.co.uk
 DOMAIN,marpnet.net.br
 DOMAIN,marrakechst.iam.ma
 DOMAIN,mars-speedtest.guzel.net.tr
-DOMAIN,marseille.testdebit.info
 DOMAIN,marseille3.d2m.c2d.liveservices.fr
 DOMAIN,mashhad1.irancell.ir
-DOMAIN,massy.testdebit.info
 DOMAIN,mastekinfosys.com
 DOMAIN,masterdns.myguruonline.net
 DOMAIN,masternetrs.com.br
@@ -1627,8 +1586,6 @@ DOMAIN,medidorrvd.turbonetssp.com.br
 DOMAIN,medidorsdr.teletalk.com.br
 DOMAIN,medidorv.claro.com.ni
 DOMAIN,medidorvelocidade.radiobr.com.br
-DOMAIN,medn01.hizinitestet.com
-DOMAIN,medn02.hizinitestet.com
 DOMAIN,meg-it.info
 DOMAIN,megadns.it
 DOMAIN,megalink.net.br
@@ -1643,7 +1600,6 @@ DOMAIN,mentalist.gtitelecom.net.br
 DOMAIN,merak.nsys.eu
 DOMAIN,metro.lampungmonitor.com
 DOMAIN,metro.t714.kz
-DOMAIN,mgla01.hizinitestet.com
 DOMAIN,mgnc.atlantisnet.com.tr
 DOMAIN,mi-speedtest.optimaitalia.com
 DOMAIN,mia-eqx1-ookla-1.99.network
@@ -1727,7 +1683,6 @@ DOMAIN,movicelsa.movicel.co.ao
 DOMAIN,mpt01.mpt.net.mm
 DOMAIN,mpt02.mpt.net.mm
 DOMAIN,mpt03.mpt.net.mm
-DOMAIN,mrdn01.hizinitestet.com
 DOMAIN,mrtg.amarbroadband.net
 DOMAIN,mrtg.bdhub.com
 DOMAIN,mrtg.wisp.net.ec
@@ -1744,8 +1699,6 @@ DOMAIN,mspeedtest.linkceara.com.br
 DOMAIN,msr.myspeed.net.sa
 DOMAIN,mtcspeedtest.catskill.net
 DOMAIN,mtel.ru
-DOMAIN,mtl01spd01.srvr.bell.ca
-DOMAIN,mtl02spd01.srvr.bell.ca
 DOMAIN,mu.st.spacecore.pro
 DOMAIN,multicableshn.ddns.net
 DOMAIN,multiplic.redirectme.net
@@ -2117,7 +2070,6 @@ DOMAIN,ookla-mrs.services.proxad.net
 DOMAIN,ookla-rm.tech.tiscali.it
 DOMAIN,ookla-sea.spectrumnet.us
 DOMAIN,ookla-server.vim.web.tr
-DOMAIN,ookla-speedtest-central.hgconair.hgc.com.hk
 DOMAIN,ookla-speedtest.e-ports.eu
 DOMAIN,ookla-speedtest.hgconair.hgc.com.hk
 DOMAIN,ookla-speedtest.iu13.net
@@ -2274,7 +2226,6 @@ DOMAIN,ooklay2.skynet360.com
 DOMAIN,ooredoo.om
 DOMAIN,oosrv.myhost.kg
 DOMAIN,opafibra.com
-DOMAIN,open.cachefly.net
 DOMAIN,openvz3.terence.cf
 DOMAIN,openvz4.terence.cf
 DOMAIN,opt.primefiber.net
@@ -2282,7 +2233,6 @@ DOMAIN,optikabel.pl
 DOMAIN,ora-st-01.kcell.kz
 DOMAIN,orcainternet.com
 DOMAIN,ord-cos1-ookla-1.99.network
-DOMAIN,ordu01.hizinitestet.com
 DOMAIN,orhl.ost.myvzw.com
 DOMAIN,orionoptibeam.cf
 DOMAIN,ork-speed.strencom.net
@@ -2300,7 +2250,6 @@ DOMAIN,ost.whidbey.net
 DOMAIN,osts-01.wittenberg-net.de
 DOMAIN,otr.arttele.ru
 DOMAIN,ott.crazy.net.ua
-DOMAIN,otw23spd01.srvr.bell.ca
 DOMAIN,ouarglaspeed.djaweb.dz
 DOMAIN,owa.eastcom-sw.com
 DOMAIN,owncloudrpi.ddns.net
@@ -2406,7 +2355,6 @@ DOMAIN,prescott1.cabospeed.com
 DOMAIN,pri-r450-speedtest.metrocomm.com
 DOMAIN,privateinternet.net.br
 DOMAIN,privatetelecom.com.br
-DOMAIN,prod.hosts.ooklaserver.net
 DOMAIN,prodqos_bis.bektel.com
 DOMAIN,profibernet.sk
 DOMAIN,proftelekom.ru
@@ -2503,7 +2451,6 @@ DOMAIN,redrawinternet.com
 DOMAIN,reflector.aberythmic.com
 DOMAIN,reflector.hdlx.us
 DOMAIN,reikonteste.reikoninternet.com.br
-DOMAIN,reims.testdebit.info
 DOMAIN,reinfokom.ru
 DOMAIN,reliablehostingservices.net
 DOMAIN,rennes.iperf.fr
@@ -2585,7 +2532,6 @@ DOMAIN,s4.telecompontonet.com
 DOMAIN,sac1sp1.qtsdatacenters.com
 DOMAIN,sadnet.com.br
 DOMAIN,safawinet-lb.info
-DOMAIN,saka01.hizinitestet.com
 DOMAIN,salay.com.tr
 DOMAIN,sam1speedtest.turktelekom.com.tr
 DOMAIN,samsung.shadowict.tech
@@ -2710,8 +2656,6 @@ DOMAIN,sgnet-rs.com.br
 DOMAIN,sgp-speedtest.limtechlabs.top
 DOMAIN,sgpspeedtest.cmctelecom.vn
 DOMAIN,sgspeed.chinaunicomglobal.com
-DOMAIN,sgtz01.hizinitestet.com
-DOMAIN,sgtz04.hizinitestet.com
 DOMAIN,shahabad.gulbarganet.in
 DOMAIN,share.irk.ru
 DOMAIN,shdortnuv70.t-systemscloud.com
@@ -2727,7 +2671,6 @@ DOMAIN,siara.net.br
 DOMAIN,sidur.tele2.ee
 DOMAIN,sig-speedtest.moratelindo.io
 DOMAIN,siganet.braesp.net.br
-DOMAIN,siir02.hizinitestet.com
 DOMAIN,silchar.neconnect.in
 DOMAIN,siliguri.ikftel.com
 DOMAIN,siliguri.zitatel.com
@@ -2737,12 +2680,10 @@ DOMAIN,simf-st-srv.crimea-ix.net
 DOMAIN,singapore.trueinternet.co.th
 DOMAIN,siouxcity1.cabospeed.com
 DOMAIN,sipcom.net.ua
-DOMAIN,sirn02.hizinitestet.com
 DOMAIN,sirsa.softechinfosol.com
 DOMAIN,sisdata.in
 DOMAIN,sisprov.conexaoba.com.br
 DOMAIN,sistelbras.aquilink.com.br
-DOMAIN,sivs01.hizinitestet.com
 DOMAIN,sjdm-speedtest.globe.com.ph
 DOMAIN,skalbmierz.com
 DOMAIN,skoultsos.eu
@@ -2779,7 +2720,6 @@ DOMAIN,slrmpqfh-speedtest-01.telus.com
 DOMAIN,smart-sy.tk
 DOMAIN,smartmp.fun
 DOMAIN,smile-net.ru
-DOMAIN,smsn01.hizinitestet.com
 DOMAIN,smtest.supermedia.pl
 DOMAIN,snelheid.routit.net
 DOMAIN,sntelecomltda.com.br
@@ -4121,7 +4061,6 @@ DOMAIN,speed.btcbroadband.com
 DOMAIN,speed.btk.teleos.ru
 DOMAIN,speed.bw.cr
 DOMAIN,speed.c7dc.com
-DOMAIN,speed.cable-giant.com.tw
 DOMAIN,speed.cablelink.at
 DOMAIN,speed.canaatelecom.net.br
 DOMAIN,speed.caribserve.net
@@ -4145,7 +4084,6 @@ DOMAIN,speed.claropr.com
 DOMAIN,speed.cloudtelecom.net.br
 DOMAIN,speed.cloudwebservices.nl
 DOMAIN,speed.cobranet.org
-DOMAIN,speed.coe.ad.jp
 DOMAIN,speed.com.do
 DOMAIN,speed.comunicate.ec
 DOMAIN,speed.conectanet.net.br
@@ -4172,7 +4110,6 @@ DOMAIN,speed.digitalcandeias.com.br
 DOMAIN,speed.digitalsatinternet.com.br
 DOMAIN,speed.digitelnet.com.br
 DOMAIN,speed.dimensione.com
-DOMAIN,speed.dler.io
 DOMAIN,speed.dnettelecom.com.br
 DOMAIN,speed.domino-ua.pp.ua
 DOMAIN,speed.dwnet.com.br
@@ -5455,7 +5392,6 @@ DOMAIN,speedtest.ceanettelecom.com.br
 DOMAIN,speedtest.cenosnetworks.net
 DOMAIN,speedtest.centralnetprovedor.net.br
 DOMAIN,speedtest.cerberusnetworks.co.uk
-DOMAIN,speedtest.cesnet.cz
 DOMAIN,speedtest.cfnet.ca
 DOMAIN,speedtest.cfu.net
 DOMAIN,speedtest.cg.shawcable.net
@@ -5464,6 +5400,7 @@ DOMAIN,speedtest.chd.gispl.net
 DOMAIN,speedtest.chi.gigenet.com
 DOMAIN,speedtest.chi.sharktech.net
 DOMAIN,speedtest.chi1.nitelusa.net
+DOMAIN,speedtest.chicago.xiber.net
 DOMAIN,speedtest.chickasawphone.net
 DOMAIN,speedtest.chie.fdcservers.net
 DOMAIN,speedtest.chisholmbb.com
@@ -6189,7 +6126,6 @@ DOMAIN,speedtest.singapore.globalxtreme.net
 DOMAIN,speedtest.sinovatec.com
 DOMAIN,speedtest.siqesnet.com
 DOMAIN,speedtest.sistel.it
-DOMAIN,speedtest.sits.su
 DOMAIN,speedtest.sizatek.com
 DOMAIN,speedtest.sjc.sonic.net
 DOMAIN,speedtest.skaybroadband.com
@@ -6434,7 +6370,6 @@ DOMAIN,speedtest.wrinternet.com
 DOMAIN,speedtest.wsp.net.br
 DOMAIN,speedtest.wtccommunications.ca
 DOMAIN,speedtest.wtcks.com
-DOMAIN,speedtest.wtnet.de
 DOMAIN,speedtest.wwfn.ca
 DOMAIN,speedtest.x-tabqa.com
 DOMAIN,speedtest.xcdtelecom.com
@@ -7954,7 +7889,6 @@ DOMAIN,support.naftalie.net
 DOMAIN,support.tripleplay.in
 DOMAIN,surajpurst.isolnet.in
 DOMAIN,surewestkc.net
-DOMAIN,surf01.hizinitestet.com
 DOMAIN,suw1sp1.qtsdatacenters.com
 DOMAIN,sv-ookla.geolinks.com
 DOMAIN,sv1.ams.pomflare.net
@@ -7979,7 +7913,6 @@ DOMAIN,syd.speedtest.pttnz.net
 DOMAIN,sydgs2speed4.wireline.com.au
 DOMAIN,sydspeedtest.rackdog.com
 DOMAIN,sydspeedtest.solitary.net.au
-DOMAIN,syhn01.hizinitestet.com
 DOMAIN,symbiosbroadband.in
 DOMAIN,synch.cc
 DOMAIN,syriusz.net.pl
@@ -8061,7 +7994,6 @@ DOMAIN,test.didimnet.com.tr
 DOMAIN,test.dmcibb.net
 DOMAIN,test.dobleclick.net.co
 DOMAIN,test.entelnet.bo
-DOMAIN,test.eolo.it
 DOMAIN,test.euronet.net.tr
 DOMAIN,test.fasttelco.com
 DOMAIN,test.fibertelecom.it
@@ -8575,7 +8507,6 @@ DOMAIN,testvelocidad1.orange.es
 DOMAIN,testvelocidad2.orange.es
 DOMAIN,testvelocidadbar.orange.es
 DOMAIN,testvelocidadbil.orange.es
-DOMAIN,testvelocidadmad.orange.es
 DOMAIN,testvelocidadmad.simyo.es
 DOMAIN,testvelocidadsev.orange.es
 DOMAIN,testvelocidadten.orange.es
@@ -8609,7 +8540,6 @@ DOMAIN,tmas-ga-st.highlinefast.com
 DOMAIN,tn-speedtest.homeplus.net.tw
 DOMAIN,tn1.chtm.hinet.net
 DOMAIN,tnar.ost.myvzw.com
-DOMAIN,tncl01.hizinitestet.com
 DOMAIN,tnjil.kiki.sk
 DOMAIN,tnookla.tn.edu.tw
 DOMAIN,tnspt1.friday.tw
@@ -8622,9 +8552,6 @@ DOMAIN,topnet.brsserver.com.br
 DOMAIN,topnet.lt
 DOMAIN,topwebtelecom.net.br
 DOMAIN,tor-speedtest.net.sangoma.net
-DOMAIN,tor21spd01.srvr.bell.ca
-DOMAIN,tor47spd01.srvr.bell.ca
-DOMAIN,tor63spd01.srvr.bell.ca
 DOMAIN,toronto-oh-speedtest.brdband.com
 DOMAIN,tortosa.ebretic.com
 DOMAIN,totalhighspeed.com
@@ -8636,7 +8563,6 @@ DOMAIN,tp1.chtm.hinet.net
 DOMAIN,tpataspeedtest.wiline.com
 DOMAIN,tpnet.psi.br
 DOMAIN,tpspt1.kgex.com.tw
-DOMAIN,tpv3-1.speedtest.idv.tw
 DOMAIN,tr-bursa.elmashost.com
 DOMAIN,tr-ist.orfi.net.tr
 DOMAIN,tr-istanbul.elmashost.com
@@ -8645,7 +8571,6 @@ DOMAIN,tr.satan.cz
 DOMAIN,traceroute.zyx.ro
 DOMAIN,tranhieu.cf
 DOMAIN,trans-net.net
-DOMAIN,trbz01.hizinitestet.com
 DOMAIN,trn1.smartisp.com.br
 DOMAIN,trteck.com.br
 DOMAIN,trtspeedtest.altimatel.com
@@ -8748,7 +8673,6 @@ DOMAIN,url-st1.2day.kz
 DOMAIN,us-central1-c.gcp.spd.synthesis.health
 DOMAIN,us-hive.host.co.ug
 DOMAIN,usa.trueinternet.co.th
-DOMAIN,usak01.hizinitestet.com
 DOMAIN,ush.supercanal.com.ar
 DOMAIN,usmanisp.com
 DOMAIN,utilitygcc.com
@@ -8762,8 +8686,6 @@ DOMAIN,va-speedtest.tier.net
 DOMAIN,vach.ost.myvzw.com
 DOMAIN,vadodara-sptest.ishancloud.com
 DOMAIN,vale.grupocisvale.com.br
-DOMAIN,van01.hizinitestet.com
-DOMAIN,vancnspd01.srvr.bell.ca
 DOMAIN,vanspeedtest.altimatel.com
 DOMAIN,varm.ost.myvzw.com
 DOMAIN,varn.ost.myvzw.com
@@ -9243,8 +9165,6 @@ DOMAIN,wispmexico.com.mx
 DOMAIN,wnet.inf.br
 DOMAIN,wninternet.com
 DOMAIN,wnnet.com.br
-DOMAIN,wnpcfspd01.srvr.bell.ca
-DOMAIN,wnpcfspd02.srvr.bell.ca
 DOMAIN,woodpecker-i.totisp.net
 DOMAIN,worhost.net
 DOMAIN,work.net4you.psi.br
@@ -9287,7 +9207,6 @@ DOMAIN,xnetpro.ro
 DOMAIN,xst1.2i3.net
 DOMAIN,xtracom.in
 DOMAIN,xydxcs.com
-DOMAIN,yalo02.hizinitestet.com
 DOMAIN,yamalextrim.com
 DOMAIN,yjl-speed.twmbroadband.com
 DOMAIN,yjl-sptest.elinx.com.tw
@@ -9305,7 +9224,6 @@ DOMAIN,yyc-speedtest.xeronetworks.co.uk
 DOMAIN,yyc-speedtest.xplore.ca
 DOMAIN,yyc-speedtest02.xplore.ca
 DOMAIN,yyz-speedtest.xplore.ca
-DOMAIN,za-jnb01.speed.misaka.one
 DOMAIN,zabbix.conectafibra.com.br
 DOMAIN,zabbix.etherway.ru
 DOMAIN,zabbix.greenline.bz
@@ -9323,12 +9241,17 @@ DOMAIN,zion.m3x.org
 DOMAIN,zol.net.br
 DOMAIN,zonnetprovedor.ddns.ms
 DOMAIN,zoom1.netone.net.in
+DOMAIN-KEYWORD,ipv6-test
+DOMAIN-KEYWORD,ipv6test
 DOMAIN-KEYWORD,ookla
 DOMAIN-KEYWORD,speedtest
+DOMAIN-KEYWORD,test-ipv6
+DOMAIN-KEYWORD,testipv6
+DOMAIN-SUFFIX,8n1.org
 DOMAIN-SUFFIX,afasttest.com
 DOMAIN-SUFFIX,aispeed.ca
+DOMAIN-SUFFIX,antradar.com
 DOMAIN-SUFFIX,ash-speed.hetzner.com
-DOMAIN-SUFFIX,backend.librespeed.org
 DOMAIN-SUFFIX,bandwidthplace.co
 DOMAIN-SUFFIX,bandwidthplace.com
 DOMAIN-SUFFIX,bittimittari.fi
@@ -9388,8 +9311,13 @@ DOMAIN-SUFFIX,internetspeedtest.pk
 DOMAIN-SUFFIX,internetspeedtest.pro
 DOMAIN-SUFFIX,internetspeedtest.tech
 DOMAIN-SUFFIX,internettest.ru
+DOMAIN-SUFFIX,ipv6-test.com
+DOMAIN-SUFFIX,ipv6.br
 DOMAIN-SUFFIX,ipv6speedtest.eu
+DOMAIN-SUFFIX,ipv6test.com
 DOMAIN-SUFFIX,itspeedtest.net
+DOMAIN-SUFFIX,jamieweb.net
+DOMAIN-SUFFIX,joram.it
 DOMAIN-SUFFIX,lekkerspeedtest.co.za
 DOMAIN-SUFFIX,lg-hkg.fdcservers.net
 DOMAIN-SUFFIX,librespeed.org
@@ -9405,6 +9333,7 @@ DOMAIN-SUFFIX,metercustom.net
 DOMAIN-SUFFIX,minhaconexao.com.br
 DOMAIN-SUFFIX,minsoku.net
 DOMAIN-SUFFIX,misurainternet.it
+DOMAIN-SUFFIX,mudgee.host
 DOMAIN-SUFFIX,myrealspeed.com
 DOMAIN-SUFFIX,myspeed.trai.gov.in
 DOMAIN-SUFFIX,myspeedtest.in
@@ -9417,6 +9346,7 @@ DOMAIN-SUFFIX,netspeedtestmaster.com
 DOMAIN-SUFFIX,nettest.ctu.gov.cz
 DOMAIN-SUFFIX,networkspeedtest.in
 DOMAIN-SUFFIX,netztest.at
+DOMAIN-SUFFIX,nop.hu
 DOMAIN-SUFFIX,nopeustesti.com
 DOMAIN-SUFFIX,nopeustesti.fi
 DOMAIN-SUFFIX,nperf.be
@@ -9433,6 +9363,7 @@ DOMAIN-SUFFIX,nperf.my
 DOMAIN-SUFFIX,nperf.net
 DOMAIN-SUFFIX,nperf.nl
 DOMAIN-SUFFIX,nperf.pl
+DOMAIN-SUFFIX,nsx.de
 DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk
 DOMAIN-SUFFIX,ookla-speedtest.fsr.com
 DOMAIN-SUFFIX,ookla-speedtests.e2ro.com
@@ -9457,6 +9388,7 @@ DOMAIN-SUFFIX,rychlost.cz
 DOMAIN-SUFFIX,scanspeed.in
 DOMAIN-SUFFIX,simet.nic.br
 DOMAIN-SUFFIX,sin-speed.hetzner.com
+DOMAIN-SUFFIX,sixte.st
 DOMAIN-SUFFIX,skorost-interneta.com
 DOMAIN-SUFFIX,sp.msp-ict.com
 DOMAIN-SUFFIX,speed-interior.shatel.ir
@@ -9477,6 +9409,7 @@ DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN-SUFFIX,speed.coe.ad.jp
 DOMAIN-SUFFIX,speed.dler.io
 DOMAIN-SUFFIX,speed.ee
+DOMAIN-SUFFIX,speed.ffq-test.com
 DOMAIN-SUFFIX,speed.googlefiber.net
 DOMAIN-SUFFIX,speed.hinet.net
 DOMAIN-SUFFIX,speed.is
@@ -9696,9 +9629,30 @@ DOMAIN-SUFFIX,speedtestkorea.com
 DOMAIN-SUFFIX,speedtestunonet.com.br
 DOMAIN-SUFFIX,spt102.fetnet.net
 DOMAIN-SUFFIX,srvr.bell.ca
+DOMAIN-SUFFIX,stdio.be
+DOMAIN-SUFFIX,steffann.nl
 DOMAIN-SUFFIX,swiftspeedtest.com
 DOMAIN-SUFFIX,szelessav.net
 DOMAIN-SUFFIX,szelessavindex.hu
+DOMAIN-SUFFIX,test-ipv6.alpinedc.ch
+DOMAIN-SUFFIX,test-ipv6.belwue.net
+DOMAIN-SUFFIX,test-ipv6.carnet.hr
+DOMAIN-SUFFIX,test-ipv6.cl
+DOMAIN-SUFFIX,test-ipv6.coloradointerlink.net
+DOMAIN-SUFFIX,test-ipv6.com
+DOMAIN-SUFFIX,test-ipv6.cs.umd.edu
+DOMAIN-SUFFIX,test-ipv6.csclub.uwaterloo.ca
+DOMAIN-SUFFIX,test-ipv6.cz
+DOMAIN-SUFFIX,test-ipv6.epic.network
+DOMAIN-SUFFIX,test-ipv6.fratec.net
+DOMAIN-SUFFIX,test-ipv6.freerangecloud.com
+DOMAIN-SUFFIX,test-ipv6.hu
+DOMAIN-SUFFIX,test-ipv6.is
+DOMAIN-SUFFIX,test-ipv6.iu13.net
+DOMAIN-SUFFIX,test-ipv6.noroutetohost.net
+DOMAIN-SUFFIX,test-ipv6.roedu.net
+DOMAIN-SUFFIX,test-ipv6.se
+DOMAIN-SUFFIX,test-ipv6.ttk.ru
 DOMAIN-SUFFIX,test-velocidad.com
 DOMAIN-SUFFIX,test.eolo.it
 DOMAIN-SUFFIX,test.gslnetworks.com.au
@@ -9716,6 +9670,8 @@ DOMAIN-SUFFIX,testdevelocidad.es
 DOMAIN-SUFFIX,testdevelocidad.io
 DOMAIN-SUFFIX,testdevelocidad.top
 DOMAIN-SUFFIX,teste.novolink.net.br
+DOMAIN-SUFFIX,testipv6.com
+DOMAIN-SUFFIX,testipv6.de
 DOMAIN-SUFFIX,testmy.net
 DOMAIN-SUFFIX,testmyspeed.com
 DOMAIN-SUFFIX,testmyspeed.site
@@ -9727,12 +9683,14 @@ DOMAIN-SUFFIX,testspeed.live
 DOMAIN-SUFFIX,testvelocidad.uchile.cl
 DOMAIN-SUFFIX,testvelocidadmad.orange.es
 DOMAIN-SUFFIX,testviteza.net
+DOMAIN-SUFFIX,tunnelbroker.net
 DOMAIN-SUFFIX,ukspeedtest.co.uk
 DOMAIN-SUFFIX,velocidad.es
 DOMAIN-SUFFIX,velocidade.mgconecta.com.br
 DOMAIN-SUFFIX,velocidade.ti.usp.br
 DOMAIN-SUFFIX,viteza.ro
 DOMAIN-SUFFIX,vmaxcheck.com
+DOMAIN-SUFFIX,vyncke.org
 DOMAIN-SUFFIX,wangsuceshi.bmcx.com
 DOMAIN-SUFFIX,webtest.net
 DOMAIN-SUFFIX,wifiman-stability-test.ubncloud.com
@@ -9745,4 +9703,5 @@ DOMAIN-SUFFIX,xnfz.seu.edu.cn
 DOMAIN-SUFFIX,yournetspeed.com
 PROCESS-NAME,Speedtest.exe
 PROCESS-NAME,org.zwanoo.android.speedtest
+URL-REGEX,^https?://speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net(?::\d+)?(?:/|$)
 USER-AGENT,SpeedTest*

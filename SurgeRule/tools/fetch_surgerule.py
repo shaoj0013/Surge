@@ -12,6 +12,7 @@
     Loyalsoldier/surge-rules        中等覆盖, 自维护 (ruleset + domainset)。
     NSRingo/iRingo                  Apple 生态 (Private Relay / News / Siri)。
     VirgilClyne/GetSomeFries        ASN 分流 + HTTPDNS 拦截。
+    SynlenceLab/SynlenceRule        blackmatrix7 延续生态 (每日去重重建)。
     blackmatrix7/ios_rule_script    按 App / 服务分区 (已归档于 2026-10-28, 默认跳过重抓)。
 
 用法:
@@ -99,7 +100,7 @@ class Source:
     exclude      排除的路径片段
     extensions   仅收录指定后缀的文件 (空元组表示不限)
     archived     上游是否已归档 (默认跳过重复拉取, 保留本地文件与索引)
-    kind         抓取方式: "github" (逐文件) 或 "v2fly" (单 tarball 展开)
+    kind         抓取方式: "github" (逐文件)、"v2fly" (单 tarball) 或 "git_sparse" (浅克隆稀疏目录)
     fmt          文件格式: domainset (裸域名) / ruleset (TYPE,value) / mixed
     """
 
@@ -219,6 +220,20 @@ def build_sources():
             fmt="ruleset",
             dest_prefix=Path("rules/dler-io"),
             note="Dler 原生 Surge 规则集 (AI Suite / Apple Push / Discord 等)",
+        ),
+        Source(
+            name="SynlenceRule",
+            repos=[("SynlenceLab/SynlenceRule", "main", "Rules/Surge/")],
+            exclude=(
+                "_Resolve.list",
+                "/ChinaMax/", "/ChinaMaxNoMedia/", "/ChinaMaxNoIP/", "/ChinaNoMedia/",
+                "/US/", "/SG/", "/JP/", "/HK/", "/TW/", "/KR/",
+            ),
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/SynlenceRule"),
+            kind="git_sparse",
+            note="blackmatrix7 延续生态, 每日聚合去重后的原生 Surge 规则集",
         ),
     ]
 
@@ -540,6 +555,9 @@ def local_path(source, repo, upstream_path):
     if source.name == "dler-io":
         # Surge/Surge 3/Provider/AI Suite.list -> rules/dler-io/AI Suite.list
         return Path("rules") / source.name / Path(*parts[3:])
+    if source.name == "SynlenceRule":
+        # Rules/Surge/Telegram/Telegram.list -> rules/SynlenceRule/Telegram/Telegram.list
+        return Path("rules") / source.name / Path(*parts[2:])
     # GetSomeFries: ruleset/ASN.Telegram.list -> rules/GetSomeFries/ASN.Telegram.list
     return Path("rules") / source.name / Path(*parts[1:])
 
@@ -557,39 +575,8 @@ def render(header, body, fmt):
     return ("\n".join(out) + "\n").encode("utf-8")
 
 
-def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
-    """抓一个源, 返回 (条目列表, 错误列表, 预期路径集合, 目录树是否截断)。"""
-    files, truncated = source_files(source, use_cache=use_cache)
-    expected_paths = {
-        str(local_path(source, repo, upstream_path))
-        for repo, _branch, upstream_path, _size, _sha in files
-    }
-    log(f"{source.name}: 上游 {len(files)} 个文件")
-
-    def handle(item):
-        repo, branch, upstream_path, _size, sha = item
-        encoded_path = urllib.parse.quote(upstream_path, safe="/")
-        url = f"https://raw.githubusercontent.com/{repo}/{branch}/{encoded_path}"
-        payload = downloader.get(url, blob_sha=sha)
-        fmt = source.fmt
-        if fmt == "mixed":
-            fmt = detect_format(payload.decode("utf-8-sig", "ignore"))
-        return (local_path(source, repo, upstream_path), repo, branch,
-                upstream_path, payload, fmt)
-
-    results = []
-    errors = []
-    with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
-        futures = {pool.submit(handle, item): item for item in files}
-        for future in concurrent.futures.as_completed(futures):
-            repo, _branch, upstream_path, _size, _sha = futures[future]
-            try:
-                results.append(future.result())
-            except Exception as exc:
-                errors.append(f"{repo}/{upstream_path}: {exc}")
-
-    # 路径映射撞名检查: 两个上游文件写到同一个本地路径, 后写的会盖掉先写的,
-    # 规则集就会少一半 —— 必须在这里拦住并跳过重复条目。
+def _write_ruleset_results(source, results, out_dir, errors, dry_run=False):
+    """执行路径撞名检查、规则解析去重、排序写盘并构造 catalog 条目。"""
     seen = {}
     deduped_results = []
     for rel, repo, branch, upstream_path, payload, fmt in results:
@@ -630,7 +617,142 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
             # 内容没变就不动文件 —— 免得每次都产生一次无意义的时间戳 diff。
             if not path.exists() or path.read_bytes() != content:
                 path.write_bytes(content)
+    return entries
+
+
+def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
+    """抓一个源, 返回 (条目列表, 错误列表, 预期路径集合, 目录树是否截断)。"""
+    files, truncated = source_files(source, use_cache=use_cache)
+    expected_paths = {
+        str(local_path(source, repo, upstream_path))
+        for repo, _branch, upstream_path, _size, _sha in files
+    }
+    log(f"{source.name}: 上游 {len(files)} 个文件")
+
+    def handle(item):
+        repo, branch, upstream_path, _size, sha = item
+        encoded_path = urllib.parse.quote(upstream_path, safe="/")
+        url = f"https://raw.githubusercontent.com/{repo}/{branch}/{encoded_path}"
+        payload = downloader.get(url, blob_sha=sha)
+        fmt = source.fmt
+        if fmt == "mixed":
+            fmt = detect_format(payload.decode("utf-8-sig", "ignore"))
+        return (local_path(source, repo, upstream_path), repo, branch,
+                upstream_path, payload, fmt)
+
+    results = []
+    errors = []
+    with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+        futures = {pool.submit(handle, item): item for item in files}
+        for future in concurrent.futures.as_completed(futures):
+            repo, _branch, upstream_path, _size, _sha = futures[future]
+            try:
+                results.append(future.result())
+            except Exception as exc:
+                errors.append(f"{repo}/{upstream_path}: {exc}")
+
+    entries = _write_ruleset_results(
+        source, results, out_dir, errors, dry_run=dry_run)
     return entries, errors, expected_paths, truncated
+
+
+def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True):
+    """用 git 浅克隆 + 稀疏检出抓取大目录源, 按分支 commit SHA 缓存 tarball。"""
+    repo, branch, prefix = source.repos[0]
+    prefix_no_slash = (prefix or "").rstrip("/")
+    commit_sha = github_ref_sha(repo, branch, use_cache=use_cache)
+    cache_dir = WORK / "cache"
+    cache_path = cache_dir / f"sparse-{repo.replace('/', '__')}-{commit_sha}.tar.gz"
+
+    raw_items = []
+    if use_cache and cache_path.exists() and cache_path.stat().st_size:
+        with tarfile.open(cache_path, "r:gz") as tar:
+            for member in tar.getmembers():
+                if not member.isfile():
+                    continue
+                rel_name = member.name.lstrip("./")
+                if prefix_no_slash and not rel_name.startswith(f"{prefix_no_slash}/"):
+                    continue
+                extracted = tar.extractfile(member)
+                if extracted is None:
+                    continue
+                raw_items.append((rel_name, extracted.read()))
+    else:
+        with tempfile.TemporaryDirectory(prefix="surgerule_sparse_") as tmp_dir:
+            tmp_path = Path(tmp_dir)
+            env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
+            subprocess.run(
+                ["git", "clone", "--quiet", "--depth", "1", "--filter=blob:none",
+                 "--no-checkout", "--branch", branch,
+                 f"https://github.com/{repo}.git", str(tmp_path)],
+                check=True, env=env, timeout=180,
+            )
+            subprocess.run(
+                ["git", "-C", str(tmp_path), "sparse-checkout", "init", "--cone"],
+                check=True, env=env, timeout=60,
+            )
+            if prefix_no_slash:
+                subprocess.run(
+                    ["git", "-C", str(tmp_path), "sparse-checkout", "set", prefix_no_slash],
+                    check=True, env=env, timeout=60,
+                )
+            subprocess.run(
+                ["git", "-C", str(tmp_path), "checkout", "--quiet"],
+                check=True, env=env, timeout=180,
+            )
+            actual_sha = subprocess.check_output(
+                ["git", "-C", str(tmp_path), "rev-parse", "HEAD"],
+                env=env, text=True, timeout=30,
+            ).strip()
+
+            target_root = tmp_path / prefix_no_slash if prefix_no_slash else tmp_path
+            if not target_root.exists():
+                raise RuntimeError(f"{repo}@{branch} 缺少目录 {prefix_no_slash}")
+
+            for p in sorted(target_root.rglob("*")):
+                if not p.is_file():
+                    continue
+                rel_sub = p.relative_to(tmp_path).as_posix()
+                raw_items.append((rel_sub, p.read_bytes()))
+
+            if use_cache and actual_sha:
+                cache_dir.mkdir(parents=True, exist_ok=True)
+                actual_cache = (
+                    cache_dir / f"sparse-{repo.replace('/', '__')}-{actual_sha}.tar.gz"
+                )
+                tmp_fd, tmp_name = tempfile.mkstemp(
+                    dir=cache_dir, prefix=f".sparse-{actual_sha}."
+                )
+                try:
+                    os.close(tmp_fd)
+                    with tarfile.open(tmp_name, "w:gz") as tar:
+                        arc = prefix_no_slash if prefix_no_slash else "."
+                        tar.add(target_root, arcname=arc)
+                    os.replace(tmp_name, actual_cache)
+                except Exception:
+                    if os.path.exists(tmp_name):
+                        os.unlink(tmp_name)
+                    raise
+
+    results = []
+    expected_paths = set()
+    for upstream_path, payload in raw_items:
+        if source.extensions and not upstream_path.endswith(source.extensions):
+            continue
+        if any(bad in upstream_path for bad in source.exclude):
+            continue
+        fmt = source.fmt
+        if fmt == "mixed":
+            fmt = detect_format(payload.decode("utf-8-sig", "ignore"))
+        rel = local_path(source, repo, upstream_path)
+        expected_paths.add(str(rel))
+        results.append((rel, repo, branch, upstream_path, payload, fmt))
+
+    log(f"{source.name}: 上游 {len(results)} 个文件")
+    errors = []
+    entries = _write_ruleset_results(
+        source, results, out_dir, errors, dry_run=dry_run)
+    return entries, errors, expected_paths, False
 
 
 def fetch_v2fly(source, downloader, out_dir, dry_run=False, use_cache=True):
@@ -957,7 +1079,12 @@ def main():
                     f"(保留本地 {existing_count} 个文件)")
                 continue
 
-        fetcher = fetch_v2fly if source.kind == "v2fly" else fetch_source
+        if source.kind == "v2fly":
+            fetcher = fetch_v2fly
+        elif source.kind == "git_sparse":
+            fetcher = fetch_git_sparse
+        else:
+            fetcher = fetch_source
         try:
             source_entries, source_errors, expected_paths, truncated = fetcher(
                 source, downloader, out_dir,

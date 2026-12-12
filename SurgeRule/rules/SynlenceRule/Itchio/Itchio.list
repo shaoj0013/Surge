@@ -1,0 +1,12 @@
+# NAME: Itchio
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: itch.io独立游戏
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-03-26
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,itch.io
+DOMAIN-SUFFIX,itch.zone

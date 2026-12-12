@@ -1,0 +1,33 @@
+# NAME: Zee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zee 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/c4/9f/eac49fe0-2615-cb65-2e0d-28a578543f37/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,bgr.in
+DOMAIN-SUFFIX,bollywoodlife.com
+DOMAIN-SUFFIX,careerfundas.com
+DOMAIN-SUFFIX,cricketcountry.com
+DOMAIN-SUFFIX,dnai.in
+DOMAIN-SUFFIX,dnaindia.com
+DOMAIN-SUFFIX,earngeek.com
+DOMAIN-SUFFIX,ekhindi.com
+DOMAIN-SUFFIX,ind.sh
+DOMAIN-SUFFIX,india.com
+DOMAIN-SUFFIX,indiancolleges.com
+DOMAIN-SUFFIX,itripto.com
+DOMAIN-SUFFIX,oncars.in
+DOMAIN-SUFFIX,prepsure.com
+DOMAIN-SUFFIX,thehealthsite.com
+DOMAIN-SUFFIX,wionews.com
+DOMAIN-SUFFIX,yo1health.com
+DOMAIN-SUFFIX,zee.com
+DOMAIN-SUFFIX,zeebiz.com
+DOMAIN-SUFFIX,zeeentertainment.com
+DOMAIN-SUFFIX,zeenews-fonts.s3.amazonaws.com
+DOMAIN-SUFFIX,zeenews.com

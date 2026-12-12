@@ -1,0 +1,15 @@
+# NAME: Purikonejp
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 公主连结
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/34/d6/3f34d6ae-5c14-cf2f-2d23-aee87e2e90ca/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
+DOMAIN-SUFFIX,omotenashi.cygames.jp
+DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net
+DOMAIN-SUFFIX,priconne-redive.jp

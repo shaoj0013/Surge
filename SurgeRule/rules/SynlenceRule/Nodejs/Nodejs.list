@@ -1,0 +1,11 @@
+# NAME: Nodejs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nodejs 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-03-22
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,nodejs.org

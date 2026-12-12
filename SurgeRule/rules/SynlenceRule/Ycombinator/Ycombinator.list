@@ -1,0 +1,13 @@
+# NAME: Ycombinator
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Y Combinator
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/8b/4b/8d8b4b6a-fd53-26d8-883d-2756305dae7f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,startupschool.org
+DOMAIN-SUFFIX,ycombinator.com

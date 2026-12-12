@@ -1,0 +1,14 @@
+# NAME: Classic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Classic 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 4
+# TOTAL: 4
+# SOURCES: fork
+
+DOMAIN,asia.battle.net
+DOMAIN,europe.battle.net
+DOMAIN,useast.battle.net
+DOMAIN,uswest.battle.net

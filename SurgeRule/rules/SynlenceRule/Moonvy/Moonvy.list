@@ -1,0 +1,12 @@
+# NAME: Moonvy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Moonvy视频
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-18
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,moonvy.com
+DOMAIN-SUFFIX,moonvy.cool

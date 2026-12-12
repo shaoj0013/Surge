@@ -1,0 +1,13 @@
+# NAME: Hm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: H&M
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/9f/0f/dd9f0f5d-7082-d0c0-1350-9dc62b15c46f/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2020-08-12
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hm.com
+DOMAIN-SUFFIX,hm.com.cn

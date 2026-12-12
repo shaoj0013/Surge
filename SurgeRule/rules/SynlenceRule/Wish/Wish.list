@@ -1,0 +1,12 @@
+# NAME: Wish
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wish电商
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/a2/f4/78a2f404-e73d-d7a7-87b7-ca6132ed7b0c/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-05-08
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,wish.com

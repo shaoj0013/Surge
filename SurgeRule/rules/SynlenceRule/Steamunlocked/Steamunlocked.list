@@ -1,0 +1,11 @@
+# NAME: Steamunlocked
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SteamUnlocked游戏资源
+# UPDATED: 2026-12-01
+# UPSTREAM: 2019-12-29
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,steamunlocked.net

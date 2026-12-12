@@ -1,0 +1,17 @@
+# NAME: Archlinux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Arch Linux
+# ICON: https://www.google.com/s2/favicons?domain_url=archlinux.de&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-05-16
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,archlinux.de
+DOMAIN-SUFFIX,archlinux.org
+DOMAIN-SUFFIX,archlinux.page
+DOMAIN-SUFFIX,archlinuxarm.org
+DOMAIN-SUFFIX,archlinuxcn.org
+DOMAIN-SUFFIX,pkgbuild.com

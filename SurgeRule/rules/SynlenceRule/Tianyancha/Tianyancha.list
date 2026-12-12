@@ -1,0 +1,18 @@
+# NAME: Tianyancha
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Tianyancha 相关域名规则
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc, lmfirefly
+
+DOMAIN-SUFFIX,jindidata.com
+DOMAIN-SUFFIX,tianyancha.cn
+DOMAIN-SUFFIX,tianyancha.com
+DOMAIN-SUFFIX,ty.ink
+DOMAIN-SUFFIX,tyc01.cn
+DOMAIN-SUFFIX,tyc8.cn
+DOMAIN-SUFFIX,tycn.cn
+DOMAIN-SUFFIX,tycq.cn

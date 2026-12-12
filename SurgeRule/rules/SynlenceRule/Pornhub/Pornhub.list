@@ -1,0 +1,23 @@
+# NAME: Pornhub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pornhub 相关域名规则
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 11
+# PROCESS-NAME: 1
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, lmfirefly
+
+DOMAIN-SUFFIX,gaytube.com
+DOMAIN-SUFFIX,phncdn.com
+DOMAIN-SUFFIX,phprcdn.com
+DOMAIN-SUFFIX,porhub.com
+DOMAIN-SUFFIX,porngub.com
+DOMAIN-SUFFIX,pornhub-deutsch.net
+DOMAIN-SUFFIX,pornhub.com
+DOMAIN-SUFFIX,pornhub.org
+DOMAIN-SUFFIX,pornhubapparel.com
+DOMAIN-SUFFIX,pornhubpremium.com
+DOMAIN-SUFFIX,pronstore.com
+PROCESS-NAME,com.app.pornhub

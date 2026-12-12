@@ -1,0 +1,17 @@
+# NAME: Mi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Mi 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr
+
+DOMAIN-SUFFIX,duokan.com
+DOMAIN-SUFFIX,mi-img.com
+DOMAIN-SUFFIX,mi.com
+DOMAIN-SUFFIX,miui.com
+DOMAIN-SUFFIX,xiaomi.com
+DOMAIN-SUFFIX,xiaomi.net
+DOMAIN-SUFFIX,xiaomicp.com

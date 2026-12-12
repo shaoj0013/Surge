@@ -1,0 +1,12 @@
+# NAME: ForumsIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗论坛类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-06
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,quera.ir
+DOMAIN-SUFFIX,quera.org

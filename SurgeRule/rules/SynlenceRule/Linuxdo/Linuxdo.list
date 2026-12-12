@@ -1,0 +1,12 @@
+# NAME: Linuxdo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Linux技术社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-05-20
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ldstatic.com
+DOMAIN-SUFFIX,linux.do

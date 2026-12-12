@@ -1,0 +1,16 @@
+# NAME: Cursor
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cursor AI 编程工具
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/cc/b0/63ccb030-d920-3a2d-4c02-c67ffd496884/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-17
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com

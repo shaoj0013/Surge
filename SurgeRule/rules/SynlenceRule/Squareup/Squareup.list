@@ -1,0 +1,23 @@
+# NAME: Squareup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Square支付
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/53/27/8c/53278c26-796a-5e61-1e69-cbf53144fbda/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-02-11
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cash.app
+DOMAIN-SUFFIX,cashbycashapp.com
+DOMAIN-SUFFIX,gosq.co
+DOMAIN-SUFFIX,gosq.com
+DOMAIN-SUFFIX,issquaredown.com
+DOMAIN-SUFFIX,issquareup.com
+DOMAIN-SUFFIX,mkt.com
+DOMAIN-SUFFIX,sellercommunity.com
+DOMAIN-SUFFIX,squarecapital.com
+DOMAIN-SUFFIX,squarecdn.com
+DOMAIN-SUFFIX,squarecloudservices.com
+DOMAIN-SUFFIX,squareup.com

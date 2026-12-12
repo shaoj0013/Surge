@@ -1,0 +1,11 @@
+# NAME: Demonoid
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Demonoid 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-10-11
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,demonoid.is

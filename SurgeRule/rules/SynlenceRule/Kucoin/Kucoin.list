@@ -1,0 +1,13 @@
+# NAME: Kucoin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: KuCoin交易所
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/29/1c/92291cad-4ae7-1d20-3853-43565a688636/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-07-26
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,kucoin.plus

@@ -1,0 +1,12 @@
+# NAME: Kick
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kick直播
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/c6/20/14c620cb-6969-4b72-7327-25921bb547fe/AppIcon_-_Release-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kick.com

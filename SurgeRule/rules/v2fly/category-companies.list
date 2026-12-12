@@ -60,7 +60,11 @@ DOMAIN,adv.rustore.ru
 DOMAIN,adv.vk.ru
 DOMAIN,advk.vk.ru
 DOMAIN,ai.google.dev
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alt-r.my.com
 DOMAIN,alt1-mtalk.google.com
@@ -89,6 +93,7 @@ DOMAIN,analytics.vk.ru
 DOMAIN,android.googlesource.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
 DOMAIN,api-edge.apps.apple.com
@@ -862,6 +867,7 @@ DOMAIN,weather-data.apple.com.akadns.net
 DOMAIN,weather-map.apple.com
 DOMAIN,weather-map2.apple.com
 DOMAIN,weatherkit.apple.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,whiteline.mail.ru
 DOMAIN,windbg.download.prss.microsoft.com
@@ -1456,6 +1462,7 @@ DOMAIN-SUFFIX,ankarazirvesi2018.com
 DOMAIN-SUFFIX,antenna.co.kr
 DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antiphishing.nl
 DOMAIN-SUFFIX,antiphishing.ru
 DOMAIN-SUFFIX,anydesk.com

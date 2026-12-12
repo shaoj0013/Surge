@@ -1,0 +1,13 @@
+# NAME: Wanfang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 万方数据
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/95/b2/a695b2b0-9655-a380-ee34-a9041eaa5ceb/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,wanfangdata.com.cn
+DOMAIN-SUFFIX,wf.pub

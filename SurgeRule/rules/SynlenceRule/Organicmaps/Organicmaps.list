@@ -1,0 +1,13 @@
+# NAME: Organicmaps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Organic Maps
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/75/b4/9a75b41f-c57f-7aa0-ca79-1fa76d6b7faf/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-01
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,omaps.app
+DOMAIN-SUFFIX,organicmaps.app

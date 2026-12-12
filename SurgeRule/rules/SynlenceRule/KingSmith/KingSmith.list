@@ -1,0 +1,14 @@
+# NAME: KingSmith
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 金史密斯
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,kingsmith.cn
+DOMAIN-SUFFIX,kingsmith.com.cn
+DOMAIN-SUFFIX,walkingpad.cn
+DOMAIN-SUFFIX,walkingpad.com

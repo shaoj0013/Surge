@@ -1,0 +1,16 @@
+# NAME: WoLai
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 我来
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/9d/6d/989d6dfd-372f-3080-37be-79b1823f384c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,wol.tv
+DOMAIN-SUFFIX,wolai.com
+DOMAIN-SUFFIX,wolai.ren
+DOMAIN-SUFFIX,wostatic.cn
+DOMAIN-SUFFIX,woyun.work

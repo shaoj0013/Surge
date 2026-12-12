@@ -1,0 +1,18 @@
+# NAME: TIDAL
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TIDAL 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/7b/4d/86/7b4d86ac-0136-4b25-63d6-25cea75b08ca/AppIcon-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# USER-AGENT: 2
+# TOTAL: 6
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,tidal-cms.s3.amazonaws.com
+DOMAIN-SUFFIX,tidal.com
+DOMAIN-SUFFIX,tidalhifi.com
+DOMAIN-SUFFIX,wimpmusic.com
+USER-AGENT,TIDAL*
+USER-AGENT,TIDAL*dia

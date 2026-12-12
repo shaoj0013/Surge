@@ -1,0 +1,12 @@
+# NAME: Nist
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nist 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-18
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,nist.gov
+DOMAIN-SUFFIX,time.gov

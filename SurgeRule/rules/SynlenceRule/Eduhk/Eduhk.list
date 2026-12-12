@@ -1,0 +1,14 @@
+# NAME: Eduhk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 香港教育大学
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/3d/29/d13d2904-b99b-621b-9f18-444ccd257cd8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-24
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,eduhk.edu.hk
+DOMAIN-SUFFIX,eduhk.hk
+DOMAIN-SUFFIX,xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g

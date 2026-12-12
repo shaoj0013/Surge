@@ -1,0 +1,24 @@
+# NAME: Wps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: WPS Office
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/f1/02/d1f1022a-0b39-6dd7-2ac7-46043e25739c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-28
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,51dzt.com
+DOMAIN-SUFFIX,docer.com
+DOMAIN-SUFFIX,iciba.com
+DOMAIN-SUFFIX,kdocs.cn
+DOMAIN-SUFFIX,kimxz.com
+DOMAIN-SUFFIX,papocket.com
+DOMAIN-SUFFIX,qwps.cn
+DOMAIN-SUFFIX,wps.cn
+DOMAIN-SUFFIX,wps.com
+DOMAIN-SUFFIX,wpscdn.cn
+DOMAIN-SUFFIX,wpscdn.com
+DOMAIN-SUFFIX,wpsmail.net
+DOMAIN-SUFFIX,wpspdf.cn

@@ -1,0 +1,44 @@
+# NAME: Blued
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Blued 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/8a/a9/ad8aa916-9c91-a3aa-3e93-ccfbe454e299/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 33
+# TOTAL: 33
+# SOURCES: fork
+
+DOMAIN-SUFFIX,bf99.com
+DOMAIN-SUFFIX,bldimg.com
+DOMAIN-SUFFIX,bldlive.com
+DOMAIN-SUFFIX,blue-city.com
+DOMAIN-SUFFIX,blued.cdn-gw-dv.net
+DOMAIN-SUFFIX,blued.cn
+DOMAIN-SUFFIX,blued.com
+DOMAIN-SUFFIX,blued.gw-dv.net
+DOMAIN-SUFFIX,bluedgames.cn
+DOMAIN-SUFFIX,bluedgames.com
+DOMAIN-SUFFIX,bluedimg.cn
+DOMAIN-SUFFIX,bluedimg.com
+DOMAIN-SUFFIX,budimg.cn
+DOMAIN-SUFFIX,caihongqi.com
+DOMAIN-SUFFIX,danlan.org
+DOMAIN-SUFFIX,danlancare.cn
+DOMAIN-SUFFIX,danlancare.com
+DOMAIN-SUFFIX,danlanlove.cn
+DOMAIN-SUFFIX,danlanlove.com
+DOMAIN-SUFFIX,fleeper.com
+DOMAIN-SUFFIX,irisdt.cn
+DOMAIN-SUFFIX,irisdt.com
+DOMAIN-SUFFIX,irisdt.net
+DOMAIN-SUFFIX,irisgw.cn
+DOMAIN-SUFFIX,irisgw.com
+DOMAIN-SUFFIX,irisgw.net
+DOMAIN-SUFFIX,ourbluecity.cn
+DOMAIN-SUFFIX,ourbluecity.com
+DOMAIN-SUFFIX,xiaogegelive.cn
+DOMAIN-SUFFIX,xiaogegelive.com
+DOMAIN-SUFFIX,xiaolanapp.com
+DOMAIN-SUFFIX,yijian-app.cn
+DOMAIN-SUFFIX,yijian-app.com

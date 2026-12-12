@@ -1,0 +1,12 @@
+# NAME: Entermediadb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Entermediadb 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-03-08
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,entermediadb.net
+DOMAIN-SUFFIX,entermediadb.org

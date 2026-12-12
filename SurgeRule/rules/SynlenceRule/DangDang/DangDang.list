@@ -1,0 +1,13 @@
+# NAME: DangDang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 当当
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/90/eb/2c90eb00-fad5-79bb-df63-c848d29aaab7/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,dangdang.com
+DOMAIN-SUFFIX,ddimg.cn

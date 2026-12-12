@@ -1,0 +1,73 @@
+# NAME: Sohu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 搜狐
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/6d/90/ba6d9061-0ccc-4bde-d595-f14a4549cff6/AppIcon-0-0-1x_U007emarketing-0-9-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 62
+# TOTAL: 62
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,17173.com
+DOMAIN-SUFFIX,17173cdn.com
+DOMAIN-SUFFIX,1y.com
+DOMAIN-SUFFIX,1ycdn.com
+DOMAIN-SUFFIX,56.com
+DOMAIN-SUFFIX,56img.com
+DOMAIN-SUFFIX,acoloo.com
+DOMAIN-SUFFIX,baokang.com
+DOMAIN-SUFFIX,changyou.com
+DOMAIN-SUFFIX,cy.com
+DOMAIN-SUFFIX,didipai.com
+DOMAIN-SUFFIX,dm518.cn
+DOMAIN-SUFFIX,domeos.cn
+DOMAIN-SUFFIX,domeos.com.cn
+DOMAIN-SUFFIX,focus-img.cn
+DOMAIN-SUFFIX,focus.cn
+DOMAIN-SUFFIX,gfeel.com.cn
+DOMAIN-SUFFIX,ggoplay.com
+DOMAIN-SUFFIX,ggowan.com
+DOMAIN-SUFFIX,go2map.com
+DOMAIN-SUFFIX,goodfeel.cn
+DOMAIN-SUFFIX,hixiaoe.com
+DOMAIN-SUFFIX,imancheng.cn
+DOMAIN-SUFFIX,itc.cn
+DOMAIN-SUFFIX,itc.com.cn
+DOMAIN-SUFFIX,kuaizhan.com
+DOMAIN-SUFFIX,pinyin.cn
+DOMAIN-SUFFIX,playcool.com
+DOMAIN-SUFFIX,qd.ink
+DOMAIN-SUFFIX,sg.cn
+DOMAIN-SUFFIX,sgyeyou.com
+DOMAIN-SUFFIX,sgyouxi.com
+DOMAIN-SUFFIX,sogo.com
+DOMAIN-SUFFIX,sogou-inc.com
+DOMAIN-SUFFIX,sogou-op.org
+DOMAIN-SUFFIX,sogou.cn
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,sogou.com.cn
+DOMAIN-SUFFIX,sogou.net
+DOMAIN-SUFFIX,sogoucdn.com
+DOMAIN-SUFFIX,sohu
+DOMAIN-SUFFIX,sohu-inc.com
+DOMAIN-SUFFIX,sohu.cn
+DOMAIN-SUFFIX,sohu.com
+DOMAIN-SUFFIX,sohu.com.cn
+DOMAIN-SUFFIX,sohuapps.com
+DOMAIN-SUFFIX,sohucs.com
+DOMAIN-SUFFIX,sohumail.com
+DOMAIN-SUFFIX,sohuora.com
+DOMAIN-SUFFIX,sohurdc.com
+DOMAIN-SUFFIX,sohusce.com
+DOMAIN-SUFFIX,soso.com
+DOMAIN-SUFFIX,soso.com.cn
+DOMAIN-SUFFIX,sososnap.com
+DOMAIN-SUFFIX,teemo.cn
+DOMAIN-SUFFIX,wowenwen.com
+DOMAIN-SUFFIX,xinyan.cn
+DOMAIN-SUFFIX,yeyou.com
+DOMAIN-SUFFIX,yeyoucdn.com
+DOMAIN-SUFFIX,yeyousg.com
+DOMAIN-SUFFIX,yidianliulan.cn
+DOMAIN-SUFFIX,yidianliulan.com

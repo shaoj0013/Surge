@@ -1,0 +1,21 @@
+# NAME: Snap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Snapchat
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/33/b0/7533b080-a0cc-8abf-6a1a-ccde4c2db14d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 8
+# TOTAL: 9
+# SOURCES: dlc, fork
+
+DOMAIN,impala-media-production.s3.amazonaws.com
+DOMAIN-SUFFIX,sc-cdn.net
+DOMAIN-SUFFIX,sc-gw.com
+DOMAIN-SUFFIX,sc-static.net
+DOMAIN-SUFFIX,snap-dev.net
+DOMAIN-SUFFIX,snap.com
+DOMAIN-SUFFIX,snapads.com
+DOMAIN-SUFFIX,snapchat.com
+DOMAIN-SUFFIX,snapkit.co

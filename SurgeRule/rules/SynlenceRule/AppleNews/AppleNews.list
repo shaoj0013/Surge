@@ -1,0 +1,13 @@
+# NAME: AppleNews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple News
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/4f/03/614f03bf-3926-a358-4cfc-09456dd55631/news-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 2
+# TOTAL: 2
+# SOURCES: acl4ssr, fork
+
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,news-client-search.apple.com

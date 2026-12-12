@@ -1,0 +1,21 @@
+# NAME: Moonshot
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Moonshot 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: lmfirefly
+
+DOMAIN-SUFFIX,kimi-bot.com
+DOMAIN-SUFFIX,kimi-chat.com
+DOMAIN-SUFFIX,kimi.cn
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,kimi.com.cn
+DOMAIN-SUFFIX,kimistatus.cn
+DOMAIN-SUFFIX,moonshot.cn
+DOMAIN-SUFFIX,moonshotstatus.cn
+DOMAIN-SUFFIX,moonshotstatus.com
+DOMAIN-SUFFIX,msdev.cc
+DOMAIN-SUFFIX,msh.team

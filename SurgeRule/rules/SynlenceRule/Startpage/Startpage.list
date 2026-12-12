@@ -1,0 +1,12 @@
+# NAME: Startpage
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Startpage搜索
+# UPDATED: 2026-12-01
+# UPSTREAM: 2018-12-16
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ixquick.com
+DOMAIN-SUFFIX,startpage.com

@@ -1,0 +1,31 @@
+# NAME: FeiZhu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 飞猪
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/c4/32/64c432d7-757b-8012-b38f-921670e31084/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,alitrip.com
+DOMAIN-SUFFIX,asczwa.com
+DOMAIN-SUFFIX,asczxcefsv.com
+DOMAIN-SUFFIX,bcvbw.com
+DOMAIN-SUFFIX,dfkhgj.com
+DOMAIN-SUFFIX,edcdfg.com
+DOMAIN-SUFFIX,ereuiib.com
+DOMAIN-SUFFIX,fdfgdf.cn
+DOMAIN-SUFFIX,feizhu.cn
+DOMAIN-SUFFIX,feizhu.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,fliggy.hk
+DOMAIN-SUFFIX,iuynfg.com
+DOMAIN-SUFFIX,jhgtgb.com
+DOMAIN-SUFFIX,mnbvbqw.com
+DOMAIN-SUFFIX,ujmjk.com
+DOMAIN-SUFFIX,vfvdf.com
+DOMAIN-SUFFIX,xcvvs.com
+DOMAIN-SUFFIX,zxczw.com
+DOMAIN-SUFFIX,zzxca.com

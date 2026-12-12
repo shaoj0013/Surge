@@ -1,0 +1,15 @@
+# NAME: Amc
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Amc 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-01-29
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,amc.com
+DOMAIN-SUFFIX,amcn.com
+DOMAIN-SUFFIX,amcnetworks.com
+DOMAIN-SUFFIX,amcplus.com
+DOMAIN-SUFFIX,e5a6ae085b6c43020dea230eb0c0ecc33a188227507da97b8ecc05eb8beace6.us-east-1.prod.service.minerva.devices.a2z.com

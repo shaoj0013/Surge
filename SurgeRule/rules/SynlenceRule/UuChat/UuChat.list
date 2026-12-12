@@ -1,0 +1,33 @@
+# NAME: UuChat
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: UU游戏语音
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/77/ac/d077ac13-c746-3108-24aa-9eab07584f67/AppIcon-1x_U007emarketing-0-11-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-06-27
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,uug22.com
+DOMAIN-SUFFIX,uug23.com
+DOMAIN-SUFFIX,uug25.com
+DOMAIN-SUFFIX,uug26.com
+DOMAIN-SUFFIX,uug27.com
+DOMAIN-SUFFIX,uuk28.com
+DOMAIN-SUFFIX,uun78.com
+DOMAIN-SUFFIX,uun79.com
+DOMAIN-SUFFIX,uun82.com
+DOMAIN-SUFFIX,uun83.com
+DOMAIN-SUFFIX,uun85.com
+DOMAIN-SUFFIX,uun86.com
+DOMAIN-SUFFIX,uun87.com
+DOMAIN-SUFFIX,uun89.com
+DOMAIN-SUFFIX,uun92.com
+DOMAIN-SUFFIX,uun93.com
+DOMAIN-SUFFIX,uun95.com
+DOMAIN-SUFFIX,uun96.com
+DOMAIN-SUFFIX,uun97.com
+DOMAIN-SUFFIX,uun98.com
+DOMAIN-SUFFIX,uun99.com
+DOMAIN-SUFFIX,uux68.com

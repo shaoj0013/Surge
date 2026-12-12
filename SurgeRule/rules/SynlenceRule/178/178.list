@@ -1,0 +1,33 @@
+# NAME: 178
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 178游戏网
+# ICON: https://www.google.com/s2/favicons?domain_url=178.com&sz=128
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,178.com
+DOMAIN-SUFFIX,178.net
+DOMAIN-SUFFIX,766.com
+DOMAIN-SUFFIX,766app.com
+DOMAIN-SUFFIX,766er.com
+DOMAIN-SUFFIX,766test.com
+DOMAIN-SUFFIX,a9vg.com
+DOMAIN-SUFFIX,bigccq.cn
+DOMAIN-SUFFIX,bjyueshenzj.com
+DOMAIN-SUFFIX,carry6.cn
+DOMAIN-SUFFIX,carry6.com
+DOMAIN-SUFFIX,carry6.net
+DOMAIN-SUFFIX,dospy.com
+DOMAIN-SUFFIX,nga.cn
+DOMAIN-SUFFIX,nga.wiki
+DOMAIN-SUFFIX,ngabbs.com
+DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,psnine.com
+DOMAIN-SUFFIX,stargame.com
+DOMAIN-SUFFIX,tgbus.com
+DOMAIN-SUFFIX,tgbusdata.cn
+DOMAIN-SUFFIX,xyous.com

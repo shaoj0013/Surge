@@ -1,0 +1,24 @@
+# NAME: Wantmedia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wantmedia 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-25
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,benliton.com
+DOMAIN-SUFFIX,chinatimes.com
+DOMAIN-SUFFIX,chinatimes.com.tw
+DOMAIN-SUFFIX,ctee.com.tw
+DOMAIN-SUFFIX,ctitv.com.tw
+DOMAIN-SUFFIX,ctv.com.tw
+DOMAIN-SUFFIX,ctwant.com
+DOMAIN-SUFFIX,infotimes.com.tw
+DOMAIN-SUFFIX,lecoin.cc
+DOMAIN-SUFFIX,loveparents.org
+DOMAIN-SUFFIX,superstation.com.tw
+DOMAIN-SUFFIX,want-media.com
+DOMAIN-SUFFIX,wantblogger.com
+DOMAIN-SUFFIX,zwtvusa.com

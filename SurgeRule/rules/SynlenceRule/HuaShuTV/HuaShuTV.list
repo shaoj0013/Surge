@@ -1,0 +1,17 @@
+# NAME: HuaShuTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 华数TV
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/cc/40/a4cc4040-6a0f-20f1-ad6e-68a098c2085e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,hzcnc.com
+DOMAIN-SUFFIX,hzdtv.tv
+DOMAIN-SUFFIX,hzman.net
+DOMAIN-SUFFIX,wasu.cn
+DOMAIN-SUFFIX,wasu.tv
+DOMAIN-SUFFIX,wasumedia.cn

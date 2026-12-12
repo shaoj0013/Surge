@@ -1,0 +1,15 @@
+# NAME: Zuoyebang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 作业帮
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/d1/af/c4d1af9c-1d50-4881-799a-83dbf62e3821/AppIcon-0-0-1x_U007epad-0-1-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-20
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,kuaiduizuoye.com
+DOMAIN-SUFFIX,zuoyebang.cc
+DOMAIN-SUFFIX,zuoyebang.com
+DOMAIN-SUFFIX,zybang.com

@@ -1,0 +1,19 @@
+# NAME: Vixengroup
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vixengroup 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-31
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,blacked.com
+DOMAIN-SUFFIX,blackedraw.com
+DOMAIN-SUFFIX,deeper.com
+DOMAIN-SUFFIX,milfy.com
+DOMAIN-SUFFIX,slayed.com
+DOMAIN-SUFFIX,tushy.com
+DOMAIN-SUFFIX,tushyraw.com
+DOMAIN-SUFFIX,vixen.com
+DOMAIN-SUFFIX,vixengroup.com

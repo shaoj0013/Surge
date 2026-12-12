@@ -1,0 +1,20 @@
+# NAME: Viu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Viu视频
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/21/4a/e0214ae4-7d5b-57d1-ac84-4f5a46b146d8/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-08-27
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 2
+# URL-REGEX: 1
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN,api.viu.now.com
+DOMAIN,d1k2us671qcoau.cloudfront.net
+DOMAIN,d2anahhhmp1ffz.cloudfront.net
+DOMAIN,dfp6rglgjqszk.cloudfront.net
+DOMAIN-SUFFIX,viu.com
+DOMAIN-SUFFIX,viu.tv
+URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$)

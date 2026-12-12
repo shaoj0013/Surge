@@ -1,0 +1,14 @@
+# NAME: PBS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: PBS 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/3d/54/613d5420-3127-922c-5250-d9aca2b99f57/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 2
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,pbs.org
+USER-AGENT,PBS*

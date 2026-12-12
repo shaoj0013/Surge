@@ -1,0 +1,12 @@
+# NAME: St
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: St 相关域名规则
+# UPDATED: 2026-12-02
+# UPSTREAM: 2024-01-23
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,st.com
+DOMAIN-SUFFIX,stmicroelectronics.com.cn

@@ -1,0 +1,14 @@
+# NAME: Asobo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Asobo游戏工作室
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-06-02
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN,flightsimulator.azureedge.net
+DOMAIN-SUFFIX,asobostudio.com
+DOMAIN-SUFFIX,flightsimulator.com

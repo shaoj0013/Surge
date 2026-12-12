@@ -1,0 +1,24 @@
+# NAME: ZtoExpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中通快递
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/6a/f4/ce6af43e-fec1-4ff4-7ba5-8eef5ae8ad29/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-05-18
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,95311.com
+DOMAIN-SUFFIX,izto.com
+DOMAIN-SUFFIX,izto.com.cn
+DOMAIN-SUFFIX,mlzt.com.cn
+DOMAIN-SUFFIX,tuxi.com
+DOMAIN-SUFFIX,zt-express.com
+DOMAIN-SUFFIX,zto.cn
+DOMAIN-SUFFIX,zto.com
+DOMAIN-SUFFIX,zto.net
+DOMAIN-SUFFIX,ztoapp.com
+DOMAIN-SUFFIX,ztoglobal.com
+DOMAIN-SUFFIX,ztogroup.com
+DOMAIN-SUFFIX,ztoyh.com

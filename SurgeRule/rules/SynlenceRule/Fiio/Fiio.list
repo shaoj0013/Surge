@@ -1,0 +1,15 @@
+# NAME: Fiio
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 飞傲
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a8/e5/68/a8e5681a-5bb7-6671-2c2d-020764fc11c2/AppIcon-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,fiio.cn
+DOMAIN-SUFFIX,fiio.com
+DOMAIN-SUFFIX,fiio.com.cn
+DOMAIN-SUFFIX,fiio.net

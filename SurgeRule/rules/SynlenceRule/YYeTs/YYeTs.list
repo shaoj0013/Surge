@@ -1,0 +1,32 @@
+# NAME: YYeTs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 人人影视
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/dd/ad/4dddad60-7ef1-a262-7619-dcea57cf743c/AppIcon-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: acl4ssr, fork, lmfirefly
+
+DOMAIN-SUFFIX,got001.com
+DOMAIN-SUFFIX,got002.com
+DOMAIN-SUFFIX,jstucdn.com
+DOMAIN-SUFFIX,p4pfile.com
+DOMAIN-SUFFIX,playcvn.com
+DOMAIN-SUFFIX,rrys.tv
+DOMAIN-SUFFIX,rrys2019.com
+DOMAIN-SUFFIX,rrys2020.com
+DOMAIN-SUFFIX,rrysapp.com
+DOMAIN-SUFFIX,yyets.com
+DOMAIN-SUFFIX,zimuzu.com
+DOMAIN-SUFFIX,zimuzu.io
+DOMAIN-SUFFIX,zimuzu.tv
+DOMAIN-SUFFIX,zmz001.com
+DOMAIN-SUFFIX,zmz002.com
+DOMAIN-SUFFIX,zmz003.com
+DOMAIN-SUFFIX,zmz004.com
+DOMAIN-SUFFIX,zmz2019.com
+DOMAIN-SUFFIX,zmzapi.com
+DOMAIN-SUFFIX,zmzapi.net
+DOMAIN-SUFFIX,zmzfile.com

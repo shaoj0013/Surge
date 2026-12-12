@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Global-TV
 # POLICY: Global TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 311
-# SOURCES: Sukka/non_ip/stream_us.conf, Sukka/non_ip/stream_eu.conf, Repcz/Rules/PrimeVideo.list, dler-io/Media/ABC.list, dler-io/Media/Amazon.list, dler-io/Media/BBC iPlayer.list, dler-io/Media/DAZN.list, dler-io/Media/Discovery Plus.list, dler-io/Media/F1 TV.list, dler-io/Media/Fox Now.list, dler-io/Media/Hulu.list, dler-io/Media/PBS.list, dler-io/Media/Pandora.list, dler-io/Media/Soundcloud.list, dler-io/Media/encoreTVB.list, LM-Firefly/Global-Services/AmazonPrimeVideo.list, LM-Firefly/Global-Services/BBC.list, LM-Firefly/Global-Services/DAZN.list, LM-Firefly/Global-Services/DiscoveryPlus.list, LM-Firefly/Global-Services/Hulu.list, LM-Firefly/Global-Services/PBS.list, LM-Firefly/Global-Services/Pandora.list, LM-Firefly/Global-Services/SoundCloud.list, LM-Firefly/Global-Services/TVB.list, ACL4SSR/ABC.list, ACL4SSR/BBC.list, ACL4SSR/BBCiPlayer.list, ACL4SSR/DAZN.list, ACL4SSR/DiscoveryPlus.list, ACL4SSR/EncoreTVB.list, ACL4SSR/FoxNow.list, ACL4SSR/Hulu.list, ACL4SSR/PBS.list, ACL4SSR/Pandora.list, ACL4SSR/SoundCloud.list, v2fly/bbc.list, v2fly/dazn.list, v2fly/discoveryplus.list, v2fly/hulu.list, v2fly/pbs.list, v2fly/primevideo.list, v2fly/soundcloud.list, v2fly/tvb.list, v2fly/twitch.list
+# COUNT: 314
+# SOURCES: Sukka/non_ip/stream_us.conf, Sukka/non_ip/stream_eu.conf, Repcz/Rules/PrimeVideo.list, dler-io/Media/ABC.list, dler-io/Media/Amazon.list, dler-io/Media/BBC iPlayer.list, dler-io/Media/DAZN.list, dler-io/Media/Discovery Plus.list, dler-io/Media/F1 TV.list, dler-io/Media/Fox Now.list, dler-io/Media/Hulu.list, dler-io/Media/PBS.list, dler-io/Media/Pandora.list, dler-io/Media/Soundcloud.list, dler-io/Media/encoreTVB.list, LM-Firefly/Global-Services/AmazonPrimeVideo.list, LM-Firefly/Global-Services/BBC.list, LM-Firefly/Global-Services/DAZN.list, LM-Firefly/Global-Services/DiscoveryPlus.list, LM-Firefly/Global-Services/Hulu.list, LM-Firefly/Global-Services/PBS.list, LM-Firefly/Global-Services/Pandora.list, LM-Firefly/Global-Services/SoundCloud.list, LM-Firefly/Global-Services/TVB.list, ACL4SSR/ABC.list, ACL4SSR/BBC.list, ACL4SSR/BBCiPlayer.list, ACL4SSR/DAZN.list, ACL4SSR/DiscoveryPlus.list, ACL4SSR/EncoreTVB.list, ACL4SSR/FoxNow.list, ACL4SSR/Hulu.list, ACL4SSR/PBS.list, ACL4SSR/Pandora.list, ACL4SSR/SoundCloud.list, v2fly/bbc.list, v2fly/dazn.list, v2fly/discoveryplus.list, v2fly/hulu.list, v2fly/pbs.list, v2fly/primevideo.list, v2fly/soundcloud.list, v2fly/tvb.list, v2fly/twitch.list, SynlenceRule/PrimeVideo/PrimeVideo.list, SynlenceRule/ABC/ABC.list, SynlenceRule/BBC/BBC.list, SynlenceRule/DAZN/DAZN.list, SynlenceRule/DiscoveryPlus/DiscoveryPlus.list, SynlenceRule/FOXNOW/FOXNOW.list, SynlenceRule/Hulu/Hulu.list, SynlenceRule/PBS/PBS.list, SynlenceRule/Pandora/Pandora.list, SynlenceRule/SoundCloud/SoundCloud.list, SynlenceRule/EncoreTVB/EncoreTVB.list, SynlenceRule/TVB/TVB.list, SynlenceRule/Twitch/Twitch.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aod-dash-uk-live.akamaized.net
@@ -13,21 +13,16 @@ DOMAIN,aod-pod-uk-live.akamaized.net
 DOMAIN,as-dash-uk-live.akamaized.net
 DOMAIN,as-hls-uk-live.akamaized.net
 DOMAIN,athome.fandango.com
-DOMAIN,bbc.mp-pxcdn.com
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,cbsi.live.ott.irdeto.com
 DOMAIN,cbsplaylistserver.aws.syncbak.com
 DOMAIN,cbsservice.aws.syncbak.com
-DOMAIN,content.jwplatform.com
 DOMAIN,cs428.wpc.edgecastcdn.net
-DOMAIN,cws-hulu.conviva.com
-DOMAIN,d151l6v8er5bdm.cloudfront.net
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
 DOMAIN,d1mhjrowxxagfy.cloudfront.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 DOMAIN,d1oca24q5dwo6d.cloudfront.net
-DOMAIN,d1sgwhnao7452x.cloudfront.net
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d1w2poirtb3as9.cloudfront.net
 DOMAIN,d1xhnb4ptk05mw.cloudfront.net
@@ -53,7 +48,10 @@ DOMAIN,d6tizftlrpuof.cloudfront.net
 DOMAIN,dashasiafox.akamaized.net
 DOMAIN,ddacn6pr5v0tl.cloudfront.net
 DOMAIN,dgeft87wbj63p.cloudfront.net
+DOMAIN,discovery-us.conax.cloud
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
+DOMAIN,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io
+DOMAIN,dplus-northamerica.media-edge.prod-vod.h264.io
 DOMAIN,dqrpb9wgowsf5.cloudfront.net
 DOMAIN,ds0h3roq6wcgc.cloudfront.net
 DOMAIN,dykkng5hnh52u.cloudfront.net
@@ -61,43 +59,46 @@ DOMAIN,edge.api.brightcove.com
 DOMAIN,f1prodlive.akamaized.net
 DOMAIN,hulu.com.c.footprint.net
 DOMAIN,hulu.map.fastly.net
-DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN,images-eu.ssl-images-amazon.com
 DOMAIN,images-fe.ssl-images-amazon.com
 DOMAIN,images-na.ssl-images-amazon.com
 DOMAIN,itvpnpmobile-a.akamaihd.net
-DOMAIN,mobile-collector.newrelic.com
+DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
 DOMAIN,msh.amazon.co.uk
 DOMAIN,prod-api.crackle.com
 DOMAIN,static.siege-amazon.com
 DOMAIN,staticasiafox.akamaized.net
 DOMAIN,tubi.tv
 DOMAIN,tubitv.com
+DOMAIN,tvbtracking.azurewebsites.net
 DOMAIN,ve-dash-uk-live.akamaized.net
 DOMAIN,ve-uhd-push-uk-live.akamaized.net
-DOMAIN,videos-f.jwpsrv.com
 DOMAIN,vod-dash-uk-live.akamaized.net
-DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
 DOMAIN,vod-dash-ww-live.akamaized.net
-DOMAIN,vod-dash-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,vod-hls-uk-live.akamaized.net
 DOMAIN,vod-sub-uk-live.akamaized.net
 DOMAIN,vod-thumb-uk-live.akamaized.net
-DOMAIN,vod-thumb-uk-live.bbcfmt.hs.llnwd.net
 DOMAIN,vod-thumb-ww-live.akamaized.net
-DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,vs-cmaf-push-uk-live.akamaized.net
 DOMAIN,vs-cmaf-pushb-ww-live.akamaized.net
 DOMAIN,vs-hls-push-uk-live.akamaized.net
 DOMAIN,vs-hls-pushb-uk-live.akamaized.net
 DOMAIN,vudu.com
+DOMAIN,www.amazon.com
 DOMAIN,www.tubi.tv
 DOMAIN,www.tubitv.com
 DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,bbcfmt
+DOMAIN-KEYWORD,discovery.uplynk.com
+DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,uk-live
 DOMAIN-KEYWORD,voddazn
 DOMAIN-SUFFIX,112263.com
+DOMAIN-SUFFIX,95599.cn
+DOMAIN-SUFFIX,abc-studios.com
+DOMAIN-SUFFIX,abc.com
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abcnews.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonprimevideo.cn
@@ -124,7 +125,6 @@ DOMAIN-SUFFIX,bbc.in
 DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 DOMAIN-SUFFIX,bbc.net.uk
 DOMAIN-SUFFIX,bbcchinese.com
-DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
 DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbci.co
 DOMAIN-SUFFIX,bbci.co.uk
@@ -135,11 +135,11 @@ DOMAIN-SUFFIX,bidi.net.uk
 DOMAIN-SUFFIX,bigbigchannel.com.hk
 DOMAIN-SUFFIX,bigbigshop.com
 DOMAIN-SUFFIX,bitmovin.com
+DOMAIN-SUFFIX,bscabank.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,cbsaavideo.com
 DOMAIN-SUFFIX,cbsi.com
 DOMAIN-SUFFIX,cbsivideo.com
-DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com
 DOMAIN-SUFFIX,content.jwplatform.com
 DOMAIN-SUFFIX,control.kochava.com
 DOMAIN-SUFFIX,cws-hulu.conviva.com
@@ -241,7 +241,9 @@ DOMAIN-SUFFIX,mytvsuper.com
 DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net
 DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
 DOMAIN-SUFFIX,neigbuy.com
-DOMAIN-SUFFIX,onboarding.indazn.com
+DOMAIN-SUFFIX,openaboc.cn
+DOMAIN-SUFFIX,openaboc.com
+DOMAIN-SUFFIX,openaboc.com.cn
 DOMAIN-SUFFIX,originalhulu.com
 DOMAIN-SUFFIX,p-cdn.us
 DOMAIN-SUFFIX,pandora.com
@@ -259,9 +261,7 @@ DOMAIN-SUFFIX,primevideo.tv
 DOMAIN-SUFFIX,prod.hjholdings.tv
 DOMAIN-SUFFIX,prod.service.minerva.devices.a2z.com
 DOMAIN-SUFFIX,production-public.tubi.io
-DOMAIN-SUFFIX,pubby.indazn.com
 DOMAIN-SUFFIX,pv-cdn.net
-DOMAIN-SUFFIX,rail.discovery.indazn.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,s.yimg.jp
 DOMAIN-SUFFIX,sentry.io
@@ -286,6 +286,7 @@ DOMAIN-SUFFIX,tvbusa.com
 DOMAIN-SUFFIX,tvbweekly.com
 DOMAIN-SUFFIX,tvlicensing.co.uk
 DOMAIN-SUFFIX,tvmedia.net.au
+DOMAIN-SUFFIX,twitch-ext.rootonline.de
 DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,twitchcon.com
@@ -295,9 +296,11 @@ DOMAIN-SUFFIX,video.a2z.com
 DOMAIN-SUFFIX,videos-f.jwpsrv.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 DOMAIN-SUFFIX,yb.uncn.jp
+DOMAIN-SUFFIX,youboranqs01.com
 PROCESS-NAME,com.amazon.avod.thirdpartyclient
 PROCESS-NAME,com.dazn
 PROCESS-NAME,com.hulu.plus
+PROCESS-NAME,tv.twitch.android.app
 USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*
 USER-AGENT,DPlus*

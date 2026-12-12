@@ -1,0 +1,13 @@
+# NAME: Csis
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Csis 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-02-08
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN,csis-prod.s3.amazonaws.com
+DOMAIN-SUFFIX,csis.org

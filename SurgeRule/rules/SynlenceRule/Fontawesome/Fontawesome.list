@@ -1,0 +1,12 @@
+# NAME: Fontawesome
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: FontAwesome图标
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-01-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,fontawesome.com
+DOMAIN-SUFFIX,fortawesome.com

@@ -1,0 +1,12 @@
+# NAME: LondonReal
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: London Real
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,freedomplatform.tv
+DOMAIN-SUFFIX,londonreal.tv

@@ -1,0 +1,17 @@
+# NAME: Roku
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Roku流媒体
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/98/92/b49892bb-bed6-9806-dbbe-243e05a431f7/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-27
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,fandango.com
+DOMAIN-SUFFIX,mgo-images.com
+DOMAIN-SUFFIX,mgo.com
+DOMAIN-SUFFIX,ravm.tv
+DOMAIN-SUFFIX,roku.com
+DOMAIN-SUFFIX,rokutime.com

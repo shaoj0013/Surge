@@ -1,0 +1,15 @@
+# NAME: All4
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: All 4
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/9a/fa/ba9afa94-c96e-f92a-6676-d843e64b2ca4/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.jpeg/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork, lmfirefly
+
+DOMAIN-SUFFIX,c4assets.com
+DOMAIN-SUFFIX,channel4.com
+USER-AGENT,All4*

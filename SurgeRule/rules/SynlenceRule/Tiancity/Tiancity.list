@@ -1,0 +1,12 @@
+# NAME: Tiancity
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 天畅网络
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,tiancity.com
+DOMAIN-SUFFIX,tiancitycdn.com

@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: TikTok
 # POLICY: TikTok
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 115
-# SOURCES: Repcz/Rules/TikTok.list, LM-Firefly/Global-Services/TikTok.list, dler-io/TikTok.list, ACL4SSR/TikTok.list, v2fly/tiktok.list
+# COUNT: 114
+# SOURCES: Repcz/Rules/TikTok.list, LM-Firefly/Global-Services/TikTok.list, dler-io/TikTok.list, ACL4SSR/TikTok.list, v2fly/tiktok.list, SynlenceRule/TikTok/TikTok.list
 
 DOMAIN,api.snapkit.com
 DOMAIN,cocacola.co.jp
@@ -22,7 +22,6 @@ DOMAIN,musically-alternate.app.link
 DOMAIN,musically.app.link
 DOMAIN,p1-tt-ipv6.byteimg.com
 DOMAIN,p1-tt.byteimg.com
-DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,p26-tt.byteimg.com
 DOMAIN,p3-tt-ipv6.byteimg.com
@@ -35,13 +34,13 @@ DOMAIN,trae-api-sg.mchost.guru
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,bytedance.map.
 DOMAIN-KEYWORD,musical.ly.
+DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
 DOMAIN-KEYWORD,tiktokcdn-
 DOMAIN-KEYWORD,tiktokcdn.com.
 DOMAIN-KEYWORD,tiktokv.com.
 DOMAIN-KEYWORD,ttcdn-tos.
 DOMAIN-KEYWORD,ttlivecdn.com.
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,bytedance.com
 DOMAIN-SUFFIX,bytedance.net
 DOMAIN-SUFFIX,bytedapm.com

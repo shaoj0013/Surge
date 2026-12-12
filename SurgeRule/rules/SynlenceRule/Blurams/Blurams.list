@@ -1,0 +1,13 @@
+# NAME: Blurams
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Blurams 智能安防
+# ICON: https://www.google.com/s2/favicons?domain_url=blurams.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-28
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,blurams.app
+DOMAIN-SUFFIX,blurams.com

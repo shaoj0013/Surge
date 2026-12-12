@@ -1,0 +1,13 @@
+# NAME: Wise
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wise汇款
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/07/6e/d4/076ed4cf-7a06-a660-ba92-80e49c80c7dc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-07-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com

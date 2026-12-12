@@ -1,0 +1,40 @@
+# NAME: ConnectivityCheck
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 网络连通检测
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/4a/b9/eb4ab956-0e66-9b84-0848-c63a8a79d7ea/AppIcon-1x_U007ephone-0-6-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-20
+# DOMAIN: 17
+# DOMAIN-SUFFIX: 11
+# TOTAL: 28
+# SOURCES: dlc
+
+DOMAIN,conn1.oppomobile.com
+DOMAIN,conn2.oppomobile.com
+DOMAIN,connect.rom.miui.com
+DOMAIN,connectivity-check.ubuntu.com
+DOMAIN,connectivity.samsung.com.cn
+DOMAIN,connectivitycheck.gstatic.com
+DOMAIN,connectivitycheck.platform.hicloud.com
+DOMAIN,connectivitycheck.platform.hihonorcloud.com
+DOMAIN,edge-http.microsoft.com
+DOMAIN,networkcheck.kde.org
+DOMAIN,nmcheck.gnome.org
+DOMAIN,ping.archlinux.org
+DOMAIN,redirect.archlinux.org
+DOMAIN,wifi.vivo.com.cn
+DOMAIN,www.gstatic.com
+DOMAIN,www.qualcomm.cn
+DOMAIN,www.qualcomm.com
+DOMAIN-SUFFIX,captive.apple.com
+DOMAIN-SUFFIX,cp.cloudflare.com
+DOMAIN-SUFFIX,detectportal.firefox.com
+DOMAIN-SUFFIX,firefox-portal-detection.com
+DOMAIN-SUFFIX,ipv6check-http.steamserver.net
+DOMAIN-SUFFIX,ipv6check-udp.steamserver.net
+DOMAIN-SUFFIX,kuketz.de
+DOMAIN-SUFFIX,msftconnecttest.com
+DOMAIN-SUFFIX,msftncsi.com
+DOMAIN-SUFFIX,network-test.debian.org
+DOMAIN-SUFFIX,test.steampowered.com

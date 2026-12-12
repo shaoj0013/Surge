@@ -1,0 +1,12 @@
+# NAME: Nyaa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nyaa 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-25
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,nyaa.net
+DOMAIN-SUFFIX,nyaa.si

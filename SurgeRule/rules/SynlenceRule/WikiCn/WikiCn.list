@@ -1,0 +1,26 @@
+# NAME: WikiCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中文百科
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-26
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 13
+# TOTAL: 15
+# SOURCES: dlc
+
+DOMAIN,app.moegirl.org.cn
+DOMAIN,storage.moegirl.org.cn
+DOMAIN-SUFFIX,allhistory.com
+DOMAIN-SUFFIX,chaz.fun
+DOMAIN-SUFFIX,fgo.wiki
+DOMAIN-SUFFIX,huijistatic.com
+DOMAIN-SUFFIX,huijiwiki.com
+DOMAIN-SUFFIX,mbalib.com
+DOMAIN-SUFFIX,mcmod.cn
+DOMAIN-SUFFIX,pwsannong.com
+DOMAIN-SUFFIX,qiuwen.wiki
+DOMAIN-SUFFIX,qiuwenbaike.cn
+DOMAIN-SUFFIX,sec-wiki.com
+DOMAIN-SUFFIX,shidianbaike.com
+DOMAIN-SUFFIX,zdic.net

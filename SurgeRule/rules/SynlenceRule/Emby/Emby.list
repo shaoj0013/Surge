@@ -1,0 +1,113 @@
+# NAME: Emby
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 CategoryEmby（公开 Emby 服务器）与 Emby（个人 Emby 实例）
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/16/45/38164523-e9ab-f817-5640-b8722021fd75/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-03
+# UPSTREAM: 2026-11-04
+# DOMAIN: 22
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 74
+# PROCESS-NAME: 1
+# TOTAL: 99
+# SOURCES: dlc, fork
+
+DOMAIN,agahk.odysseyplus.site
+DOMAIN,agasg.odysseyplus.site
+DOMAIN,az-hk.embyclub.com
+DOMAIN,azsgp.embyclub.com
+DOMAIN,cc.ccemby.tk
+DOMAIN,cf.jmsooo.com
+DOMAIN,cf.odysseyplus.site
+DOMAIN,emby.aiyowei.ml
+DOMAIN,emby.enjoyit.eu.org
+DOMAIN,emby.lcloud.wiki
+DOMAIN,emby.otakudrive.life
+DOMAIN,emby.p-p.men
+DOMAIN,emby.run
+DOMAIN,emby2.otakudrive.life
+DOMAIN,embyclub.com
+DOMAIN,hk.jmsooo.com
+DOMAIN,jmsooo.com
+DOMAIN,notnetflix.cos.cat
+DOMAIN,play.charontv.com
+DOMAIN,plex.llon.net
+DOMAIN,ru.odysseyplus.site
+DOMAIN,sg.jmsooo.com
+DOMAIN-KEYWORD,jmsooo
+DOMAIN-KEYWORD,odysseyplus
+DOMAIN-SUFFIX,123456.al
+DOMAIN-SUFFIX,285286.xyz
+DOMAIN-SUFFIX,404.sb
+DOMAIN-SUFFIX,4545.cf
+DOMAIN-SUFFIX,agahk1.jmsooo.com
+DOMAIN-SUFFIX,agajp1.jmsooo.com
+DOMAIN-SUFFIX,agasg1.jmsooo.com
+DOMAIN-SUFFIX,aws.jmsooo.com
+DOMAIN-SUFFIX,blueseacdn.com
+DOMAIN-SUFFIX,cf1.jmsooo.com
+DOMAIN-SUFFIX,cn-music.mefun.vip
+DOMAIN-SUFFIX,cristiamo.xyz
+DOMAIN-SUFFIX,emby.cjpc.cc
+DOMAIN-SUFFIX,emby.cjpc.tv
+DOMAIN-SUFFIX,emby.cjpc.xyz
+DOMAIN-SUFFIX,emby.cristiamo.top
+DOMAIN-SUFFIX,emby.flowercloud.yt
+DOMAIN-SUFFIX,emby.immtel.com
+DOMAIN-SUFFIX,emby.maying.club
+DOMAIN-SUFFIX,emby.mcwy.me
+DOMAIN-SUFFIX,emby.mdss.cloud
+DOMAIN-SUFFIX,emby.ml
+DOMAIN-SUFFIX,emby.neko.edu.rs
+DOMAIN-SUFFIX,emby.nexitally.com
+DOMAIN-SUFFIX,emby.nyancat.net
+DOMAIN-SUFFIX,emby.ok.edu.hk
+DOMAIN-SUFFIX,emby.paoche.ooo
+DOMAIN-SUFFIX,emby.prprcloud.com
+DOMAIN-SUFFIX,emby.wtf
+DOMAIN-SUFFIX,emby.xeton.dev
+DOMAIN-SUFFIX,emby.ytoo.li
+DOMAIN-SUFFIX,emby1.69yun69.com
+DOMAIN-SUFFIX,embymv.tk
+DOMAIN-SUFFIX,embyplus.club
+DOMAIN-SUFFIX,embyplus.org
+DOMAIN-SUFFIX,embyserver.ga
+DOMAIN-SUFFIX,feverss.cloud
+DOMAIN-SUFFIX,gfwemby.org
+DOMAIN-SUFFIX,hinet.jmsooo.com
+DOMAIN-SUFFIX,hongxingyunmovie.vip
+DOMAIN-SUFFIX,imetyou.top
+DOMAIN-SUFFIX,jellyfin.asia
+DOMAIN-SUFFIX,jellyfin.xeton.dev
+DOMAIN-SUFFIX,ju.dog
+DOMAIN-SUFFIX,line.emby.men
+DOMAIN-SUFFIX,loseremby.org
+DOMAIN-SUFFIX,media-1.co.uk
+DOMAIN-SUFFIX,mickeycloud.com
+DOMAIN-SUFFIX,misakaf.org
+DOMAIN-SUFFIX,mius.uk
+DOMAIN-SUFFIX,movie.xeton.dev
+DOMAIN-SUFFIX,nebula-emby.com
+DOMAIN-SUFFIX,ntt1.jmsooo.com
+DOMAIN-SUFFIX,nvidia.rip
+DOMAIN-SUFFIX,ohhhh.org
+DOMAIN-SUFFIX,peachmv.me
+DOMAIN-SUFFIX,pilipiliultra.com
+DOMAIN-SUFFIX,plex.direct
+DOMAIN-SUFFIX,plusmedia.site
+DOMAIN-SUFFIX,poloemby.xyz
+DOMAIN-SUFFIX,pololine.ml
+DOMAIN-SUFFIX,pornemby.club
+DOMAIN-SUFFIX,server2.cn2gias.uk
+DOMAIN-SUFFIX,servers.xeton.dev
+DOMAIN-SUFFIX,sfcj.org
+DOMAIN-SUFFIX,sgtv.ii00.cc
+DOMAIN-SUFFIX,singularity.deja-vu.beauty
+DOMAIN-SUFFIX,sptv.ii00.cc
+DOMAIN-SUFFIX,stream.ntrrr.top
+DOMAIN-SUFFIX,stream.synn.cc
+DOMAIN-SUFFIX,texon.fans
+DOMAIN-SUFFIX,uhdnow.com
+DOMAIN-SUFFIX,xmsl.org
+DOMAIN-SUFFIX,yunti.online
+PROCESS-NAME,com.mb.android

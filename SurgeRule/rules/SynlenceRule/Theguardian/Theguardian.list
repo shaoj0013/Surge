@@ -1,0 +1,19 @@
+# NAME: Theguardian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 卫报
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-24
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,dev-guardianapis.com
+DOMAIN-SUFFIX,dev-theguardian.com
+DOMAIN-SUFFIX,gu-web.net
+DOMAIN-SUFFIX,guardianapis.com
+DOMAIN-SUFFIX,guardianapps.co.uk
+DOMAIN-SUFFIX,guim.co.uk
+DOMAIN-SUFFIX,guimcode.co.uk
+DOMAIN-SUFFIX,theguardian.com
+DOMAIN-SUFFIX,theguardiandns.com

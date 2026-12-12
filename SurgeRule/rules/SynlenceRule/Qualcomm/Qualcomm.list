@@ -1,0 +1,60 @@
+# NAME: Qualcomm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 高通
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e7/a6/8c/e7a68ce8-a091-c9fb-c630-1f7f7acf3314/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 49
+# TOTAL: 49
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,airgonetworks.com
+DOMAIN-SUFFIX,berkanawireless.com
+DOMAIN-SUFFIX,brewmp.com
+DOMAIN-SUFFIX,cdmatech.com
+DOMAIN-SUFFIX,dragoniscoming.com
+DOMAIN-SUFFIX,gobianywhere.com
+DOMAIN-SUFFIX,gpsonextra.net
+DOMAIN-SUFFIX,hellosmartbook.com
+DOMAIN-SUFFIX,imod.com
+DOMAIN-SUFFIX,ipleadership.org
+DOMAIN-SUFFIX,iskoot.com
+DOMAIN-SUFFIX,izatcloud.net
+DOMAIN-SUFFIX,meetsmartbook.com
+DOMAIN-SUFFIX,patenttruth.org
+DOMAIN-SUFFIX,pixtronix.com
+DOMAIN-SUFFIX,qceventscenter.com.cn
+DOMAIN-SUFFIX,qcomgeo2.com
+DOMAIN-SUFFIX,qctconnect.com
+DOMAIN-SUFFIX,qprize.com
+DOMAIN-SUFFIX,qualcomm-email.com
+DOMAIN-SUFFIX,qualcomm-inc.com
+DOMAIN-SUFFIX,qualcomm.cn
+DOMAIN-SUFFIX,qualcomm.cn.cdn.cloudflare.net
+DOMAIN-SUFFIX,qualcomm.co.id
+DOMAIN-SUFFIX,qualcomm.co.in
+DOMAIN-SUFFIX,qualcomm.co.jp
+DOMAIN-SUFFIX,qualcomm.co.kr
+DOMAIN-SUFFIX,qualcomm.co.uk
+DOMAIN-SUFFIX,qualcomm.com
+DOMAIN-SUFFIX,qualcomm.com.br
+DOMAIN-SUFFIX,qualcomm.com.tw
+DOMAIN-SUFFIX,qualcomm.de
+DOMAIN-SUFFIX,qualcomm.fr
+DOMAIN-SUFFIX,qualcomm.sc.omtrdc.net
+DOMAIN-SUFFIX,qualcommhalo.com
+DOMAIN-SUFFIX,qualcommlabs.com
+DOMAIN-SUFFIX,qualcommmea.com
+DOMAIN-SUFFIX,qualcommretail.com
+DOMAIN-SUFFIX,qualcommventures.cn
+DOMAIN-SUFFIX,qualcommventures.com
+DOMAIN-SUFFIX,qualphone.com
+DOMAIN-SUFFIX,quicinc.com
+DOMAIN-SUFFIX,snapdragon.cn
+DOMAIN-SUFFIX,snapdragonbooth.com
+DOMAIN-SUFFIX,uplinq.com
+DOMAIN-SUFFIX,wipower.com
+DOMAIN-SUFFIX,wirelessreach.com
+DOMAIN-SUFFIX,xtracloud.cn
+DOMAIN-SUFFIX,xtracloud.net

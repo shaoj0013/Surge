@@ -1,0 +1,11 @@
+# NAME: Tvdb
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TVDB 影视数据库
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-30
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,thetvdb.com

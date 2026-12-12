@@ -1,0 +1,27 @@
+# NAME: Haitang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Haitang 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-06
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,haitangbook.com
+DOMAIN-SUFFIX,haitbook.com
+DOMAIN-SUFFIX,htlvbooks.com
+DOMAIN-SUFFIX,htnewbooks.com
+DOMAIN-SUFFIX,htwhbook.com
+DOMAIN-SUFFIX,lmbooks.com
+DOMAIN-SUFFIX,lmebooks.com
+DOMAIN-SUFFIX,longmabook.com
+DOMAIN-SUFFIX,longmabookcn.com
+DOMAIN-SUFFIX,lovehtbooks.com
+DOMAIN-SUFFIX,lvhtebook.com
+DOMAIN-SUFFIX,mybookinlm.com
+DOMAIN-SUFFIX,myhtebook.com
+DOMAIN-SUFFIX,myhtebooks.com
+DOMAIN-SUFFIX,myhtlmebook.com
+DOMAIN-SUFFIX,newhtbook.com
+DOMAIN-SUFFIX,urhtbooks.com

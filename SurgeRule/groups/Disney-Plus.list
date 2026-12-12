@@ -1,22 +1,11 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Disney-Plus
 # POLICY: Disney Plus
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 259
-# SOURCES: LM-Firefly/Global-Services/Disney.list, Repcz/Rules/Disney.list, dler-io/Media/Disney Plus.list, ACL4SSR/DisneyPlus.list, v2fly/disney.list
+# COUNT: 239
+# SOURCES: LM-Firefly/Global-Services/Disney.list, Repcz/Rules/Disney.list, dler-io/Media/Disney Plus.list, ACL4SSR/DisneyPlus.list, v2fly/disney.list, SynlenceRule/Disney/Disney.list
 
-DOMAIN,authorization.go.com
-DOMAIN,cdn.registerdisney.go.com
-DOMAIN,disney.content.edge.bamgrid.com
-DOMAIN,disney.my.sentry.io
-DOMAIN,disney.playback.edge.bamgrid.com
-DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
-DOMAIN,espn.api.edge.bamgrid.com
-DOMAIN,espn.hb.omtrdc.net
-DOMAIN,espndotcom.tt.omtrdc.net
-DOMAIN,hulu.playback.edge.bamgrid.com
-DOMAIN,login.disney.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,20thcenturystudios.com
 DOMAIN-SUFFIX,20thcenturystudios.com.au
@@ -26,7 +15,6 @@ DOMAIN-SUFFIX,abc-studios.com
 DOMAIN-SUFFIX,abc.com
 DOMAIN-SUFFIX,abcnews.com
 DOMAIN-SUFFIX,abcnews.edgesuite.net
-DOMAIN-SUFFIX,abcnews.go.com
 DOMAIN-SUFFIX,adobedtm.com
 DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,babble.com
@@ -38,10 +26,7 @@ DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
 DOMAIN-SUFFIX,braze.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,cdn.optimizely.com
-DOMAIN-SUFFIX,cdn.registerdisney.go.com
-DOMAIN-SUFFIX,cdn.unid.go.com
 DOMAIN-SUFFIX,conviva.com
-DOMAIN-SUFFIX,cws.conviva.com
 DOMAIN-SUFFIX,d9.flashtalking.com
 DOMAIN-SUFFIX,detpress.com
 DOMAIN-SUFFIX,dilcdn.com
@@ -51,7 +36,6 @@ DOMAIN-SUFFIX,disney-plus.net
 DOMAIN-SUFFIX,disney-portal.my.onetrust.com
 DOMAIN-SUFFIX,disney-studio.com
 DOMAIN-SUFFIX,disney-studio.net
-DOMAIN-SUFFIX,disney.api.edge.bamgrid.com
 DOMAIN-SUFFIX,disney.asia
 DOMAIN-SUFFIX,disney.be
 DOMAIN-SUFFIX,disney.bg
@@ -68,7 +52,6 @@ DOMAIN-SUFFIX,disney.com.au
 DOMAIN-SUFFIX,disney.com.br
 DOMAIN-SUFFIX,disney.com.hk
 DOMAIN-SUFFIX,disney.com.tw
-DOMAIN-SUFFIX,disney.connections.edge.bamgrid.com
 DOMAIN-SUFFIX,disney.cz
 DOMAIN-SUFFIX,disney.de
 DOMAIN-SUFFIX,disney.demdex.net
@@ -151,7 +134,6 @@ DOMAIN-SUFFIX,dssott.com
 DOMAIN-SUFFIX,dtci.co
 DOMAIN-SUFFIX,dtci.technology
 DOMAIN-SUFFIX,edgedatg.com
-DOMAIN-SUFFIX,espn.api.edge.bamgrid.com
 DOMAIN-SUFFIX,espn.co.uk
 DOMAIN-SUFFIX,espn.com
 DOMAIN-SUFFIX,espn.hb.omtrdc.net
@@ -242,10 +224,6 @@ DOMAIN-SUFFIX,sorcerersarena.com
 DOMAIN-SUFFIX,spaindisney.com
 DOMAIN-SUFFIX,star-brasil.com
 DOMAIN-SUFFIX,star-latam.com
-DOMAIN-SUFFIX,star.api.edge.bamgrid.com
-DOMAIN-SUFFIX,star.connections.edge.bamgrid.com
-DOMAIN-SUFFIX,star.content.edge.bamgrid.com
-DOMAIN-SUFFIX,star.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,starott.com
 DOMAIN-SUFFIX,starplus.com
 DOMAIN-SUFFIX,starwars.com
@@ -264,4 +242,6 @@ DOMAIN-SUFFIX,watchespn.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 PROCESS-NAME,com.disney.disneyplus
+URL-REGEX,^https?://hses[1-7]?\.akamaized\.net(?::\d+)?(?:/|$)
 USER-AGENT,Disney*
+USER-AGENT,Disney+*

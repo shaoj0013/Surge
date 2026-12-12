@@ -1,0 +1,17 @@
+# NAME: Forza
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Forza赛车游戏
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/50/77/db507772-3ea8-ccfe-746f-b17a87d5815d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-06-02
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN,prodforza.blob.core.windows.net
+DOMAIN-SUFFIX,forza.net
+DOMAIN-SUFFIX,forzamotorsport.net
+DOMAIN-SUFFIX,forzaracingchampionship.com
+DOMAIN-SUFFIX,forzarc.com

@@ -1,0 +1,13 @@
+# NAME: Dw
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dw 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-10-18
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN,deutschewelle.h-cdn.com
+DOMAIN-SUFFIX,dw.com

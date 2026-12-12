@@ -1,0 +1,19 @@
+# NAME: DynDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: DynDNS 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/53/f6/8153f640-f2e1-a198-e780-223939189b0c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork
+
+DOMAIN-SUFFIX,blogdns.org
+DOMAIN-SUFFIX,dyn.com
+DOMAIN-SUFFIX,dyndns-ip.com
+DOMAIN-SUFFIX,dyndns-pics.com
+DOMAIN-SUFFIX,dyndns.org
+DOMAIN-SUFFIX,from-pr.com
+DOMAIN-SUFFIX,from-sd.com
+DOMAIN-SUFFIX,is-a-hunter.com

@@ -1,0 +1,30 @@
+# NAME: 6JianFang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 六间房
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/0c/91/2c0c919a-6839-026a-ab21-83164b351926/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,6.cn
+DOMAIN-SUFFIX,6.com.cn
+DOMAIN-SUFFIX,6imgcss.cn
+DOMAIN-SUFFIX,6resource.cn
+DOMAIN-SUFFIX,6rooms.com
+DOMAIN-SUFFIX,6static.cn
+DOMAIN-SUFFIX,6staticcdn.cn
+DOMAIN-SUFFIX,6webimg.cn
+DOMAIN-SUFFIX,ccpod.com
+DOMAIN-SUFFIX,faceroom.cn
+DOMAIN-SUFFIX,footbig.com
+DOMAIN-SUFFIX,huanpeng.com
+DOMAIN-SUFFIX,imgjs6.cn
+DOMAIN-SUFFIX,luyanhui.com
+DOMAIN-SUFFIX,sixresource.cn
+DOMAIN-SUFFIX,sixstatic.cn
+DOMAIN-SUFFIX,webimgs.cn
+DOMAIN-SUFFIX,wwwstatic.cn
+DOMAIN-SUFFIX,xiu123.cn

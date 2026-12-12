@@ -1,0 +1,14 @@
+# NAME: Termux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Termux终端
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/51/71/d251716d-b821-09ca-5bf4-3450a68e3d84/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-01
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,termux.com
+DOMAIN-SUFFIX,termux.dev
+DOMAIN-SUFFIX,termux.org

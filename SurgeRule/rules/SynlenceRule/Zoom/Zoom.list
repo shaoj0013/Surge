@@ -1,0 +1,15 @@
+# NAME: Zoom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zoom 视频会议
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/68/b5/ee68b591-83a9-c25e-5fbd-5d8f29f4b7a7/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-12-14
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: acl4ssr, dlc
+
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.com.cn
+DOMAIN-SUFFIX,zoom.us
+DOMAIN-SUFFIX,zoomgov.com

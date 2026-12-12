@@ -1,0 +1,13 @@
+# NAME: Udemy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Udemy 在线课程
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/d3/3f/10d33f03-19c6-aae7-c1fe-4d09665aff28/AppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-12
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,udemy.com
+DOMAIN-SUFFIX,udemycdn.com

@@ -1,0 +1,39 @@
+# NAME: Citic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中信银行
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/5d/c0/f45dc0a5-a39c-a8a7-9ec2-6d295446d323/AppIcon-1x_U007emarketing-0-4-0-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 28
+# TOTAL: 28
+# SOURCES: dlc, lmfirefly
+
+DOMAIN-SUFFIX,cfc108.com
+DOMAIN-SUFFIX,chinaamc.com
+DOMAIN-SUFFIX,citic
+DOMAIN-SUFFIX,citic-prudential.com.cn
+DOMAIN-SUFFIX,citic.com
+DOMAIN-SUFFIX,citicbank.cn
+DOMAIN-SUFFIX,citicbank.com
+DOMAIN-SUFFIX,citicbank.com.cn
+DOMAIN-SUFFIX,citicbank.net
+DOMAIN-SUFFIX,citicbank.net.cn
+DOMAIN-SUFFIX,citicbank.org
+DOMAIN-SUFFIX,citicbank.org.cn
+DOMAIN-SUFFIX,citiccapital.com
+DOMAIN-SUFFIX,citicgroup.com.cn
+DOMAIN-SUFFIX,citiciam.com
+DOMAIN-SUFFIX,citicifh.com
+DOMAIN-SUFFIX,citicprufunds.com.cn
+DOMAIN-SUFFIX,citics.com
+DOMAIN-SUFFIX,citics.com.hk
+DOMAIN-SUFFIX,citicsf.com
+DOMAIN-SUFFIX,clsa.com
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,csc108.com
+DOMAIN-SUFFIX,csci.hk
+DOMAIN-SUFFIX,ecitic.com
+DOMAIN-SUFFIX,ecitic.net
+DOMAIN-SUFFIX,xn--fiq64b
+DOMAIN-SUFFIX,集团.中信

@@ -1,0 +1,27 @@
+# NAME: DingXiangYuan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 丁香园
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/10/23/6a10230f-9edc-6f7c-cfcc-2816dacc4a4e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,0dxy.cn
+DOMAIN-SUFFIX,biomart.cn
+DOMAIN-SUFFIX,centerwatch.cn
+DOMAIN-SUFFIX,crou.cn
+DOMAIN-SUFFIX,dxy.cn
+DOMAIN-SUFFIX,dxy.com
+DOMAIN-SUFFIX,dxy.me
+DOMAIN-SUFFIX,dxy.net
+DOMAIN-SUFFIX,dxycdn.com
+DOMAIN-SUFFIX,dxyer.cn
+DOMAIN-SUFFIX,dxyer.com
+DOMAIN-SUFFIX,guanlannet.com
+DOMAIN-SUFFIX,jobmd.cn
+DOMAIN-SUFFIX,linkmed.com.cn
+DOMAIN-SUFFIX,mdnews.cn
+DOMAIN-SUFFIX,pubmed.cn

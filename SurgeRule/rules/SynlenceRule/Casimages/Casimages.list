@@ -1,0 +1,11 @@
+# NAME: Casimages
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Casimages图片托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-12-01
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,casimages.com

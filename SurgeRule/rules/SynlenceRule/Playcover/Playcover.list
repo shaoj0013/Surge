@@ -1,0 +1,12 @@
+# NAME: Playcover
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: PlayCover游戏运行
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-07
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,playcover.io
+DOMAIN-SUFFIX,playcover.workers.dev

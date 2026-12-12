@@ -1,0 +1,13 @@
+# NAME: Chinaso
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国搜索
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/a6/3a/daa63a69-41d3-8836-261c-03b190f65c65/AppIcon-0-1x_U007emarketing-0-6-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,chinaso.com
+DOMAIN-SUFFIX,pg0.cn

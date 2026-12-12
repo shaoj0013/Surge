@@ -1,0 +1,18 @@
+# NAME: YouZan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 有赞
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/8d/a4/778da4b6-1b8b-a03f-4912-61c057eb40e1/AppIcon-0-0-1x_U007emarketing-0-5-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,daogou.ai
+DOMAIN-SUFFIX,koudaitong.com
+DOMAIN-SUFFIX,quntuantuan.cn
+DOMAIN-SUFFIX,xinlingshou.com
+DOMAIN-SUFFIX,youzan.com
+DOMAIN-SUFFIX,youzanyun.com
+DOMAIN-SUFFIX,yzcdn.cn

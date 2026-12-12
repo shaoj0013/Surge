@@ -1,0 +1,33 @@
+# NAME: HamiVideo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hami Video
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN: 14
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 6
+# TOTAL: 21
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN,chatscc-hamivideo2.cdn.hinet.net
+DOMAIN,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net
+DOMAIN,favoritescc-hamivideo2.cdn.hinet.net
+DOMAIN,hls-hamivideo.cdn.hinet.net
+DOMAIN,hls-hichannel.cdn.hinet.net
+DOMAIN,lgcscc-hamivideo2.cdn.hinet.net
+DOMAIN,pvr-hamivideo.cdn.hinet.net
+DOMAIN,scc-hamivideo.cdn.hinet.net
+DOMAIN,t.ssp.hinet.net
+DOMAIN,thumbnail-hamivideo.cdn.hinet.net
+DOMAIN,tlmr-hamivideo2.cdn.hinet.net
+DOMAIN,tvcastlive-hamivideo.cdn.hinet.net
+DOMAIN,weblivea-hamivideo.cdn.hinet.net
+DOMAIN,webvodad-hamivideo.cdn.hinet.net
+DOMAIN-KEYWORD,hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,apl-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,hamivideo.hinet.net
+DOMAIN-SUFFIX,mobilelive-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,ott.hinet.net
+DOMAIN-SUFFIX,static-hamivideo.cdn.hinet.net
+DOMAIN-SUFFIX,weblive-hamivideo.cdn.hinet.net

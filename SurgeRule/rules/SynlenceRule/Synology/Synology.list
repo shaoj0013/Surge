@@ -1,0 +1,45 @@
+# NAME: Synology
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 群晖
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/bd/09/a2bd0923-7bdf-58ff-dcff-d7c7169c3a63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 30
+# TOTAL: 32
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN,d2f0395ykn6hxb.cloudfront.net
+DOMAIN-KEYWORD,synology
+DOMAIN-SUFFIX,diskstation.me
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmunas.com
+DOMAIN-SUFFIX,dsmunas.net
+DOMAIN-SUFFIX,dsmunas.org
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org
+DOMAIN-SUFFIX,gofile.me
+DOMAIN-SUFFIX,i234.me
+DOMAIN-SUFFIX,myds.com
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,quickconnect.cn
+DOMAIN-SUFFIX,quickconnect.to
+DOMAIN-SUFFIX,synodns.com
+DOMAIN-SUFFIX,synology.cn
+DOMAIN-SUFFIX,synology.com
+DOMAIN-SUFFIX,synology.me
+DOMAIN-SUFFIX,synologycare.cn
+DOMAIN-SUFFIX,synologydownload.com
+DOMAIN-SUFFIX,synologyssb.cn
+DOMAIN-SUFFIX,synologyssb.com
+DOMAIN-SUFFIX,synologyupdate.com
+DOMAIN-SUFFIX,synosh.cn
+DOMAIN-SUFFIX,synozh.cn

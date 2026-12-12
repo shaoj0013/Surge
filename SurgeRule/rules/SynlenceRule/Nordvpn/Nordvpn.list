@@ -1,0 +1,12 @@
+# NAME: Nordvpn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nordvpn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-18
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,nordcdn.com
+DOMAIN-SUFFIX,nordvpn.com

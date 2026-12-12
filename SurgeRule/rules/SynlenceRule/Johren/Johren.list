@@ -1,0 +1,12 @@
+# NAME: Johren
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Johren游戏平台
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-08-24
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,johren.games
+DOMAIN-SUFFIX,johren.net

@@ -1,0 +1,16 @@
+# NAME: Hulujapan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hulujapan 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: acl4ssr
+
+DOMAIN-SUFFIX,happyon.jp
+DOMAIN-SUFFIX,hjholdings.jp
+DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,prod.hjholdings.tv
+DOMAIN-SUFFIX,streaks.jp
+DOMAIN-SUFFIX,yb.uncn.jp

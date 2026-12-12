@@ -1,0 +1,12 @@
+# NAME: Iina
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: IINA播放器
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/8a/f9/458af9a9-cb62-2b2f-9bae-3ae944c83736/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,iina.io

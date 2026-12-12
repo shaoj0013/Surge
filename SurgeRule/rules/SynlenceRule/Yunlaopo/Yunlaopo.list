@@ -1,0 +1,16 @@
+# NAME: Yunlaopo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Yunlaopo 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-20
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,doure.net
+DOMAIN-SUFFIX,kuaipa.net
+DOMAIN-SUFFIX,miaopa.net
+DOMAIN-SUFFIX,yunlaopo.cc
+DOMAIN-SUFFIX,yunlaopo.com
+DOMAIN-SUFFIX,yunlaopo.net

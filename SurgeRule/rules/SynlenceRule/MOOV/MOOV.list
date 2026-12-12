@@ -1,0 +1,13 @@
+# NAME: MOOV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MOOV 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ca/83/e0ca8384-c6f5-58a8-cc0e-693aa9810534/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,moov.hk
+DOMAIN-SUFFIX,mtg.now.com

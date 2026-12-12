@@ -1,0 +1,16 @@
+# NAME: AMD
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: AMD 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f6/e9/7d/f6e97d73-45bd-f88f-be08-67d6cf88d4ed/AppIcon-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,amd.com
+DOMAIN-SUFFIX,amd.com.cn
+DOMAIN-SUFFIX,amdfanstore.com
+DOMAIN-SUFFIX,amdgaming.com
+DOMAIN-SUFFIX,radeon.com

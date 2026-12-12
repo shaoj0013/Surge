@@ -1,0 +1,16 @@
+# NAME: Cambridge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cambridge 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-09-20
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cam.ac.uk
+DOMAIN-SUFFIX,cambridge.org
+DOMAIN-SUFFIX,cambridgedigital.net
+DOMAIN-SUFFIX,cambridgemaths.org
+DOMAIN-SUFFIX,cambridgeschoolshakespeare.com
+DOMAIN-SUFFIX,dlib.eastview.com

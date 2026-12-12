@@ -1,53 +1,35 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Asian-TV
 # POLICY: Asian TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 218
-# SOURCES: Sukka/non_ip/stream_jp.conf, Sukka/non_ip/stream_hk.conf, Sukka/non_ip/stream_tw.conf, Sukka/non_ip/stream_kr.conf, Sukka/non_ip/stream_biliintl.conf, dler-io/Media/Abema TV.list, dler-io/Media/Bahamut.list, dler-io/Media/DMM.list, dler-io/Media/Fox+.list, dler-io/Media/Hulu Japan.list, dler-io/Media/IQ.list, dler-io/Media/JOOX.list, dler-io/Media/Japonx.list, dler-io/Media/KKBOX.list, dler-io/Media/KKTV.list, dler-io/Media/Line TV.list, dler-io/Media/Niconico.list, dler-io/Media/ViuTV.list, dler-io/Media/myTV SUPER.list, LM-Firefly/Global-Services/AbemaTV.list, LM-Firefly/Global-Services/Bahamut.list, LM-Firefly/Global-Services/BiliBiliHMT.list, LM-Firefly/Global-Services/JOOX.list, LM-Firefly/Global-Services/KKBOX.list, LM-Firefly/Global-Services/LineTV.list, LM-Firefly/Global-Services/Niconico.list, LM-Firefly/Global-Services/ViuTV.list, LM-Firefly/PROXY/DMM.list, ACL4SSR/AbemaTV.list, ACL4SSR/Bahamut.list, ACL4SSR/BilibiliHMT.list, ACL4SSR/Dmm.list, ACL4SSR/HuluJapan.list, ACL4SSR/IqiyiHMT.list, ACL4SSR/Japonx.list, ACL4SSR/JOOX.list, ACL4SSR/KKBOX.list, ACL4SSR/KKTV.list, ACL4SSR/LineTV.list, ACL4SSR/MyTVSuper.list, ACL4SSR/Niconico.list, ACL4SSR/ViuTV.list, v2fly/abema.list, v2fly/bahamut.list, v2fly/dmm.list, v2fly/kkbox.list, v2fly/kktv.list, v2fly/mytvsuper.list, v2fly/niconico.list
+# COUNT: 207
+# SOURCES: Sukka/non_ip/stream_jp.conf, Sukka/non_ip/stream_hk.conf, Sukka/non_ip/stream_tw.conf, Sukka/non_ip/stream_kr.conf, Sukka/non_ip/stream_biliintl.conf, dler-io/Media/Abema TV.list, dler-io/Media/Bahamut.list, dler-io/Media/DMM.list, dler-io/Media/Fox+.list, dler-io/Media/Hulu Japan.list, dler-io/Media/IQ.list, dler-io/Media/JOOX.list, dler-io/Media/Japonx.list, dler-io/Media/KKBOX.list, dler-io/Media/KKTV.list, dler-io/Media/Line TV.list, dler-io/Media/Niconico.list, dler-io/Media/ViuTV.list, dler-io/Media/myTV SUPER.list, LM-Firefly/Global-Services/AbemaTV.list, LM-Firefly/Global-Services/Bahamut.list, LM-Firefly/Global-Services/BiliBiliHMT.list, LM-Firefly/Global-Services/JOOX.list, LM-Firefly/Global-Services/KKBOX.list, LM-Firefly/Global-Services/LineTV.list, LM-Firefly/Global-Services/Niconico.list, LM-Firefly/Global-Services/ViuTV.list, LM-Firefly/PROXY/DMM.list, ACL4SSR/AbemaTV.list, ACL4SSR/Bahamut.list, ACL4SSR/BilibiliHMT.list, ACL4SSR/Dmm.list, ACL4SSR/HuluJapan.list, ACL4SSR/IqiyiHMT.list, ACL4SSR/Japonx.list, ACL4SSR/JOOX.list, ACL4SSR/KKBOX.list, ACL4SSR/KKTV.list, ACL4SSR/LineTV.list, ACL4SSR/MyTVSuper.list, ACL4SSR/Niconico.list, ACL4SSR/ViuTV.list, v2fly/abema.list, v2fly/bahamut.list, v2fly/dmm.list, v2fly/kkbox.list, v2fly/kktv.list, v2fly/mytvsuper.list, v2fly/niconico.list, SynlenceRule/Abema/Abema.list, SynlenceRule/AbemaTV/AbemaTV.list, SynlenceRule/Bahamut/Bahamut.list, SynlenceRule/BiliBiliIntl/BiliBiliIntl.list, SynlenceRule/DMM/DMM.list, SynlenceRule/FOXPlus/FOXPlus.list, SynlenceRule/Hulujapan/Hulujapan.list, SynlenceRule/Iqiyihmt/Iqiyihmt.list, SynlenceRule/iQIYIIntl/iQIYIIntl.list, SynlenceRule/JOOX/JOOX.list, SynlenceRule/Japonx/Japonx.list, SynlenceRule/KKBOX/KKBOX.list, SynlenceRule/KKTV/KKTV.list, SynlenceRule/LineTV/LineTV.list, SynlenceRule/Niconico/Niconico.list, SynlenceRule/ViuTV/ViuTV.list, SynlenceRule/myTVSUPER/myTVSUPER.list, SynlenceRule/Viu/Viu.list
 
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
-DOMAIN,4gtvfreepcvod-cds.cdn.hinet.net
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
-DOMAIN,abematv.akamaized.net
 DOMAIN,ana.video.friday.tw
-DOMAIN,api-p.videomarket.jp
-DOMAIN,api.viu.now.com
 DOMAIN,apm-misaka.biliapi.net
-DOMAIN,bahamut.akamaized.net
 DOMAIN,cache.video.iqiyi.com
 DOMAIN,cdi.ofiii.com
+DOMAIN,cdn-fox-networks-group-green.akamaized.net
 DOMAIN,d17lx9ucc6k9fc.cloudfront.net
-DOMAIN,d1k2us671qcoau.cloudfront.net
-DOMAIN,d2anahhhmp1ffz.cloudfront.net
-DOMAIN,d3c7rimkq79yfu.cloudfront.net
-DOMAIN,dfp6rglgjqszk.cloudfront.net
-DOMAIN,ds-linear-abematv.akamaized.net
-DOMAIN,ds-vod-abematv.akamaized.net
-DOMAIN,gamer-cds.cdn.hinet.net
-DOMAIN,gamer2-cds.cdn.hinet.net
+DOMAIN,d3cv4a9a9wh0bt.cloudfront.net
+DOMAIN,d3pgb93pk7bvxj.cloudfront.net
+DOMAIN,d3vm9lcxb6xcm4.cloudfront.net
+DOMAIN,foxsports01-i.akamaihd.net
+DOMAIN,foxsports02-i.akamaihd.net
+DOMAIN,foxsports03-i.akamaihd.net
 DOMAIN,hbolb.onwardsmg.com
 DOMAIN,hbounify-prod.evergent.com
-DOMAIN,intl-rcd.iqiyi.com
-DOMAIN,intl-subscription.iqiyi.com
-DOMAIN,kktv-theater.kk.stream
-DOMAIN,linear-abematv.akamaized.net
-DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,manifest.prod.boltdns.net
 DOMAIN,mytvsuperlimited.hb.omtrdc.net
 DOMAIN,mytvsuperlimited.sc.omtrdc.net
-DOMAIN,ntdfreepc-tgc.cdn.hinet.net
-DOMAIN,p-bstarstatic.akamaized.net
-DOMAIN,p.bstarstatic.com
 DOMAIN,players.brightcove.net
 DOMAIN,rthklive2-lh.akamaihd.net
-DOMAIN,theater-kktv.cdn.hinet.net
+DOMAIN,staticasiafox.akamaized.net
 DOMAIN,this_ruleset_is_made_by_sukkaw.ruleset.skk.moe
-DOMAIN,upos-bstar-mirrorakam.akamaized.net
-DOMAIN,upos-bstar1-mirrorakam.akamaized.net
-DOMAIN,upos-hz-mirrorakam.akamaized.net
 DOMAIN,video.friday.tw
-DOMAIN,vod-abematv.akamaized.net
 DOMAIN,www.litv.tv
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-KEYWORD,japonx
@@ -57,13 +39,11 @@ DOMAIN-KEYWORD,nowtv100
 DOMAIN-KEYWORD,rthklive
 DOMAIN-SUFFIX,4gtv.tv
 DOMAIN-SUFFIX,abema-tv.com
-DOMAIN-SUFFIX,abema.adx.promo
 DOMAIN-SUFFIX,abema.io
 DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,abematv.akamaized.net
 DOMAIN-SUFFIX,abematv.co.jp
 DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,ad.games.dmm.com
 DOMAIN-SUFFIX,adx.promo
 DOMAIN-SUFFIX,akabeesoft2.com
 DOMAIN-SUFFIX,akabeesoft3.com
@@ -74,9 +54,6 @@ DOMAIN-SUFFIX,amebame.com
 DOMAIN-SUFFIX,amebaownd.com
 DOMAIN-SUFFIX,amebaowndme.com
 DOMAIN-SUFFIX,ameblo.jp
-DOMAIN-SUFFIX,ani.gamer.com.tw
-DOMAIN-SUFFIX,api-p.videomarket.jp
-DOMAIN-SUFFIX,api.gamer.com.tw
 DOMAIN-SUFFIX,bahamut.akamaized.net
 DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,bilibili.com
@@ -94,7 +71,7 @@ DOMAIN-SUFFIX,d2wy8f7a9ursnm.cloudfront.net
 DOMAIN-SUFFIX,d3c7rimkq79yfu.cloudfront.net
 DOMAIN-SUFFIX,ddo.jp
 DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
-DOMAIN-SUFFIX,dmc.nico
+DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,dmm-extension.com
 DOMAIN-SUFFIX,dmm.co.jp
 DOMAIN-SUFFIX,dmm.com
@@ -110,6 +87,7 @@ DOMAIN-SUFFIX,fout.jp
 DOMAIN-SUFFIX,foxplus.com
 DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,gmossp-sp.jp
+DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hayabusa.dev
 DOMAIN-SUFFIX,hayabusa.io
@@ -122,13 +100,17 @@ DOMAIN-SUFFIX,hbogoasia.ph
 DOMAIN-SUFFIX,hbogoasia.sg
 DOMAIN-SUFFIX,hbogoasia.tw
 DOMAIN-SUFFIX,hibiki-site.com
+DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,i-joox.com
 DOMAIN-SUFFIX,i-mobile.co.jp
 DOMAIN-SUFFIX,im-apps.net
 DOMAIN-SUFFIX,img.vm-movie.jp
 DOMAIN-SUFFIX,impact-ad.jp
 DOMAIN-SUFFIX,inter.iqiyi.com
+DOMAIN-SUFFIX,intl-rcd.iqiyi.com
+DOMAIN-SUFFIX,intl-subscription.iqiyi.com
 DOMAIN-SUFFIX,intl.iqiyi.com
 DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,japonx.com
@@ -160,6 +142,7 @@ DOMAIN-SUFFIX,microad.jp
 DOMAIN-SUFFIX,minori.ph
 DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,mytvsuper.com
+DOMAIN-SUFFIX,navismithapis-cdn.com
 DOMAIN-SUFFIX,nico
 DOMAIN-SUFFIX,nico.ms
 DOMAIN-SUFFIX,nicochannel.jp
@@ -174,14 +157,13 @@ DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,p-smith.com
 DOMAIN-SUFFIX,p.bstarstatic.com
 DOMAIN-SUFFIX,prod.hjholdings.tv
-DOMAIN-SUFFIX,profile.line-scdn.net
 DOMAIN-SUFFIX,psg.cdn.hgc.com.hk
+DOMAIN-SUFFIX,sanook.com
 DOMAIN-SUFFIX,simg.jp
 DOMAIN-SUFFIX,smartmediarep.com
 DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,tenco.cc
-DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net
 DOMAIN-SUFFIX,tv.naver.com
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,tver.jp
@@ -198,16 +180,23 @@ DOMAIN-SUFFIX,vod-abematv.akamaized.net
 DOMAIN-SUFFIX,vod-playout-abematv.akamaized.net
 DOMAIN-SUFFIX,wheel-soft.com
 DOMAIN-SUFFIX,winticket.jp
+DOMAIN-SUFFIX,x18r.co
+DOMAIN-SUFFIX,x18r.com
 DOMAIN-SUFFIX,yb.uncn.jp
+DOMAIN-SUFFIX,z18r.co
+DOMAIN-SUFFIX,z18r.com
 PROCESS-NAME,com.bilibili.app.in
 PROCESS-NAME,com.bstar.intl
 PROCESS-NAME,com.hktve.viutv
+PROCESS-NAME,com.iqiyi.i18n
+PROCESS-NAME,com.iqiyi.i18n.tv
 PROCESS-NAME,com.linecorp.linetv
 PROCESS-NAME,com.tencent.ibg.joox
 PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
 PROCESS-NAME,tv.danmaku.bili
+URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$)
 USER-AGENT,AbemaTV*
 USER-AGENT,Anime*
 USER-AGENT,FOXPlus*

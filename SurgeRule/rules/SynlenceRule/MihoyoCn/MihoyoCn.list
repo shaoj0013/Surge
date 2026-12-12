@@ -1,0 +1,27 @@
+# NAME: MihoyoCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MihoyoCn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-26
+# DOMAIN-SUFFIX: 15
+# URL-REGEX: 1
+# TOTAL: 16
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,benghuai.com
+DOMAIN-SUFFIX,bh3.com
+DOMAIN-SUFFIX,bhsr.com
+DOMAIN-SUFFIX,juequling.com
+DOMAIN-SUFFIX,mhystatic.com
+DOMAIN-SUFFIX,mhyurl.cn
+DOMAIN-SUFFIX,mihayo.com
+DOMAIN-SUFFIX,mihayou.com
+DOMAIN-SUFFIX,mihoyo.com
+DOMAIN-SUFFIX,mihoyocg.com
+DOMAIN-SUFFIX,mihoyogift.com
+DOMAIN-SUFFIX,mihoyomall.com
+DOMAIN-SUFFIX,miyoushe.com
+DOMAIN-SUFFIX,themisweeps.com
+DOMAIN-SUFFIX,yuanshen.com
+URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)

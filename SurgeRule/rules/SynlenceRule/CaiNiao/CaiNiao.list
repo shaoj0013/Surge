@@ -1,0 +1,24 @@
+# NAME: CaiNiao
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 菜鸟裹裹
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/80/5a/73805a34-91a9-8f23-9400-c70eeaa93dde/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,56che.com
+DOMAIN-SUFFIX,56xiniao.com
+DOMAIN-SUFFIX,cainiao-inc.cn
+DOMAIN-SUFFIX,cainiao-inc.com
+DOMAIN-SUFFIX,cainiao-inc.net
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,cainiao.com.cn
+DOMAIN-SUFFIX,cainiaoyizhan.com
+DOMAIN-SUFFIX,danniao.com
+DOMAIN-SUFFIX,dianwoda.cn
+DOMAIN-SUFFIX,dianwoda.com
+DOMAIN-SUFFIX,guoguo-app.com
+DOMAIN-SUFFIX,xiaog.xyz

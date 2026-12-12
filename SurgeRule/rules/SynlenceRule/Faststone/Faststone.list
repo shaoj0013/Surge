@@ -1,0 +1,11 @@
+# NAME: Faststone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: FastStone看图
+# UPDATED: 2026-12-01
+# UPSTREAM: 2019-07-30
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,faststone.org

@@ -1,0 +1,16 @@
+# NAME: Gemfury
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Gemfury 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,fury.blog
+DOMAIN-SUFFIX,fury.co
+DOMAIN-SUFFIX,fury.dev
+DOMAIN-SUFFIX,fury.help
+DOMAIN-SUFFIX,fury.io
+DOMAIN-SUFFIX,gemfury.com

@@ -1,0 +1,12 @@
+# NAME: Cloudconvert
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 格式转换
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/f4/46/4ff446d2-2a87-3ec3-b66e-feeae90ecbc2/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-02
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,cloudconvert.com

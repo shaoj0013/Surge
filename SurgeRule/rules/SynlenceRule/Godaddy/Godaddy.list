@@ -1,0 +1,16 @@
+# NAME: Godaddy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GoDaddy域名
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/74/1a/16741a90-a650-2342-0966-6bd5bc5ba838/GoDaddy-App-Icon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-18
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,godaddy
+DOMAIN-SUFFIX,godaddy.com
+DOMAIN-SUFFIX,godaddy.net
+DOMAIN-SUFFIX,wsimg.com
+DOMAIN-SUFFIX,x.co

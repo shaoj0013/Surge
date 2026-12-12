@@ -1,0 +1,61 @@
+# NAME: Geely
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 吉利
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/a6/17/3ba617d6-e5e0-5dba-62bc-49c5a389bd18/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 50
+# TOTAL: 50
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,51caocao.cn
+DOMAIN-SUFFIX,51caocao.net
+DOMAIN-SUFFIX,caocaobusiness.cc
+DOMAIN-SUFFIX,caocaocustomer.cc
+DOMAIN-SUFFIX,caocaoglobal.com
+DOMAIN-SUFFIX,caocaojourney.cc
+DOMAIN-SUFFIX,caocaokeji.cn
+DOMAIN-SUFFIX,caocaokeji.net
+DOMAIN-SUFFIX,caocaomarketing.cc
+DOMAIN-SUFFIX,caocaomedia.cc
+DOMAIN-SUFFIX,caocaoproduct.cc
+DOMAIN-SUFFIX,caocaopromotion.cc
+DOMAIN-SUFFIX,caocaoservice.cc
+DOMAIN-SUFFIX,caocaotravel.cc
+DOMAIN-SUFFIX,caocaotrip.cc
+DOMAIN-SUFFIX,caocaotrip.cn
+DOMAIN-SUFFIX,caocaotrip.com
+DOMAIN-SUFFIX,geely-motors.com
+DOMAIN-SUFFIX,geely-test.com
+DOMAIN-SUFFIX,geely.com
+DOMAIN-SUFFIX,geely.com.qa
+DOMAIN-SUFFIX,geely.pe
+DOMAIN-SUFFIX,geelyauto.com.hk
+DOMAIN-SUFFIX,geelycv.com
+DOMAIN-SUFFIX,geelydesign.com
+DOMAIN-SUFFIX,geelyholding.com
+DOMAIN-SUFFIX,geelylaos.com
+DOMAIN-SUFFIX,geelyminiprogram.com
+DOMAIN-SUFFIX,geelyph.com
+DOMAIN-SUFFIX,geelysc.com
+DOMAIN-SUFFIX,geelyswedenholdings.com
+DOMAIN-SUFFIX,geespace.com
+DOMAIN-SUFFIX,geometryauto.com
+DOMAIN-SUFFIX,gplus-lab.com
+DOMAIN-SUFFIX,levc.com
+DOMAIN-SUFFIX,lishufu.org.cn
+DOMAIN-SUFFIX,lotuscars.com.cn
+DOMAIN-SUFFIX,lynkco-test.com
+DOMAIN-SUFFIX,lynkco.com.cn
+DOMAIN-SUFFIX,omnicloud.cn
+DOMAIN-SUFFIX,polestar.cn
+DOMAIN-SUFFIX,shikongdaoyu.com
+DOMAIN-SUFFIX,skspace.cn
+DOMAIN-SUFFIX,vipcaocao.cn
+DOMAIN-SUFFIX,vipcaocao.com
+DOMAIN-SUFFIX,volvocars.com
+DOMAIN-SUFFIX,volvocars.com.cn
+DOMAIN-SUFFIX,zeekrlife.com
+DOMAIN-SUFFIX,zgh.com
+DOMAIN-SUFFIX,zjcarnet.com

@@ -1,0 +1,11 @@
+# NAME: Windy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Windy 天气预报与可视化平台
+# UPDATED: 2026-12-01
+# UPSTREAM: 2019-08-14
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,windy.com

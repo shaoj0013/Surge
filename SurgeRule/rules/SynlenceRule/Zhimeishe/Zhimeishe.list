@@ -1,0 +1,15 @@
+# NAME: Zhimeishe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zhimeishe 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-20
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,168sex.top
+DOMAIN-SUFFIX,a7sex.com
+DOMAIN-SUFFIX,ctotires.com
+DOMAIN-SUFFIX,ferryclean.com
+DOMAIN-SUFFIX,zhimeishe888.com

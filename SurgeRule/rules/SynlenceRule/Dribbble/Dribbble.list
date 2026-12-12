@@ -1,0 +1,13 @@
+# NAME: Dribbble
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dribbble设计
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/44/4b/c5/444bc56c-dab2-dd36-6686-2f891bd8c749/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-24
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,drbl.in
+DOMAIN-SUFFIX,dribbble.com

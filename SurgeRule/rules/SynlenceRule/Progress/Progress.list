@@ -1,0 +1,17 @@
+# NAME: Progress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Progress软件
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/be/10/6bbe106f-2251-fcea-81ee-76d48d0042ac/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-13
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,chef.io
+DOMAIN-SUFFIX,getfiddler.com
+DOMAIN-SUFFIX,kemptechnologies.com
+DOMAIN-SUFFIX,progress.com
+DOMAIN-SUFFIX,sharefile.com
+DOMAIN-SUFFIX,telerik.com

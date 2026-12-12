@@ -1,0 +1,13 @@
+# NAME: Ap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 美联社
+# ICON: https://www.google.com/s2/favicons?domain_url=ap.org&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-03-05
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,ap.org
+DOMAIN-SUFFIX,apnews.com

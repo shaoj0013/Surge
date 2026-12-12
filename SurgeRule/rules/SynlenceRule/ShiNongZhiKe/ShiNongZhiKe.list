@@ -1,0 +1,13 @@
+# NAME: ShiNongZhiKe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 识农智能科技
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,senseagro.cn
+DOMAIN-SUFFIX,senseagro.com
+DOMAIN-SUFFIX,senseagro.com.cn

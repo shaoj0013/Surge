@@ -1,0 +1,12 @@
+# NAME: Schoopia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 同学派
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-09
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,schoopia.com
+DOMAIN-SUFFIX,tongxuepie.com

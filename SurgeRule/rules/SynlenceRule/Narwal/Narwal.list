@@ -1,0 +1,13 @@
+# NAME: Narwal
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 云鲸扫地机
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/86/d1/7c86d1cf-9f37-8a00-cd08-be37623bc3c4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-03-24
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,narwal.com
+DOMAIN-SUFFIX,narwaltech.com

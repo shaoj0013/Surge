@@ -1,0 +1,15 @@
+# NAME: ChengTongWangPan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 城通网盘
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/7f/4f/d07f4fac-ea3c-47ef-b1c2-587a5730f663/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,ctfile.com
+DOMAIN-SUFFIX,ctfile.net
+DOMAIN-SUFFIX,n802.com
+DOMAIN-SUFFIX,tv002.com

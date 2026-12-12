@@ -1,0 +1,27 @@
+# NAME: PaymentIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗支付类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-28
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,asanpardakht.com
+DOMAIN-SUFFIX,asanpardakht.net
+DOMAIN-SUFFIX,behpardakht.com
+DOMAIN-SUFFIX,bitbarg.me
+DOMAIN-SUFFIX,iranicard.ir
+DOMAIN-SUFFIX,mydigipay.com
+DOMAIN-SUFFIX,pay.ir
+DOMAIN-SUFFIX,payping.ir
+DOMAIN-SUFFIX,pec.ir
+DOMAIN-SUFFIX,pep.co.ir
+DOMAIN-SUFFIX,sadadpsp.ir
+DOMAIN-SUFFIX,sep.ir
+DOMAIN-SUFFIX,shaparak.ir
+DOMAIN-SUFFIX,vandar.app
+DOMAIN-SUFFIX,vandar.io
+DOMAIN-SUFFIX,weswap.digital
+DOMAIN-SUFFIX,zarinpal.com

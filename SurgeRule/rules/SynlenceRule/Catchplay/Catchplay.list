@@ -1,0 +1,12 @@
+# NAME: Catchplay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Catchplay 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-20
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,catchplay.com
+DOMAIN-SUFFIX,tra-ww000-cp.akamaized.net

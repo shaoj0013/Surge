@@ -1,0 +1,25 @@
+# NAME: ShoppingIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗购物类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-06
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,digi-kala.com
+DOMAIN-SUFFIX,digikala.com
+DOMAIN-SUFFIX,digikalabusiness.com
+DOMAIN-SUFFIX,digikalajet.com
+DOMAIN-SUFFIX,digistyle.com
+DOMAIN-SUFFIX,divar.cloud
+DOMAIN-SUFFIX,divar.ir
+DOMAIN-SUFFIX,divarcdn.com
+DOMAIN-SUFFIX,emalls.ir
+DOMAIN-SUFFIX,esam.ir
+DOMAIN-SUFFIX,janebi.com
+DOMAIN-SUFFIX,janebi.ir
+DOMAIN-SUFFIX,sheypoor.com
+DOMAIN-SUFFIX,torob.com
+DOMAIN-SUFFIX,zanbil.ir

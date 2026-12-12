@@ -1,0 +1,13 @@
+# NAME: Tencentlolm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Tencentlolm 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: acl4ssr
+
+DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotgames.com
+DOMAIN-SUFFIX,wr.pvp.net

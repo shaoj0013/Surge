@@ -1,0 +1,21 @@
+# NAME: Woyingwangluo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Woyingwangluo 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-10
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: lmfirefly
+
+DOMAIN-SUFFIX,alltuu.cn
+DOMAIN-SUFFIX,alltuu.com
+DOMAIN-SUFFIX,guituu.com
+DOMAIN-SUFFIX,piufoto.com
+DOMAIN-SUFFIX,piuphoto.com
+DOMAIN-SUFFIX,showmephoto.com
+DOMAIN-SUFFIX,singaphoto.com
+DOMAIN-SUFFIX,tupianzhibo.com
+DOMAIN-SUFFIX,vphant.cn
+DOMAIN-SUFFIX,vphant.com
+DOMAIN-SUFFIX,xxalbum.com

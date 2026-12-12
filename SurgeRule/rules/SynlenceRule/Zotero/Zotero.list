@@ -1,0 +1,12 @@
+# NAME: Zotero
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zotero 文献管理
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/2b/96/aa2b96ae-681d-ef96-3b79-4801a9f7f783/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-05
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,zotero.org

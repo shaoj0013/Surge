@@ -1,0 +1,56 @@
+# NAME: Dewu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 得物
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/bd/40/6cbd40b4-0149-8d84-e20e-1f724c18ee87/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-10-22
+# DOMAIN-SUFFIX: 45
+# TOTAL: 45
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,dewu-inc.com
+DOMAIN-SUFFIX,dewu-inner.com
+DOMAIN-SUFFIX,dewu-inner.net
+DOMAIN-SUFFIX,dewu.co
+DOMAIN-SUFFIX,dewu.com
+DOMAIN-SUFFIX,dewu.net
+DOMAIN-SUFFIX,dewuapp.cn
+DOMAIN-SUFFIX,dewucdn.com
+DOMAIN-SUFFIX,dewuhaowu.cn
+DOMAIN-SUFFIX,dewuhd.cn
+DOMAIN-SUFFIX,dewuhd.com
+DOMAIN-SUFFIX,dewuhui.cn
+DOMAIN-SUFFIX,dewuhui.com
+DOMAIN-SUFFIX,dewumall.com
+DOMAIN-SUFFIX,dewus.cn
+DOMAIN-SUFFIX,dewuyouhui.cn
+DOMAIN-SUFFIX,dewuyouhui.com
+DOMAIN-SUFFIX,du8.ltd
+DOMAIN-SUFFIX,dw2.co
+DOMAIN-SUFFIX,dw4.co
+DOMAIN-SUFFIX,dwhhd.cn
+DOMAIN-SUFFIX,dwhhd.com
+DOMAIN-SUFFIX,giftatdw.cn
+DOMAIN-SUFFIX,giftatdw.com
+DOMAIN-SUFFIX,giftattoday.com
+DOMAIN-SUFFIX,growthsharebounce.cn
+DOMAIN-SUFFIX,growthsharequestion.cn
+DOMAIN-SUFFIX,growthsharetubular.cn
+DOMAIN-SUFFIX,pandarzli.com
+DOMAIN-SUFFIX,pengyoudewu.cn
+DOMAIN-SUFFIX,pengyoudewu.com
+DOMAIN-SUFFIX,poizon-inner.com
+DOMAIN-SUFFIX,poizon-inner.net
+DOMAIN-SUFFIX,poizon-support.com
+DOMAIN-SUFFIX,poizon.com
+DOMAIN-SUFFIX,poizon.net
+DOMAIN-SUFFIX,shizhuang-inc.com
+DOMAIN-SUFFIX,shizhuang-inc.net
+DOMAIN-SUFFIX,theduapp.cn
+DOMAIN-SUFFIX,theduapp.com
+DOMAIN-SUFFIX,theduapp.com.cn
+DOMAIN-SUFFIX,thepoizon.ru
+DOMAIN-SUFFIX,wodehaodewu.cn
+DOMAIN-SUFFIX,womendedw.cn
+DOMAIN-SUFFIX,womendedw.com

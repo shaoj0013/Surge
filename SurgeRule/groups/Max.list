@@ -1,34 +1,18 @@
-# UPDATED: 2026-12-03 11:30:57 UTC+8
+# UPDATED: 2026-12-12 18:41:42 UTC+8
 # NAME: Max
 # POLICY: Max
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 122
-# SOURCES: LM-Firefly/Global-Services/HBO.list, Repcz/Rules/HBO.list, dler-io/Media/Max.list, ACL4SSR/HBO.list, ACL4SSR/HBO_GO_HKG.list, v2fly/hbo.list
+# COUNT: 105
+# SOURCES: LM-Firefly/Global-Services/HBO.list, Repcz/Rules/HBO.list, dler-io/Media/Max.list, ACL4SSR/HBO.list, ACL4SSR/HBO_GO_HKG.list, v2fly/hbo.list, SynlenceRule/HBO/HBO.list
 
-DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,app-analytics-services.com
-DOMAIN,bcbolthboa-a.akamaihd.net
-DOMAIN,cf-images.ap-southeast-1.prod.boltdns.net
-DOMAIN,dai3fd1oh325y.cloudfront.net
-DOMAIN,hboasia1-i.akamaihd.net
-DOMAIN,hboasia2-i.akamaihd.net
-DOMAIN,hboasia3-i.akamaihd.net
-DOMAIN,hboasia4-i.akamaihd.net
-DOMAIN,hboasia5-i.akamaihd.net
-DOMAIN,hboasialive.akamaized.net
-DOMAIN,hbogoprod-vod.akamaized.net
-DOMAIN,hbolb.onwardsmg.com
-DOMAIN,hbounify-prod.evergent.com
 DOMAIN,kpck4q-launches.appsflyersdk.com
 DOMAIN,kpck4q-skadsdkless.appsflyersdk.com
 DOMAIN,o0137140.ingest.us.sentry.io
 DOMAIN,out053a3bejgh7t0phqa0csou.litix.io
-DOMAIN,players.brightcove.net
-DOMAIN,s3-ap-southeast-1.amazonaws.com
 DOMAIN,sdk.iad-01.braze.com
 DOMAIN-KEYWORD,hbogoasia
-DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com
@@ -93,7 +77,6 @@ DOMAIN-SUFFIX,hbolacontent.net
 DOMAIN-SUFFIX,hbolaunchpad.com
 DOMAIN-SUFFIX,hbolb.onwardsmg.com
 DOMAIN-SUFFIX,hbomailman.com
-DOMAIN-SUFFIX,hbomax-images.warnermediacdn.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomax.eu
 DOMAIN-SUFFIX,hbomaxcdn.com

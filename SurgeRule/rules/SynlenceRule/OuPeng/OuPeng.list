@@ -1,0 +1,20 @@
+# NAME: OuPeng
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 欧朋浏览器
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/d1/65/92d165fd-155d-be8b-5492-8fe2415ce873/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,adbxb.cn
+DOMAIN-SUFFIX,adbxb.com
+DOMAIN-SUFFIX,opfed.com
+DOMAIN-SUFFIX,opthink.cn
+DOMAIN-SUFFIX,oupeng.com
+DOMAIN-SUFFIX,oupeng.net.cn
+DOMAIN-SUFFIX,oupeng9.com
+DOMAIN-SUFFIX,oupengcloud.cn
+DOMAIN-SUFFIX,oupengcloud.net

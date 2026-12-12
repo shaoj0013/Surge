@@ -1,0 +1,15 @@
+# NAME: Snk
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SNK游戏
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/97/31/8f973115-f0ab-ffb4-42d5-33504c900ddc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-29
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,snk-corp.co.jp
+DOMAIN-SUFFIX,snk-corp.info
+DOMAIN-SUFFIX,snkesports.com
+DOMAIN-SUFFIX,snkplaymore.info

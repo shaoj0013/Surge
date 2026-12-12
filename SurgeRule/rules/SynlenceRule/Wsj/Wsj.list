@@ -1,0 +1,24 @@
+# NAME: Wsj
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 华尔街日报
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/17/74/9417742d-7dd6-9775-74f9-a2eaf8c82f9a/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-05-10
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,careerjournal.com
+DOMAIN-SUFFIX,collegejournal.com
+DOMAIN-SUFFIX,getwsj.com
+DOMAIN-SUFFIX,opinionjournal.com
+DOMAIN-SUFFIX,realestatejournal.com
+DOMAIN-SUFFIX,startupjournal.com
+DOMAIN-SUFFIX,wsj.com
+DOMAIN-SUFFIX,wsj.jobs
+DOMAIN-SUFFIX,wsj.net
+DOMAIN-SUFFIX,wsjmediakit.com
+DOMAIN-SUFFIX,wsjplus.com
+DOMAIN-SUFFIX,wsjshop.com
+DOMAIN-SUFFIX,wsjwine.com

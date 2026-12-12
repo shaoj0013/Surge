@@ -1,0 +1,16 @@
+# NAME: Braveux
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Braveux 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,braventures.com
+DOMAIN-SUFFIX,braveux.com
+DOMAIN-SUFFIX,compass.is
+DOMAIN-SUFFIX,fightforux.com
+DOMAIN-SUFFIX,forthebadge.com
+DOMAIN-SUFFIX,stockagainstphotography.com

@@ -1,0 +1,13 @@
+# NAME: Trello
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Trello 项目管理
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/60/38/31603822-7c73-ae5b-a76b-21e7e43f3405/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,trello.com
+DOMAIN-SUFFIX,trellocdn.com

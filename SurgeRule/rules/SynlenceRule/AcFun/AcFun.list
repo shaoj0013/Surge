@@ -1,0 +1,22 @@
+# NAME: AcFun
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: AcFun弹幕视频网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/2d/81/312d813e-edd9-948f-3720-4514dd22410c/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 9
+# USER-AGENT: 1
+# TOTAL: 10
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,ac.fun
+DOMAIN-SUFFIX,acfun.cn
+DOMAIN-SUFFIX,acfun.com
+DOMAIN-SUFFIX,acfun.net
+DOMAIN-SUFFIX,acfun.tv
+DOMAIN-SUFFIX,acfunchina.cn
+DOMAIN-SUFFIX,acfunchina.com
+DOMAIN-SUFFIX,acfunchina.net
+DOMAIN-SUFFIX,aixifan.com
+USER-AGENT,AcFun*

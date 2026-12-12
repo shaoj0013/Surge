@@ -1,0 +1,14 @@
+# NAME: Jquery
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Jquery 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/69/9a/74/699a7407-51a5-6537-0d2b-45b725ca167c/AppIcon-0-0-1x_U007emarketing-0-10-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,jquery.com
+DOMAIN-SUFFIX,jquerymobile.com
+DOMAIN-SUFFIX,jqueryui.com

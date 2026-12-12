@@ -1,0 +1,17 @@
+# NAME: MicrosoftPki
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 微软证书
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-21
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+# TOTAL: 6
+# SOURCES: dlc
+
+DOMAIN,crl.microsoft.com
+DOMAIN,mscrl.microsoft.com
+DOMAIN,ocsp.microsoft.com
+DOMAIN,oneocsp.microsoft.com
+DOMAIN,www.microsoft.com
+DOMAIN-SUFFIX,msocsp.com

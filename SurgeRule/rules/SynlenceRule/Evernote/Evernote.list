@@ -1,0 +1,12 @@
+# NAME: Evernote
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 印象笔记
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/e3/e3/49e3e370-6815-3e9a-81f9-2bcc27195c27/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,evernote.com

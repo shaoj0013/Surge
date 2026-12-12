@@ -1,0 +1,18 @@
+# NAME: Zte
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中兴通讯
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/15/99/fa/1599fabc-7492-5898-a26d-9c9c311bbe89/AppIcon-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-03
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,nubia.cn
+DOMAIN-SUFFIX,nubia.com
+DOMAIN-SUFFIX,redmagic.com
+DOMAIN-SUFFIX,zte.com.cn
+DOMAIN-SUFFIX,ztedevices.com
+DOMAIN-SUFFIX,ztemall.com
+DOMAIN-SUFFIX,ztems.com

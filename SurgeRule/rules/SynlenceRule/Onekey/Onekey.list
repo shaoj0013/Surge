@@ -1,0 +1,16 @@
+# NAME: Onekey
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OneKey钱包
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/dc/f9/8bdcf93b-2d9e-e45f-f2a1-2461ebad923e/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+# SOURCES: dlc
+
+DOMAIN,onekey.zendesk.com
+DOMAIN-SUFFIX,onekey-asset.com
+DOMAIN-SUFFIX,onekey.so
+DOMAIN-SUFFIX,onekeycn.com

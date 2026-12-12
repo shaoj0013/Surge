@@ -1,0 +1,15 @@
+# NAME: NGA
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: NGA 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/47/c2/4e/47c24e6b-7511-4dd1-a616-f5064bc6044c/AppIcon-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,178.com
+DOMAIN-SUFFIX,nga.cn
+DOMAIN-SUFFIX,ngabbs.com
+DOMAIN-SUFFIX,ngacn.cc

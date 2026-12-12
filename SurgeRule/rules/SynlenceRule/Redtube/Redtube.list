@@ -1,0 +1,15 @@
+# NAME: Redtube
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Redtube 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-28
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,livehdcams.com
+DOMAIN-SUFFIX,rdtcdn.com
+DOMAIN-SUFFIX,redtube.com
+DOMAIN-SUFFIX,redtube.com.br
+DOMAIN-SUFFIX,redtubepremium.com

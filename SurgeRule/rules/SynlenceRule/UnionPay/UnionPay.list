@@ -1,0 +1,64 @@
+# NAME: UnionPay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国银联
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a1/36/34a136e3-8db4-f13d-8e66-befc31a77f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 53
+# TOTAL: 53
+# SOURCES: dlc, fork, lmfirefly
+
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,95516.net
+DOMAIN-SUFFIX,airepay.net
+DOMAIN-SUFFIX,chinapay.cn
+DOMAIN-SUFFIX,chinapay.com
+DOMAIN-SUFFIX,chinapayhongkong.com
+DOMAIN-SUFFIX,chinaums.com
+DOMAIN-SUFFIX,chinaunionpay.com
+DOMAIN-SUFFIX,chinaunionpay.com.cn
+DOMAIN-SUFFIX,chinaunionpay.net
+DOMAIN-SUFFIX,cup.com.cn
+DOMAIN-SUFFIX,cup62.cn
+DOMAIN-SUFFIX,unionpay.com
+DOMAIN-SUFFIX,unionpay.net
+DOMAIN-SUFFIX,unionpayintl.cn
+DOMAIN-SUFFIX,unionpayintl.com
+DOMAIN-SUFFIX,unionpaysecure.com
+DOMAIN-SUFFIX,銀聯電子.cn
+DOMAIN-SUFFIX,銀聯電子.中国
+DOMAIN-SUFFIX,銀聯電子.中國
+DOMAIN-SUFFIX,銀聯電子.公司
+DOMAIN-SUFFIX,銀聯電子.公司.cn
+DOMAIN-SUFFIX,銀聯電子.網絡.cn
+DOMAIN-SUFFIX,銀聯電子.网络
+DOMAIN-SUFFIX,銀聯電子.网络.cn
+DOMAIN-SUFFIX,銀聯電子支付.cn
+DOMAIN-SUFFIX,銀聯電子支付.中国
+DOMAIN-SUFFIX,銀聯電子支付.中國
+DOMAIN-SUFFIX,銀聯電子支付.公司
+DOMAIN-SUFFIX,銀聯電子支付.公司.cn
+DOMAIN-SUFFIX,銀聯電子支付.網絡.cn
+DOMAIN-SUFFIX,銀聯電子支付.网络
+DOMAIN-SUFFIX,銀聯電子支付.网络.cn
+DOMAIN-SUFFIX,银联电子.biz
+DOMAIN-SUFFIX,银联电子.com
+DOMAIN-SUFFIX,银联电子.net
+DOMAIN-SUFFIX,银联电子.中國
+DOMAIN-SUFFIX,银联电子.公司
+DOMAIN-SUFFIX,银联电子.公司.cn
+DOMAIN-SUFFIX,银联电子.網絡.cn
+DOMAIN-SUFFIX,银联电子.网络
+DOMAIN-SUFFIX,银联电子.网络.cn
+DOMAIN-SUFFIX,银联电子支付.biz
+DOMAIN-SUFFIX,银联电子支付.cn
+DOMAIN-SUFFIX,银联电子支付.com
+DOMAIN-SUFFIX,银联电子支付.net
+DOMAIN-SUFFIX,银联电子支付.中国
+DOMAIN-SUFFIX,银联电子支付.中國
+DOMAIN-SUFFIX,银联电子支付.公司
+DOMAIN-SUFFIX,银联电子支付.公司.cn
+DOMAIN-SUFFIX,银联电子支付.網絡.cn
+DOMAIN-SUFFIX,银联电子支付.网络
+DOMAIN-SUFFIX,银联电子支付.网络.cn

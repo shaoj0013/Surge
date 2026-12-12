@@ -1,0 +1,13 @@
+# NAME: Smtiaojiaoshi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 教师平台
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/9d/22/2a9d223d-d4c5-0d7d-b9cf-b8a4fdadafd8/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-20
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,jhxl.org
+DOMAIN-SUFFIX,xn--sgt856gbjl.cc

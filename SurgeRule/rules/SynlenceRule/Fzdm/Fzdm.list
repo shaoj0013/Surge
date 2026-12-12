@@ -1,0 +1,12 @@
+# NAME: Fzdm
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 泛宅
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-07-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,fffdm.com
+DOMAIN-SUFFIX,fzdm.com

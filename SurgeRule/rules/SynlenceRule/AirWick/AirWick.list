@@ -1,0 +1,51 @@
+# NAME: AirWick
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Air Wick空气清新剂
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/39/23/2c3923c8-2b46-890f-6c47-5797e42d01c5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 40
+# TOTAL: 40
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,airwick.at
+DOMAIN-SUFFIX,airwick.be
+DOMAIN-SUFFIX,airwick.ca
+DOMAIN-SUFFIX,airwick.ch
+DOMAIN-SUFFIX,airwick.cl
+DOMAIN-SUFFIX,airwick.co.in
+DOMAIN-SUFFIX,airwick.co.nz
+DOMAIN-SUFFIX,airwick.co.uk
+DOMAIN-SUFFIX,airwick.co.za
+DOMAIN-SUFFIX,airwick.com
+DOMAIN-SUFFIX,airwick.com.au
+DOMAIN-SUFFIX,airwick.com.br
+DOMAIN-SUFFIX,airwick.com.cn
+DOMAIN-SUFFIX,airwick.com.mx
+DOMAIN-SUFFIX,airwick.com.tr
+DOMAIN-SUFFIX,airwick.cz
+DOMAIN-SUFFIX,airwick.de
+DOMAIN-SUFFIX,airwick.dk
+DOMAIN-SUFFIX,airwick.es
+DOMAIN-SUFFIX,airwick.fi
+DOMAIN-SUFFIX,airwick.fr
+DOMAIN-SUFFIX,airwick.hr
+DOMAIN-SUFFIX,airwick.hu
+DOMAIN-SUFFIX,airwick.ie
+DOMAIN-SUFFIX,airwick.it
+DOMAIN-SUFFIX,airwick.jp
+DOMAIN-SUFFIX,airwick.net
+DOMAIN-SUFFIX,airwick.nl
+DOMAIN-SUFFIX,airwick.no
+DOMAIN-SUFFIX,airwick.pl
+DOMAIN-SUFFIX,airwick.pt
+DOMAIN-SUFFIX,airwick.ro
+DOMAIN-SUFFIX,airwick.ru
+DOMAIN-SUFFIX,airwick.se
+DOMAIN-SUFFIX,airwick.si
+DOMAIN-SUFFIX,airwick.sk
+DOMAIN-SUFFIX,airwick.tv
+DOMAIN-SUFFIX,airwick.us
+DOMAIN-SUFFIX,airwickarabia.com
+DOMAIN-SUFFIX,vipoo.es

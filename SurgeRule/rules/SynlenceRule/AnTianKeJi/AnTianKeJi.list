@@ -1,0 +1,22 @@
+# NAME: AnTianKeJi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 安天科技
+# ICON: https://www.google.com/s2/favicons?domain_url=antiy.cn&sz=256
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: fork, lmfirefly
+
+DOMAIN-SUFFIX,antiy.cn
+DOMAIN-SUFFIX,antiy.com
+DOMAIN-SUFFIX,antiy.net.cn
+DOMAIN-SUFFIX,antiycloud.com
+DOMAIN-SUFFIX,avlinsight.com
+DOMAIN-SUFFIX,avlsec.com
+DOMAIN-SUFFIX,avlyun.cn
+DOMAIN-SUFFIX,avlyun.com
+DOMAIN-SUFFIX,avlyun.net
+DOMAIN-SUFFIX,avlyun.org
+DOMAIN-SUFFIX,cloud-backup.com.cn

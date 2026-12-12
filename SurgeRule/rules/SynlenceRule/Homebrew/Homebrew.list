@@ -1,0 +1,13 @@
+# NAME: Homebrew
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Homebrew包管理器
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-06
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN,homebrew.bintray.com
+DOMAIN-SUFFIX,brew.sh

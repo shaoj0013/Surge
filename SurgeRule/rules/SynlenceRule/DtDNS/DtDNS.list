@@ -1,0 +1,27 @@
+# NAME: DtDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: DtDNS 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork
+
+DOMAIN-SUFFIX,3d-game.com
+DOMAIN-SUFFIX,4irc.com
+DOMAIN-SUFFIX,b0ne.com
+DOMAIN-SUFFIX,chatnook.com
+DOMAIN-SUFFIX,darktech.org
+DOMAIN-SUFFIX,deaftone.com
+DOMAIN-SUFFIX,dtdns.com
+DOMAIN-SUFFIX,dtdns.net
+DOMAIN-SUFFIX,effers.com
+DOMAIN-SUFFIX,etowns.net
+DOMAIN-SUFFIX,etowns.org
+DOMAIN-SUFFIX,flnet.org
+DOMAIN-SUFFIX,gotgeeks.com
+DOMAIN-SUFFIX,scieron.com
+DOMAIN-SUFFIX,slyip.com
+DOMAIN-SUFFIX,slyip.net
+DOMAIN-SUFFIX,suroot.com

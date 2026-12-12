@@ -1,0 +1,31 @@
+# NAME: LanSpecialApps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: LanSpecialApps 相关IP规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-10
+# IP-CIDR: 1
+# PROCESS-NAME: 19
+# TOTAL: 20
+# SOURCES: lmfirefly
+
+IP-CIDR,224.0.0.0/24,no-resolve
+PROCESS-NAME,DistributedService.exe
+PROCESS-NAME,MAFSvr.exe
+PROCESS-NAME,MiDistributedCameraBroker.exe
+PROCESS-NAME,MiDistributedCameraBroker32.exe
+PROCESS-NAME,MiHygieneBroker.exe
+PROCESS-NAME,MiPCAudio.exe
+PROCESS-NAME,MiPlayCastService.exe
+PROCESS-NAME,MiScreenShare.exe
+PROCESS-NAME,MiSmartShareDevice.exe
+PROCESS-NAME,MiSmartShareHandoff.exe
+PROCESS-NAME,PcClipboard.exe
+PROCESS-NAME,ScreenShareLauncher.exe
+PROCESS-NAME,com.milink.service
+PROCESS-NAME,com.xiaomi.mi_connect_service
+PROCESS-NAME,com.xiaomi.mis
+PROCESS-NAME,devcon.exe
+PROCESS-NAME,dist_service.exe
+PROCESS-NAME,distfile.exe
+PROCESS-NAME,micont_service.exe

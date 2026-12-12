@@ -1,0 +1,11 @@
+# NAME: Mocha
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Mocha.js测试框架
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-23
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,mochajs.org

@@ -1,0 +1,12 @@
+# NAME: Ihuman
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 洪恩教育
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-04-19
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,hongen.com
+DOMAIN-SUFFIX,ihuman.com

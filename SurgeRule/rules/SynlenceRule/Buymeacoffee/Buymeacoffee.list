@@ -1,0 +1,13 @@
+# NAME: Buymeacoffee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Buy Me a Coffee
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/39/25/9b3925eb-38b6-1e09-f1a8-d66d4dd47d7b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,buymeacoff.ee
+DOMAIN-SUFFIX,buymeacoffee.com

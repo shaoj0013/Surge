@@ -1,0 +1,15 @@
+# NAME: TestFlight
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TestFlight 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/05/59/79055943-9e07-c5fb-27fb-47803f06d4d7/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 2
+# DOMAIN-KEYWORD: 1
+# TOTAL: 3
+# SOURCES: fork
+
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com
+DOMAIN-KEYWORD,testflight

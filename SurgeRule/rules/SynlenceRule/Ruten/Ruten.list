@@ -1,0 +1,12 @@
+# NAME: Ruten
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 露天拍卖
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-04-15
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,rimg.com.tw
+DOMAIN-SUFFIX,ruten.com.tw

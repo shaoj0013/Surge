@@ -1,0 +1,11 @@
+# NAME: Groq
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Groq AI
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-06
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,groq.com

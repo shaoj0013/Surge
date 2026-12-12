@@ -1,6 +1,6 @@
 {
  "group_count": 38,
- "total_entry_count": 824625,
+ "total_entry_count": 807688,
  "groups": [
   {
    "name": "Apple-Push",
@@ -8,16 +8,18 @@
    "policy": "Apple Push",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 21,
-   "size": 980,
-   "updated_at": "2026-12-03 11:30:56 UTC+8",
+   "entry_count": 20,
+   "size": 1060,
+   "updated_at": "2026-12-12 18:41:40 UTC+8",
    "sources": [
     "manual/Apple-Push.list",
     "iRingo/PrivateRelay/iCloud.PrivateRelay.list",
     "Sukka/domainset/icloud_private_relay.conf",
     "dler-io/Apple Push.list",
     "Repcz/Rules/APNs.list",
-    "v2fly/icloudprivaterelay.list"
+    "v2fly/icloudprivaterelay.list",
+    "SynlenceRule/iCloudPrivateRelay/iCloudPrivateRelay.list",
+    "SynlenceRule/Apns/Apns.list"
    ]
   },
   {
@@ -26,9 +28,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 583837,
-   "size": 12046138,
-   "updated_at": "2026-12-12 01:15:29 UTC+8",
+   "entry_count": 581050,
+   "size": 11980678,
+   "updated_at": "2026-12-12 18:41:41 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -62,9 +64,9 @@
    "policy": "AntiTrack",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 43863,
-   "size": 1002058,
-   "updated_at": "2026-12-05 00:24:50 UTC+8",
+   "entry_count": 43853,
+   "size": 1001805,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -98,9 +100,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 384,
-   "size": 12622,
-   "updated_at": "2026-12-10 01:15:30 UTC+8",
+   "entry_count": 386,
+   "size": 13201,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "manual/Apple-AI.list",
     "Sukka/non_ip/ai.conf",
@@ -119,7 +121,17 @@
     "v2fly/github-copilot.list",
     "v2fly/perplexity.list",
     "v2fly/deepseek.list",
-    "v2fly/category-ai-!cn.list"
+    "v2fly/category-ai-!cn.list",
+    "SynlenceRule/AI/AI.list",
+    "SynlenceRule/OpenAI/OpenAI.list",
+    "SynlenceRule/Claude/Claude.list",
+    "SynlenceRule/Gemini/Gemini.list",
+    "SynlenceRule/Copilot/Copilot.list",
+    "SynlenceRule/GitHubCopilot/GitHubCopilot.list",
+    "SynlenceRule/Perplexity/Perplexity.list",
+    "SynlenceRule/Deepseek/Deepseek.list",
+    "SynlenceRule/Xai/Xai.list",
+    "SynlenceRule/AppleIntelligence/AppleIntelligence.list"
    ]
   },
   {
@@ -128,12 +140,13 @@
    "policy": "emby",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 251,
-   "size": 6856,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 210,
+   "size": 5871,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Repcz/Rules/Emby.list",
-    "v2fly/category-emby.list"
+    "v2fly/category-emby.list",
+    "SynlenceRule/Emby/Emby.list"
    ]
   },
   {
@@ -142,15 +155,16 @@
    "policy": "TikTok",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 115,
-   "size": 3690,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 114,
+   "size": 3660,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Repcz/Rules/TikTok.list",
     "LM-Firefly/Global-Services/TikTok.list",
     "dler-io/TikTok.list",
     "ACL4SSR/TikTok.list",
-    "v2fly/tiktok.list"
+    "v2fly/tiktok.list",
+    "SynlenceRule/TikTok/TikTok.list"
    ]
   },
   {
@@ -159,13 +173,15 @@
    "policy": "DIRECT",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 246,
-   "size": 6950,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 354,
+   "size": 10033,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/direct.conf",
     "Sukka/non_ip/apple_cn.conf",
-    "Repcz/Rules/DownloadCDN_CN.list"
+    "Repcz/Rules/DownloadCDN_CN.list",
+    "SynlenceRule/Direct/Direct.list",
+    "SynlenceRule/Publicdirectcdn/Publicdirectcdn.list"
    ]
   },
   {
@@ -174,15 +190,16 @@
    "policy": "Netflix",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 35,
-   "size": 1363,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 43,
+   "size": 1887,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Global-Services/Netflix.list",
     "Repcz/Rules/Netflix.list",
     "dler-io/Media/Netflix.list",
     "ACL4SSR/Netflix.list",
-    "v2fly/netflix.list"
+    "v2fly/netflix.list",
+    "SynlenceRule/Netflix/Netflix.list"
    ]
   },
   {
@@ -191,15 +208,16 @@
    "policy": "Disney Plus",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 259,
-   "size": 8305,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 239,
+   "size": 7623,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Global-Services/Disney.list",
     "Repcz/Rules/Disney.list",
     "dler-io/Media/Disney Plus.list",
     "ACL4SSR/DisneyPlus.list",
-    "v2fly/disney.list"
+    "v2fly/disney.list",
+    "SynlenceRule/Disney/Disney.list"
    ]
   },
   {
@@ -208,9 +226,9 @@
    "policy": "YouTube",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 190,
-   "size": 5514,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 191,
+   "size": 5643,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Global-Services/YouTube.list",
     "dler-io/Media/YouTube.list",
@@ -218,7 +236,9 @@
     "Repcz/Rules/YouTube.list",
     "ACL4SSR/YouTube.list",
     "ACL4SSR/YouTubeMusic.list",
-    "v2fly/youtube.list"
+    "v2fly/youtube.list",
+    "SynlenceRule/YouTube/YouTube.list",
+    "SynlenceRule/YouTubeMusic/YouTubeMusic.list"
    ]
   },
   {
@@ -227,16 +247,17 @@
    "policy": "Max",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 122,
-   "size": 4010,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 105,
+   "size": 3394,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Global-Services/HBO.list",
     "Repcz/Rules/HBO.list",
     "dler-io/Media/Max.list",
     "ACL4SSR/HBO.list",
     "ACL4SSR/HBO_GO_HKG.list",
-    "v2fly/hbo.list"
+    "v2fly/hbo.list",
+    "SynlenceRule/HBO/HBO.list"
    ]
   },
   {
@@ -245,15 +266,16 @@
    "policy": "Spotify",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 39,
-   "size": 1538,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 35,
+   "size": 1416,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "dler-io/Media/Spotify.list",
     "LM-Firefly/Global-Services/Spotify.list",
     "Repcz/Rules/Spotify.list",
     "ACL4SSR/Spotify.list",
-    "v2fly/spotify.list"
+    "v2fly/spotify.list",
+    "SynlenceRule/Spotify/Spotify.list"
    ]
   },
   {
@@ -262,9 +284,9 @@
    "policy": "Asian TV",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 218,
-   "size": 7839,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 207,
+   "size": 8039,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/stream_jp.conf",
     "Sukka/non_ip/stream_hk.conf",
@@ -314,7 +336,25 @@
     "v2fly/kkbox.list",
     "v2fly/kktv.list",
     "v2fly/mytvsuper.list",
-    "v2fly/niconico.list"
+    "v2fly/niconico.list",
+    "SynlenceRule/Abema/Abema.list",
+    "SynlenceRule/AbemaTV/AbemaTV.list",
+    "SynlenceRule/Bahamut/Bahamut.list",
+    "SynlenceRule/BiliBiliIntl/BiliBiliIntl.list",
+    "SynlenceRule/DMM/DMM.list",
+    "SynlenceRule/FOXPlus/FOXPlus.list",
+    "SynlenceRule/Hulujapan/Hulujapan.list",
+    "SynlenceRule/Iqiyihmt/Iqiyihmt.list",
+    "SynlenceRule/iQIYIIntl/iQIYIIntl.list",
+    "SynlenceRule/JOOX/JOOX.list",
+    "SynlenceRule/Japonx/Japonx.list",
+    "SynlenceRule/KKBOX/KKBOX.list",
+    "SynlenceRule/KKTV/KKTV.list",
+    "SynlenceRule/LineTV/LineTV.list",
+    "SynlenceRule/Niconico/Niconico.list",
+    "SynlenceRule/ViuTV/ViuTV.list",
+    "SynlenceRule/myTVSUPER/myTVSUPER.list",
+    "SynlenceRule/Viu/Viu.list"
    ]
   },
   {
@@ -323,9 +363,9 @@
    "policy": "Global TV",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 311,
-   "size": 10919,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 314,
+   "size": 11385,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/stream_us.conf",
     "Sukka/non_ip/stream_eu.conf",
@@ -370,7 +410,20 @@
     "v2fly/primevideo.list",
     "v2fly/soundcloud.list",
     "v2fly/tvb.list",
-    "v2fly/twitch.list"
+    "v2fly/twitch.list",
+    "SynlenceRule/PrimeVideo/PrimeVideo.list",
+    "SynlenceRule/ABC/ABC.list",
+    "SynlenceRule/BBC/BBC.list",
+    "SynlenceRule/DAZN/DAZN.list",
+    "SynlenceRule/DiscoveryPlus/DiscoveryPlus.list",
+    "SynlenceRule/FOXNOW/FOXNOW.list",
+    "SynlenceRule/Hulu/Hulu.list",
+    "SynlenceRule/PBS/PBS.list",
+    "SynlenceRule/Pandora/Pandora.list",
+    "SynlenceRule/SoundCloud/SoundCloud.list",
+    "SynlenceRule/EncoreTVB/EncoreTVB.list",
+    "SynlenceRule/TVB/TVB.list",
+    "SynlenceRule/Twitch/Twitch.list"
    ]
   },
   {
@@ -379,9 +432,9 @@
    "policy": "CN Mainland TV",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 281,
-   "size": 9522,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 397,
+   "size": 12942,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/neteasemusic.conf",
     "Repcz/Rules/Bilibili.list",
@@ -406,7 +459,15 @@
     "ACL4SSR/Youku.list",
     "v2fly/bilibili.list",
     "v2fly/iqiyi.list",
-    "v2fly/youku.list"
+    "v2fly/youku.list",
+    "SynlenceRule/BiliBili/BiliBili.list",
+    "SynlenceRule/iQIYI/iQIYI.list",
+    "SynlenceRule/LeTV/LeTV.list",
+    "SynlenceRule/NetEaseMusic/NetEaseMusic.list",
+    "SynlenceRule/TencentVideo/TencentVideo.list",
+    "SynlenceRule/WeTV/WeTV.list",
+    "SynlenceRule/Youku/Youku.list",
+    "SynlenceRule/ChinaMedia/ChinaMedia.list"
    ]
   },
   {
@@ -415,9 +476,9 @@
    "policy": "Apple TV",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 81,
-   "size": 2903,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 67,
+   "size": 2590,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "iRingo/News/News.list",
     "dler-io/Media/Apple TV.list",
@@ -427,7 +488,11 @@
     "ACL4SSR/AppleNews.list",
     "ACL4SSR/AppleTV.list",
     "v2fly/apple-tvplus.list",
-    "v2fly/apple-music.list"
+    "v2fly/apple-music.list",
+    "SynlenceRule/AppleTV/AppleTV.list",
+    "SynlenceRule/AppleMusic/AppleMusic.list",
+    "SynlenceRule/AppleNews/AppleNews.list",
+    "SynlenceRule/AppleMedia/AppleMedia.list"
    ]
   },
   {
@@ -436,9 +501,9 @@
    "policy": "Apple Services",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 2066,
-   "size": 67642,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 1639,
+   "size": 52518,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "iRingo/Siri/LookUp.Wikipedia.list",
     "Sukka/non_ip/apple_services.conf",
@@ -449,7 +514,11 @@
     "dler-io/Apple.list",
     "LM-Firefly/Apple.list",
     "v2fly/apple.list",
-    "v2fly/icloud.list"
+    "v2fly/icloud.list",
+    "SynlenceRule/Apple/Apple.list",
+    "SynlenceRule/iCloud/iCloud.list",
+    "SynlenceRule/AppleDev/AppleDev.list",
+    "SynlenceRule/AppleProxy/AppleProxy.list"
    ]
   },
   {
@@ -458,9 +527,9 @@
    "policy": "Crypto",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 442,
-   "size": 12295,
-   "updated_at": "2026-12-05 22:19:37 UTC+8",
+   "entry_count": 463,
+   "size": 12939,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "dler-io/Crypto.list",
     "Repcz/Rules/Crypto.list",
@@ -468,7 +537,10 @@
     "ACL4SSR/Binance.list",
     "v2fly/category-cryptocurrency.list",
     "v2fly/binance.list",
-    "v2fly/okx.list"
+    "v2fly/okx.list",
+    "SynlenceRule/Crypto/Crypto.list",
+    "SynlenceRule/Binance/Binance.list",
+    "SynlenceRule/OKX/OKX.list"
    ]
   },
   {
@@ -477,14 +549,15 @@
    "policy": "Discord",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 31,
-   "size": 1241,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 29,
+   "size": 1175,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/PROXY/Discord.list",
     "dler-io/Discord.list",
     "ACL4SSR/Discord.list",
-    "v2fly/discord.list"
+    "v2fly/discord.list",
+    "SynlenceRule/Discord/Discord.list"
    ]
   },
   {
@@ -494,12 +567,13 @@
    "format": "ruleset",
    "mode": "non_ip",
    "entry_count": 24,
-   "size": 999,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "size": 1038,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "dler-io/Google FCM.list",
     "ACL4SSR/GoogleFCM.list",
-    "v2fly/googlefcm.list"
+    "v2fly/googlefcm.list",
+    "SynlenceRule/GoogleFCM/GoogleFCM.list"
    ]
   },
   {
@@ -508,9 +582,9 @@
    "policy": "Microsoft",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 965,
-   "size": 31981,
-   "updated_at": "2026-12-12 01:15:30 UTC+8",
+   "entry_count": 782,
+   "size": 24240,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/microsoft.conf",
     "Sukka/non_ip/microsoft_cdn.conf",
@@ -521,7 +595,9 @@
     "ACL4SSR/Microsoft.list",
     "ACL4SSR/OneDrive.list",
     "v2fly/microsoft.list",
-    "v2fly/onedrive.list"
+    "v2fly/onedrive.list",
+    "SynlenceRule/Microsoft/Microsoft.list",
+    "SynlenceRule/OneDrive/OneDrive.list"
    ]
   },
   {
@@ -530,14 +606,15 @@
    "policy": "PayPal",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 248,
-   "size": 7890,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 249,
+   "size": 7945,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Repcz/Rules/PayPal.list",
     "LM-Firefly/PROXY/PayPal.list",
     "dler-io/PayPal.list",
-    "v2fly/paypal.list"
+    "v2fly/paypal.list",
+    "SynlenceRule/PayPal/PayPal.list"
    ]
   },
   {
@@ -546,15 +623,17 @@
    "policy": "Scholar",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 535,
-   "size": 15403,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 516,
+   "size": 14923,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/PROXY/Scholar.list",
     "dler-io/Scholar.list",
     "ACL4SSR/Scholar.list",
     "v2fly/category-scholar-!cn.list",
-    "v2fly/google-scholar.list"
+    "v2fly/google-scholar.list",
+    "SynlenceRule/Scholar/Scholar.list",
+    "SynlenceRule/GoogleScholar/GoogleScholar.list"
    ]
   },
   {
@@ -563,14 +642,15 @@
    "policy": "Speedtest",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 9740,
-   "size": 289855,
-   "updated_at": "2026-12-12 01:15:30 UTC+8",
+   "entry_count": 9699,
+   "size": 288666,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/domainset/speedtest.conf",
     "LM-Firefly/SpeedTest.list",
     "dler-io/Speedtest.list",
-    "v2fly/category-speedtest.list"
+    "v2fly/category-speedtest.list",
+    "SynlenceRule/Speedtest/Speedtest.list"
    ]
   },
   {
@@ -579,15 +659,16 @@
    "policy": "Steam",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 86,
-   "size": 3214,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 69,
+   "size": 2603,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Game/Steam.list",
     "Repcz/Rules/Steam.list",
     "dler-io/Steam.list",
     "ACL4SSR/Steam.list",
-    "v2fly/steam.list"
+    "v2fly/steam.list",
+    "SynlenceRule/Steam/Steam.list"
    ]
   },
   {
@@ -596,16 +677,17 @@
    "policy": "Telegram",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 40,
-   "size": 1382,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 42,
+   "size": 1471,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/telegram.conf",
     "Repcz/Rules/Telegram_NoIP.list",
     "dler-io/Telegram.list",
     "LM-Firefly/PROXY/Telegram.list",
     "ACL4SSR/Telegram.list",
-    "v2fly/telegram.list"
+    "v2fly/telegram.list",
+    "SynlenceRule/Telegram/Telegram.list"
    ]
   },
   {
@@ -614,15 +696,16 @@
    "policy": "Twitter",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 32,
-   "size": 1090,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 31,
+   "size": 1100,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Repcz/Rules/Twitter.list",
     "LM-Firefly/PROXY/Twitter.list",
     "ACL4SSR/Twitter.list",
     "v2fly/twitter.list",
-    "v2fly/x.list"
+    "v2fly/x.list",
+    "SynlenceRule/Twitter/Twitter.list"
    ]
   },
   {
@@ -631,15 +714,17 @@
    "policy": "miHoYo",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 28,
-   "size": 1059,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 27,
+   "size": 1115,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "LM-Firefly/Game/HoYoverse.list",
     "LM-Firefly/Domestic-Services/MiHoYo.list",
     "dler-io/miHoYo.list",
     "v2fly/hoyoverse.list",
-    "v2fly/mihoyo.list"
+    "v2fly/mihoyo.list",
+    "SynlenceRule/Mihoyo/Mihoyo.list",
+    "SynlenceRule/HoYoverse/HoYoverse.list"
    ]
   },
   {
@@ -648,9 +733,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 2120,
-   "size": 63706,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 1581,
+   "size": 47095,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Loyalsoldier/ruleset/google.txt",
     "LM-Firefly/PROXY/Google.list",
@@ -677,7 +762,18 @@
     "v2fly/tesla.list",
     "LM-Firefly/Game/Blizzard.list",
     "Repcz/Rules/Blizzard.list",
-    "v2fly/blizzard.list"
+    "v2fly/blizzard.list",
+    "SynlenceRule/Google/Google.list",
+    "SynlenceRule/GitHub/GitHub.list",
+    "SynlenceRule/Docker/Docker.list",
+    "SynlenceRule/PikPak/PikPak.list",
+    "SynlenceRule/Dropbox/Dropbox.list",
+    "SynlenceRule/Whatsapp/Whatsapp.list",
+    "SynlenceRule/Line/Line.list",
+    "SynlenceRule/KakaoTalk/KakaoTalk.list",
+    "SynlenceRule/Facebook/Facebook.list",
+    "SynlenceRule/Tesla/Tesla.list",
+    "SynlenceRule/Blizzard/Blizzard.list"
    ]
   },
   {
@@ -686,9 +782,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 116257,
-   "size": 3100962,
-   "updated_at": "2026-12-12 01:15:30 UTC+8",
+   "entry_count": 111937,
+   "size": 2978416,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",
@@ -705,7 +801,14 @@
     "v2fly/bytedance.list",
     "v2fly/kuaishou.list",
     "v2fly/tencent.list",
-    "v2fly/geolocation-cn.list"
+    "v2fly/geolocation-cn.list",
+    "SynlenceRule/China/China.list",
+    "SynlenceRule/GeolocationCn/GeolocationCn.list",
+    "SynlenceRule/Alibaba/Alibaba.list",
+    "SynlenceRule/Baidu/Baidu.list",
+    "SynlenceRule/ByteDance/ByteDance.list",
+    "SynlenceRule/KuaiShou/KuaiShou.list",
+    "SynlenceRule/Tencent/Tencent.list"
    ]
   },
   {
@@ -714,9 +817,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 33975,
-   "size": 974061,
-   "updated_at": "2026-12-12 01:15:30 UTC+8",
+   "entry_count": 25449,
+   "size": 730301,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -725,7 +828,11 @@
     "Repcz/Rules/ProxyGFW.list",
     "dler-io/Proxy.list",
     "ACL4SSR/ProxyGFWlist.list",
-    "v2fly/geolocation-!cn.list"
+    "v2fly/geolocation-!cn.list",
+    "SynlenceRule/Global/Global.list",
+    "SynlenceRule/Proxy/Proxy.list",
+    "SynlenceRule/GFW/GFW.list",
+    "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list"
    ]
   },
   {
@@ -748,11 +855,12 @@
    "format": "ruleset",
    "mode": "ip_only",
    "entry_count": 9,
-   "size": 506,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "size": 535,
+   "updated_at": "2026-12-12 18:41:42 UTC+8",
    "sources": [
     "dler-io/Apple Push.list",
-    "Repcz/Rules/APNs.list"
+    "Repcz/Rules/APNs.list",
+    "SynlenceRule/Apns/Apns.list"
    ]
   },
   {
@@ -761,11 +869,13 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 866,
-   "size": 31306,
-   "updated_at": "2026-12-11 01:15:36 UTC+8",
+   "entry_count": 859,
+   "size": 31096,
+   "updated_at": "2026-12-12 18:41:43 UTC+8",
    "sources": [
-    "Sukka/ip/ai.conf"
+    "Sukka/ip/ai.conf",
+    "SynlenceRule/AI/AI.list",
+    "SynlenceRule/OpenAI/OpenAI.list"
    ]
   },
   {
@@ -774,15 +884,16 @@
    "policy": "Telegram",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 26,
-   "size": 1148,
-   "updated_at": "2026-12-03 11:30:57 UTC+8",
+   "entry_count": 19,
+   "size": 944,
+   "updated_at": "2026-12-12 18:41:43 UTC+8",
    "sources": [
     "Sukka/ip/telegram.conf",
     "Sukka/ip/telegram_asn.conf",
     "GetSomeFries/ASN.Telegram.list",
     "Loyalsoldier/ruleset/telegramcidr.txt",
-    "Repcz/Rules/Telegram.list"
+    "Repcz/Rules/Telegram.list",
+    "SynlenceRule/Telegram/Telegram.list"
    ]
   },
   {
@@ -791,9 +902,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 25866,
-   "size": 866715,
-   "updated_at": "2026-12-12 01:15:30 UTC+8",
+   "entry_count": 25663,
+   "size": 863056,
+   "updated_at": "2026-12-12 18:41:43 UTC+8",
    "sources": [
     "Sukka/ip/china_ip.conf",
     "Sukka/ip/china_ip_ipv6.conf",
@@ -803,7 +914,11 @@
     "Loyalsoldier/ruleset/cncidr.txt",
     "Repcz/Rules/ChinaIP.list",
     "Repcz/Rules/ChinaASN.list",
-    "dler-io/Domestic IPs.list"
+    "dler-io/Domestic IPs.list",
+    "SynlenceRule/ChinaIPs/ChinaIPs.list",
+    "SynlenceRule/ChinaIPsBGP/ChinaIPsBGP.list",
+    "SynlenceRule/ChinaASN/ChinaASN.list",
+    "SynlenceRule/CN/CN.list"
    ]
   }
  ]

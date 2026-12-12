@@ -1,0 +1,17 @@
+# NAME: Nodeseek
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: NodeSeek VPS社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-09-08
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,22112211.xyz
+DOMAIN-SUFFIX,deepflood.com
+DOMAIN-SUFFIX,nodeget.com
+DOMAIN-SUFFIX,nodeimage.com
+DOMAIN-SUFFIX,nodequality.com
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,nodeseek.org

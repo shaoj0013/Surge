@@ -1,0 +1,21 @@
+# NAME: myTVSUPER
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: myTV SUPER
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/e5/c5/19e5c5fc-8948-50cd-5d16-39dc54ec0ab7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN: 2
+# DOMAIN-KEYWORD: 2
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 7
+# SOURCES: acl4ssr, dlc, fork
+
+DOMAIN,mytvsuperlimited.hb.omtrdc.net
+DOMAIN,mytvsuperlimited.sc.omtrdc.net
+DOMAIN-KEYWORD,nowtv100
+DOMAIN-KEYWORD,rthklive
+DOMAIN-SUFFIX,mytvsuper.com
+DOMAIN-SUFFIX,tvb.com
+USER-AGENT,mytv*

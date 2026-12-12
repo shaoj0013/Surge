@@ -1,0 +1,11 @@
+# NAME: Quantil
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Quantil CDN
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-03-24
+# DOMAIN-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,quantil.com

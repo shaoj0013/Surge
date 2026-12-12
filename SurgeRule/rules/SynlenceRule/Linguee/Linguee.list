@@ -1,0 +1,13 @@
+# NAME: Linguee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Linguee翻译
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/57/89/22/5789227f-bd09-b7a6-f758-64a3c8047f82/AppIcon-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+DOMAIN-SUFFIX,deepl.com
+DOMAIN-SUFFIX,linguee.com
