@@ -14,7 +14,7 @@ const GROUP_NAMES = [
   'TikTok'
 ];
 
-const PEAK_NODE = '美国节点';      // 晚高峰切换到的节点
+const PEAK_NODE = '美国B节点';      // 晚高峰切换到的节点
 const OFF_PEAK_NODE = '日本节点';  // 闲时切换到的节点
 // ===================
 
