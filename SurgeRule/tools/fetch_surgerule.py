@@ -28,6 +28,7 @@ import functools
 import io
 import json
 import os
+import re
 import subprocess
 import sys
 import tarfile
@@ -448,6 +449,20 @@ def parse_domainset(payload):
     return entries
 
 
+def _sanitize_url_regex(pattern):
+    """校验 URL-REGEX 正则, 自动转义字符类中紧邻 shorthand 的连字符; 无效返回 None。"""
+    try:
+        re.compile(pattern)
+        return pattern
+    except re.error:
+        fixed = re.sub(r"(\\[wdsWDS])-(?=[^\]]*\])", r"\1\-", pattern)
+        try:
+            re.compile(fixed)
+            return fixed
+        except re.error:
+            return None
+
+
 def parse_ruleset(payload):
     """RULE-SET 格式: 每行是 TYPE,value。返回 [(类型, 值)]。"""
     entries = []
@@ -462,13 +477,27 @@ def parse_ruleset(payload):
         kind, value = line.split(",", 1)
         kind = kind.strip().upper()
         value = value.strip()
-        if kind and value:
-            entries.append((kind, value))
+        if kind not in ("URL-REGEX", "USER-AGENT", "AND", "OR", "NOT"):
+            value = value.split("//", 1)[0].split("#", 1)[0].strip().rstrip(",").strip()
+        if not kind or not value:
+            continue
+        if kind in ("DOMAIN", "DOMAIN-SUFFIX"):
+            val0 = value.split(",", 1)[0].strip()
+            if "*" in val0 or "?" in val0:
+                kind = "DOMAIN-WILDCARD"
+                value = val0
+        elif kind == "URL-REGEX":
+            sanitized = _sanitize_url_regex(value)
+            if sanitized is None:
+                log(f"警告: 跳过无效 URL-REGEX: {value[:80]}")
+                continue
+            value = sanitized
+        entries.append((kind, value))
     return entries
 
 
-def detect_format(text):
-    """看正文长什么样判断格式 —— 同一目录里两种格式混放时靠这个区分。"""
+def detect_format(text, hint_path=""):
+    """看正文长什么样判断格式 —— 同一目录里两种格式混放时靠这个区分, 空文件按路径兜底。"""
     for raw in text.splitlines():
         line = raw.strip()
         if not line or line.startswith("#") or line.startswith(";"):
@@ -478,7 +507,12 @@ def detect_format(text):
             if kind in SUPPORTED_SURGE:
                 return "ruleset"
         return "domainset"
-    return "domainset"
+    hint = hint_path.replace("\\", "/")
+    if "/non_ip/" in hint or "/ip/" in hint or "/ruleset/" in hint:
+        return "ruleset"
+    if "/domainset/" in hint:
+        return "domainset"
+    return "ruleset"
 
 
 def header_of(payload):
@@ -636,7 +670,8 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
         payload = downloader.get(url, blob_sha=sha)
         fmt = source.fmt
         if fmt == "mixed":
-            fmt = detect_format(payload.decode("utf-8-sig", "ignore"))
+            fmt = detect_format(
+                payload.decode("utf-8-sig", "ignore"), upstream_path)
         return (local_path(source, repo, upstream_path), repo, branch,
                 upstream_path, payload, fmt)
 
@@ -733,6 +768,12 @@ def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True
                     if os.path.exists(tmp_name):
                         os.unlink(tmp_name)
                     raise
+                if actual_sha != commit_sha:
+                    ref_cache = WORK / "trees" / f"{repo.replace('/', '__')}@{branch}.ref.json"
+                    ref_cache.parent.mkdir(parents=True, exist_ok=True)
+                    ref_cache.write_text(
+                        json.dumps({"sha": actual_sha}), encoding="utf-8")
+                    _REF_MEMO[(repo, branch)] = actual_sha
 
     results = []
     expected_paths = set()
@@ -743,7 +784,8 @@ def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True
             continue
         fmt = source.fmt
         if fmt == "mixed":
-            fmt = detect_format(payload.decode("utf-8-sig", "ignore"))
+            fmt = detect_format(
+                payload.decode("utf-8-sig", "ignore"), upstream_path)
         rel = local_path(source, repo, upstream_path)
         expected_paths.add(str(rel))
         results.append((rel, repo, branch, upstream_path, payload, fmt))

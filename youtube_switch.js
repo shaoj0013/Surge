@@ -32,6 +32,6 @@ GROUP_NAMES.forEach(group => {
 
 // 记录日志并发送一条汇总通知
 console.log(`[线路自动切换] 当前时间 ${currentHour}:00 (${timeLabel})，已将 ${GROUP_NAMES.length} 个策略组切换至节点: ${targetNode}`);
-$notification.post("线路自动切换完毕", `当前时段: ${timeLabel}`, `已成功将 Proxy, Netflix 等 ${GROUP_NAMES.length} 个组切换至: ${targetNode}`);
+$notification.post("线路自动切换完毕", `当前时段: ${timeLabel}`, `已成功将 ${GROUP_NAMES.slice(0, 3).join(', ')} 等 ${GROUP_NAMES.length} 个组切换至: ${targetNode}`);
 
 $done();

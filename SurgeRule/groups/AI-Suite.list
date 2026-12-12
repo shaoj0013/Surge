@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-12 19:14:00 UTC+8
 # NAME: AI-Suite
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 386
+# COUNT: 371
 # SOURCES: manual/Apple-AI.list, Sukka/non_ip/ai.conf, Sukka/non_ip/apple_intelligence.conf, dler-io/AI Suite.list, Repcz/Rules/AI.list, Repcz/Custom/AI.list, Repcz/Custom/DeepSeek.list, Repcz/Rules/OpenAI.list, Repcz/Rules/Claude.list, Repcz/Rules/xAI.list, ACL4SSR/AI.list, v2fly/openai.list, v2fly/anthropic.list, v2fly/google-gemini.list, v2fly/github-copilot.list, v2fly/perplexity.list, v2fly/deepseek.list, v2fly/category-ai-!cn.list, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list, SynlenceRule/Claude/Claude.list, SynlenceRule/Gemini/Gemini.list, SynlenceRule/Copilot/Copilot.list, SynlenceRule/GitHubCopilot/GitHubCopilot.list, SynlenceRule/Perplexity/Perplexity.list, SynlenceRule/Deepseek/Deepseek.list, SynlenceRule/Xai/Xai.list, SynlenceRule/AppleIntelligence/AppleIntelligence.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -26,7 +26,6 @@ DOMAIN,api.github.com
 DOMAIN,api.jetbrains.cloud
 DOMAIN,api.msn.com
 DOMAIN,api.together.xyz
-DOMAIN,apis.google.com
 DOMAIN,appcatalyst.pa.googleapis.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
@@ -43,14 +42,7 @@ DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
-DOMAIN,csp.withgoogle.com
 DOMAIN,default.exp-tas.com
-DOMAIN,encrypted-tbn0.gstatic.com
-DOMAIN,encrypted-tbn1.gstatic.com
-DOMAIN,encrypted-tbn2.gstatic.com
-DOMAIN,encrypted-tbn3.gstatic.com
-DOMAIN,fonts.googleapis.com
-DOMAIN,fonts.gstatic.com
 DOMAIN,forwarder.workos.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
@@ -60,20 +52,16 @@ DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,generativelanguage.mtls.googleapis.com
 DOMAIN,hatch.ecto1.ai
 DOMAIN,http-intake.logs.us5.datadoghq.com
-DOMAIN,humb.apple.com
 DOMAIN,images.workoscdn.com
 DOMAIN,imagine.meta.com
 DOMAIN,in.appcenter.ms
 DOMAIN,jnn-pa.googleapis.com
 DOMAIN,jules.googleapis.com
-DOMAIN,lh3.google.com
 DOMAIN,lh3.googleusercontent.com
 DOMAIN,lh5.googleusercontent.com
 DOMAIN,location.microsoft.com
 DOMAIN,login.live.com
-DOMAIN,login.microsoftonline.com
 DOMAIN,maps.googleapis.com
-DOMAIN,maps.gstatic.com
 DOMAIN,meta-ai-realtime.facebook.com
 DOMAIN,meta-ohttp-config-prod.fastly-edge.com
 DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
@@ -82,7 +70,6 @@ DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,oauth.account.jetbrains.com
 DOMAIN,odc.officeapps.live.com
-DOMAIN,ogs.google.com
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,openai.qualtrics.com
 DOMAIN,openaiassets.blob.core.windows.net
@@ -90,7 +77,6 @@ DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,optimizationguide-pa.googleapis.com
 DOMAIN,origin-tracker.githubusercontent.com
-DOMAIN,play.google.com
 DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
 DOMAIN,pplx-res.cloudinary.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
@@ -104,7 +90,6 @@ DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
 DOMAIN,setup.workos.com
-DOMAIN,ssl.gstatic.com
 DOMAIN,static.cloudflareinsights.com
 DOMAIN,streetviewpixels-pa.googleapis.com
 DOMAIN,sydney.bing.com

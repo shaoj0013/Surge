@@ -244,7 +244,7 @@
 ^https?:\/\/cheyouapi.ycapp.yiche.com\/appforum\/getusermessagecount - reject
 ^https?:\/\/api.catch.gift\/api\/v3\/pagead\/ - reject
 ^https?:\/\/.+0013.+\/upload\/activity\/app_flash_screen_ - reject
-http?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
+^https?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
 ^https?:\/\/res.kfc.com.cn\/advertisement\/ - reject
 ^https?:\/\/img.yun.01zhuanche.com\/statics\/app\/advertisement\/.+-750-1334 - reject
 ^https?:\/\/img01.10101111cdn.com\/adpos\/share\/ - reject
@@ -294,7 +294,7 @@ http?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
 ^https?:\/\/mlife.cmbchina.com\/ClientFace(Service)?\/getAdvertisement.json - reject
 ^https?:\/\/mlife.cmbchina.com\/ClientFace(Service)?\/preCacheAdvertise.json - reject
 ^https?:\/\/resource.cmbchina.com\/fsp\/File\/ClientFacePublic\/.+.gif - reject
-http?:\/\/123.59.30.10\/adv\/advInfos - reject
+^https?:\/\/123.59.30.10\/adv\/advInfos - reject
 ^https?:\/\/bbs.airav.cc\/data\/.+.jpg - reject
 ^https?:\/\/image.airav.cc\/AirADPic\/.+.gif - reject
 ^https?:\/\/m.airav.cc\/images\/Mobile_popout_cn.gif - reject

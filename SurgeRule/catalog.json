@@ -686,7 +686,7 @@
    "source": "ACL4SSR",
    "format": "ruleset",
    "entry_count": 23,
-   "size": 731,
+   "size": 732,
    "upstream": "https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/Iqiyi.list",
    "unsupported_types": []
   },
@@ -1100,7 +1100,7 @@
    "source": "ACL4SSR",
    "format": "ruleset",
    "entry_count": 4423,
-   "size": 121394,
+   "size": 121410,
    "upstream": "https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/ProxyGFWlist.list",
    "unsupported_types": []
   },
@@ -1370,7 +1370,7 @@
    "source": "ACL4SSR",
    "format": "ruleset",
    "entry_count": 52,
-   "size": 1669,
+   "size": 1671,
    "upstream": "https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/UnBan.list",
    "unsupported_types": []
   },
@@ -8327,7 +8327,7 @@
    "source": "GetSomeFries",
    "format": "ruleset",
    "entry_count": 5076,
-   "size": 118284,
+   "size": 70863,
    "upstream": "https://github.com/VirgilClyne/GetSomeFries/blob/main/ruleset/ASN.China.list",
    "unsupported_types": []
   },
@@ -8336,7 +8336,7 @@
    "source": "GetSomeFries",
    "format": "ruleset",
    "entry_count": 20,
-   "size": 1019,
+   "size": 777,
    "upstream": "https://github.com/VirgilClyne/GetSomeFries/blob/main/ruleset/ASN.Telegram.list",
    "unsupported_types": []
   },
@@ -12908,7 +12908,7 @@
    "source": "手工维护",
    "format": "ruleset",
    "entry_count": 15,
-   "size": 1112,
+   "size": 1103,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
@@ -13198,7 +13198,7 @@
    "source": "Repcz",
    "format": "ruleset",
    "entry_count": 5687,
-   "size": 163183,
+   "size": 163237,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_EasyListChina.list",
    "unsupported_types": []
   },
@@ -13207,7 +13207,7 @@
    "source": "Repcz",
    "format": "ruleset",
    "entry_count": 43579,
-   "size": 1561862,
+   "size": 1561886,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_EasyListPrivacy.list",
    "unsupported_types": []
   },
@@ -14078,7 +14078,7 @@
   {
    "path": "rules/Sukka/non_ip/apple_cdn.conf",
    "source": "Sukka",
-   "format": "domainset",
+   "format": "ruleset",
    "entry_count": 0,
    "size": 169,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/non_ip/apple_cdn.conf",
@@ -14186,7 +14186,7 @@
   {
    "path": "rules/Sukka/non_ip/global_plus.conf",
    "source": "Sukka",
-   "format": "domainset",
+   "format": "ruleset",
    "entry_count": 0,
    "size": 163,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/non_ip/global_plus.conf",
@@ -21784,7 +21784,7 @@
    "source": "SynlenceRule",
    "format": "ruleset",
    "entry_count": 65,
-   "size": 2338,
+   "size": 2339,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/iQIYI/iQIYI.list",
    "unsupported_types": []
   },

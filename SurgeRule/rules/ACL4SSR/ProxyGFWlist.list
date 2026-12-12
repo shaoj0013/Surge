@@ -1,7 +1,6 @@
 # 内容：GFWList 黑名单
 # 数量：4423条
 
-DOMAIN-SUFFIX,*2.bahamut.com.tw
 DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,0rz.tw
 DOMAIN-SUFFIX,1-apple.com.tw
@@ -496,7 +495,6 @@ DOMAIN-SUFFIX,borgenmagazine.com
 DOMAIN-SUFFIX,botanwang.com
 DOMAIN-SUFFIX,bowenpress.com
 DOMAIN-SUFFIX,boxpn.com
-DOMAIN-SUFFIX,boxun*.azurewebsites.net
 DOMAIN-SUFFIX,boxun.com
 DOMAIN-SUFFIX,boxun.tv
 DOMAIN-SUFFIX,boylove.cc
@@ -618,8 +616,6 @@ DOMAIN-SUFFIX,cdbook.org
 DOMAIN-SUFFIX,cdef.org
 DOMAIN-SUFFIX,cdig.info
 DOMAIN-SUFFIX,cdjp.org
-DOMAIN-SUFFIX,cdn*.i-scmp.com
-DOMAIN-SUFFIX,cdn*.search.xxx
 DOMAIN-SUFFIX,cdn-images.mailchimp.com
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,cdn.arstechnica.net
@@ -1208,7 +1204,6 @@ DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbaddins.com
-DOMAIN-SUFFIX,fbcdn*.akamaihd.net
 DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,fbworkmail.com
@@ -1943,7 +1938,6 @@ DOMAIN-SUFFIX,huhamhire.com
 DOMAIN-SUFFIX,huhangfei.com
 DOMAIN-SUFFIX,hulu.com
 DOMAIN-SUFFIX,huluim.com
-DOMAIN-SUFFIX,hum*.uchicago.edu
 DOMAIN-SUFFIX,humanparty.me
 DOMAIN-SUFFIX,humanrightspressawards.org
 DOMAIN-SUFFIX,hung-ya.com
@@ -2012,7 +2006,6 @@ DOMAIN-SUFFIX,imagevenue.com
 DOMAIN-SUFFIX,imagezilla.net
 DOMAIN-SUFFIX,imago-images.com
 DOMAIN-SUFFIX,imb.org
-DOMAIN-SUFFIX,img*.picturedip.com
 DOMAIN-SUFFIX,img.dlsite.jp
 DOMAIN-SUFFIX,img.ly
 DOMAIN-SUFFIX,img.picgo.net
@@ -3402,7 +3395,6 @@ DOMAIN-SUFFIX,springboardplatform.com
 DOMAIN-SUFFIX,springwood.me
 DOMAIN-SUFFIX,sproutcore.com
 DOMAIN-SUFFIX,squirrelvpn.com
-DOMAIN-SUFFIX,ss*.4sqi.net
 DOMAIN-SUFFIX,ss-link.com
 DOMAIN-SUFFIX,ssglobal.co
 DOMAIN-SUFFIX,ssl.webpack.de
@@ -4424,3 +4416,11 @@ DOMAIN-SUFFIX,zvereff.com
 DOMAIN-SUFFIX,zynamics.com
 DOMAIN-SUFFIX,zyxel.com
 DOMAIN-SUFFIX,zzcloud.me
+DOMAIN-WILDCARD,*2.bahamut.com.tw
+DOMAIN-WILDCARD,boxun*.azurewebsites.net
+DOMAIN-WILDCARD,cdn*.i-scmp.com
+DOMAIN-WILDCARD,cdn*.search.xxx
+DOMAIN-WILDCARD,fbcdn*.akamaihd.net
+DOMAIN-WILDCARD,hum*.uchicago.edu
+DOMAIN-WILDCARD,img*.picturedip.com
+DOMAIN-WILDCARD,ss*.4sqi.net

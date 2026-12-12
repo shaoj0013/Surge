@@ -76,14 +76,16 @@
 
 ## 按策略组汇总 (`groups/`)
 
-基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**38 个汇总文件, 807,688 条规则, 约 17.3 MB**), 完全不依赖已归档的 `blackmatrix7`:
+基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**44 个汇总文件; `DMIT-Rules.conf` 活跃引用 41 个文件, 802,539 条规则, 约 15.4 MB; 另保留 3 个全量向后兼容 `.list`, 含兼容共 949,624 条**), 完全不依赖已归档的 `blackmatrix7`:
 
 - `groups/manifest.json`: 记录各策略组的规则条数、体积、更新时间戳与来源清单
-- `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 37 条非空汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 37 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)
+- `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 41 条活跃汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 41 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)
 - 多维优化:
-  - **子域冗余归并**: 对 `DOMAIN-SET` 与 `non_ip` 规则集移除已被父级 `DOMAIN-SUFFIX` 完全覆盖的子级 `DOMAIN-SUFFIX` 与精确 `DOMAIN`
+  - **纯域名转 `DOMAIN-SET`**: 对超大纯域名集 (`AdBlock`、`AntiTrack`、`Speedtest`、`Domestic`、`Proxy-Global`) 拆分为 `DOMAIN-SET` (`.conf`, 零 DNS/低内存前缀树索引) + 极小非域名后缀 (`-Extra.list`, 仅 10~184 条), 并保留 `Speedtest.list` / `Domestic.list` / `Proxy-Global.list` 向后兼容
+  - **子域与通配符归并**: 对 `DOMAIN-SET` 与 `non_ip` 规则集移除已被父级 `DOMAIN-SUFFIX` 完全覆盖的子级 `DOMAIN-SUFFIX`、精确 `DOMAIN` 与等价 `DOMAIN-WILDCARD`
+  - **上游脏规则清洗**: 抓取与汇总双阶段自动剥离行尾 `//`/`#` 注释 (`GetSomeFries/ASN.China.list` 等), 将含 `*`/`?` 的误标 `DOMAIN`/`DOMAIN-SUFFIX` 自动升级为 `DOMAIN-WILDCARD` (防止污染 `DOMAIN-SET`), 自动修复或过滤无效 `URL-REGEX` (如 `[\w-\.]` 转义), 并严格校验 CIDR/ASN 合法性与构建后全量输出一致性
   - **IP 合并与严格隔离**: 解包上游 `OR,((IP-ASN,...))` 复合规则并按 `non_ip` / `ip_only` 分流 (含 IP/GEOIP token 的复合规则也会被 `non_ip` 过滤); `ip_only` 规则经 IPv4/IPv6 CIDR 超网折叠、ASN 去重后统一追加 `no-resolve` 排在末尾
-  - **跨组去重与防误伤**: `AdBlock` / `AntiTrack` 扣除 `DomainSet` 重复条目; 排除 `Apple-Push` 宽泛 `akadns.net`、`Proxy-Services` 国服暴雪/网易域名、`Direct` `mtalk.google.com` 等易误伤条目
+  - **跨组去重与防误伤**: `AdBlock` / `AntiTrack` / `Domestic` / `Proxy-Global` / `Speedtest` 等扣除对应 `DomainSet` 重复条目; 排除 `Apple-Push` 宽泛 `akadns.net`、`Direct` 全局 Apple/Google/国际学术误杀、`AI-Suite` 通用 Google/Microsoft/Apple 域名 (兼容 Surge 6.100.0 Google Smart Group 单站点合并)、`Microsoft` 旗下 GitHub 溢出条目
   - **变更时间头**: 每个汇总文件首行带 `# UPDATED: YYYY-MM-DD HH:MM:SS UTC+8`, 仅在规则/头部实质变化时刷新, 保持幂等零噪音 diff
 
 ## 在 Surge 中使用
@@ -102,9 +104,11 @@
     # --- IP 规则放最后 ---
     RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/Sukka/ip/domestic.conf,DIRECT
 
-    # --- 按 App 细分 ---
-    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/blackmatrix7/YouTube/YouTube.list,Proxy
-    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/blackmatrix7/Netflix/Netflix.list,Proxy
+    # --- 按策略组汇总 (推荐) ---
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/groups/YouTube.list,YouTube
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/groups/Netflix.list,Netflix
+    # 或按单一活跃上游细分:
+    RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/SynlenceRule/YouTube/YouTube.list,Proxy
 
     # --- 美区 Apple ID 相关 ---
     RULE-SET,https://github.com/shaoj0013/Surge/raw/main/SurgeRule/rules/iRingo/News/News.list,Proxy
@@ -193,7 +197,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ## 说明
 
-- 规则内容全部来自上游各公开仓库: 原生 Surge 源只做排序 + 去重 + 剔除不认识的行类型 (当前 0 条), `v2fly` 按官方 `include:` / `@attr` 语义展开为 Surge `RULE-SET` (忽略 `regexp:`)
+- 规则内容全部来自上游各公开仓库: 原生 Surge 源只做排序 + 去重 + 行尾注释/误标通配符/非法字符类正则清洗 + 剔除不认识的行类型 (当前 0 条), `v2fly` 按官方 `include:` / `@attr` 语义展开为 Surge `RULE-SET` (忽略 `regexp:`)
 - 各上游的许可证跟随其仓库本身 (Sukka 是 AGPL-3.0, `List/ip/china_ip.conf` 是 CC BY-SA 2.0)
 - 上游新增 / 删除文件后, 下一次运行会自动同步 (目录树缓存过期后重新列)
 

@@ -31,6 +31,7 @@
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
     "Sukka/domainset/reject_phishing.conf",
+    "Sukka/non_ip/reject.conf",
     "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
@@ -53,7 +54,6 @@
    "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
    "sources": [
     "Sukka/non_ip/reject.conf",
-    "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
     "Repcz/Rules/Ads_DiDiChuXing.list"
@@ -93,20 +93,7 @@
    "mode": "non_ip",
    "subtract_domainset": "AntiTrack-DomainSet",
    "section": "反追踪 / HTTPDNS 拦截",
-   "sources": [
-    "GetSomeFries/HTTPDNS.Block.list",
-    "dler-io/HTTPDNS.list",
-    "v2fly/category-httpdns-cn.list",
-    "v2fly/category-telemetry.list",
-    "ACL4SSR/MIUIPrivacy.list",
-    "Repcz/Rules/Ads_EasyListPrivacy.list"
-   ],
-   "exclude": [
-    "metrics.icloud.com",
-    "b0.yahoo.co.jp",
-    "clb.yahoo.co.jp",
-    "dup.baidustatic.com"
-   ]
+   "sources_from": "AntiTrack-DomainSet"
   },
   {
    "name": "AI-Suite",
@@ -150,7 +137,22 @@
     "cloudflare.com",
     "google.com",
     "apple.com",
-    "github.com"
+    "github.com",
+    "DOMAIN,apis.google.com",
+    "DOMAIN,csp.withgoogle.com",
+    "DOMAIN,encrypted-tbn0.gstatic.com",
+    "DOMAIN,encrypted-tbn1.gstatic.com",
+    "DOMAIN,encrypted-tbn2.gstatic.com",
+    "DOMAIN,encrypted-tbn3.gstatic.com",
+    "DOMAIN,fonts.googleapis.com",
+    "DOMAIN,fonts.gstatic.com",
+    "DOMAIN,lh3.google.com",
+    "DOMAIN,maps.gstatic.com",
+    "DOMAIN,ogs.google.com",
+    "DOMAIN,play.google.com",
+    "DOMAIN,ssl.gstatic.com",
+    "DOMAIN,login.microsoftonline.com",
+    "DOMAIN,humb.apple.com"
    ]
   },
   {
@@ -202,7 +204,37 @@
     "alt5-mtalk.google.com",
     "alt6-mtalk.google.com",
     "alt7-mtalk.google.com",
-    "alt8-mtalk.google.com"
+    "alt8-mtalk.google.com",
+    "DOMAIN-KEYWORD,icloud.com",
+    "DOMAIN-KEYWORD,ls.apple.com",
+    "DOMAIN-KEYWORD,push.apple.com",
+    "DOMAIN-KEYWORD,api.smoot.apple.com",
+    "DOMAIN-KEYWORD,buy.itunes.apple.com",
+    "DOMAIN-KEYWORD,ess.apple.com",
+    "DOMAIN-KEYWORD,gsa.apple.com",
+    "DOMAIN-KEYWORD,humb.apple.com",
+    "DOMAIN-KEYWORD,ssl.apple.com",
+    "DOMAIN-KEYWORD,amp-api.podcasts.apple.com",
+    "DOMAIN-KEYWORD,api-adservices.apple.com",
+    "DOMAIN-KEYWORD,weather-adge.apple.com",
+    "DOMAIN-KEYWORD,weather-edge.apple.com",
+    "DOMAIN,init.ess.apple.com",
+    "DOMAIN,itunes.apple.com",
+    "DOMAIN,smp-device-content.apple.com",
+    "DOMAIN-SUFFIX,weather-analytics-events.apple.com",
+    "DOMAIN-SUFFIX,weather-data.apple.com",
+    "DOMAIN-SUFFIX,weather-map.apple.com",
+    "DOMAIN-SUFFIX,blog.google",
+    "DOMAIN-KEYWORD,wb_ad",
+    "DOMAIN-SUFFIX,acm.org",
+    "DOMAIN-SUFFIX,science.org",
+    "DOMAIN-SUFFIX,sciencemag.org",
+    "DOMAIN-SUFFIX,webofscience.com",
+    "DOMAIN-KEYWORD,deepdyve",
+    "DOMAIN-KEYWORD,els-cdn",
+    "DOMAIN-KEYWORD,elsevier",
+    "DOMAIN-KEYWORD,readcube",
+    "DOMAIN-KEYWORD,sciencedirect"
    ]
   },
   {
@@ -580,7 +612,36 @@
    ],
    "exclude": [
     "github.com",
-    "githubusercontent.com"
+    "githubusercontent.com",
+    "DOMAIN,copilot-proxy.githubusercontent.com",
+    "DOMAIN,copilot-telemetry-service.githubusercontent.com",
+    "DOMAIN,copilot-telemetry.githubusercontent.com",
+    "DOMAIN,github-api.arkoselabs.com",
+    "DOMAIN,github-cloud.s3.amazonaws.com",
+    "DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com",
+    "DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com",
+    "DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com",
+    "DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com",
+    "DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com",
+    "cafe.github.com",
+    "collector.github.com",
+    "ghcr.io",
+    "github.ai",
+    "github.blog",
+    "github.career",
+    "github.community",
+    "github.dev",
+    "github.io",
+    "githubapp.com",
+    "githubassets.com",
+    "githubcopilot.com",
+    "githubhackathon.com",
+    "githubnext.com",
+    "githubpreview.dev",
+    "githubstatus.com",
+    "githubsupport.com",
+    "githubuniverse.com",
+    "thegithubshop.com"
    ]
   },
   {
@@ -614,9 +675,9 @@
    ]
   },
   {
-   "name": "Speedtest",
+   "name": "Speedtest-DomainSet",
    "policy": "Speedtest",
-   "format": "ruleset",
+   "format": "domainset",
    "mode": "non_ip",
    "section": "应用与专项服务",
    "sources": [
@@ -626,6 +687,24 @@
     "v2fly/category-speedtest.list",
     "SynlenceRule/Speedtest/Speedtest.list"
    ]
+  },
+  {
+   "name": "Speedtest-Extra",
+   "policy": "Speedtest",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "subtract_domainset": "Speedtest-DomainSet",
+   "section": "应用与专项服务",
+   "sources_from": "Speedtest-DomainSet"
+  },
+  {
+   "name": "Speedtest",
+   "policy": "Speedtest",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "dmit_include": false,
+   "section": "应用与专项服务",
+   "sources_from": "Speedtest-DomainSet"
   },
   {
    "name": "Steam",
@@ -747,9 +826,9 @@
    ]
   },
   {
-   "name": "Domestic",
+   "name": "Domestic-DomainSet",
    "policy": "Domestic",
-   "format": "ruleset",
+   "format": "domainset",
    "mode": "non_ip",
    "section": "国内直连分流",
    "sources": [
@@ -779,9 +858,27 @@
    ]
   },
   {
-   "name": "Proxy-Global",
-   "policy": "Proxy",
+   "name": "Domestic-Extra",
+   "policy": "Domestic",
    "format": "ruleset",
+   "mode": "non_ip",
+   "subtract_domainset": "Domestic-DomainSet",
+   "section": "国内直连分流",
+   "sources_from": "Domestic-DomainSet"
+  },
+  {
+   "name": "Domestic",
+   "policy": "Domestic",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "dmit_include": false,
+   "section": "国内直连分流",
+   "sources_from": "Domestic-DomainSet"
+  },
+  {
+   "name": "Proxy-Global-DomainSet",
+   "policy": "Proxy",
+   "format": "domainset",
    "mode": "non_ip",
    "section": "海外代理兜底 (排在国内直连之后)",
    "sources": [
@@ -800,6 +897,24 @@
    ]
   },
   {
+   "name": "Proxy-Global-Extra",
+   "policy": "Proxy",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "subtract_domainset": "Proxy-Global-DomainSet",
+   "section": "海外代理兜底 (排在国内直连之后)",
+   "sources_from": "Proxy-Global-DomainSet"
+  },
+  {
+   "name": "Proxy-Global",
+   "policy": "Proxy",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "dmit_include": false,
+   "section": "海外代理兜底 (排在国内直连之后)",
+   "sources_from": "Proxy-Global-DomainSet"
+  },
+  {
    "name": "AdBlock-IP",
    "policy": "AdBlock",
    "format": "ruleset",
@@ -807,7 +922,10 @@
    "options": ["no-resolve"],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
-    "Sukka/ip/reject.conf"
+    "Sukka/ip/reject.conf",
+    "Sukka/non_ip/reject.conf",
+    "GetSomeFries/HTTPDNS.Block.list",
+    "dler-io/HTTPDNS.list"
    ]
   },
   {

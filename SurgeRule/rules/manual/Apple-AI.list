@@ -1,6 +1,6 @@
 # > Apple Intelligence & Siri 终极完整分流 (本地规则 + 扩展匹配)
 # ChatGPT 扩展 (chatgpt.com / openai.com / oaistatic.com / oaiusercontent.com)
-# 由紧随其后、同为 "AI Suite" 的 blackmatrix7/OpenAI.list 完整覆盖, 此处不再重复。
+# 由同为 "AI Suite" 的 SurgeRule/groups/AI-Suite.list 完整覆盖, 此处不再重复。
 
 # === 1. Apple Relay 服务 (包含截图新增节点) ===
 DOMAIN-SUFFIX,apple-relay.akamaized.net

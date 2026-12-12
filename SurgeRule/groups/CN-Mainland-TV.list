@@ -1,4 +1,4 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-12 19:14:00 UTC+8
 # NAME: CN-Mainland-TV
 # POLICY: CN Mainland TV
 # FORMAT: ruleset
@@ -365,7 +365,7 @@ PROCESS-NAME,com.tencent.qqlivei18n
 PROCESS-NAME,com.tencent.qqlivei18n.us
 PROCESS-NAME,tv.danmaku.bili
 PROCESS-NAME,tv.danmaku.bilibilihd
-URL-REGEX,^https?:\/\/int[\w-\.]+iqiyi\.com
+URL-REGEX,^https?:\/\/int[\w\-\.]+iqiyi\.com
 USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91
 USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90

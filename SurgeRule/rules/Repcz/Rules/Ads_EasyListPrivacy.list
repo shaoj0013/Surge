@@ -4810,7 +4810,6 @@ DOMAIN-SUFFIX,afclms.xd-design.co.kr
 DOMAIN-SUFFIX,afcv.champ-shop.com
 DOMAIN-SUFFIX,afdbwq.blivakker.no
 DOMAIN-SUFFIX,afeteforfood.com
-DOMAIN-SUFFIX,aff*.kolektiva.net
 DOMAIN-SUFFIX,aff.carefromtoday.com
 DOMAIN-SUFFIX,affa8.hikkoshi-master.com
 DOMAIN-SUFFIX,affectionknit.com
@@ -9188,7 +9187,6 @@ DOMAIN-SUFFIX,collection.cyberprocurement.com
 DOMAIN-SUFFIX,collection.mola.tv
 DOMAIN-SUFFIX,collection.saga.co.uk
 DOMAIN-SUFFIX,collections.equifax.com
-DOMAIN-SUFFIX,collector-*.luigisbox.com
 DOMAIN-SUFFIX,collector-1.ex.co
 DOMAIN-SUFFIX,collector-api.99designs.com
 DOMAIN-SUFFIX,collector-api.frspecifics.com
@@ -13647,8 +13645,6 @@ DOMAIN-SUFFIX,faqtjp.redley.com.br
 DOMAIN-SUFFIX,farahatco.actonservice.com
 DOMAIN-SUFFIX,farethief.com
 DOMAIN-SUFFIX,farmergoldfish.com
-DOMAIN-SUFFIX,faro-collector-*.grafana-ops.net
-DOMAIN-SUFFIX,faro-collector-prod-*.grafana.net
 DOMAIN-SUFFIX,farshake.com
 DOMAIN-SUFFIX,farsnails.com
 DOMAIN-SUFFIX,fashion.edm.globalsources.com
@@ -14458,7 +14454,6 @@ DOMAIN-SUFFIX,geolocation.outreach.com
 DOMAIN-SUFFIX,geonetric.actonservice.com
 DOMAIN-SUFFIX,geoservice.curse.com
 DOMAIN-SUFFIX,geotags.refinery89.com
-DOMAIN-SUFFIX,geotargetly-api-*.com
 DOMAIN-SUFFIX,gestiondocumentaire.ricoh.fr
 DOMAIN-SUFFIX,get-beta.kabbee.com
 DOMAIN-SUFFIX,get-dev.mastersapp.com
@@ -15815,7 +15810,6 @@ DOMAIN-SUFFIX,hmpfja.up-t.jp
 DOMAIN-SUFFIX,hmvbmf.vidaxl.es
 DOMAIN-SUFFIX,hmyjoj.5-fifth.com
 DOMAIN-SUFFIX,hmziwy.yearbookordercenter.com
-DOMAIN-SUFFIX,hn-ping*.hashnode.com
 DOMAIN-SUFFIX,hnibej.transat.com
 DOMAIN-SUFFIX,hnnuaa.willhaben.at
 DOMAIN-SUFFIX,hnpgjp.cyclemarket.jp
@@ -19837,7 +19831,6 @@ DOMAIN-SUFFIX,locowater.com
 DOMAIN-SUFFIX,lodicoandco.actonservice.com
 DOMAIN-SUFFIX,lodlww.carcon.co.jp
 DOMAIN-SUFFIX,lofo3l15c674.platform.replai.io
-DOMAIN-SUFFIX,log-*.previewnetworks.com
 DOMAIN-SUFFIX,log-185a61e7.bendigobank.com.au
 DOMAIN-SUFFIX,log-2ffe60ee.westpac.com.au
 DOMAIN-SUFFIX,log-ads.r7.com
@@ -22070,7 +22063,6 @@ DOMAIN-SUFFIX,mccylg.rutlandcycling.com
 DOMAIN-SUFFIX,mcdmetric.aaa.com
 DOMAIN-SUFFIX,mcdmetrics.aaa.com
 DOMAIN-SUFFIX,mcdmetrics2.aaa.com
-DOMAIN-SUFFIX,mcdp-*.outbrain.com
 DOMAIN-SUFFIX,mcfeely.net.mydays.de
 DOMAIN-SUFFIX,mchtna.fashionplus.co.kr
 DOMAIN-SUFFIX,mckbpe.united-arrows.co.jp
@@ -34418,7 +34410,6 @@ DOMAIN-SUFFIX,stat-ssl.teamroom.jp
 DOMAIN-SUFFIX,stat-ssl.tour-list.com
 DOMAIN-SUFFIX,stat-ssl.webcg.net
 DOMAIN-SUFFIX,stat-ssl.xn--pckua2a7gp15o89zb.com
-DOMAIN-SUFFIX,stat.*.v-56.com
 DOMAIN-SUFFIX,stat.24liveplus.com
 DOMAIN-SUFFIX,stat.5-tv.ru
 DOMAIN-SUFFIX,stat.absolutist.com
@@ -34562,8 +34553,6 @@ DOMAIN-SUFFIX,statistik.apartments-tirolerhaus.at
 DOMAIN-SUFFIX,statistik.simaja.de
 DOMAIN-SUFFIX,statm.the-adult-company.com
 DOMAIN-SUFFIX,statman.sesong.info
-DOMAIN-SUFFIX,stats*.credit-cooperatif.coop
-DOMAIN-SUFFIX,stats-*.p2pnow.ru
 DOMAIN-SUFFIX,stats-bq.stylight.net
 DOMAIN-SUFFIX,stats-dc1.frz.io
 DOMAIN-SUFFIX,stats-dev.brid.tv
@@ -35385,7 +35374,6 @@ DOMAIN-SUFFIX,stats.zimri.net
 DOMAIN-SUFFIX,stats.zoogletools.net
 DOMAIN-SUFFIX,stats.zotabox.com
 DOMAIN-SUFFIX,stats.zruvix.com
-DOMAIN-SUFFIX,stats2.*.fdnames.com
 DOMAIN-SUFFIX,stats2.architecturaldigest.com
 DOMAIN-SUFFIX,stats2.bonappetit.com
 DOMAIN-SUFFIX,stats2.cntraveler.com
@@ -43580,3 +43568,15 @@ DOMAIN-SUFFIX,zz.bdstatic.com
 DOMAIN-SUFFIX,zzaoea.costacrociere.it
 DOMAIN-SUFFIX,zzqyxd.smartpozyczka.pl
 DOMAIN-SUFFIX,zzsqqx.shopjapan.co.jp
+DOMAIN-WILDCARD,aff*.kolektiva.net
+DOMAIN-WILDCARD,collector-*.luigisbox.com
+DOMAIN-WILDCARD,faro-collector-*.grafana-ops.net
+DOMAIN-WILDCARD,faro-collector-prod-*.grafana.net
+DOMAIN-WILDCARD,geotargetly-api-*.com
+DOMAIN-WILDCARD,hn-ping*.hashnode.com
+DOMAIN-WILDCARD,log-*.previewnetworks.com
+DOMAIN-WILDCARD,mcdp-*.outbrain.com
+DOMAIN-WILDCARD,stat.*.v-56.com
+DOMAIN-WILDCARD,stats*.credit-cooperatif.coop
+DOMAIN-WILDCARD,stats-*.p2pnow.ru
+DOMAIN-WILDCARD,stats2.*.fdnames.com

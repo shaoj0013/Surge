@@ -41,9 +41,9 @@ amplifi.lan = server:system
 
 [URL Rewrite]
 "(^https?:\/\/app\.biliintl\.com\/(x\/)?(intl|dm|reply|history|v\d/msgfeed).+)(&s_locale=zh-Hans_[A-Z]{2})(.+)(&sim_code=\d+)(.+)" $1&s_locale=zh-Hans_PH$6&sim_code=51503$8 header
-"(^https?:\/\/passport\.biliintl\.com\/x\/intl\/passport-login\/.+)(&s_locale=zh-Hans_[A-Z]{2})(.+)(&sim_code=\d+)(.+)" $1&s_locale=zh-Hans_PH$35&sim_code=51503$5 header
+"(^https?:\/\/passport\.biliintl\.com\/x\/intl\/passport-login\/.+)(&s_locale=zh-Hans_[A-Z]{2})(.+)(&sim_code=\d+)(.+)" $1&s_locale=zh-Hans_PH$3&sim_code=51503$5 header
 "^http:\/\/(www.)?aicoin\.cn\/$" https://www.aicoin.com/ 302
-"^http?:\/\/(www.)?jd\.com\/" https://www.jd.com/ 302
+"^http:\/\/(www.)?jd\.com\/" https://www.jd.com/ 302
 "^https?:\/\/(ditu|maps).google\.cn" https://maps.google.com 302
 "^https?:\/\/(www.)?(betterzipcn|betterzip)\.(com|net)\/" https://macitbetter.com/ 302
 "^https?:\/\/(www.)?(g|google)\.cn" https://www.google.com 302
@@ -347,7 +347,7 @@ amplifi.lan = server:system
 
 # > 淘票票
 ^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.film\.mtopadvertiseapi\.queryadvertise\/ - reject
-^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.film\.mtopadvertiseapi\.queryloadingbanner\/ url reject
+^https?:\/\/acs\.m\.taobao\.com\/gw\/mtop\.film\.mtopadvertiseapi\.queryloadingbanner\/ - reject
 
 # > 豆瓣
 ^https?:\/\/(\d{1,3}.){1,3}\d{1,3}\/view\/dale-online\/dale_ad\/ - reject
@@ -415,7 +415,7 @@ amplifi.lan = server:system
 ^https?:\/\/.+0013.+\/upload\/activity\/app_flash_screen_ - reject
 
 # > 天山直播
-http?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
+^https?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
 
 # > 肯德基
 ^https?:\/\/res.kfc.com.cn\/advertisement\/ - reject
@@ -517,7 +517,7 @@ http?:\/\/www.tsytv.com.cn\/api\/app\/ios\/ads - reject
 ^https?:\/\/resource.cmbchina.com\/fsp\/File\/ClientFacePublic\/.+.gif - reject
 
 # > ElongClient
-http?:\/\/123.59.30.10\/adv\/advInfos - reject
+^https?:\/\/123.59.30.10\/adv\/advInfos - reject
 
 # > AiRav
 ^https?:\/\/bbs.airav.cc\/data\/.+.jpg - reject

@@ -1,0 +1,72 @@
+# UPDATED: 2026-12-12 19:14:01 UTC+8
+# NAME: Domestic-Extra
+# POLICY: Domestic
+# FORMAT: ruleset
+# MODE: non_ip
+# COUNT: 64
+# SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list
+
+DOMAIN-KEYWORD,-tiktokcdn-com
+DOMAIN-KEYWORD,.tmall.com
+DOMAIN-KEYWORD,alicdn
+DOMAIN-KEYWORD,aliyun
+DOMAIN-KEYWORD,microsoft
+DOMAIN-KEYWORD,officecdn
+DOMAIN-WILDCARD,qhimgs?.com
+DOMAIN-WILDCARD,windows-*.net
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe
+PROCESS-NAME,com.bilibili.app.in
+PROCESS-NAME,com.jjwxc.reader
+PROCESS-NAME,com.qiyi.video
+PROCESS-NAME,com.taobao.taobao
+PROCESS-NAME,com.xiaomi.mibrain.speech
+PROCESS-NAME,com.zhiliaoapp.musically
+PROCESS-NAME,tv.danmaku.bili
+PROCESS-NAME,小米云服务.exe
+URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)
+URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$)
+USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*
+USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*
+USER-AGENT,%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1*
+USER-AGENT,%E4%BC%98%E9%85%B7*
+USER-AGENT,%E5%8D%B3%E5%88%BB*
+USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
+USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*
+USER-AGENT,*Vainglory*
+USER-AGENT,AdBlock*
+USER-AGENT,Best%20Trace*
+USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
+USER-AGENT,MegaWerewolf*
+USER-AGENT,MicroMessenger%20Client
+USER-AGENT,MicroMessenger*
+USER-AGENT,MicroMessengerClient*
+USER-AGENT,Microsoft*
+USER-AGENT,Moke*
+USER-AGENT,NeteaseMusic*
+USER-AGENT,PPStream*
+USER-AGENT,QIYI*
+USER-AGENT,QQ%E9%9F%B3%E4%B9%90
+USER-AGENT,QQ*
+USER-AGENT,QYPlayer*
+USER-AGENT,RemotePlay*
+USER-AGENT,TIM*
+USER-AGENT,TeamViewer*
+USER-AGENT,TencentMidasConnect*
+USER-AGENT,TeslaMap
+USER-AGENT,TikTok*
+USER-AGENT,WeChat*
+USER-AGENT,WebTorrent*
+USER-AGENT,YYeTs*
+USER-AGENT,arrowio*
+USER-AGENT,balls*
+USER-AGENT,cmb*
+USER-AGENT,cmblife*
+USER-AGENT,eusoft_ting_en_iphone
+USER-AGENT,hearthstone*
+USER-AGENT,hide*
+USER-AGENT,iQiYi*
+USER-AGENT,live4iphone*
+USER-AGENT,qqlive4iphone*
+USER-AGENT,ting_en

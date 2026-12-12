@@ -37,6 +37,35 @@ _INNER_IP_RE = re.compile(r"\((IP-ASN|IP-CIDR|IP-CIDR6),([^(),]+)")
 _HAS_IP_TOKEN_RE = re.compile(r"\b(?:IP-CIDR6?|IP-ASN|GEOIP)\b", re.IGNORECASE)
 
 
+def _sanitize_url_regex(pattern):
+    """校验 URL-REGEX 正则, 自动转义字符类中紧邻 shorthand 的连字符; 无效返回 None。"""
+    try:
+        re.compile(pattern)
+        return pattern
+    except re.error:
+        fixed = re.sub(r"(\\[wdsWDS])-(?=[^\]]*\])", r"\1\-", pattern)
+        try:
+            re.compile(fixed)
+            return fixed
+        except re.error:
+            return None
+
+
+def _wildcard_covered_by_suffix(pattern, suffix_set):
+    """若 DOMAIN-WILDCARD 最后一个通配标签之后的字面父域已在 suffix_set 中, 返回 True。"""
+    if not suffix_set:
+        return False
+    labels = pattern.lower().split(".")
+    last_wild = -1
+    for i, lbl in enumerate(labels):
+        if "*" in lbl or "?" in lbl:
+            last_wild = i
+    tail = labels[last_wild + 1:]
+    if not tail:
+        return False
+    return any(".".join(tail[i:]) in suffix_set for i in range(len(tail)))
+
+
 def load_source_entries(path, fmt):
     """读取单个规则文件, 返回归一化后的 [(TYPE, value)] 列表。"""
     entries = []
@@ -62,6 +91,8 @@ def load_source_entries(path, fmt):
         kind, value = line.split(",", 1)
         kind = kind.strip().upper()
         value = value.strip()
+        if kind not in ("URL-REGEX", "USER-AGENT", "AND", "OR", "NOT"):
+            value = value.split("//", 1)[0].split("#", 1)[0].strip().rstrip(",").strip()
         if not kind or not value or kind == "GEOIP":
             continue
         if kind == "OR" and _PURE_IP_OR_RE.match(value):
@@ -72,8 +103,17 @@ def load_source_entries(path, fmt):
             continue
         if kind in DOMAIN_TYPES:
             value = value.split(",", 1)[0].strip().lower()
+            if kind in ("DOMAIN", "DOMAIN-SUFFIX") and ("*" in value or "?" in value):
+                kind = "DOMAIN-WILDCARD"
         elif kind in IP_TYPES:
             value = value.split(",", 1)[0].strip()
+        elif kind == "URL-REGEX":
+            sanitized = _sanitize_url_regex(value)
+            if sanitized is None:
+                print(f"警告: 跳过无效 URL-REGEX ({path.name}): {value[:80]}",
+                      file=sys.stderr)
+                continue
+            value = sanitized
         entries.append((kind, value))
     return entries
 
@@ -103,15 +143,19 @@ def collapse_ip_rules(entries):
         if kind == "IP-CIDR":
             try:
                 v4_nets.append(ipaddress.IPv4Network(val, strict=False))
-                continue
             except ValueError:
-                pass
+                print(f"警告: 跳过无效 IP-CIDR: {val}", file=sys.stderr)
+            continue
         elif kind == "IP-CIDR6":
             try:
                 v6_nets.append(ipaddress.IPv6Network(val, strict=False))
-                continue
             except ValueError:
-                pass
+                print(f"警告: 跳过无效 IP-CIDR6: {val}", file=sys.stderr)
+            continue
+        elif kind == "IP-ASN":
+            if not val.isdigit():
+                print(f"警告: 跳过无效 IP-ASN: {val}", file=sys.stderr)
+                continue
         body_set.add(f"{kind},{val},no-resolve")
 
     for net in ipaddress.collapse_addresses(v4_nets):
@@ -175,6 +219,8 @@ def build_dmit_conf(specs, manifest_by_name):
     ]
     current_section = None
     for spec in specs:
+        if not spec.get("dmit_include", True):
+            continue
         info = manifest_by_name[spec["name"]]
         if info["entry_count"] == 0:
             continue
@@ -203,6 +249,99 @@ def build_dmit_conf(specs, manifest_by_name):
     return "\n".join(lines).encode("utf-8")
 
 
+def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
+    """构建后全量语法与引用一致性校验, 防止脏规则进入 groups/ 或 DMIT-Rules.conf。"""
+    errors = []
+    for entry in manifest["groups"]:
+        fname = entry["file"]
+        path = groups_dir / fname
+        if not path.is_file():
+            errors.append(f"{fname}: 文件不存在")
+            continue
+        fmt = entry["format"]
+        lines = [
+            l.strip() for l in path.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.strip().startswith("#")
+        ]
+        if len(lines) != entry["entry_count"]:
+            errors.append(
+                f"{fname}: 条数不一致 (manifest={entry['entry_count']}, actual={len(lines)})"
+            )
+        for l in lines:
+            if fmt == "domainset":
+                if (
+                    l == "."
+                    or l.endswith(".")
+                    or ".." in l
+                    or any(ch in l for ch in ("*", "?", ",", " ", "/"))
+                ):
+                    errors.append(f"{fname}: 无效 DOMAIN-SET 行: {l}")
+                continue
+            if "," not in l:
+                errors.append(f"{fname}: 缺少逗号分隔符: {l}")
+                continue
+            k, rest = l.split(",", 1)
+            if k in ("DOMAIN", "DOMAIN-SUFFIX"):
+                if (
+                    not rest
+                    or rest.startswith(".")
+                    or rest.endswith(".")
+                    or ".." in rest
+                    or any(ch in rest for ch in ("*", "?", " ", "/", ","))
+                ):
+                    errors.append(f"{fname}: 无效域名规则: {l}")
+            elif k == "IP-ASN":
+                parts = rest.split(",")
+                if len(parts) != 2 or not parts[0].isdigit() or parts[1] != "no-resolve":
+                    errors.append(f"{fname}: 无效 IP-ASN 规则: {l}")
+            elif k in ("IP-CIDR", "IP-CIDR6"):
+                parts = rest.split(",")
+                if len(parts) != 2 or parts[1] != "no-resolve":
+                    errors.append(f"{fname}: 无效 CIDR 选项: {l}")
+                    continue
+                try:
+                    if k == "IP-CIDR":
+                        ipaddress.IPv4Network(parts[0], strict=True)
+                    else:
+                        ipaddress.IPv6Network(parts[0], strict=True)
+                except ValueError:
+                    errors.append(f"{fname}: 无效 CIDR 网段: {l}")
+            elif k == "URL-REGEX":
+                try:
+                    re.compile(rest)
+                except re.error as exc:
+                    errors.append(f"{fname}: 无效 URL-REGEX ({exc}): {l}")
+
+    by_file = {e["file"]: e for e in manifest["groups"]}
+    prefix = f"{RAW_BASE}/"
+    for raw in dmit_conf_bytes.decode("utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or prefix not in line:
+            continue
+        parts = line.split(",")
+        if len(parts) < 3 or not parts[1].startswith(prefix):
+            errors.append(f"DMIT-Rules.conf: 异常引用行: {line}")
+            continue
+        directive = parts[0].strip()
+        fname = urllib.parse.unquote(parts[1][len(prefix):])
+        info = by_file.get(fname)
+        if not info or info["entry_count"] == 0 or not (groups_dir / fname).is_file():
+            errors.append(f"DMIT-Rules.conf: 引用不存在或为空文件: {fname}")
+            continue
+        expected_dir = "DOMAIN-SET" if info["format"] == "domainset" else "RULE-SET"
+        if directive != expected_dir:
+            errors.append(
+                f"DMIT-Rules.conf: 指令不匹配 {fname} (期望 {expected_dir}, 实际 {directive})"
+            )
+
+    if errors:
+        print(f"错误: groups 输出校验失败 ({len(errors)} 项):", file=sys.stderr)
+        for err in errors[:20]:
+            print(f"  {err}", file=sys.stderr)
+        return False
+    return True
+
+
 def build(base_dir):
     groups_path = base_dir / "groups.json"
     catalog_path = base_dir / "catalog.json"
@@ -210,6 +349,22 @@ def build(base_dir):
     groups_dir = base_dir / "groups"
 
     specs = json.loads(groups_path.read_text(encoding="utf-8")).get("groups", [])
+    specs_by_name = {}
+    for spec in specs:
+        ref_name = spec.get("sources_from")
+        if ref_name:
+            ref_spec = specs_by_name.get(ref_name)
+            if ref_spec is None:
+                print(
+                    f"错误: 分组 {spec['name']} 的 sources_from 引用不存在或尚未定义: {ref_name}",
+                    file=sys.stderr,
+                )
+                return 1
+            spec["sources"] = list(ref_spec["sources"])
+            if "exclude" not in spec and "exclude" in ref_spec:
+                spec["exclude"] = list(ref_spec["exclude"])
+        specs_by_name[spec["name"]] = spec
+
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     fmt_by_rel = {r["path"]: r["format"] for r in catalog.get("rules", [])}
 
@@ -284,6 +439,14 @@ def build(base_dir):
             exact_set = set()
             suffix_set = set()
             for kind, val in filtered:
+                if (
+                    not val
+                    or val.startswith(".")
+                    or val.endswith(".")
+                    or ".." in val
+                    or any(ch in val for ch in ("*", "?", " ", "/", ","))
+                ):
+                    continue
                 if kind == "DOMAIN":
                     exact_set.add(val)
                 elif kind == "DOMAIN-SUFFIX":
@@ -309,7 +472,14 @@ def build(base_dir):
                 else:
                     other_set.add((kind, val))
             exact_set, suffix_set = prune_redundant_domains(exact_set, suffix_set)
-            body_set = {f"{k},{v}" for k, v in other_set}
+            body_set = set()
+            for k, v in other_set:
+                if k == "DOMAIN-WILDCARD":
+                    if _wildcard_covered_by_suffix(v, suffix_set) or (
+                        sub_name and _wildcard_covered_by_suffix(v, ds_suffix)
+                    ):
+                        continue
+                body_set.add(f"{k},{v}")
             for val in exact_set:
                 if not (sub_name and covered_by_domainset("DOMAIN", val, ds_exact, ds_suffix)):
                     body_set.add(f"DOMAIN,{val}")
@@ -357,6 +527,8 @@ def build(base_dir):
             "updated_at": updated_at,
             "sources": sources,
         }
+        if not spec.get("dmit_include", True):
+            entry["compat"] = True
         manifest_entries.append(entry)
         manifest_by_name[name] = entry
 
@@ -366,9 +538,12 @@ def build(base_dir):
             path.unlink()
             removed.append(path.name)
 
+    dmit_entries = [e for e in manifest_entries if not e.get("compat")]
     manifest = {
         "group_count": len(manifest_entries),
         "total_entry_count": sum(e["entry_count"] for e in manifest_entries),
+        "dmit_group_count": len(dmit_entries),
+        "dmit_entry_count": sum(e["entry_count"] for e in dmit_entries),
         "groups": manifest_entries,
     }
     manifest_bytes = json.dumps(
@@ -380,9 +555,13 @@ def build(base_dir):
     if write_if_changed(groups_dir / "DMIT-Rules.conf", conf_bytes):
         written_count += 1
 
+    if not validate_outputs(groups_dir, manifest, conf_bytes):
+        return 1
+
     print(
-        f"groups: {manifest['group_count']} 个汇总文件, "
-        f"{manifest['total_entry_count']} 条规则 "
+        f"groups: {manifest['group_count']} 个汇总文件 "
+        f"(DMIT 活跃 {manifest['dmit_group_count']} 个 / {manifest['dmit_entry_count']} 条, "
+        f"含兼容共 {manifest['total_entry_count']} 条) "
         f"(新增/更新 {written_count} 个, 清理 {len(removed)} 个)",
         flush=True,
     )

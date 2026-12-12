@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-12 19:14:00 UTC+8
 # NAME: Direct
 # POLICY: DIRECT
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 354
+# COUNT: 324
 # SOURCES: Sukka/non_ip/direct.conf, Sukka/non_ip/apple_cn.conf, Repcz/Rules/DownloadCDN_CN.list, SynlenceRule/Direct/Direct.list, SynlenceRule/Publicdirectcdn/Publicdirectcdn.list
 
 DOMAIN,127.skk.moe
@@ -46,10 +46,8 @@ DOMAIN,img.bfzypic.com
 DOMAIN,img.ffzypic.com
 DOMAIN,img.kuaikanzy.net
 DOMAIN,img.liangzipic.com
-DOMAIN,init.ess.apple.com
 DOMAIN,injections.adguard.org
 DOMAIN,instant.arubanetworks.com
-DOMAIN,itunes.apple.com
 DOMAIN,lain.bgm.tv
 DOMAIN,livew.l.qq.com
 DOMAIN,local.adguard.org
@@ -72,7 +70,6 @@ DOMAIN,rewards.hypixel.net
 DOMAIN,router.asus.com
 DOMAIN,sdk.alibaba.com.ailbaba.me
 DOMAIN,setmeup.arubanetworks.com
-DOMAIN,smp-device-content.apple.com
 DOMAIN,st.dl.bscstorage.net
 DOMAIN,st.dl.eccdnx.com
 DOMAIN,static.jssp.tv
@@ -92,31 +89,15 @@ DOMAIN,vi.l.qq.com
 DOMAIN,vip.ffzyread.com
 DOMAIN,vip.imgffzy.com
 DOMAIN,xz.pphimalayanrt.com
-DOMAIN-KEYWORD,amp-api.podcasts.apple.com
 DOMAIN-KEYWORD,anti-ad.net
-DOMAIN-KEYWORD,api-adservices.apple.com
 DOMAIN-KEYWORD,api.smoot.apple.cn
-DOMAIN-KEYWORD,api.smoot.apple.com
 DOMAIN-KEYWORD,aw-s.tripcdn.com
 DOMAIN-KEYWORD,ax1x.com
 DOMAIN-KEYWORD,bfzycdn.com
-DOMAIN-KEYWORD,buy.itunes.apple.com
 DOMAIN-KEYWORD,cnki.net
 DOMAIN-KEYWORD,ctc.qzs.qzone.qq.com
-DOMAIN-KEYWORD,deepdyve
-DOMAIN-KEYWORD,els-cdn
-DOMAIN-KEYWORD,elsevier
-DOMAIN-KEYWORD,ess.apple.com
-DOMAIN-KEYWORD,gsa.apple.com
-DOMAIN-KEYWORD,humb.apple.com
-DOMAIN-KEYWORD,icloud.com
-DOMAIN-KEYWORD,ls.apple.com
 DOMAIN-KEYWORD,o.lencr.org
 DOMAIN-KEYWORD,pkulaw
-DOMAIN-KEYWORD,push.apple.com
-DOMAIN-KEYWORD,readcube
-DOMAIN-KEYWORD,sciencedirect
-DOMAIN-KEYWORD,ssl.apple.com
 DOMAIN-KEYWORD,trip.com
 DOMAIN-KEYWORD,ttcdn-tos.kkimg.cc
 DOMAIN-KEYWORD,vip.ffzy-online
@@ -124,9 +105,6 @@ DOMAIN-KEYWORD,vip.ffzy-play
 DOMAIN-KEYWORD,vip.kuaikan-cdn
 DOMAIN-KEYWORD,vip.lz-cdn
 DOMAIN-KEYWORD,wanfangdata
-DOMAIN-KEYWORD,wb_ad
-DOMAIN-KEYWORD,weather-adge.apple.com
-DOMAIN-KEYWORD,weather-edge.apple.com
 DOMAIN-KEYWORD,westlawchina
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,16.172.in-addr.arpa
@@ -149,7 +127,6 @@ DOMAIN-SUFFIX,30.172.in-addr.arpa
 DOMAIN-SUFFIX,31.172.in-addr.arpa
 DOMAIN-SUFFIX,52pt.site
 DOMAIN-SUFFIX,acg.rip
-DOMAIN-SUFFIX,acm.org
 DOMAIN-SUFFIX,aidoru-online.me
 DOMAIN-SUFFIX,alpharatio.cc
 DOMAIN-SUFFIX,animebytes.tv
@@ -165,7 +142,6 @@ DOMAIN-SUFFIX,beitai.pt
 DOMAIN-SUFFIX,beyond-hd.me
 DOMAIN-SUFFIX,bibliotik.me
 DOMAIN-SUFFIX,blackwell-synergy.com
-DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,blutopia.xyz
 DOMAIN-SUFFIX,bogon
 DOMAIN-SUFFIX,bootcss.com
@@ -288,8 +264,6 @@ DOMAIN-SUFFIX,researchgate.net
 DOMAIN-SUFFIX,router
 DOMAIN-SUFFIX,routerlogin.com
 DOMAIN-SUFFIX,routerlogin.net
-DOMAIN-SUFFIX,science.org
-DOMAIN-SUFFIX,sciencemag.org
 DOMAIN-SUFFIX,scopus.com
 DOMAIN-SUFFIX,sdbits.org
 DOMAIN-SUFFIX,securelogin.com.cn
@@ -314,10 +288,6 @@ DOMAIN-SUFFIX,u2.dmhy.org
 DOMAIN-SUFFIX,uhdbits.org
 DOMAIN-SUFFIX,ui.direct
 DOMAIN-SUFFIX,upaiyun.com
-DOMAIN-SUFFIX,weather-analytics-events.apple.com
-DOMAIN-SUFFIX,weather-data.apple.com
-DOMAIN-SUFFIX,weather-map.apple.com
-DOMAIN-SUFFIX,webofscience.com
 DOMAIN-SUFFIX,wiley.com
 DOMAIN-SUFFIX,xunlei.com
 PROCESS-NAME,BaiduNetdisk_mac

@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-12 19:14:00 UTC+8
 # NAME: Apple-Services
 # POLICY: Apple Services
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1639
+# COUNT: 1636
 # SOURCES: iRingo/Siri/LookUp.Wikipedia.list, Sukka/non_ip/apple_services.conf, Sukka/domainset/apple_cdn.conf, Loyalsoldier/ruleset/apple.txt, Loyalsoldier/ruleset/icloud.txt, Repcz/Rules/Apple.list, dler-io/Apple.list, LM-Firefly/Apple.list, v2fly/apple.list, v2fly/icloud.list, SynlenceRule/Apple/Apple.list, SynlenceRule/iCloud/iCloud.list, SynlenceRule/AppleDev/AppleDev.list, SynlenceRule/AppleProxy/AppleProxy.list
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
@@ -1584,13 +1584,10 @@ DOMAIN-SUFFIX,苹果商店.cn
 DOMAIN-SUFFIX,苹果店.商标
 DOMAIN-SUFFIX,苹果手机.网店
 DOMAIN-SUFFIX,苹果电脑.网店
-DOMAIN-WILDCARD,*-content.icloud.com.cn
 DOMAIN-WILDCARD,apple.*
 DOMAIN-WILDCARD,apple.com.*
 DOMAIN-WILDCARD,appleworldwidedeveloper.*.net
 DOMAIN-WILDCARD,imac.*
-DOMAIN-WILDCARD,init*.push-apple.com.akadns.net
-DOMAIN-WILDCARD,init*.push.apple.com
 DOMAIN-WILDCARD,ipad.*
 DOMAIN-WILDCARD,ipadair.*
 DOMAIN-WILDCARD,ipadmini.*
