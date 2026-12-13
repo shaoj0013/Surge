@@ -9,6 +9,8 @@ DOMAIN,contentdelivery.itunes.apple.com
 DOMAIN,csgo.wmsj.cn
 DOMAIN,dl.steam.clngaa.com
 DOMAIN,dl.steam.ksyna.com
+DOMAIN,doh.dler.io
+DOMAIN,dot.dler.io
 DOMAIN,dota2.wmsj.cn
 DOMAIN,gs-loc-cn.apple.com
 DOMAIN,gstore.val.manlaxy.com
@@ -99,6 +101,8 @@ DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,xunlei.com
 DOMAIN-SUFFIX,zabank.com
 IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,131.143.181.54/32,no-resolve
+IP-CIDR6,2605:52c0:2:46f9:be24:11ff:fef1:d2f9/128,no-resolve
 PROCESS-NAME,Folx
 PROCESS-NAME,NetTransport
 PROCESS-NAME,Thunder

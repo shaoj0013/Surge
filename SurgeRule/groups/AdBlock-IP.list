@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 19:14:03 UTC+8
+# UPDATED: 2026-12-14 01:15:46 UTC+8
 # NAME: AdBlock-IP
 # POLICY: AdBlock
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 833
+# COUNT: 832
 # SOURCES: Sukka/ip/reject.conf, Sukka/non_ip/reject.conf, GetSomeFries/HTTPDNS.Block.list, dler-io/HTTPDNS.list
 
 IP-ASN,1012,no-resolve
@@ -282,7 +282,6 @@ IP-CIDR,172.255.6.107/32,no-resolve
 IP-CIDR,172.255.6.147/32,no-resolve
 IP-CIDR,172.255.6.219/32,no-resolve
 IP-CIDR,172.255.6.225/32,no-resolve
-IP-CIDR,172.255.6.254/32,no-resolve
 IP-CIDR,172.88.199.9/32,no-resolve
 IP-CIDR,173.208.96.42/31,no-resolve
 IP-CIDR,173.208.96.44/31,no-resolve

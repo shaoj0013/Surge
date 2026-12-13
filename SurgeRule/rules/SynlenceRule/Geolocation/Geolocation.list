@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24097
+# DOMAIN-SUFFIX: 24098
 # URL-REGEX: 158
-# TOTAL: 24394
+# TOTAL: 24395
 # SOURCES: dlc
 
 DOMAIN,1password.drift.click
@@ -17894,6 +17894,7 @@ DOMAIN-SUFFIX,qwant.fr
 DOMAIN-SUFFIX,qwant.it
 DOMAIN-SUFFIX,qwapi.com
 DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qysg.cc
 DOMAIN-SUFFIX,qysg7.buzz
