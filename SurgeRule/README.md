@@ -146,7 +146,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 | 文件 | 规则数 | 内容 |
 | --- | --- | --- |
-| `jp-media.list` | 36 | 日本节点 |
+| `jp-media.list` | 38 | 日本节点 |
 | `Apple-Push.list` | 8 | Apple 全球推送与基础服务 |
 | `Apple-AI.list` | 15 | Apple Intelligence & Siri 分流 |
 | `rex-media.list` | 7 | rex |

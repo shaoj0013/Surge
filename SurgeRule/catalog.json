@@ -1,6 +1,6 @@
 {
  "rule_count": 4972,
- "total_entry_count": 2445699,
+ "total_entry_count": 2445701,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -65,7 +65,7 @@
   {
    "name": "手工维护",
    "file_count": 5,
-   "entry_count": 106
+   "entry_count": 108
   }
  ],
  "rules": [
@@ -12946,12 +12946,12 @@
    "path": "rules/manual/jp-media.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 36,
-   "size": 1199,
+   "entry_count": 38,
+   "size": 1247,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN-SUFFIX": 33,
+    "DOMAIN-SUFFIX": 35,
     "DOMAIN": 1,
     "DOMAIN-KEYWORD": 2
    }

@@ -1,10 +1,10 @@
-# UPDATED: 2026-11-15 06:16:28 UTC+8
+# UPDATED: 2026-12-14 15:46:12 UTC+8
 # NAME: 日本节点
 # GROUP: jp-media
 # SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
 # MERGED: 手工维护 (无上游来源)
-# EXTRA: 36 条手工补充
-# RULES: 36
+# EXTRA: 38 条手工补充
+# RULES: 38
 DOMAIN-SUFFIX,dmm.co.jp
 DOMAIN-SUFFIX,mgstage.com
 DOMAIN-SUFFIX,javtrailers.com
@@ -38,6 +38,8 @@ DOMAIN-SUFFIX,alonestreaming.com
 DOMAIN-SUFFIX,huangguoai.com
 DOMAIN-SUFFIX,pic.drleao.cn
 DOMAIN-SUFFIX,rlhjeyuvw.cc
+DOMAIN-SUFFIX,tjyyjk.cn
+DOMAIN-SUFFIX,hfdqcn.cn
 DOMAIN,rex.openharbor.dpdns.org
 DOMAIN-KEYWORD,javday
 DOMAIN-KEYWORD,surrit
