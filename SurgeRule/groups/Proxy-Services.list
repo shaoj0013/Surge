@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-15 01:15:48 UTC+8
 # NAME: Proxy-Services
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1581
+# COUNT: 1582
 # SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
@@ -699,6 +699,7 @@ DOMAIN-SUFFIX,fundraisingwithfacebook.com
 DOMAIN-SUFFIX,funnyfacebook.org
 DOMAIN-SUFFIX,futureofbusinesssurvey.org
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.dev
 DOMAIN-SUFFIX,g.page
