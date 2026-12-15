@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # DOMAIN: 100
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29116
+# DOMAIN-SUFFIX: 29119
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29346
+# TOTAL: 29349
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,1password.drift.click
@@ -1557,6 +1557,7 @@ DOMAIN-SUFFIX,alexanderstreet.com
 DOMAIN-SUFFIX,alexlur.org
 DOMAIN-SUFFIX,alfa.me
 DOMAIN-SUFFIX,alfabank.ru
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,alfadirect.ru
 DOMAIN-SUFFIX,alfera.com.hk
@@ -24060,6 +24061,7 @@ DOMAIN-SUFFIX,t-msedge.net
 DOMAIN-SUFFIX,t-ofp.ru
 DOMAIN-SUFFIX,t-pulse.ru
 DOMAIN-SUFFIX,t-splines.com
+DOMAIN-SUFFIX,t-static-wv.ru
 DOMAIN-SUFFIX,t-static.ru
 DOMAIN-SUFFIX,t-stekovka.ru
 DOMAIN-SUFFIX,t-tech.dev
@@ -24203,6 +24205,7 @@ DOMAIN-SUFFIX,taylorandfrancis.com
 DOMAIN-SUFFIX,taylorfrancis.com
 DOMAIN-SUFFIX,tb-esim.ru
 DOMAIN-SUFFIX,tb.pro
+DOMAIN-SUFFIX,tb.ru
 DOMAIN-SUFFIX,tbank-online.com
 DOMAIN-SUFFIX,tbank.ru
 DOMAIN-SUFFIX,tbcollege.org

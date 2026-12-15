@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # DOMAIN: 22
-# DOMAIN-SUFFIX: 35
-# TOTAL: 57
+# DOMAIN-SUFFIX: 36
+# TOTAL: 58
 # SOURCES: dlc
 
 DOMAIN,ai.google.dev
@@ -45,6 +45,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,geller-pa.googleapis.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com

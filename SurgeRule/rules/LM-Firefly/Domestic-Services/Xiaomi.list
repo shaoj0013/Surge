@@ -45,6 +45,7 @@ DOMAIN-SUFFIX,mi-cache.com
 DOMAIN-SUFFIX,mi-cdn.com
 DOMAIN-SUFFIX,mi-customer.com
 DOMAIN-SUFFIX,mi-dun.com
+DOMAIN-SUFFIX,mi-fds.com
 DOMAIN-SUFFIX,mi-idc.com
 DOMAIN-SUFFIX,mi-img.com
 DOMAIN-SUFFIX,mi-img1.com
@@ -59,6 +60,7 @@ DOMAIN-SUFFIX,mi.com.cn
 DOMAIN-SUFFIX,mi.中国
 DOMAIN-SUFFIX,mi0.cc
 DOMAIN-SUFFIX,mi1.cc
+DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,miav-cse.avlyun.com
 DOMAIN-SUFFIX,micoce.com.cn
 DOMAIN-SUFFIX,micode.cn
@@ -150,6 +152,7 @@ DOMAIN-SUFFIX,xlaomi.net
 DOMAIN-SUFFIX,youpin.cn
 DOMAIN-SUFFIX,youpin.com.cn
 DOMAIN-SUFFIX,zhutidasai.com
+DOMAIN-SUFFIX,zmifi.com
 DOMAIN-SUFFIX,小米科技有限责任公司.中国
 IP-CIDR,110.43.63.242/32,no-resolve
 IP-CIDR,111.205.195.120/32,no-resolve

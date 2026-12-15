@@ -12,6 +12,10 @@ DOMAIN-SUFFIX,ctrip.my
 DOMAIN-SUFFIX,ctrip.sg
 DOMAIN-SUFFIX,ctripbiz.com
 DOMAIN-SUFFIX,ctripbuy.hk
+DOMAIN-SUFFIX,ctripgslb.cn
+DOMAIN-SUFFIX,ctripgslb.com
+DOMAIN-SUFFIX,ctripgslb.com.cn
+DOMAIN-SUFFIX,ctripgslb.net
 DOMAIN-SUFFIX,ctripteam.com
 DOMAIN-SUFFIX,doticloud.com
 DOMAIN-SUFFIX,easytrip.com
@@ -19,6 +23,9 @@ DOMAIN-SUFFIX,hhtravel.com
 DOMAIN-SUFFIX,hhtravel.com.tw
 DOMAIN-SUFFIX,izuchebao.com
 DOMAIN-SUFFIX,lvtds.com
+DOMAIN-SUFFIX,opsai.cn
+DOMAIN-SUFFIX,qunaer.com
+DOMAIN-SUFFIX,qunarcdn.com
 DOMAIN-SUFFIX,shuntu.cn
 DOMAIN-SUFFIX,skysea.com
 DOMAIN-SUFFIX,suanya.cn
@@ -27,5 +34,6 @@ DOMAIN-SUFFIX,tieyou.com
 DOMAIN-SUFFIX,toptown.cn
 DOMAIN-SUFFIX,toursbms.com
 DOMAIN-SUFFIX,trip.com
+DOMAIN-SUFFIX,tripcdn.cn
 DOMAIN-SUFFIX,tripcdn.com
 DOMAIN-SUFFIX,vipdlt.com

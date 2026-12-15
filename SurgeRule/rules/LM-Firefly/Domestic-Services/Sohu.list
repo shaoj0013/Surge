@@ -1,11 +1,14 @@
 ## > 搜狐
 
+DOMAIN-SUFFIX,17173cdn.com
 DOMAIN-SUFFIX,acoloo.com
 DOMAIN-SUFFIX,baokang.com
+DOMAIN-SUFFIX,changyou.com
 DOMAIN-SUFFIX,didipai.com
 DOMAIN-SUFFIX,dm518.cn
 DOMAIN-SUFFIX,domeos.cn
 DOMAIN-SUFFIX,domeos.com.cn
+DOMAIN-SUFFIX,focus-img.cn
 DOMAIN-SUFFIX,focus.cn
 DOMAIN-SUFFIX,gfeel.com.cn
 DOMAIN-SUFFIX,ggoplay.com
@@ -19,6 +22,7 @@ DOMAIN-SUFFIX,itc.com.cn
 DOMAIN-SUFFIX,k.sohu
 DOMAIN-SUFFIX,m.sohu
 DOMAIN-SUFFIX,pinyin.cn
+DOMAIN-SUFFIX,playcool.com
 DOMAIN-SUFFIX,qd.ink
 DOMAIN-SUFFIX,sg.cn
 DOMAIN-SUFFIX,sgyeyou.com
@@ -31,6 +35,7 @@ DOMAIN-SUFFIX,sogou.com
 DOMAIN-SUFFIX,sogou.com.cn
 DOMAIN-SUFFIX,sogou.net
 DOMAIN-SUFFIX,sogoucdn.com
+DOMAIN-SUFFIX,sohu
 DOMAIN-SUFFIX,sohu-inc.com
 DOMAIN-SUFFIX,sohu.cn
 DOMAIN-SUFFIX,sohu.com

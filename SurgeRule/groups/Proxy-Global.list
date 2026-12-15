@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-15 01:15:51 UTC+8
+# UPDATED: 2026-12-16 01:15:52 UTC+8
 # NAME: Proxy-Global
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 25450
+# COUNT: 25453
 # SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list, SynlenceRule/Global/Global.list, SynlenceRule/Proxy/Proxy.list, SynlenceRule/GFW/GFW.list, SynlenceRule/ProxyGFWlist/ProxyGFWlist.list
 
 DOMAIN,api.sprig.com
@@ -21707,6 +21707,7 @@ DOMAIN-SUFFIX,timesnownews.com
 DOMAIN-SUFFIX,timestalks.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,timi1.me
@@ -22199,6 +22200,7 @@ DOMAIN-SUFFIX,twavking.com
 DOMAIN-SUFFIX,twazzup.com
 DOMAIN-SUFFIX,twbbs.org
 DOMAIN-SUFFIX,twblogger.com
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcomix.com
 DOMAIN-SUFFIX,twdvd.com
 DOMAIN-SUFFIX,tweakadmin.com
@@ -24978,6 +24980,7 @@ DOMAIN-SUFFIX,youtooz.com
 DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,youtrannytube.com
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al

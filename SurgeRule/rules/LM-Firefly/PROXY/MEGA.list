@@ -3,6 +3,9 @@
 DOMAIN-SUFFIX,mega.co.nz
 DOMAIN-SUFFIX,mega.io
 DOMAIN-SUFFIX,mega.nz
+DOMAIN-SUFFIX,megapay.nz
+DOMAIN-SUFFIX,megas4.com
+DOMAIN-SUFFIX,transfer.it
 IP-CIDR,185.206.24.0/24,no-resolve
 IP-CIDR,185.206.25.0/24,no-resolve
 IP-CIDR,185.206.26.0/24,no-resolve

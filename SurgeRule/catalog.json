@@ -1,6 +1,6 @@
 {
  "rule_count": 4972,
- "total_entry_count": 2443065,
+ "total_entry_count": 2462541,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -15,32 +15,32 @@
   {
    "name": "LM-Firefly",
    "file_count": 481,
-   "entry_count": 155133
+   "entry_count": 162171
   },
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 360299
+   "entry_count": 362114
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 10,
-   "entry_count": 354856
+   "entry_count": 356671
   },
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 280503
+   "entry_count": 283209
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 659125
+   "entry_count": 665161
   },
   {
    "name": "SynlenceRule",
    "file_count": 1819,
-   "entry_count": 335496
+   "entry_count": 335534
   },
   {
    "name": "blackmatrix7",
@@ -60,7 +60,7 @@
   {
    "name": "v2fly",
    "file_count": 1561,
-   "entry_count": 116794
+   "entry_count": 116822
   },
   {
    "name": "手工维护",
@@ -8389,8 +8389,8 @@
    "path": "rules/LM-Firefly/Apple.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 2533,
-   "size": 82753,
+   "entry_count": 2535,
+   "size": 82821,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Apple.list",
    "unsupported_types": []
   },
@@ -8399,7 +8399,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 40,
-   "size": 1431,
+   "size": 1432,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Apple/AppleDev.list",
    "unsupported_types": []
   },
@@ -8462,7 +8462,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 141,
-   "size": 4909,
+   "size": 4910,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-CN/BaiduCCC.list",
    "unsupported_types": []
   },
@@ -8471,7 +8471,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 102,
-   "size": 3507,
+   "size": 3508,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-CN/HuaweiCCC.list",
    "unsupported_types": []
   },
@@ -8480,7 +8480,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 13,
-   "size": 484,
+   "size": 485,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-CN/JingdongCCC.list",
    "unsupported_types": []
   },
@@ -8489,7 +8489,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 53,
-   "size": 1918,
+   "size": 1919,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-CN/KingsoftCCC.list",
    "unsupported_types": []
   },
@@ -8507,7 +8507,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 2358,
-   "size": 82764,
+   "size": 82765,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-CN/TencentCCC.list",
    "unsupported_types": []
   },
@@ -8516,7 +8516,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 7654,
-   "size": 274729,
+   "size": 274730,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global.list",
    "unsupported_types": []
   },
@@ -8525,7 +8525,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 357,
-   "size": 13148,
+   "size": 13149,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global/Akamai.list",
    "unsupported_types": []
   },
@@ -8534,7 +8534,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 5157,
-   "size": 183066,
+   "size": 183067,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global/Amazon.list",
    "unsupported_types": []
   },
@@ -8543,7 +8543,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 1097,
-   "size": 39927,
+   "size": 39928,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global/CloudFlare.list",
    "unsupported_types": []
   },
@@ -8552,7 +8552,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 587,
-   "size": 21487,
+   "size": 21488,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global/HiNet.list",
    "unsupported_types": []
   },
@@ -8561,7 +8561,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 438,
-   "size": 16596,
+   "size": 16597,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/CCC-Global/VerizonMediaPlatform.list",
    "unsupported_types": []
   },
@@ -8578,8 +8578,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/115.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 10,
-   "size": 266,
+   "entry_count": 15,
+   "size": 397,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/115.list",
    "unsupported_types": []
   },
@@ -8623,8 +8623,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/360.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 249,
-   "size": 6375,
+   "entry_count": 269,
+   "size": 6881,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/360.list",
    "unsupported_types": []
   },
@@ -8632,8 +8632,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/36kr.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 115,
+   "entry_count": 5,
+   "size": 141,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/36kr.list",
    "unsupported_types": []
   },
@@ -8641,8 +8641,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/4399.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 11,
-   "size": 283,
+   "entry_count": 23,
+   "size": 602,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/4399.list",
    "unsupported_types": []
   },
@@ -8668,8 +8668,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/58TongCheng.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 61,
-   "size": 1639,
+   "entry_count": 75,
+   "size": 2023,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/58TongCheng.list",
    "unsupported_types": []
   },
@@ -8713,8 +8713,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Agora.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 93,
+   "entry_count": 5,
+   "size": 146,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Agora.list",
    "unsupported_types": []
   },
@@ -8722,8 +8722,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Alibaba.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 1320,
-   "size": 38250,
+   "entry_count": 1379,
+   "size": 39844,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Alibaba.list",
    "unsupported_types": []
   },
@@ -8758,8 +8758,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/BaiDu.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 263,
-   "size": 7246,
+   "entry_count": 284,
+   "size": 7819,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/BaiDu.list",
    "unsupported_types": []
   },
@@ -8776,8 +8776,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/BaiShanYunKeJi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 59,
-   "size": 1633,
+   "entry_count": 60,
+   "size": 1658,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/BaiShanYunKeJi.list",
    "unsupported_types": []
   },
@@ -8848,8 +8848,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Bootcss.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 95,
+   "entry_count": 4,
+   "size": 121,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Bootcss.list",
    "unsupported_types": []
   },
@@ -8857,8 +8857,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ByteDance.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 434,
-   "size": 12443,
+   "entry_count": 1047,
+   "size": 30076,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ByteDance.list",
    "unsupported_types": []
   },
@@ -8893,8 +8893,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CAS.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 43,
-   "size": 1232,
+   "entry_count": 44,
+   "size": 1258,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CAS.list",
    "unsupported_types": []
   },
@@ -8911,8 +8911,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CCTV.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 42,
-   "size": 1348,
+   "entry_count": 49,
+   "size": 1530,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CCTV.list",
    "unsupported_types": []
   },
@@ -8956,8 +8956,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ChinaMobile.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 38,
-   "size": 1031,
+   "entry_count": 53,
+   "size": 1502,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ChinaMobile.list",
    "unsupported_types": []
   },
@@ -8965,8 +8965,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ChinaNews.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 128,
+   "entry_count": 9,
+   "size": 258,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ChinaNews.list",
    "unsupported_types": []
   },
@@ -8974,8 +8974,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ChinaTelecom.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 83,
-   "size": 2191,
+   "entry_count": 93,
+   "size": 2480,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ChinaTelecom.list",
    "unsupported_types": []
   },
@@ -8983,8 +8983,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ChinaUnicom.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 34,
-   "size": 958,
+   "entry_count": 47,
+   "size": 1290,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ChinaUnicom.list",
    "unsupported_types": []
   },
@@ -9019,8 +9019,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CITIC.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 28,
-   "size": 805,
+   "entry_count": 30,
+   "size": 855,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CITIC.list",
    "unsupported_types": []
   },
@@ -9037,8 +9037,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CMB.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 21,
-   "size": 589,
+   "entry_count": 22,
+   "size": 614,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CMB.list",
    "unsupported_types": []
   },
@@ -9046,8 +9046,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CNKI.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 17,
-   "size": 475,
+   "entry_count": 18,
+   "size": 501,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CNKI.list",
    "unsupported_types": []
   },
@@ -9064,8 +9064,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/CSDN.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 22,
-   "size": 612,
+   "entry_count": 23,
+   "size": 638,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/CSDN.list",
    "unsupported_types": []
   },
@@ -9082,8 +9082,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Dandanplay.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 102,
+   "entry_count": 4,
+   "size": 131,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Dandanplay.list",
    "unsupported_types": []
   },
@@ -9091,8 +9091,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/DanDanZan.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 204,
+   "entry_count": 9,
+   "size": 255,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/DanDanZan.list",
    "unsupported_types": []
   },
@@ -9109,8 +9109,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Dedao.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 8,
-   "size": 210,
+   "entry_count": 10,
+   "size": 257,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Dedao.list",
    "unsupported_types": []
   },
@@ -9118,8 +9118,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Deepin.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 193,
+   "entry_count": 16,
+   "size": 440,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Deepin.list",
    "unsupported_types": []
   },
@@ -9136,8 +9136,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/DiDi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 25,
-   "size": 721,
+   "entry_count": 26,
+   "size": 751,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/DiDi.list",
    "unsupported_types": []
   },
@@ -9352,8 +9352,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/HanYi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 9,
-   "size": 303,
+   "entry_count": 10,
+   "size": 330,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/HanYi.list",
    "unsupported_types": []
   },
@@ -9397,8 +9397,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/HuaWei.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 160,
-   "size": 4492,
+   "entry_count": 359,
+   "size": 10192,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/HuaWei.list",
    "unsupported_types": []
   },
@@ -9406,8 +9406,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/HunanTV.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 8,
-   "size": 204,
+   "entry_count": 9,
+   "size": 229,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/HunanTV.list",
    "unsupported_types": []
   },
@@ -9415,8 +9415,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Hupu.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 12,
-   "size": 324,
+   "entry_count": 13,
+   "size": 351,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Hupu.list",
    "unsupported_types": []
   },
@@ -9451,8 +9451,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/iFlytek.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 151,
-   "size": 4111,
+   "entry_count": 152,
+   "size": 4136,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/iFlytek.list",
    "unsupported_types": []
   },
@@ -9496,8 +9496,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/JingDong.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 249,
-   "size": 7096,
+   "entry_count": 269,
+   "size": 7627,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/JingDong.list",
    "unsupported_types": []
   },
@@ -9541,8 +9541,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Kingsoft.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 256,
-   "size": 6709,
+   "entry_count": 264,
+   "size": 6923,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Kingsoft.list",
    "unsupported_types": []
   },
@@ -9577,8 +9577,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/KuaiShou.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 678,
-   "size": 19216,
+   "entry_count": 688,
+   "size": 19471,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/KuaiShou.list",
    "unsupported_types": []
   },
@@ -9595,8 +9595,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Kugou&Kuwo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 110,
-   "size": 3654,
+   "entry_count": 119,
+   "size": 3925,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Kugou%26Kuwo.list",
    "unsupported_types": []
   },
@@ -9631,8 +9631,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Lenovo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 34,
-   "size": 932,
+   "entry_count": 62,
+   "size": 1753,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Lenovo.list",
    "unsupported_types": []
   },
@@ -9640,8 +9640,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/LeTV.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 13,
-   "size": 349,
+   "entry_count": 16,
+   "size": 429,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/LeTV.list",
    "unsupported_types": []
   },
@@ -9676,8 +9676,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/MeiTu.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 113,
-   "size": 3187,
+   "entry_count": 119,
+   "size": 3337,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/MeiTu.list",
    "unsupported_types": []
   },
@@ -9685,8 +9685,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/MeiTuan.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 191,
+   "entry_count": 18,
+   "size": 470,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/MeiTuan.list",
    "unsupported_types": []
   },
@@ -9704,7 +9704,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 5,
-   "size": 157,
+   "size": 158,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Migu.list",
    "unsupported_types": []
   },
@@ -9712,10 +9712,12 @@
    "path": "rules/LM-Firefly/Domestic-Services/MiHoYo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 18,
-   "size": 520,
+   "entry_count": 19,
+   "size": 554,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/MiHoYo.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Domestic-Services/MingFuYun.list",
@@ -9775,8 +9777,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Netease.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 170,
-   "size": 4871,
+   "entry_count": 177,
+   "size": 5053,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Netease.list",
    "unsupported_types": []
   },
@@ -9811,8 +9813,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/OPPO.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 56,
-   "size": 1516,
+   "entry_count": 65,
+   "size": 1764,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/OPPO.list",
    "unsupported_types": []
   },
@@ -9829,8 +9831,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/PingAn.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 27,
-   "size": 756,
+   "entry_count": 35,
+   "size": 967,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/PingAn.list",
    "unsupported_types": []
   },
@@ -9874,8 +9876,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/QiNiuYun.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 53,
-   "size": 1404,
+   "entry_count": 54,
+   "size": 1433,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/QiNiuYun.list",
    "unsupported_types": []
   },
@@ -9883,8 +9885,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/RuanMei.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 22,
-   "size": 584,
+   "entry_count": 21,
+   "size": 559,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/RuanMei.list",
    "unsupported_types": []
   },
@@ -9892,8 +9894,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/SF-Express.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 20,
-   "size": 543,
+   "entry_count": 22,
+   "size": 604,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/SF-Express.list",
    "unsupported_types": []
   },
@@ -9928,8 +9930,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/ShiJiChaoXing.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 33,
-   "size": 910,
+   "entry_count": 36,
+   "size": 990,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/ShiJiChaoXing.list",
    "unsupported_types": []
   },
@@ -9946,8 +9948,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Sina.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 97,
-   "size": 2545,
+   "entry_count": 103,
+   "size": 2685,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Sina.list",
    "unsupported_types": []
   },
@@ -9973,8 +9975,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Sohu.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 53,
-   "size": 1334,
+   "entry_count": 58,
+   "size": 1461,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Sohu.list",
    "unsupported_types": []
   },
@@ -10009,8 +10011,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Synology.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 12,
-   "size": 370,
+   "entry_count": 25,
+   "size": 706,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Synology.list",
    "unsupported_types": []
   },
@@ -10036,8 +10038,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/TCL.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 199,
+   "entry_count": 11,
+   "size": 298,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/TCL.list",
    "unsupported_types": []
   },
@@ -10054,8 +10056,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Tencent.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 2537,
-   "size": 73628,
+   "entry_count": 2589,
+   "size": 75139,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Tencent.list",
    "unsupported_types": []
   },
@@ -10099,8 +10101,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/TigerFintech.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 19,
-   "size": 560,
+   "entry_count": 20,
+   "size": 591,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/TigerFintech.list",
    "unsupported_types": []
   },
@@ -10135,8 +10137,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/UCloud.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 37,
-   "size": 978,
+   "entry_count": 59,
+   "size": 1559,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/UCloud.list",
    "unsupported_types": []
   },
@@ -10144,8 +10146,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/UnionPay.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 52,
-   "size": 1831,
+   "entry_count": 53,
+   "size": 1858,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/UnionPay.list",
    "unsupported_types": []
   },
@@ -10171,8 +10173,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Vivo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 14,
-   "size": 362,
+   "entry_count": 17,
+   "size": 443,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Vivo.list",
    "unsupported_types": []
   },
@@ -10180,8 +10182,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/WangSuKeJi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 189,
-   "size": 4940,
+   "entry_count": 193,
+   "size": 5035,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/WangSuKeJi.list",
    "unsupported_types": []
   },
@@ -10288,8 +10290,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/Xiaomi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 168,
-   "size": 4927,
+   "entry_count": 171,
+   "size": 5002,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/Xiaomi.list",
    "unsupported_types": []
   },
@@ -10306,8 +10308,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/XieCheng.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 29,
-   "size": 758,
+   "entry_count": 37,
+   "size": 972,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/XieCheng.list",
    "unsupported_types": []
   },
@@ -10324,8 +10326,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/XueErSi.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 99,
+   "entry_count": 13,
+   "size": 340,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/XueErSi.list",
    "unsupported_types": []
   },
@@ -10387,8 +10389,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/YouZan.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 89,
+   "entry_count": 7,
+   "size": 201,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/YouZan.list",
    "unsupported_types": []
   },
@@ -10396,8 +10398,8 @@
    "path": "rules/LM-Firefly/Domestic-Services/YuanFuDao.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 86,
-   "size": 2410,
+   "entry_count": 92,
+   "size": 2572,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic-Services/YuanFuDao.list",
    "unsupported_types": []
   },
@@ -10513,17 +10515,19 @@
    "path": "rules/LM-Firefly/Domestic.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 13262,
-   "size": 366076,
+   "entry_count": 14608,
+   "size": 403867,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Domestic.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Game.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 547,
-   "size": 17330,
+   "entry_count": 573,
+   "size": 18102,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game.list",
    "unsupported_types": []
   },
@@ -10531,8 +10535,8 @@
    "path": "rules/LM-Firefly/Game/Blizzard.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 39,
-   "size": 1321,
+   "entry_count": 41,
+   "size": 1372,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Blizzard.list",
    "unsupported_types": []
   },
@@ -10567,8 +10571,8 @@
    "path": "rules/LM-Firefly/Game/Gog.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 8,
-   "size": 299,
+   "entry_count": 11,
+   "size": 400,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Gog.list",
    "unsupported_types": []
   },
@@ -10586,7 +10590,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 124,
-   "size": 3901,
+   "size": 3902,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Nintendo.list",
    "unsupported_types": []
   },
@@ -10604,7 +10608,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 4,
-   "size": 158,
+   "size": 159,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/PlayStation.list",
    "unsupported_types": []
   },
@@ -10612,8 +10616,8 @@
    "path": "rules/LM-Firefly/Game/Purikonejp.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 146,
+   "entry_count": 4,
+   "size": 179,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Purikonejp.list",
    "unsupported_types": []
   },
@@ -10630,8 +10634,8 @@
    "path": "rules/LM-Firefly/Game/Rockstar.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 233,
+   "entry_count": 7,
+   "size": 286,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Rockstar.list",
    "unsupported_types": []
   },
@@ -10639,8 +10643,8 @@
    "path": "rules/LM-Firefly/Game/Steam.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 58,
-   "size": 2036,
+   "entry_count": 67,
+   "size": 2303,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Steam.list",
    "unsupported_types": []
   },
@@ -10648,8 +10652,8 @@
    "path": "rules/LM-Firefly/Game/UBI.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 6,
-   "size": 236,
+   "entry_count": 7,
+   "size": 269,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/UBI.list",
    "unsupported_types": []
   },
@@ -10657,8 +10661,8 @@
    "path": "rules/LM-Firefly/Game/Xbox.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 36,
-   "size": 1030,
+   "entry_count": 42,
+   "size": 1200,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Game/Xbox.list",
    "unsupported_types": []
   },
@@ -10666,8 +10670,8 @@
    "path": "rules/LM-Firefly/Global-Services/AbemaTV.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 23,
-   "size": 726,
+   "entry_count": 24,
+   "size": 754,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/AbemaTV.list",
    "unsupported_types": []
   },
@@ -10729,8 +10733,8 @@
    "path": "rules/LM-Firefly/Global-Services/BBC.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 33,
-   "size": 1061,
+   "entry_count": 35,
+   "size": 1128,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/BBC.list",
    "unsupported_types": []
   },
@@ -10756,8 +10760,8 @@
    "path": "rules/LM-Firefly/Global-Services/CableTV.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 2,
-   "size": 69,
+   "entry_count": 4,
+   "size": 117,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CableTV.list",
    "unsupported_types": []
   },
@@ -10774,8 +10778,8 @@
    "path": "rules/LM-Firefly/Global-Services/CNN.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 6,
-   "size": 154,
+   "entry_count": 9,
+   "size": 244,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/CNN.list",
    "unsupported_types": []
   },
@@ -10801,8 +10805,8 @@
    "path": "rules/LM-Firefly/Global-Services/DAZN.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 24,
-   "size": 826,
+   "entry_count": 27,
+   "size": 914,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/DAZN.list",
    "unsupported_types": []
   },
@@ -10828,10 +10832,12 @@
    "path": "rules/LM-Firefly/Global-Services/Disney.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 175,
-   "size": 5529,
+   "entry_count": 191,
+   "size": 6033,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Disney.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Global-Services/EHGallery.list",
@@ -10846,8 +10852,8 @@
    "path": "rules/LM-Firefly/Global-Services/Fox.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 257,
-   "size": 7728,
+   "entry_count": 261,
+   "size": 7822,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Fox.list",
    "unsupported_types": []
   },
@@ -10882,8 +10888,8 @@
    "path": "rules/LM-Firefly/Global-Services/HBO.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 52,
-   "size": 1735,
+   "entry_count": 93,
+   "size": 2790,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/HBO.list",
    "unsupported_types": []
   },
@@ -10945,8 +10951,8 @@
    "path": "rules/LM-Firefly/Global-Services/Japonx.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 10,
-   "size": 260,
+   "entry_count": 11,
+   "size": 283,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Japonx.list",
    "unsupported_types": []
   },
@@ -11053,8 +11059,8 @@
    "path": "rules/LM-Firefly/Global-Services/NBC.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 21,
-   "size": 583,
+   "entry_count": 44,
+   "size": 1378,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/NBC.list",
    "unsupported_types": []
   },
@@ -11065,14 +11071,16 @@
    "entry_count": 499,
    "size": 17927,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Netflix.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Global-Services/Niconico.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 10,
-   "size": 260,
+   "entry_count": 13,
+   "size": 330,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Niconico.list",
    "unsupported_types": []
   },
@@ -11080,8 +11088,8 @@
    "path": "rules/LM-Firefly/Global-Services/Nikkei.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 89,
+   "entry_count": 6,
+   "size": 179,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Nikkei.list",
    "unsupported_types": []
   },
@@ -11134,8 +11142,8 @@
    "path": "rules/LM-Firefly/Global-Services/Pornhub.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 10,
-   "size": 299,
+   "entry_count": 11,
+   "size": 325,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Pornhub.list",
    "unsupported_types": []
   },
@@ -11179,8 +11187,8 @@
    "path": "rules/LM-Firefly/Global-Services/SoundCloud.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 117,
+   "entry_count": 5,
+   "size": 148,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/SoundCloud.list",
    "unsupported_types": []
   },
@@ -11188,8 +11196,8 @@
    "path": "rules/LM-Firefly/Global-Services/Spotify.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 21,
-   "size": 673,
+   "entry_count": 27,
+   "size": 875,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Spotify.list",
    "unsupported_types": []
   },
@@ -11215,8 +11223,8 @@
    "path": "rules/LM-Firefly/Global-Services/TikTok.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 30,
-   "size": 877,
+   "entry_count": 50,
+   "size": 1453,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/TikTok.list",
    "unsupported_types": []
   },
@@ -11224,8 +11232,8 @@
    "path": "rules/LM-Firefly/Global-Services/TVB.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 21,
-   "size": 651,
+   "entry_count": 22,
+   "size": 677,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/TVB.list",
    "unsupported_types": []
   },
@@ -11263,7 +11271,9 @@
    "entry_count": 16,
    "size": 449,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/Vimeo.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Global-Services/ViuTV.list",
@@ -11272,7 +11282,9 @@
    "entry_count": 11,
    "size": 401,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/ViuTV.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Global-Services/VOA.list",
@@ -11305,8 +11317,8 @@
    "path": "rules/LM-Firefly/Global-Services/YouTube.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 176,
-   "size": 4791,
+   "entry_count": 177,
+   "size": 4827,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Global-Services/YouTube.list",
    "unsupported_types": []
   },
@@ -11323,10 +11335,12 @@
    "path": "rules/LM-Firefly/GlobalMedia.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 1953,
-   "size": 61149,
+   "entry_count": 2086,
+   "size": 65022,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/GlobalMedia.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/Microsoft.list",
@@ -11341,10 +11355,12 @@
    "path": "rules/LM-Firefly/PROXY.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 16712,
-   "size": 472819,
+   "entry_count": 18805,
+   "size": 532719,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/PROXY/9News.list",
@@ -11377,8 +11393,8 @@
    "path": "rules/LM-Firefly/PROXY/Adidas.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 19,
-   "size": 488,
+   "entry_count": 75,
+   "size": 2237,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Adidas.list",
    "unsupported_types": []
   },
@@ -11386,8 +11402,8 @@
    "path": "rules/LM-Firefly/PROXY/Adobe.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 124,
-   "size": 3695,
+   "entry_count": 125,
+   "size": 3723,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Adobe.list",
    "unsupported_types": []
   },
@@ -11395,8 +11411,8 @@
    "path": "rules/LM-Firefly/PROXY/Akamai.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 6,
-   "size": 178,
+   "entry_count": 78,
+   "size": 2340,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Akamai.list",
    "unsupported_types": []
   },
@@ -11404,10 +11420,12 @@
    "path": "rules/LM-Firefly/PROXY/Amazon.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 216,
-   "size": 6619,
+   "entry_count": 268,
+   "size": 8089,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Amazon.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/PROXY/AOL.list",
@@ -11422,8 +11440,8 @@
    "path": "rules/LM-Firefly/PROXY/Apkpure.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 117,
+   "entry_count": 6,
+   "size": 170,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Apkpure.list",
    "unsupported_types": []
   },
@@ -11431,8 +11449,8 @@
    "path": "rules/LM-Firefly/PROXY/Atlassian.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 153,
+   "entry_count": 11,
+   "size": 315,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Atlassian.list",
    "unsupported_types": []
   },
@@ -11458,8 +11476,8 @@
    "path": "rules/LM-Firefly/PROXY/Bloomberg.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 22,
-   "size": 672,
+   "entry_count": 59,
+   "size": 1865,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Bloomberg.list",
    "unsupported_types": []
   },
@@ -11503,8 +11521,8 @@
    "path": "rules/LM-Firefly/PROXY/Canon.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 70,
-   "size": 1778,
+   "entry_count": 71,
+   "size": 1798,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Canon.list",
    "unsupported_types": []
   },
@@ -11521,8 +11539,8 @@
    "path": "rules/LM-Firefly/PROXY/Cisco.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 118,
-   "size": 3464,
+   "entry_count": 121,
+   "size": 3542,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Cisco.list",
    "unsupported_types": []
   },
@@ -11530,8 +11548,8 @@
    "path": "rules/LM-Firefly/PROXY/Cloudflare.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 30,
-   "size": 963,
+   "entry_count": 77,
+   "size": 2448,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Cloudflare.list",
    "unsupported_types": []
   },
@@ -11539,8 +11557,8 @@
    "path": "rules/LM-Firefly/PROXY/Comodo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 149,
+   "entry_count": 6,
+   "size": 174,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Comodo.list",
    "unsupported_types": []
   },
@@ -11557,8 +11575,8 @@
    "path": "rules/LM-Firefly/PROXY/Dell.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 118,
-   "size": 3469,
+   "entry_count": 282,
+   "size": 7668,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Dell.list",
    "unsupported_types": []
   },
@@ -11566,8 +11584,8 @@
    "path": "rules/LM-Firefly/PROXY/DigiCert.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 14,
-   "size": 417,
+   "entry_count": 22,
+   "size": 646,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/DigiCert.list",
    "unsupported_types": []
   },
@@ -11575,8 +11593,8 @@
    "path": "rules/LM-Firefly/PROXY/DigitalOcean.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 136,
+   "entry_count": 6,
+   "size": 203,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/DigitalOcean.list",
    "unsupported_types": []
   },
@@ -11602,8 +11620,8 @@
    "path": "rules/LM-Firefly/PROXY/DMM.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 17,
-   "size": 471,
+   "entry_count": 18,
+   "size": 494,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/DMM.list",
    "unsupported_types": []
   },
@@ -11611,8 +11629,8 @@
    "path": "rules/LM-Firefly/PROXY/Docker.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 231,
+   "entry_count": 8,
+   "size": 262,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Docker.list",
    "unsupported_types": []
   },
@@ -11629,8 +11647,8 @@
    "path": "rules/LM-Firefly/PROXY/Dropbox.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 17,
-   "size": 555,
+   "entry_count": 25,
+   "size": 786,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Dropbox.list",
    "unsupported_types": []
   },
@@ -11656,8 +11674,8 @@
    "path": "rules/LM-Firefly/PROXY/Duckduckgo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 43,
-   "size": 1224,
+   "entry_count": 44,
+   "size": 1246,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Duckduckgo.list",
    "unsupported_types": []
   },
@@ -11674,8 +11692,8 @@
    "path": "rules/LM-Firefly/PROXY/Dynu.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 84,
+   "entry_count": 23,
+   "size": 621,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Dynu.list",
    "unsupported_types": []
   },
@@ -11683,8 +11701,8 @@
    "path": "rules/LM-Firefly/PROXY/eBay.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 44,
-   "size": 1105,
+   "entry_count": 361,
+   "size": 10352,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/eBay.list",
    "unsupported_types": []
   },
@@ -11701,8 +11719,8 @@
    "path": "rules/LM-Firefly/PROXY/Emojipedia.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 113,
+   "entry_count": 4,
+   "size": 139,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Emojipedia.list",
    "unsupported_types": []
   },
@@ -11710,8 +11728,8 @@
    "path": "rules/LM-Firefly/PROXY/Facebook.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 580,
-   "size": 17588,
+   "entry_count": 584,
+   "size": 17678,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Facebook.list",
    "unsupported_types": []
   },
@@ -11773,8 +11791,8 @@
    "path": "rules/LM-Firefly/PROXY/Github.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 30,
-   "size": 931,
+   "entry_count": 37,
+   "size": 1120,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Github.list",
    "unsupported_types": []
   },
@@ -11791,8 +11809,8 @@
    "path": "rules/LM-Firefly/PROXY/Globalsign.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 13,
-   "size": 405,
+   "entry_count": 18,
+   "size": 554,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Globalsign.list",
    "unsupported_types": []
   },
@@ -11800,17 +11818,19 @@
    "path": "rules/LM-Firefly/PROXY/Google.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 950,
-   "size": 26297,
+   "entry_count": 1003,
+   "size": 27679,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Google.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/PROXY/Gucci.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 6,
-   "size": 182,
+   "entry_count": 7,
+   "size": 202,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Gucci.list",
    "unsupported_types": []
   },
@@ -11845,8 +11865,8 @@
    "path": "rules/LM-Firefly/PROXY/HP.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4,
-   "size": 130,
+   "entry_count": 157,
+   "size": 4697,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/HP.list",
    "unsupported_types": []
   },
@@ -11881,8 +11901,8 @@
    "path": "rules/LM-Firefly/PROXY/Imgur.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 2,
-   "size": 63,
+   "entry_count": 3,
+   "size": 86,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Imgur.list",
    "unsupported_types": []
   },
@@ -11890,8 +11910,8 @@
    "path": "rules/LM-Firefly/PROXY/Intel.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 263,
-   "size": 7039,
+   "entry_count": 297,
+   "size": 8064,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Intel.list",
    "unsupported_types": []
   },
@@ -11908,8 +11928,8 @@
    "path": "rules/LM-Firefly/PROXY/Jetbrains.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 15,
-   "size": 440,
+   "entry_count": 25,
+   "size": 711,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Jetbrains.list",
    "unsupported_types": []
   },
@@ -11944,8 +11964,8 @@
    "path": "rules/LM-Firefly/PROXY/Jwplayer.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 146,
+   "entry_count": 6,
+   "size": 178,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Jwplayer.list",
    "unsupported_types": []
   },
@@ -11962,8 +11982,8 @@
    "path": "rules/LM-Firefly/PROXY/LG.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 89,
-   "size": 3124,
+   "entry_count": 97,
+   "size": 3350,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/LG.list",
    "unsupported_types": []
   },
@@ -11989,8 +12009,8 @@
    "path": "rules/LM-Firefly/PROXY/Logitech.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 9,
-   "size": 267,
+   "entry_count": 13,
+   "size": 386,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Logitech.list",
    "unsupported_types": []
   },
@@ -11998,8 +12018,8 @@
    "path": "rules/LM-Firefly/PROXY/Mailru.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 85,
+   "entry_count": 218,
+   "size": 5855,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Mailru.list",
    "unsupported_types": []
   },
@@ -12016,8 +12036,8 @@
    "path": "rules/LM-Firefly/PROXY/McDonalds.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 26,
-   "size": 802,
+   "entry_count": 42,
+   "size": 1280,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/McDonalds.list",
    "unsupported_types": []
   },
@@ -12025,8 +12045,8 @@
    "path": "rules/LM-Firefly/PROXY/MEGA.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 19,
-   "size": 647,
+   "entry_count": 22,
+   "size": 723,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/MEGA.list",
    "unsupported_types": []
   },
@@ -12043,8 +12063,8 @@
    "path": "rules/LM-Firefly/PROXY/Mozilla.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 23,
-   "size": 750,
+   "entry_count": 76,
+   "size": 2301,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Mozilla.list",
    "unsupported_types": []
   },
@@ -12052,8 +12072,8 @@
    "path": "rules/LM-Firefly/PROXY/Naver.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 223,
-   "size": 7905,
+   "entry_count": 246,
+   "size": 8536,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Naver.list",
    "unsupported_types": []
   },
@@ -12061,8 +12081,8 @@
    "path": "rules/LM-Firefly/PROXY/Nike.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 11,
-   "size": 308,
+   "entry_count": 195,
+   "size": 5740,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Nike.list",
    "unsupported_types": []
   },
@@ -12088,10 +12108,12 @@
    "path": "rules/LM-Firefly/PROXY/OpenAI.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 20,
-   "size": 699,
+   "entry_count": 27,
+   "size": 910,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/OpenAI.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/LM-Firefly/PROXY/Opera.list",
@@ -12160,8 +12182,8 @@
    "path": "rules/LM-Firefly/PROXY/Pinterest.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 23,
-   "size": 650,
+   "entry_count": 38,
+   "size": 1075,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Pinterest.list",
    "unsupported_types": []
   },
@@ -12169,8 +12191,8 @@
    "path": "rules/LM-Firefly/PROXY/Pixiv.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 8,
-   "size": 204,
+   "entry_count": 11,
+   "size": 292,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Pixiv.list",
    "unsupported_types": []
   },
@@ -12187,8 +12209,8 @@
    "path": "rules/LM-Firefly/PROXY/Porn.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 4914,
-   "size": 140103,
+   "entry_count": 4967,
+   "size": 141607,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Porn.list",
    "unsupported_types": []
   },
@@ -12196,8 +12218,8 @@
    "path": "rules/LM-Firefly/PROXY/Protonmail.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 149,
+   "entry_count": 8,
+   "size": 232,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Protonmail.list",
    "unsupported_types": []
   },
@@ -12214,8 +12236,8 @@
    "path": "rules/LM-Firefly/PROXY/Qualcomm.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 45,
-   "size": 1346,
+   "entry_count": 48,
+   "size": 1432,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Qualcomm.list",
    "unsupported_types": []
   },
@@ -12223,8 +12245,8 @@
    "path": "rules/LM-Firefly/PROXY/Rakuten.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 18,
-   "size": 486,
+   "entry_count": 32,
+   "size": 863,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Rakuten.list",
    "unsupported_types": []
   },
@@ -12241,8 +12263,8 @@
    "path": "rules/LM-Firefly/PROXY/Razer.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 2,
-   "size": 64,
+   "entry_count": 9,
+   "size": 266,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Razer.list",
    "unsupported_types": []
   },
@@ -12250,8 +12272,8 @@
    "path": "rules/LM-Firefly/PROXY/Reddit.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 8,
-   "size": 284,
+   "entry_count": 14,
+   "size": 461,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Reddit.list",
    "unsupported_types": []
   },
@@ -12268,8 +12290,8 @@
    "path": "rules/LM-Firefly/PROXY/Salesforce.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 13,
-   "size": 387,
+   "entry_count": 47,
+   "size": 1348,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Salesforce.list",
    "unsupported_types": []
   },
@@ -12277,8 +12299,8 @@
    "path": "rules/LM-Firefly/PROXY/Samsung.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 13,
-   "size": 410,
+   "entry_count": 26,
+   "size": 797,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Samsung.list",
    "unsupported_types": []
   },
@@ -12295,8 +12317,8 @@
    "path": "rules/LM-Firefly/PROXY/Scholar.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 224,
-   "size": 6346,
+   "entry_count": 276,
+   "size": 7826,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Scholar.list",
    "unsupported_types": []
   },
@@ -12304,8 +12326,8 @@
    "path": "rules/LM-Firefly/PROXY/Sectigo.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 7,
-   "size": 221,
+   "entry_count": 15,
+   "size": 448,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Sectigo.list",
    "unsupported_types": []
   },
@@ -12367,8 +12389,8 @@
    "path": "rules/LM-Firefly/PROXY/Sony.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 115,
-   "size": 3107,
+   "entry_count": 124,
+   "size": 3344,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Sony.list",
    "unsupported_types": []
   },
@@ -12385,8 +12407,8 @@
    "path": "rules/LM-Firefly/PROXY/Stackexchange.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 20,
-   "size": 639,
+   "entry_count": 25,
+   "size": 818,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Stackexchange.list",
    "unsupported_types": []
   },
@@ -12394,8 +12416,8 @@
    "path": "rules/LM-Firefly/PROXY/Starbucks.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 32,
-   "size": 964,
+   "entry_count": 60,
+   "size": 1855,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Starbucks.list",
    "unsupported_types": []
   },
@@ -12412,8 +12434,8 @@
    "path": "rules/LM-Firefly/PROXY/Telegram.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 40,
-   "size": 1242,
+   "entry_count": 45,
+   "size": 1381,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Telegram.list",
    "unsupported_types": []
   },
@@ -12448,8 +12470,8 @@
    "path": "rules/LM-Firefly/PROXY/Twitch.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 30,
-   "size": 1024,
+   "entry_count": 31,
+   "size": 1052,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Twitch.list",
    "unsupported_types": []
   },
@@ -12502,8 +12524,8 @@
    "path": "rules/LM-Firefly/PROXY/Verizon.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 183,
-   "size": 4655,
+   "entry_count": 199,
+   "size": 5076,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Verizon.list",
    "unsupported_types": []
   },
@@ -12511,8 +12533,8 @@
    "path": "rules/LM-Firefly/PROXY/VISA.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 99,
-   "size": 2484,
+   "entry_count": 156,
+   "size": 4342,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/VISA.list",
    "unsupported_types": []
   },
@@ -12565,8 +12587,8 @@
    "path": "rules/LM-Firefly/PROXY/Yandex.list",
    "source": "LM-Firefly",
    "format": "ruleset",
-   "entry_count": 92,
-   "size": 2863,
+   "entry_count": 169,
+   "size": 4945,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/PROXY/Yandex.list",
    "unsupported_types": []
   },
@@ -12602,7 +12624,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 156,
-   "size": 5983,
+   "size": 5984,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Special/App-Activation.list",
    "unsupported_types": []
   },
@@ -12674,7 +12696,7 @@
    "source": "LM-Firefly",
    "format": "ruleset",
    "entry_count": 13,
-   "size": 485,
+   "size": 484,
    "upstream": "https://github.com/LM-Firefly/Rules/blob/master/Special/TeamViewer-CIDR.list",
    "unsupported_types": []
   },
@@ -12772,8 +12794,8 @@
    "path": "rules/Loyalsoldier/domainset/proxy.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 27312,
-   "size": 431859,
+   "entry_count": 27315,
+   "size": 431897,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
    "unsupported_types": []
   },
@@ -12781,8 +12803,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 213157,
-   "size": 4687395,
+   "entry_count": 214969,
+   "size": 4732845,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -12871,8 +12893,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 27312,
-   "size": 782253,
+   "entry_count": 27315,
+   "size": 782330,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -12880,8 +12902,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 213157,
-   "size": 7458436,
+   "entry_count": 214969,
+   "size": 7527442,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -13161,8 +13183,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6145,
-   "size": 175617,
+   "entry_count": 6156,
+   "size": 175929,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -13224,8 +13246,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 149036,
-   "size": 5284745,
+   "entry_count": 151437,
+   "size": 5374708,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -13350,8 +13372,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5154,
-   "size": 125444,
+   "entry_count": 5445,
+   "size": 132428,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -13638,8 +13660,8 @@
    "path": "rules/Repcz/Rules/ProxyMedia.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 335,
-   "size": 9329,
+   "entry_count": 338,
+   "size": 9404,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ProxyMedia.list",
    "unsupported_types": []
   },
@@ -13836,8 +13858,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 146938,
-   "size": 3310212,
+   "entry_count": 151235,
+   "size": 3410338,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -13845,8 +13867,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 362529,
-   "size": 7198762,
+   "entry_count": 363579,
+   "size": 7219451,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -13854,8 +13876,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 128108,
-   "size": 2742660,
+   "entry_count": 128504,
+   "size": 2752384,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -13872,8 +13894,8 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3567,
-   "size": 91781,
+   "entry_count": 3568,
+   "size": 91804,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []
   },
@@ -13908,8 +13930,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3864,
-   "size": 91423,
+   "entry_count": 3865,
+   "size": 91446,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -13917,8 +13939,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1292,
-   "size": 35029,
+   "entry_count": 1583,
+   "size": 42013,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
@@ -14952,8 +14974,8 @@
    "path": "rules/SynlenceRule/AI/AI.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 275,
-   "size": 8933,
+   "entry_count": 276,
+   "size": 8952,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/AI/AI.list",
    "unsupported_types": []
   },
@@ -14997,8 +15019,8 @@
    "path": "rules/SynlenceRule/AiRu/AiRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 13,
-   "size": 557,
+   "entry_count": 14,
+   "size": 583,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/AiRu/AiRu.list",
    "unsupported_types": []
   },
@@ -15132,8 +15154,8 @@
    "path": "rules/SynlenceRule/Alphabet/Alphabet.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 860,
-   "size": 23871,
+   "entry_count": 863,
+   "size": 23958,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Alphabet/Alphabet.list",
    "unsupported_types": []
   },
@@ -16014,8 +16036,8 @@
    "path": "rules/SynlenceRule/BankRu/BankRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 354,
-   "size": 9722,
+   "entry_count": 357,
+   "size": 9799,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/BankRu/BankRu.list",
    "unsupported_types": []
   },
@@ -17688,8 +17710,8 @@
    "path": "rules/SynlenceRule/Companies/Companies.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 7562,
-   "size": 220558,
+   "entry_count": 7565,
+   "size": 220645,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Companies/Companies.list",
    "unsupported_types": []
   },
@@ -18867,8 +18889,8 @@
    "path": "rules/SynlenceRule/EducationRu/EducationRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 20,
-   "size": 783,
+   "entry_count": 21,
+   "size": 807,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/EducationRu/EducationRu.list",
    "unsupported_types": []
   },
@@ -19065,8 +19087,8 @@
    "path": "rules/SynlenceRule/Entertainment/Entertainment.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 2104,
-   "size": 63050,
+   "entry_count": 2105,
+   "size": 63086,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Entertainment/Entertainment.list",
    "unsupported_types": []
   },
@@ -19515,8 +19537,8 @@
    "path": "rules/SynlenceRule/Finance/Finance.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 659,
-   "size": 18386,
+   "entry_count": 662,
+   "size": 18463,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Finance/Finance.list",
    "unsupported_types": []
   },
@@ -20100,8 +20122,8 @@
    "path": "rules/SynlenceRule/Gemini/Gemini.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 57,
-   "size": 2519,
+   "entry_count": 58,
+   "size": 2538,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Gemini/Gemini.list",
    "unsupported_types": []
   },
@@ -20118,8 +20140,8 @@
    "path": "rules/SynlenceRule/Geolocation/Geolocation.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 24395,
-   "size": 705006,
+   "entry_count": 24401,
+   "size": 705170,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Geolocation/Geolocation.list",
    "unsupported_types": []
   },
@@ -20397,8 +20419,8 @@
    "path": "rules/SynlenceRule/Google/Google.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 899,
-   "size": 25482,
+   "entry_count": 902,
+   "size": 25569,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Google/Google.list",
    "unsupported_types": []
   },
@@ -21747,8 +21769,8 @@
    "path": "rules/SynlenceRule/IpGeoDetect/IpGeoDetect.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 1703,
-   "size": 44739,
+   "entry_count": 1704,
+   "size": 44760,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/IpGeoDetect/IpGeoDetect.list",
    "unsupported_types": []
   },
@@ -25770,8 +25792,8 @@
    "path": "rules/SynlenceRule/Proxy/Proxy.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 29346,
-   "size": 833209,
+   "entry_count": 29349,
+   "size": 833286,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Proxy/Proxy.list",
    "unsupported_types": []
   },
@@ -26463,8 +26485,8 @@
    "path": "rules/SynlenceRule/Russia/Russia.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 896,
-   "size": 24104,
+   "entry_count": 901,
+   "size": 24227,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Russia/Russia.list",
    "unsupported_types": []
   },
@@ -27957,8 +27979,8 @@
    "path": "rules/SynlenceRule/TbankRu/TbankRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 110,
-   "size": 3332,
+   "entry_count": 112,
+   "size": 3381,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/TbankRu/TbankRu.list",
    "unsupported_types": []
   },
@@ -30378,8 +30400,8 @@
    "path": "rules/SynlenceRule/YouTube/YouTube.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 193,
-   "size": 5846,
+   "entry_count": 194,
+   "size": 5882,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/YouTube/YouTube.list",
    "unsupported_types": []
   },
@@ -31314,8 +31336,8 @@
    "path": "rules/v2fly/aliyun-drive.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 6,
-   "size": 347,
+   "entry_count": 5,
+   "size": 317,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/aliyun-drive",
    "unsupported_types": []
   },
@@ -31323,8 +31345,8 @@
    "path": "rules/v2fly/aliyun.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 89,
-   "size": 3232,
+   "entry_count": 90,
+   "size": 3262,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/aliyun",
    "unsupported_types": []
   },
@@ -31341,8 +31363,8 @@
    "path": "rules/v2fly/alphabet.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 1142,
-   "size": 32553,
+   "entry_count": 1144,
+   "size": 32621,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/alphabet",
    "unsupported_types": [
     "REGEXP"
@@ -32683,8 +32705,8 @@
    "path": "rules/v2fly/category-ads-all.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 917,
-   "size": 28053,
+   "entry_count": 916,
+   "size": 28035,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ads-all",
    "unsupported_types": [
     "REGEXP"
@@ -32694,8 +32716,8 @@
    "path": "rules/v2fly/category-ads-and-telemetry.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 898,
-   "size": 27918,
+   "entry_count": 899,
+   "size": 27945,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ads-and-telemetry",
    "unsupported_types": [
     "REGEXP"
@@ -32714,8 +32736,8 @@
    "path": "rules/v2fly/category-ads.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 857,
-   "size": 26420,
+   "entry_count": 856,
+   "size": 26402,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ads",
    "unsupported_types": [
     "REGEXP"
@@ -32725,8 +32747,8 @@
    "path": "rules/v2fly/category-ai-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 238,
-   "size": 7488,
+   "entry_count": 239,
+   "size": 7518,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -32736,8 +32758,8 @@
    "path": "rules/v2fly/category-ai-chat-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 238,
-   "size": 7498,
+   "entry_count": 239,
+   "size": 7528,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-chat-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -32936,8 +32958,8 @@
    "path": "rules/v2fly/category-companies.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 8688,
-   "size": 256868,
+   "entry_count": 8695,
+   "size": 257050,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-companies",
    "unsupported_types": [
     "REGEXP"
@@ -33124,8 +33146,8 @@
    "path": "rules/v2fly/category-entertainment.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 2173,
-   "size": 65032,
+   "entry_count": 2174,
+   "size": 65068,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-entertainment",
    "unsupported_types": [
     "REGEXP"
@@ -33267,8 +33289,8 @@
    "path": "rules/v2fly/category-httpdns-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 50,
-   "size": 1990,
+   "entry_count": 49,
+   "size": 1955,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-httpdns-cn",
    "unsupported_types": []
   },
@@ -33402,8 +33424,8 @@
    "path": "rules/v2fly/category-netdisk-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 91,
-   "size": 2538,
+   "entry_count": 90,
+   "size": 2508,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-netdisk-cn",
    "unsupported_types": []
   },
@@ -33577,8 +33599,8 @@
    "path": "rules/v2fly/category-ru.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 2466,
-   "size": 66086,
+   "entry_count": 2471,
+   "size": 66200,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ru",
    "unsupported_types": []
   },
@@ -33723,8 +33745,8 @@
    "path": "rules/v2fly/category-telemetry.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 239,
-   "size": 8220,
+   "entry_count": 241,
+   "size": 8265,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-telemetry",
    "unsupported_types": []
   },
@@ -34247,8 +34269,8 @@
    "path": "rules/v2fly/cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5840,
-   "size": 154858,
+   "entry_count": 5837,
+   "size": 154772,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/cn",
    "unsupported_types": [
     "REGEXP"
@@ -36215,8 +36237,8 @@
    "path": "rules/v2fly/geolocation-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 25938,
-   "size": 750957,
+   "entry_count": 25947,
+   "size": 751198,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -36226,8 +36248,8 @@
    "path": "rules/v2fly/geolocation-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5797,
-   "size": 153830,
+   "entry_count": 5794,
+   "size": 153744,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn",
    "unsupported_types": [
     "REGEXP"
@@ -36527,8 +36549,8 @@
    "path": "rules/v2fly/google.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 1132,
-   "size": 32294,
+   "entry_count": 1134,
+   "size": 32362,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/google",
    "unsupported_types": [
     "REGEXP"
@@ -40051,12 +40073,10 @@
    "path": "rules/v2fly/okaapps.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 1,
-   "size": 184,
+   "entry_count": 2,
+   "size": 213,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/okaapps",
-   "unsupported_types": [
-    "REGEXP"
-   ]
+   "unsupported_types": []
   },
   {
    "path": "rules/v2fly/okjike.list",
@@ -43051,8 +43071,8 @@
    "path": "rules/v2fly/timeweb.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5,
-   "size": 297,
+   "entry_count": 10,
+   "size": 411,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/timeweb",
    "unsupported_types": []
   },
@@ -44630,8 +44650,8 @@
    "path": "rules/v2fly/youtube.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 178,
-   "size": 5033,
+   "entry_count": 179,
+   "size": 5069,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/youtube",
    "unsupported_types": []
   },

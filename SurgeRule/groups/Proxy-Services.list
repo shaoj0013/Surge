@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-15 01:15:48 UTC+8
+# UPDATED: 2026-12-16 01:15:49 UTC+8
 # NAME: Proxy-Services
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1582
+# COUNT: 1589
 # SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
@@ -222,6 +222,7 @@ DOMAIN-SUFFIX,bumptop.org
 DOMAIN-SUFFIX,bumptunes.com
 DOMAIN-SUFFIX,buyingfacebooklikes.com
 DOMAIN-SUFFIX,buyoculus.com
+DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,campuslondon.com
 DOMAIN-SUFFIX,capitalg.com
 DOMAIN-SUFFIX,careersatfb.com
@@ -318,6 +319,7 @@ DOMAIN-SUFFIX,dotfacebook.net
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,draftjs.org
 DOMAIN-SUFFIX,dropbox-dns.com
@@ -722,6 +724,7 @@ DOMAIN-SUFFIX,getdropbox.com
 DOMAIN-SUFFIX,getmdl.io
 DOMAIN-SUFFIX,getoutline.org
 DOMAIN-SUFFIX,gfacecbook.com
+DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,ggoogle.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
@@ -1125,6 +1128,7 @@ DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,internet.org
 DOMAIN-SUFFIX,intgram.com
 DOMAIN-SUFFIX,ip6.static.sl-reverse.com
+DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,jibemobile.com
@@ -1396,6 +1400,7 @@ DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,web.dev
 DOMAIN-SUFFIX,webappfieldguide.com
 DOMAIN-SUFFIX,webmproject.org
+DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,weltweitwachsen.de
@@ -1414,6 +1419,7 @@ DOMAIN-SUFFIX,whatsapp.tv
 DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN-SUFFIX,whyfacebook.com
 DOMAIN-SUFFIX,widevine.com
+DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,womenwill.com
@@ -1446,6 +1452,7 @@ DOMAIN-SUFFIX,xn--qcka1pmc
 DOMAIN-SUFFIX,yogalayout.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-06-14
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7503
+# DOMAIN-SUFFIX: 7506
 # URL-REGEX: 6
-# TOTAL: 7562
+# TOTAL: 7565
 # SOURCES: dlc
 
 DOMAIN,adobeereg.com
@@ -2527,6 +2527,7 @@ DOMAIN-SUFFIX,dotmac.de
 DOMAIN-SUFFIX,doubleclick-cn.net
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,douwriteright.com
 DOMAIN-SUFFIX,downloadsforipod.com
@@ -3173,6 +3174,7 @@ DOMAIN-SUFFIX,g-ib.sg
 DOMAIN-SUFFIX,g-ib.us
 DOMAIN-SUFFIX,g-technology.com
 DOMAIN-SUFFIX,g-tun.com
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,g.cn
 DOMAIN-SUFFIX,g.co
 DOMAIN-SUFFIX,g.dev
@@ -7373,6 +7375,7 @@ DOMAIN-SUFFIX,yourmonsterbeats.com
 DOMAIN-SUFFIX,yourvserver.net
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube.ae
 DOMAIN-SUFFIX,youtube.al

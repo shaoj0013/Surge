@@ -27,6 +27,7 @@ DOMAIN-SUFFIX,kanyouxi.cn
 DOMAIN-SUFFIX,kanyouxi.com
 DOMAIN-SUFFIX,kanyouxi.com.cn
 DOMAIN-SUFFIX,kanyouxi.tv
+DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,maileds.com
 DOMAIN-SUFFIX,mingxigu.com
 DOMAIN-SUFFIX,paogame.cn
@@ -39,6 +40,7 @@ DOMAIN-SUFFIX,sc2yun.com
 DOMAIN-SUFFIX,senderline.com
 DOMAIN-SUFFIX,senderline.net
 DOMAIN-SUFFIX,simadata.cn
+DOMAIN-SUFFIX,sina
 DOMAIN-SUFFIX,sina.cn
 DOMAIN-SUFFIX,sina.com
 DOMAIN-SUFFIX,sina.com.cn
@@ -59,6 +61,7 @@ DOMAIN-SUFFIX,sinaimg.cn
 DOMAIN-SUFFIX,sinaimg.com
 DOMAIN-SUFFIX,sinaimg.com.cn
 DOMAIN-SUFFIX,sinajs.cn
+DOMAIN-SUFFIX,sinajs.com
 DOMAIN-SUFFIX,sinanet.com
 DOMAIN-SUFFIX,sinanode.com
 DOMAIN-SUFFIX,sinas3.com
@@ -88,12 +91,15 @@ DOMAIN-SUFFIX,wbimg.cn
 DOMAIN-SUFFIX,wbimg.com
 DOMAIN-SUFFIX,wbimg.com.cn
 DOMAIN-SUFFIX,wcdn.cn
+DOMAIN-SUFFIX,weibo
 DOMAIN-SUFFIX,weibo.cn
 DOMAIN-SUFFIX,weibo.com
 DOMAIN-SUFFIX,weibo.com.cn
 DOMAIN-SUFFIX,weibo.tv
 DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,weibopay.com
 DOMAIN-SUFFIX,weiboums.com
 DOMAIN-SUFFIX,weipan.cn
 DOMAIN-SUFFIX,weipan.com.cn
+DOMAIN-SUFFIX,xn--9krt00a
 DOMAIN-SUFFIX,yangfan.org.cn

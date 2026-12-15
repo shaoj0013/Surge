@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: IpGeoDetect 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-28
-# DOMAIN: 120
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
+# DOMAIN: 121
 # DOMAIN-SUFFIX: 1583
-# TOTAL: 1703
+# TOTAL: 1704
 # SOURCES: dlc
 
 DOMAIN,2ip.kamensky-lab.ru
@@ -122,6 +122,7 @@ DOMAIN,myip.sdu.dk
 DOMAIN,myip.serverplus.tw
 DOMAIN,myip.telespex.com
 DOMAIN,myip.valkos.by
+DOMAIN,stat.ripe.net
 DOMAIN,twojeip.wp.pl
 DOMAIN,v6ip.mail.ru
 DOMAIN,v6test.ipgg.cn

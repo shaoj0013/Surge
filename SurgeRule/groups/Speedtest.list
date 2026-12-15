@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-14 01:15:43 UTC+8
+# UPDATED: 2026-12-16 01:15:49 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9700
+# COUNT: 9701
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
@@ -5497,6 +5497,7 @@ DOMAIN,speedtest.dongfong.com.tw
 DOMAIN,speedtest.dreamnetgigafiber.com
 DOMAIN,speedtest.drei.at
 DOMAIN,speedtest.drie-host.nl
+DOMAIN,speedtest.dropmail.icu
 DOMAIN,speedtest.drw2.launtel.net.au
 DOMAIN,speedtest.dscw.fr
 DOMAIN,speedtest.dsgroupmedia.com

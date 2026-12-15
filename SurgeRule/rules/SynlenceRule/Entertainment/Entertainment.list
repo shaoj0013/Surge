@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-22
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # DOMAIN: 222
-# DOMAIN-SUFFIX: 1872
+# DOMAIN-SUFFIX: 1873
 # URL-REGEX: 10
-# TOTAL: 2104
+# TOTAL: 2105
 # SOURCES: dlc
 
 DOMAIN,a.ppy.sh
@@ -1920,6 +1920,7 @@ DOMAIN-SUFFIX,yostarplat.com
 DOMAIN-SUFFIX,yourfantasybeginsnow.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

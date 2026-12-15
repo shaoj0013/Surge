@@ -2,16 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 893
-# TOTAL: 896
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 899
+# TOTAL: 901
 # SOURCES: dlc
 
 DOMAIN,kp-config-smart-tv.akamaized.net
 DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-DOMAIN,mvideo.edna.io
 DOMAIN-SUFFIX,1917live.red
 DOMAIN-SUFFIX,24h.tv
 DOMAIN-SUFFIX,2gis.ae
@@ -39,6 +38,7 @@ DOMAIN-SUFFIX,adygtelecom.com
 DOMAIN-SUFFIX,ahilesva.info
 DOMAIN-SUFFIX,alefbank.com
 DOMAIN-SUFFIX,alfa.me
+DOMAIN-SUFFIX,alfabank.sale
 DOMAIN-SUFFIX,alfabank.st
 DOMAIN-SUFFIX,algoritmika.org
 DOMAIN-SUFFIX,amt-insurance.com
@@ -167,6 +167,8 @@ DOMAIN-SUFFIX,eadaily.info
 DOMAIN-SUFFIX,eadaily.net
 DOMAIN-SUFFIX,eadaily.org
 DOMAIN-SUFFIX,eaptechka.online
+DOMAIN-SUFFIX,edna.id
+DOMAIN-SUFFIX,edna.io
 DOMAIN-SUFFIX,edu22.info
 DOMAIN-SUFFIX,eligens.cl
 DOMAIN-SUFFIX,eligens.com.br
@@ -371,6 +373,7 @@ DOMAIN-SUFFIX,koronapay.com
 DOMAIN-SUFFIX,koshelek.app
 DOMAIN-SUFFIX,ktalk.host
 DOMAIN-SUFFIX,ktech.team
+DOMAIN-SUFFIX,kvantora.ai
 DOMAIN-SUFFIX,lenta.com
 DOMAIN-SUFFIX,lenta.tech
 DOMAIN-SUFFIX,lexgarant.com
@@ -680,10 +683,12 @@ DOMAIN-SUFFIX,tinkoff-group.com
 DOMAIN-SUFFIX,tinkoff.ai
 DOMAIN-SUFFIX,tinkoffmobile.com
 DOMAIN-SUFFIX,tips.tips
+DOMAIN-SUFFIX,tiwi.pro
 DOMAIN-SUFFIX,tochka-tech.com
 DOMAIN-SUFFIX,tochka.com
 DOMAIN-SUFFIX,tok.media
 DOMAIN-SUFFIX,tokenator.top
+DOMAIN-SUFFIX,tomyo.app
 DOMAIN-SUFFIX,trbcdn.net
 DOMAIN-SUFFIX,turbopages.org
 DOMAIN-SUFFIX,tvoyodbo.online
