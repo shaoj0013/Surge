@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-15 01:15:50 UTC+8
+# UPDATED: 2026-12-16 09:07:41 UTC+8
 # NAME: Domestic
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 111867
+# COUNT: 111874
 # SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list
 
 DOMAIN,2mdn-cn.net
@@ -9789,6 +9789,7 @@ DOMAIN-SUFFIX,adyun.com
 DOMAIN-SUFFIX,adzhp.cc
 DOMAIN-SUFFIX,adzhp.net
 DOMAIN-SUFFIX,adzhp.site
+DOMAIN-SUFFIX,adzhp.xyz
 DOMAIN-SUFFIX,adznb.com
 DOMAIN-SUFFIX,adzshd.com
 DOMAIN-SUFFIX,ae-inbr.xin
@@ -25550,6 +25551,7 @@ DOMAIN-SUFFIX,csgjhzzx.com
 DOMAIN-SUFFIX,csgjjt.com
 DOMAIN-SUFFIX,csgkjt.com
 DOMAIN-SUFFIX,csgky.net
+DOMAIN-SUFFIX,csgo2.wiki
 DOMAIN-SUFFIX,csgocn.net
 DOMAIN-SUFFIX,csgongshui.com
 DOMAIN-SUFFIX,csgozbt.com
@@ -46220,6 +46222,7 @@ DOMAIN-SUFFIX,hopebook.net
 DOMAIN-SUFFIX,hopechart.com
 DOMAIN-SUFFIX,hopecool.com
 DOMAIN-SUFFIX,hopeda.com
+DOMAIN-SUFFIX,hopegoo.com
 DOMAIN-SUFFIX,hopegoocdn.com
 DOMAIN-SUFFIX,hopemedinc.com
 DOMAIN-SUFFIX,hopenoah.com
@@ -58169,6 +58172,7 @@ DOMAIN-SUFFIX,kr-tencentclb.work
 DOMAIN-SUFFIX,kr126.com
 DOMAIN-SUFFIX,krahag.com
 DOMAIN-SUFFIX,krd168.com
+DOMAIN-SUFFIX,krene.com
 DOMAIN-SUFFIX,krenzheng.com
 DOMAIN-SUFFIX,kridol.com
 DOMAIN-SUFFIX,krioqxi.com
@@ -72998,6 +73002,7 @@ DOMAIN-SUFFIX,prcfe.com
 DOMAIN-SUFFIX,prcvalve.com
 DOMAIN-SUFFIX,precision-biotech.com
 DOMAIN-SUFFIX,precision-biz.com
+DOMAIN-SUFFIX,prelookvision.com
 DOMAIN-SUFFIX,preludeid.com
 DOMAIN-SUFFIX,premedglobal.com
 DOMAIN-SUFFIX,presenceall.com
@@ -100601,6 +100606,7 @@ DOMAIN-SUFFIX,xn--p5t28ylet56a.com
 DOMAIN-SUFFIX,xn--pss89e6xl72g.com
 DOMAIN-SUFFIX,xn--ptua509t.com
 DOMAIN-SUFFIX,xn--q20av2y36ac54a.com
+DOMAIN-SUFFIX,xn--q2yz96cd1c.com
 DOMAIN-SUFFIX,xn--qzwx3ij21azka.com
 DOMAIN-SUFFIX,xn--r8s65df7admf92a.com
 DOMAIN-SUFFIX,xn--rhqr3ykwbm05aegjqxb.com
@@ -100618,6 +100624,7 @@ DOMAIN-SUFFIX,xn--s4t325g.com
 DOMAIN-SUFFIX,xn--ses554g
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc
 DOMAIN-SUFFIX,xn--sosw2ge0bs10aoq0a.com
+DOMAIN-SUFFIX,xn--sss604efuw.cc
 DOMAIN-SUFFIX,xn--swts8irvtrtr.com
 DOMAIN-SUFFIX,xn--tfr181fg2az43a.com
 DOMAIN-SUFFIX,xn--tkr55q2oa097dyxe209c.com

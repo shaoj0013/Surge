@@ -1,6 +1,6 @@
 {
- "rule_count": 4972,
- "total_entry_count": 2462541,
+ "rule_count": 4995,
+ "total_entry_count": 2463651,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -14,18 +14,18 @@
   },
   {
    "name": "LM-Firefly",
-   "file_count": 481,
-   "entry_count": 162171
+   "file_count": 504,
+   "entry_count": 162637
   },
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 362114
+   "entry_count": 362436
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 10,
-   "entry_count": 356671
+   "entry_count": 356993
   },
   {
    "name": "Repcz",
@@ -8386,6 +8386,217 @@
    "unsupported_types": []
   },
   {
+   "path": "rules/LM-Firefly/AIOversea.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 233,
+   "size": 7180,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea.list",
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/AIServicesOversea.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 63,
+   "size": 1735,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/AIServicesOversea.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Anthropic.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 21,
+   "size": 643,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Anthropic.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/ByteDanceAIOverseas.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 7,
+   "size": 198,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/ByteDanceAIOverseas.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Cerebras.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 1,
+   "size": 41,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Cerebras.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Comfy.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 4,
+   "size": 126,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Comfy.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Cursor.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 5,
+   "size": 146,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Cursor.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/ElevenLabs.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 3,
+   "size": 114,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/ElevenLabs.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Envato.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 4,
+   "size": 136,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Envato.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/GitHubCopilot.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 7,
+   "size": 348,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/GitHubCopilot.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/GoogleDeepMind.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 58,
+   "size": 2100,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/GoogleDeepMind.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Groq.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 1,
+   "size": 34,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Groq.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/HuggingFace.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 3,
+   "size": 91,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/HuggingFace.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/JetBrainsAI.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 3,
+   "size": 108,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/JetBrainsAI.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/LivePerson.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 2,
+   "size": 74,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/LivePerson.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Manus.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 2,
+   "size": 62,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Manus.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/MetaAI.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 8,
+   "size": 225,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/MetaAI.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/OpenAI.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 22,
+   "size": 743,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/OpenAI.list",
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Perplexity.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 5,
+   "size": 170,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Perplexity.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Poe.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 2,
+   "size": 57,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Poe.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/Windsurf.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 4,
+   "size": 127,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/Windsurf.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/XAI.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 5,
+   "size": 132,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/XAI.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/LM-Firefly/AIOversea/YouMind.list",
+   "source": "LM-Firefly",
+   "format": "ruleset",
+   "entry_count": 3,
+   "size": 92,
+   "upstream": "https://github.com/LM-Firefly/Rules/blob/master/AIOversea/YouMind.list",
+   "unsupported_types": []
+  },
+  {
    "path": "rules/LM-Firefly/Apple.list",
    "source": "LM-Firefly",
    "format": "ruleset",
@@ -12740,8 +12951,8 @@
    "path": "rules/Loyalsoldier/domainset/direct.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 108607,
-   "size": 1479656,
+   "entry_count": 108563,
+   "size": 1479070,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt",
    "unsupported_types": []
   },
@@ -12794,8 +13005,8 @@
    "path": "rules/Loyalsoldier/domainset/proxy.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 27315,
-   "size": 431897,
+   "entry_count": 27322,
+   "size": 431986,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
    "unsupported_types": []
   },
@@ -12803,8 +13014,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 214969,
-   "size": 4732845,
+   "entry_count": 215328,
+   "size": 4740247,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -12839,8 +13050,8 @@
    "path": "rules/Loyalsoldier/ruleset/direct.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 108607,
-   "size": 2888175,
+   "entry_count": 108563,
+   "size": 2887017,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/direct.txt",
    "unsupported_types": []
   },
@@ -12893,8 +13104,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 27315,
-   "size": 782330,
+   "entry_count": 27322,
+   "size": 782510,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -12902,8 +13113,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 214969,
-   "size": 7527442,
+   "entry_count": 215328,
+   "size": 7539511,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
