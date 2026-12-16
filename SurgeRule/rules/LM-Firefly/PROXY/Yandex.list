@@ -1,5 +1,8 @@
 ## > Yandex
 
+DOMAIN,report.ap.yandex-net.ru
+DOMAIN-SUFFIX,adfox.ru
+DOMAIN-SUFFIX,admetrica.ru
 DOMAIN-SUFFIX,berizaryad.ru
 DOMAIN-SUFFIX,beru.ru
 DOMAIN-SUFFIX,bookmate.ru
@@ -35,13 +38,17 @@ DOMAIN-SUFFIX,taxitax.org
 DOMAIN-SUFFIX,thequestion.ru
 DOMAIN-SUFFIX,turbopages.org
 DOMAIN-SUFFIX,vezet.ru
+DOMAIN-SUFFIX,webvisor.com
+DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,xn--d1acpjx3f.xn--p1ai
 DOMAIN-SUFFIX,ya.cc
 DOMAIN-SUFFIX,ya.ru
 DOMAIN-SUFFIX,yadi.sk
+DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yandex
 DOMAIN-SUFFIX,yandex-ad.cn
 DOMAIN-SUFFIX,yandex-bank.net
+DOMAIN-SUFFIX,yandex-metrica.ru
 DOMAIN-SUFFIX,yandex-team.com
 DOMAIN-SUFFIX,yandex-team.ru
 DOMAIN-SUFFIX,yandex.aero
@@ -91,7 +98,9 @@ DOMAIN-SUFFIX,yandexdataschool.com
 DOMAIN-SUFFIX,yandexdataschool.ru
 DOMAIN-SUFFIX,yandexgo.com
 DOMAIN-SUFFIX,yandexlyceum.ru
+DOMAIN-SUFFIX,yandexmetrica.com
 DOMAIN-SUFFIX,yandexwebcache.net
+DOMAIN-SUFFIX,yango-ads.com
 DOMAIN-SUFFIX,yango-b2b.com
 DOMAIN-SUFFIX,yango-team.com
 DOMAIN-SUFFIX,yango-tech.com

@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-16 01:15:49 UTC+8
+# UPDATED: 2026-12-16 23:57:19 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9701
+# COUNT: 9702
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
@@ -5869,6 +5869,7 @@ DOMAIN,speedtest.mismenet.net
 DOMAIN,speedtest.mixam.com.br
 DOMAIN,speedtest.mnetplus.in
 DOMAIN,speedtest.mobtelecom.com.br
+DOMAIN,speedtest.moklav.co.jp
 DOMAIN,speedtest.mornington.ca
 DOMAIN,speedtest.moscow.gldn.net
 DOMAIN,speedtest.mosline.ru

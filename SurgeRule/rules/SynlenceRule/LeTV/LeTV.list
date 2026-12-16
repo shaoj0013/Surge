@@ -3,16 +3,19 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 乐视
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/3e/78/a63e7830-ce7b-4a3e-06f9-64b0613b9660/AppIcon-iPhone-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 16
+# TOTAL: 16
 # SOURCES: acl4ssr, fork, lmfirefly
 
 DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,leautolink.com
 DOMAIN-SUFFIX,lecloud.com
+DOMAIN-SUFFIX,lecloudapi.com
 DOMAIN-SUFFIX,lelecdn.com
 DOMAIN-SUFFIX,lemall.com
+DOMAIN-SUFFIX,leso.cn
 DOMAIN-SUFFIX,letv.com
 DOMAIN-SUFFIX,letv8.com
 DOMAIN-SUFFIX,letvcdn.com

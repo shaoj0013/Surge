@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-16 01:15:52 UTC+8
+# UPDATED: 2026-12-16 23:57:22 UTC+8
 # NAME: Proxy-Global
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 25453
+# COUNT: 25474
 # SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list, SynlenceRule/Global/Global.list, SynlenceRule/Proxy/Proxy.list, SynlenceRule/GFW/GFW.list, SynlenceRule/ProxyGFWlist/ProxyGFWlist.list
 
 DOMAIN,api.sprig.com
@@ -231,6 +231,7 @@ DOMAIN-SUFFIX,1bao.org
 DOMAIN-SUFFIX,1bigclub.com
 DOMAIN-SUFFIX,1bokeponline.top
 DOMAIN-SUFFIX,1classtube.com
+DOMAIN-SUFFIX,1cooldns.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1dumb.com
 DOMAIN-SUFFIX,1e100.net
@@ -432,6 +433,7 @@ DOMAIN-SUFFIX,4cdn.org
 DOMAIN-SUFFIX,4chan.com
 DOMAIN-SUFFIX,4chan.org
 DOMAIN-SUFFIX,4channel.org
+DOMAIN-SUFFIX,4cloud.click
 DOMAIN-SUFFIX,4club.com
 DOMAIN-SUFFIX,4dq.com
 DOMAIN-SUFFIX,4ebaytraders.com
@@ -801,6 +803,7 @@ DOMAIN-SUFFIX,acast.com
 DOMAIN-SUFFIX,accbusiness.com
 DOMAIN-SUFFIX,accdn.com.cn
 DOMAIN-SUFFIX,acces-vod.com
+DOMAIN-SUFFIX,accesscam.org
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accim.org
 DOMAIN-SUFFIX,accomable.com
@@ -4360,6 +4363,7 @@ DOMAIN-SUFFIX,bullguard.com
 DOMAIN-SUFFIX,bullog.org
 DOMAIN-SUFFIX,bullogger.com
 DOMAIN-SUFFIX,bululusexdoll.com
+DOMAIN-SUFFIX,bumbleshrimp.com
 DOMAIN-SUFFIX,bumingbai.net
 DOMAIN-SUFFIX,bumpshare.com
 DOMAIN-SUFFIX,bumptop.com
@@ -4569,6 +4573,7 @@ DOMAIN-SUFFIX,cambro.tv
 DOMAIN-SUFFIX,camcam.cc
 DOMAIN-SUFFIX,camdolls.com
 DOMAIN-SUFFIX,camduct.com
+DOMAIN-SUFFIX,camdvr.org
 DOMAIN-SUFFIX,camelot-europe.com
 DOMAIN-SUFFIX,camelotherald.com
 DOMAIN-SUFFIX,camelotherald.net
@@ -4698,6 +4703,7 @@ DOMAIN-SUFFIX,cartoonsexfantazy.com
 DOMAIN-SUFFIX,cartoontube.com
 DOMAIN-SUFFIX,cartoonville.net
 DOMAIN-SUFFIX,cas.org
+DOMAIN-SUFFIX,casacam.net
 DOMAIN-SUFFIX,casadeltibetbcn.org
 DOMAIN-SUFFIX,cash.app
 DOMAIN-SUFFIX,cash2.com
@@ -6082,6 +6088,9 @@ DOMAIN-SUFFIX,ddns.info
 DOMAIN-SUFFIX,ddns.mobi
 DOMAIN-SUFFIX,ddns.name
 DOMAIN-SUFFIX,ddns.net
+DOMAIN-SUFFIX,ddnsfree.com
+DOMAIN-SUFFIX,ddnsgeek.com
+DOMAIN-SUFFIX,ddnsguru.com
 DOMAIN-SUFFIX,ddys.mov
 DOMAIN-SUFFIX,de
 DOMAIN-SUFFIX,de-rt.com
@@ -7049,6 +7058,8 @@ DOMAIN-SUFFIX,dyndns.pro
 DOMAIN-SUFFIX,dynssl.com
 DOMAIN-SUFFIX,dynu.com
 DOMAIN-SUFFIX,dynu.net
+DOMAIN-SUFFIX,dynuddns.com
+DOMAIN-SUFFIX,dynuddns.net
 DOMAIN-SUFFIX,dysfz.cc
 DOMAIN-SUFFIX,dyttapi.com
 DOMAIN-SUFFIX,dyttapis.com
@@ -9624,6 +9635,7 @@ DOMAIN-SUFFIX,gigantits.com
 DOMAIN-SUFFIX,gigaporn.org
 DOMAIN-SUFFIX,gigaxvideos.com
 DOMAIN-SUFFIX,gigjam.com
+DOMAIN-SUFFIX,giize.com
 DOMAIN-SUFFIX,gimy.cc
 DOMAIN-SUFFIX,gimy.tv
 DOMAIN-SUFFIX,ginmoe.com
@@ -9707,6 +9719,7 @@ DOMAIN-SUFFIX,glamourtits.com
 DOMAIN-SUFFIX,glarity.app
 DOMAIN-SUFFIX,glasamerike.net
 DOMAIN-SUFFIX,gle
+DOMAIN-SUFFIX,gleeze.com
 DOMAIN-SUFFIX,gleline.com
 DOMAIN-SUFFIX,glitch.com
 DOMAIN-SUFFIX,glitchprod.com
@@ -13244,6 +13257,7 @@ DOMAIN-SUFFIX,kouwobb.com
 DOMAIN-SUFFIX,kowalczyk.info
 DOMAIN-SUFFIX,koyeb.app
 DOMAIN-SUFFIX,koyeb.com
+DOMAIN-SUFFIX,kozow.com
 DOMAIN-SUFFIX,kpacg.com
 DOMAIN-SUFFIX,kphimsex.net
 DOMAIN-SUFFIX,kpht85.com
@@ -13793,6 +13807,7 @@ DOMAIN-SUFFIX,looktoronto.com
 DOMAIN-SUFFIX,looporn.com
 DOMAIN-SUFFIX,looti.net
 DOMAIN-SUFFIX,lordofultima.com
+DOMAIN-SUFFIX,loseyourip.com
 DOMAIN-SUFFIX,lostbetsgames.com
 DOMAIN-SUFFIX,lotcrap.com
 DOMAIN-SUFFIX,lotsawahouse.org
@@ -15582,6 +15597,7 @@ DOMAIN-SUFFIX,myspace.com
 DOMAIN-SUFFIX,myspacecdn.com
 DOMAIN-SUFFIX,mysql.com
 DOMAIN-SUFFIX,mystrikingly.com
+DOMAIN-SUFFIX,mysynology.net
 DOMAIN-SUFFIX,mytalkbox.com
 DOMAIN-SUFFIX,myteamspeak.com
 DOMAIN-SUFFIX,myteenwebcam.com
@@ -15601,6 +15617,7 @@ DOMAIN-SUFFIX,mywaytopay.info
 DOMAIN-SUFFIX,mywaytopay.net
 DOMAIN-SUFFIX,mywife.cc
 DOMAIN-SUFFIX,mywifecuckold.com
+DOMAIN-SUFFIX,mywire.org
 DOMAIN-SUFFIX,mywww.biz
 DOMAIN-SUFFIX,myxvids.com
 DOMAIN-SUFFIX,myxxgirl.com
@@ -16759,6 +16776,7 @@ DOMAIN-SUFFIX,ontrac.com
 DOMAIN-SUFFIX,onxxxtube.com
 DOMAIN-SUFFIX,onxxxvideo.com
 DOMAIN-SUFFIX,ood.opsource.net
+DOMAIN-SUFFIX,ooguy.com
 DOMAIN-SUFFIX,ookla.com
 DOMAIN-SUFFIX,ooklaserver.net
 DOMAIN-SUFFIX,ooni.io
@@ -16768,6 +16786,7 @@ DOMAIN-SUFFIX,ooyala.com
 DOMAIN-SUFFIX,op7979.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,openallweb.com
 DOMAIN-SUFFIX,openamt.com
@@ -21535,6 +21554,7 @@ DOMAIN-SUFFIX,thewirechina.com
 DOMAIN-SUFFIX,thewitcher.com
 DOMAIN-SUFFIX,thewitnesshk.com
 DOMAIN-SUFFIX,thewonderful101.com
+DOMAIN-SUFFIX,theworkpc.com
 DOMAIN-SUFFIX,theync.com
 DOMAIN-SUFFIX,theyxxx.com
 DOMAIN-SUFFIX,thieme-connect.com
@@ -23561,6 +23581,7 @@ DOMAIN-SUFFIX,webofknowledge.com
 DOMAIN-SUFFIX,webofscience.com
 DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
+DOMAIN-SUFFIX,webredirect.org
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,webrush.net
 DOMAIN-SUFFIX,webs-tv.net

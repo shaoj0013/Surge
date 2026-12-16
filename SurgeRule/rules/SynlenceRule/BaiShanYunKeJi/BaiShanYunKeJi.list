@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 白山耘科技
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 59
-# TOTAL: 59
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 60
+# TOTAL: 60
 # SOURCES: fork, lmfirefly
 
 DOMAIN-SUFFIX,5gcdnx.com
@@ -59,6 +59,7 @@ DOMAIN-SUFFIX,edgefn.net
 DOMAIN-SUFFIX,fnedge.net
 DOMAIN-SUFFIX,ldgslb.com
 DOMAIN-SUFFIX,qingcdn.com
+DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,saxysec.com
 DOMAIN-SUFFIX,scdncloud.com
 DOMAIN-SUFFIX,scdntop.com

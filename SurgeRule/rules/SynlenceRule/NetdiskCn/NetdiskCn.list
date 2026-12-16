@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国网盘类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-09
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 90
+# TOTAL: 90
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,115.com
@@ -34,7 +34,6 @@ DOMAIN-SUFFIX,123957.com
 DOMAIN-SUFFIX,123pan.cn
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
-DOMAIN-SUFFIX,alicloudccp.com
 DOMAIN-SUFFIX,alipan.com
 DOMAIN-SUFFIX,aliyundrive.cloud
 DOMAIN-SUFFIX,aliyundrive.com

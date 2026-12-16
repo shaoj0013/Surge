@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7506
+# DOMAIN-SUFFIX: 7511
 # URL-REGEX: 6
-# TOTAL: 7565
+# TOTAL: 7570
 # SOURCES: dlc
 
 DOMAIN,adobeereg.com
@@ -6508,6 +6508,7 @@ DOMAIN-SUFFIX,timefxapp.com
 DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timeweb.cloud
 DOMAIN-SUFFIX,timeweb.com
+DOMAIN-SUFFIX,timeweb.org
 DOMAIN-SUFFIX,timeweb.tech
 DOMAIN-SUFFIX,timewebcloud.kz
 DOMAIN-SUFFIX,tinkerboxapp.com
@@ -6567,6 +6568,9 @@ DOMAIN-SUFFIX,tusco.ru
 DOMAIN-SUFFIX,tvappstore.net
 DOMAIN-SUFFIX,tvoyodbo.online
 DOMAIN-SUFFIX,tvpromise.com
+DOMAIN-SUFFIX,tw1.ru
+DOMAIN-SUFFIX,tw1.su
+DOMAIN-SUFFIX,twc1.net
 DOMAIN-SUFFIX,twcstorage.ru
 DOMAIN-SUFFIX,tweakadmin.com
 DOMAIN-SUFFIX,tweakfilms.com
@@ -6908,6 +6912,7 @@ DOMAIN-SUFFIX,webobjects.net
 DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
+DOMAIN-SUFFIX,webtm.ru
 DOMAIN-SUFFIX,webtoons.com
 DOMAIN-SUFFIX,webtoonscorp.com
 DOMAIN-SUFFIX,webvisor.com

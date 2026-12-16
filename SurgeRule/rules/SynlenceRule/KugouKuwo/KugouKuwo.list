@@ -3,14 +3,15 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 酷狗/酷我
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/f6/33/a0f63371-212b-58b4-e903-57d0a28d9852/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 19
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# DOMAIN-SUFFIX: 28
 # IP-CIDR: 90
-# TOTAL: 109
+# TOTAL: 118
 # SOURCES: fork, lmfirefly
 
 DOMAIN-SUFFIX,2496.cn
+DOMAIN-SUFFIX,fanxingliveshow.com
 DOMAIN-SUFFIX,gouwo.com
 DOMAIN-SUFFIX,kgimg.com
 DOMAIN-SUFFIX,kglink.cn
@@ -22,7 +23,15 @@ DOMAIN-SUFFIX,kufm.cn
 DOMAIN-SUFFIX,kugoo.com
 DOMAIN-SUFFIX,kugou.com
 DOMAIN-SUFFIX,kugou.net
+DOMAIN-SUFFIX,kugouaudio.com
 DOMAIN-SUFFIX,kugouipv6.com
+DOMAIN-SUFFIX,kugoukid.com
+DOMAIN-SUFFIX,kugouliveshow.com
+DOMAIN-SUFFIX,kugouringtone.com
+DOMAIN-SUFFIX,kugousenior.com
+DOMAIN-SUFFIX,kugoustore.com
+DOMAIN-SUFFIX,kugouvoice.com
+DOMAIN-SUFFIX,kugouyouth.com
 DOMAIN-SUFFIX,kumi.com
 DOMAIN-SUFFIX,kuwo.cn
 DOMAIN-SUFFIX,shuoba.com

@@ -3,32 +3,55 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: NBC 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/7b/ac/b87bac70-bef5-d977-b990-7b8ec08e3c85/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
-# TOTAL: 22
+# DOMAIN-SUFFIX: 44
+# TOTAL: 45
 # SOURCES: fork, lmfirefly
 
 DOMAIN,nbcstreaming.sc.omtrdc.net
 DOMAIN-SUFFIX,bravotv.com
 DOMAIN-SUFFIX,cnbc.com
 DOMAIN-SUFFIX,cnbcfm.com
+DOMAIN-SUFFIX,dreamworks.com
 DOMAIN-SUFFIX,eluniverso.com
 DOMAIN-SUFFIX,eonline.com
+DOMAIN-SUFFIX,focusfeatures.com
+DOMAIN-SUFFIX,hayu.com
+DOMAIN-SUFFIX,illumination.com
 DOMAIN-SUFFIX,msnbc.com
 DOMAIN-SUFFIX,nbc-sports.go-vip.net
 DOMAIN-SUFFIX,nbc.co
 DOMAIN-SUFFIX,nbc.com
 DOMAIN-SUFFIX,nbcnews.com
+DOMAIN-SUFFIX,nbcolympics.com
 DOMAIN-SUFFIX,nbcsports.com
 DOMAIN-SUFFIX,nbcsports.h-cdn.com
 DOMAIN-SUFFIX,nbcudigitaladops.com
+DOMAIN-SUFFIX,nbcumv.com
 DOMAIN-SUFFIX,nbcuni.com
+DOMAIN-SUFFIX,nbcunicareers.com
+DOMAIN-SUFFIX,nbcuniversal.com
+DOMAIN-SUFFIX,nbcuniversalprivacy.com
 DOMAIN-SUFFIX,oxygen.com
 DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,s-nbcnews.com
 DOMAIN-SUFFIX,syfy.com
 DOMAIN-SUFFIX,telemundo.com
+DOMAIN-SUFFIX,udxfpp.com
+DOMAIN-SUFFIX,universalbeijingresort.com
+DOMAIN-SUFFIX,universalhorrorunleashed.com
 DOMAIN-SUFFIX,universalkids.com
+DOMAIN-SUFFIX,universalkidsresort.com
+DOMAIN-SUFFIX,universalorlando.com
+DOMAIN-SUFFIX,universalpictures.co.uk
+DOMAIN-SUFFIX,universalpictures.com
+DOMAIN-SUFFIX,universalpicturesathome.com
+DOMAIN-SUFFIX,universalpicturesinternational.com
+DOMAIN-SUFFIX,universalproductsexperiences.com
+DOMAIN-SUFFIX,universalstudioshollywood.com
+DOMAIN-SUFFIX,universalukproject.co.uk
+DOMAIN-SUFFIX,uphe.com
 DOMAIN-SUFFIX,usanetwork.com
+DOMAIN-SUFFIX,usj.co.jp
