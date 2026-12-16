@@ -1,6 +1,6 @@
 {
  "rule_count": 4995,
- "total_entry_count": 2463651,
+ "total_entry_count": 2463646,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -65,7 +65,7 @@
   {
    "name": "手工维护",
    "file_count": 5,
-   "entry_count": 108
+   "entry_count": 103
   }
  ],
  "rules": [
@@ -13165,12 +13165,12 @@
    "path": "rules/manual/emby-media.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 40,
-   "size": 1256,
+   "entry_count": 39,
+   "size": 1230,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN-SUFFIX": 35,
+    "DOMAIN-SUFFIX": 34,
     "DOMAIN": 2,
     "DOMAIN-KEYWORD": 3
    }
@@ -13179,12 +13179,12 @@
    "path": "rules/manual/jp-media.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 38,
-   "size": 1247,
+   "entry_count": 34,
+   "size": 1134,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN-SUFFIX": 35,
+    "DOMAIN-SUFFIX": 31,
     "DOMAIN": 1,
     "DOMAIN-KEYWORD": 2
    }

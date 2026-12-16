@@ -1,17 +1,13 @@
-# UPDATED: 2026-12-14 15:46:12 UTC+8
-# NAME: 日本节点
+# UPDATED: 2026-12-16 19:06:36 UTC+8
+# NAME: rex
 # GROUP: jp-media
 # SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
 # MERGED: 手工维护 (无上游来源)
-# EXTRA: 38 条手工补充
-# RULES: 38
-DOMAIN-SUFFIX,dmm.co.jp
+# EXTRA: 34 条手工补充
+# RULES: 34
 DOMAIN-SUFFIX,mgstage.com
+DOMAIN-SUFFIX,fourhoi.com
 DOMAIN-SUFFIX,javtrailers.com
-DOMAIN-SUFFIX,javdb.com
-DOMAIN-SUFFIX,jdforrepam.com
-DOMAIN-SUFFIX,jdbstatic.com
-DOMAIN-SUFFIX,spfcas.com
 DOMAIN-SUFFIX,memojav.com
 DOMAIN-SUFFIX,memojav.org
 DOMAIN-SUFFIX,javp.cc

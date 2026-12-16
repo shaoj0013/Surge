@@ -1,10 +1,10 @@
-# UPDATED: 2026-11-15 06:16:28 UTC+8
+# UPDATED: 2026-12-16 19:06:36 UTC+8
 # NAME: emby
 # GROUP: emby-media
 # SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
 # MERGED: 手工维护 (无上游来源)
-# EXTRA: 40 条手工补充
-# RULES: 40
+# EXTRA: 39 条手工补充
+# RULES: 39
 DOMAIN-SUFFIX,mushroomtrack.com
 DOMAIN-SUFFIX,pornhub.com
 DOMAIN-SUFFIX,phncdn.com
@@ -18,7 +18,6 @@ DOMAIN-SUFFIX,ahcdn.com
 DOMAIN-SUFFIX,wowxxx.to
 DOMAIN-SUFFIX,fpvcdn.com
 DOMAIN-SUFFIX,b-cdn.net
-DOMAIN-SUFFIX,fourhoi.com
 DOMAIN-SUFFIX,28.al
 DOMAIN-SUFFIX,qdz1.top
 DOMAIN-SUFFIX,patreon.com

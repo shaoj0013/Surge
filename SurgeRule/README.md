@@ -146,11 +146,11 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 | 文件 | 规则数 | 内容 |
 | --- | --- | --- |
-| `jp-media.list` | 38 | 日本节点 |
+| `jp-media.list` | 34 | rex（播放源与元数据） |
 | `Apple-Push.list` | 8 | Apple 全球推送与基础服务 |
 | `Apple-AI.list` | 15 | Apple Intelligence & Siri 分流 |
 | `rex-media.list` | 7 | rex |
-| `emby-media.list` | 40 | emby |
+| `emby-media.list` | 39 | emby |
 
 **正本在仓库根目录** (`jp-media.list` 等), 因为 Surge 配置按那个路径引用
 (`raw.githubusercontent.com/.../Surge/refs/heads/main/jp-media.list`)。
