@@ -53,7 +53,7 @@ _REF_MEMO = {}
 # 这里每次抓取都同步一份到 rules/manual/。
 # 这些文件没有上游来源, 抓取器不碰它们的内容, 只负责搬运。
 MANUAL_FILES = ("jp-media.list", "Apple-Push.list", "Apple-AI.list",
-                "rex-media.list", "emby-media.list")
+                "rex-media.list", "emby-media.list", "Claude.list")
 MANUAL_DIR = Path("rules") / "manual"
 
 # Surge 能识别的规则行类型。URL-REGEX / PROCESS-NAME 也认,

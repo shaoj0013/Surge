@@ -142,7 +142,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ## 手工维护的规则集
 
-`rules/manual/` 下这 5 个文件没有上游来源, 是自己维护的:
+`rules/manual/` 下这 6 个文件没有上游来源, 是自己维护的:
 
 | 文件 | 规则数 | 内容 |
 | --- | --- | --- |
@@ -151,6 +151,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 | `Apple-AI.list` | 15 | Apple Intelligence & Siri 分流 |
 | `rex-media.list` | 7 | rex |
 | `emby-media.list` | 39 | emby |
+| `Claude.list` | 38 | Claude / Anthropic 专项分流（AI Suite） |
 
 **正本在仓库根目录** (`jp-media.list` 等), 因为 Surge 配置按那个路径引用
 (`raw.githubusercontent.com/.../Surge/refs/heads/main/jp-media.list`)。

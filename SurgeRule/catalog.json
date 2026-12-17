@@ -1,6 +1,6 @@
 {
- "rule_count": 4995,
- "total_entry_count": 2467882,
+ "rule_count": 4996,
+ "total_entry_count": 2467920,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -64,8 +64,8 @@
   },
   {
    "name": "手工维护",
-   "file_count": 5,
-   "entry_count": 103
+   "file_count": 6,
+   "entry_count": 141
   }
  ],
  "rules": [
@@ -13159,6 +13159,18 @@
    "type_counts": {
     "DOMAIN-SUFFIX": 4,
     "DOMAIN": 4
+   }
+  },
+  {
+   "path": "rules/manual/Claude.list",
+   "source": "手工维护",
+   "format": "ruleset",
+   "entry_count": 38,
+   "size": 1453,
+   "upstream": "",
+   "unsupported_types": [],
+   "type_counts": {
+    "DOMAIN-SUFFIX": 38
    }
   },
   {
