@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国开发类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-31
+# UPDATED: 2026-12-17
+# UPSTREAM: 2026-12-17
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 133
-# TOTAL: 142
+# DOMAIN-SUFFIX: 134
+# TOTAL: 143
 # SOURCES: dlc
 
 DOMAIN,p1-juejin.byteimg.com
@@ -98,6 +98,7 @@ DOMAIN-SUFFIX,kaihong.com
 DOMAIN-SUFFIX,linglong.space
 DOMAIN-SUFFIX,linyaps.org.cn
 DOMAIN-SUFFIX,mindspore.cn
+DOMAIN-SUFFIX,moark.com
 DOMAIN-SUFFIX,mysxl.cn
 DOMAIN-SUFFIX,nnthink.com
 DOMAIN-SUFFIX,oend.net

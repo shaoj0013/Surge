@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-17
+# UPSTREAM: 2026-12-17
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 129
-# TOTAL: 131
+# DOMAIN-SUFFIX: 131
+# TOTAL: 133
 # SOURCES: dlc
 
 DOMAIN,ai.zhaomi.cn
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,antafu.com
 DOMAIN-SUFFIX,antaq.com
 DOMAIN-SUFFIX,aorizon.cn
 DOMAIN-SUFFIX,api-building.fun
+DOMAIN-SUFFIX,appmiaoda.com
 DOMAIN-SUFFIX,askdiandian.com
 DOMAIN-SUFFIX,baichuan-ai.com
 DOMAIN-SUFFIX,bigmodel.cn
@@ -115,6 +116,7 @@ DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,shunjing.xin
 DOMAIN-SUFFIX,skillhub.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
+DOMAIN-SUFFIX,tabbit.com
 DOMAIN-SUFFIX,tapnow.top
 DOMAIN-SUFFIX,tcwqqdy.guru
 DOMAIN-SUFFIX,tiangong.cn

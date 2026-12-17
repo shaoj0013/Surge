@@ -1,8 +1,8 @@
 {
  "group_count": 44,
- "total_entry_count": 951923,
+ "total_entry_count": 953139,
  "dmit_group_count": 41,
- "dmit_entry_count": 804888,
+ "dmit_entry_count": 806014,
  "groups": [
   {
    "name": "Apple-Push",
@@ -30,9 +30,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 583438,
-   "size": 12032082,
-   "updated_at": "2026-12-17 01:15:47 UTC+8",
+   "entry_count": 584474,
+   "size": 12044961,
+   "updated_at": "2026-12-17 19:39:25 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -819,9 +819,9 @@
    "policy": "Domestic",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 111795,
-   "size": 1523035,
-   "updated_at": "2026-12-16 23:57:20 UTC+8",
+   "entry_count": 111885,
+   "size": 1524222,
+   "updated_at": "2026-12-17 19:39:26 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",
@@ -889,9 +889,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 111859,
-   "size": 2976317,
-   "updated_at": "2026-12-16 23:57:21 UTC+8",
+   "entry_count": 111949,
+   "size": 2978674,
+   "updated_at": "2026-12-17 19:39:27 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",
