@@ -1,14 +1,13 @@
-# UPDATED: 2026-12-17 19:39:27 UTC+8
+# UPDATED: 2026-12-18 01:16:00 UTC+8
 # NAME: Domestic
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 111949
+# COUNT: 111948
 # SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,activate.activation-v2.kaspersky.com
 DOMAIN,activation-v2.kaspersky.com
 DOMAIN,adcdownload.apple.com

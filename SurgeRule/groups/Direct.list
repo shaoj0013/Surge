@@ -1,13 +1,12 @@
-# UPDATED: 2026-12-12 19:14:00 UTC+8
+# UPDATED: 2026-12-18 01:15:58 UTC+8
 # NAME: Direct
 # POLICY: DIRECT
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 324
+# COUNT: 323
 # SOURCES: Sukka/non_ip/direct.conf, Sukka/non_ip/apple_cn.conf, Repcz/Rules/DownloadCDN_CN.list, SynlenceRule/Direct/Direct.list, SynlenceRule/Publicdirectcdn/Publicdirectcdn.list
 
 DOMAIN,127.skk.moe
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,ad.10010.com
 DOMAIN,ad.12306.cn
 DOMAIN,ain.bgm.tv

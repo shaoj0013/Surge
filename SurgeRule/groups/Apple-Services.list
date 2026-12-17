@@ -1,12 +1,11 @@
-# UPDATED: 2026-12-12 19:14:00 UTC+8
+# UPDATED: 2026-12-18 01:15:58 UTC+8
 # NAME: Apple-Services
 # POLICY: Apple Services
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1636
+# COUNT: 1635
 # SOURCES: iRingo/Siri/LookUp.Wikipedia.list, Sukka/non_ip/apple_services.conf, Sukka/domainset/apple_cdn.conf, Loyalsoldier/ruleset/apple.txt, Loyalsoldier/ruleset/icloud.txt, Repcz/Rules/Apple.list, dler-io/Apple.list, LM-Firefly/Apple.list, v2fly/apple.list, v2fly/icloud.list, SynlenceRule/Apple/Apple.list, SynlenceRule/iCloud/iCloud.list, SynlenceRule/AppleDev/AppleDev.list, SynlenceRule/AppleProxy/AppleProxy.list
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,buy.itunes.apple.com

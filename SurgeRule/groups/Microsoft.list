@@ -1,12 +1,11 @@
-# UPDATED: 2026-12-12 19:14:00 UTC+8
+# UPDATED: 2026-12-18 01:15:58 UTC+8
 # NAME: Microsoft
 # POLICY: Microsoft
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 754
+# COUNT: 753
 # SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list, SynlenceRule/Microsoft/Microsoft.list, SynlenceRule/OneDrive/OneDrive.list
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,vsmarketplacebadge.apphb.com
