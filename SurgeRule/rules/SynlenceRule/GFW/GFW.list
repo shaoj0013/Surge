@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
-# DOMAIN-SUFFIX: 4471
-# TOTAL: 4471
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# DOMAIN-SUFFIX: 4472
+# TOTAL: 4472
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 DOMAIN-SUFFIX,000webhost.com
@@ -2562,6 +2562,7 @@ DOMAIN-SUFFIX,mo.nightlife141.com
 DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,moby.to
 DOMAIN-SUFFIX,mod.io
 DOMAIN-SUFFIX,modernchinastudies.org

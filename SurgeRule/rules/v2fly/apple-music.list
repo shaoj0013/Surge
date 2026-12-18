@@ -2,6 +2,7 @@
 # SOURCE: https://github.com/v2fly/domain-list-community
 # UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/apple-music
 
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api-edge.music.apple.com
 DOMAIN,amp-api.music.apple.com
 DOMAIN,js-cdn.music.apple.com

@@ -3,15 +3,16 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Apple Music
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/6c/c3/316cc33a-5e7d-8902-58eb-f4e16c5d9440/music-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN: 6
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# DOMAIN: 7
 # DOMAIN-SUFFIX: 12
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 20
+# TOTAL: 21
 # SOURCES: dlc, fork
 
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,aod-ssl.itunes.apple.com
 DOMAIN,aod.itunes.apple.com
 DOMAIN,audio-ssl.itunes.apple.com
