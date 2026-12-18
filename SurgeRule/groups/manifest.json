@@ -1,8 +1,8 @@
 {
  "group_count": 44,
- "total_entry_count": 952604,
+ "total_entry_count": 952885,
  "dmit_group_count": 41,
- "dmit_entry_count": 805802,
+ "dmit_entry_count": 806083,
  "groups": [
   {
    "name": "Apple-Push",
@@ -30,9 +30,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 584592,
-   "size": 12061278,
-   "updated_at": "2026-12-18 19:16:35 UTC+8",
+   "entry_count": 584871,
+   "size": 12066808,
+   "updated_at": "2026-12-19 01:15:43 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_extra.conf",
@@ -714,9 +714,9 @@
    "policy": "Telegram",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 41,
-   "size": 1425,
-   "updated_at": "2026-12-18 01:15:58 UTC+8",
+   "entry_count": 43,
+   "size": 1475,
+   "updated_at": "2026-12-19 01:15:44 UTC+8",
    "sources": [
     "Sukka/non_ip/telegram.conf",
     "Repcz/Rules/Telegram_NoIP.list",
