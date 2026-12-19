@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-18 19:16:36 UTC+8
+# UPDATED: 2026-12-19 18:44:45 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9705
+# COUNT: 9708
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
@@ -5206,6 +5206,7 @@ DOMAIN,speedtest-tr-bursa.servosphere.net
 DOMAIN,speedtest-tr.atakanozban.com
 DOMAIN,speedtest-tr.atakanozban.com.tr
 DOMAIN,speedtest-tr.the.hosting
+DOMAIN,speedtest-tucson.ideatek.com
 DOMAIN,speedtest-tus-az.ngxnetworks.net
 DOMAIN,speedtest-txg.infinirc.net
 DOMAIN,speedtest-uk.the.hosting
@@ -5916,6 +5917,7 @@ DOMAIN,speedtest.ncn.net
 DOMAIN,speedtest.nehost.site
 DOMAIN,speedtest.neitel.net
 DOMAIN,speedtest.nemr.net
+DOMAIN,speedtest.nerdpol.online
 DOMAIN,speedtest.nesildc.com
 DOMAIN,speedtest.nessus.at
 DOMAIN,speedtest.net.usf.edu
@@ -6352,6 +6354,7 @@ DOMAIN,speedtest.wifi-communication.com
 DOMAIN,speedtest.wifi.net.tr
 DOMAIN,speedtest.wifi4all.it
 DOMAIN,speedtest.wifiguay.es
+DOMAIN,speedtest.wifiman.at
 DOMAIN,speedtest.wifinavas.es
 DOMAIN,speedtest.wifitelekom.com
 DOMAIN,speedtest.wilcasji.com

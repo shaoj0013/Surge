@@ -1,0 +1,12 @@
+# NAME: Goqsystem
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Goqsystem 相关域名规则
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com

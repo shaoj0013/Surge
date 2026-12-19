@@ -1,0 +1,6 @@
+# NAME: goqsystem
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/goqsystem
+
+DOMAIN-SUFFIX,goq.co.jp
+DOMAIN-SUFFIX,goqsystem.com

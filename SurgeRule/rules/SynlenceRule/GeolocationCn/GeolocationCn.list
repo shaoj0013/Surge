@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-17
-# UPSTREAM: 2026-12-17
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8126
+# DOMAIN-SUFFIX: 8128
 # URL-REGEX: 3
-# TOTAL: 8143
+# TOTAL: 8145
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -2852,6 +2852,8 @@ DOMAIN-SUFFIX,finzfin.com
 DOMAIN-SUFFIX,fixdown.com
 DOMAIN-SUFFIX,fjctyiptv.cn
 DOMAIN-SUFFIX,fjsen.com
+DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flgff.cn
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,flowus.cn

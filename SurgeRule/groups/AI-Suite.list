@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-19 18:44:45 UTC+8
 # NAME: AI-Suite
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 373
+# COUNT: 381
 # SOURCES: manual/Apple-AI.list, Sukka/non_ip/ai.conf, Sukka/non_ip/apple_intelligence.conf, dler-io/AI Suite.list, Repcz/Rules/AI.list, Repcz/Custom/AI.list, Repcz/Custom/DeepSeek.list, Repcz/Rules/OpenAI.list, Repcz/Rules/Claude.list, Repcz/Rules/xAI.list, ACL4SSR/AI.list, v2fly/openai.list, v2fly/anthropic.list, v2fly/google-gemini.list, v2fly/github-copilot.list, v2fly/perplexity.list, v2fly/deepseek.list, v2fly/category-ai-!cn.list, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list, SynlenceRule/Claude/Claude.list, SynlenceRule/Gemini/Gemini.list, SynlenceRule/Copilot/Copilot.list, SynlenceRule/GitHubCopilot/GitHubCopilot.list, SynlenceRule/Perplexity/Perplexity.list, SynlenceRule/Deepseek/Deepseek.list, SynlenceRule/Xai/Xai.list, SynlenceRule/AppleIntelligence/AppleIntelligence.list
 
 DOMAIN,account.jetbrains.com
@@ -142,6 +142,7 @@ DOMAIN-SUFFIX,augmentcode.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bing-shopping.microsoft-falcon.io
+DOMAIN-SUFFIX,bolt.new
 DOMAIN-SUFFIX,businessaicode.eu.rep.googleapis.com
 DOMAIN-SUFFIX,businessaicode.googleapis.com
 DOMAIN-SUFFIX,businessaicode.mtls.googleapis.com
@@ -279,6 +280,9 @@ DOMAIN-SUFFIX,liveperson.net
 DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lmstudio.ai
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovableproject.com
 DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,lpsnmedia.net
 DOMAIN-SUFFIX,ls.apple.com
@@ -353,6 +357,8 @@ DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,talkai.info
@@ -367,6 +373,8 @@ DOMAIN-SUFFIX,udify.app
 DOMAIN-SUFFIX,undetectable.ai
 DOMAIN-SUFFIX,us-discoveryengine.googleapis.com
 DOMAIN-SUFFIX,us-discoveryengine.mtls.googleapis.com
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,volces.com
 DOMAIN-SUFFIX,windsurf.build
