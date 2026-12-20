@@ -1,0 +1,18 @@
+# NAME: Mrbeast
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Mrbeast 相关域名规则
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,beastgames.com
+DOMAIN-SUFFIX,beastphilanthropy.org
+DOMAIN-SUFFIX,feastables.com
+DOMAIN-SUFFIX,lunchly.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
+DOMAIN-SUFFIX,themostdangerousgames.com

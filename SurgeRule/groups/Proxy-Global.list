@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-19 18:44:48 UTC+8
+# UPDATED: 2026-12-20 18:48:10 UTC+8
 # NAME: Proxy-Global
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 25486
+# COUNT: 25494
 # SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list, SynlenceRule/Global/Global.list, SynlenceRule/Proxy/Proxy.list, SynlenceRule/GFW/GFW.list, SynlenceRule/ProxyGFWlist/ProxyGFWlist.list
 
 DOMAIN,api.sprig.com
@@ -3014,7 +3014,9 @@ DOMAIN-SUFFIX,beacondb.net
 DOMAIN-SUFFIX,beaconevents.com
 DOMAIN-SUFFIX,bearteach.com
 DOMAIN-SUFFIX,beascoremodel.com
+DOMAIN-SUFFIX,beastgames.com
 DOMAIN-SUFFIX,beastiegals.com
+DOMAIN-SUFFIX,beastphilanthropy.org
 DOMAIN-SUFFIX,beastysexlinks.com
 DOMAIN-SUFFIX,beastythumbs.com
 DOMAIN-SUFFIX,beatbd.com
@@ -8341,6 +8343,7 @@ DOMAIN-SUFFIX,feacbook.com
 DOMAIN-SUFFIX,feacbooke.com
 DOMAIN-SUFFIX,feacebook.com
 DOMAIN-SUFFIX,feanonlinear.com
+DOMAIN-SUFFIX,feastables.com
 DOMAIN-SUFFIX,featurecam.com
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,fecbbok.com
@@ -13893,6 +13896,7 @@ DOMAIN-SUFFIX,luke54.com
 DOMAIN-SUFFIX,luke54.org
 DOMAIN-SUFFIX,luluku.pw
 DOMAIN-SUFFIX,lumendatabase.org
+DOMAIN-SUFFIX,lunchly.com
 DOMAIN-SUFFIX,lunchwithpype.com
 DOMAIN-SUFFIX,luoli.info
 DOMAIN-SUFFIX,luotihg-tv.buzz
@@ -15241,6 +15245,9 @@ DOMAIN-SUFFIX,mradx.net
 DOMAIN-SUFFIX,mray.club
 DOMAIN-SUFFIX,mrbasic.com
 DOMAIN-SUFFIX,mrbdsm.com
+DOMAIN-SUFFIX,mrbeast.store
+DOMAIN-SUFFIX,mrbeastburger.com
+DOMAIN-SUFFIX,mrbeastjobs.com
 DOMAIN-SUFFIX,mrbonus.com
 DOMAIN-SUFFIX,mrchewsasianbeaver.com
 DOMAIN-SUFFIX,mrcong.com
@@ -21485,6 +21492,7 @@ DOMAIN-SUFFIX,themarvelexperiencetour.com
 DOMAIN-SUFFIX,themathsfactor.com
 DOMAIN-SUFFIX,themeforest.net
 DOMAIN-SUFFIX,themilfmovies.com
+DOMAIN-SUFFIX,themostdangerousgames.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,thenationalpulse.com
 DOMAIN-SUFFIX,thenewgirlspooping.com

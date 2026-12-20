@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Vercel 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/c4/d1/fac4d1ad-117b-29bc-cba5-9c4de5f6d507/icon-ios-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 30
-# TOTAL: 30
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
 # SOURCES: dlc, fork
 
 DOMAIN-SUFFIX,ai-sdk.dev
@@ -17,11 +17,15 @@ DOMAIN-SUFFIX,now.sh
 DOMAIN-SUFFIX,skills.sh
 DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,title.sh
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,turborepo.org
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,vercel-analytics.com
 DOMAIN-SUFFIX,vercel-dns.com
 DOMAIN-SUFFIX,vercel-insights.com
 DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com

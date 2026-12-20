@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8128
+# DOMAIN-SUFFIX: 8132
 # URL-REGEX: 3
-# TOTAL: 8145
+# TOTAL: 8149
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -3419,6 +3419,7 @@ DOMAIN-SUFFIX,hismarttv.com
 DOMAIN-SUFFIX,hitevision-solutions.com
 DOMAIN-SUFFIX,hitv.com
 DOMAIN-SUFFIX,hiu58.cn
+DOMAIN-SUFFIX,hivoice.cn
 DOMAIN-SUFFIX,hiyd.com
 DOMAIN-SUFFIX,hjapi.com
 DOMAIN-SUFFIX,hjfile.cn
@@ -6205,6 +6206,7 @@ DOMAIN-SUFFIX,stcn.com
 DOMAIN-SUFFIX,stdaily.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steampp.net
+DOMAIN-SUFFIX,stepfun.com
 DOMAIN-SUFFIX,stkfanli.com
 DOMAIN-SUFFIX,sto-express.cn
 DOMAIN-SUFFIX,sto-express.com
@@ -6860,6 +6862,7 @@ DOMAIN-SUFFIX,uniscan.cn
 DOMAIN-SUFFIX,unisdigital.com
 DOMAIN-SUFFIX,unisemicon.com
 DOMAIN-SUFFIX,unisoc.com
+DOMAIN-SUFFIX,unisound.com
 DOMAIN-SUFFIX,unispc.com
 DOMAIN-SUFFIX,uniswdc.com
 DOMAIN-SUFFIX,unity.cn
@@ -7867,6 +7870,7 @@ DOMAIN-SUFFIX,yunxindns.com
 DOMAIN-SUFFIX,yunxinfw.com
 DOMAIN-SUFFIX,yunxiu.com
 DOMAIN-SUFFIX,yunzhijia.com
+DOMAIN-SUFFIX,yunzhisheng.cn
 DOMAIN-SUFFIX,yunzhuxue.com
 DOMAIN-SUFFIX,yupao.com
 DOMAIN-SUFFIX,yupaowang.com

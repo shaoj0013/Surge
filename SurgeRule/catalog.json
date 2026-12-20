@@ -1,6 +1,6 @@
 {
- "rule_count": 4998,
- "total_entry_count": 2471685,
+ "rule_count": 5000,
+ "total_entry_count": 2472623,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -20,12 +20,12 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 362874
+   "entry_count": 363184
   },
   {
    "name": "Loyalsoldier-DS",
    "file_count": 10,
-   "entry_count": 357435
+   "entry_count": 357745
   },
   {
    "name": "Repcz",
@@ -35,12 +35,12 @@
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 667257
+   "entry_count": 666803
   },
   {
    "name": "SynlenceRule",
-   "file_count": 1820,
-   "entry_count": 335405
+   "file_count": 1821,
+   "entry_count": 336123
   },
   {
    "name": "blackmatrix7",
@@ -59,8 +59,8 @@
   },
   {
    "name": "v2fly",
-   "file_count": 1562,
-   "entry_count": 117540
+   "file_count": 1563,
+   "entry_count": 117594
   },
   {
    "name": "手工维护",
@@ -12951,8 +12951,8 @@
    "path": "rules/Loyalsoldier/domainset/direct.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 108294,
-   "size": 1470213,
+   "entry_count": 108295,
+   "size": 1470228,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt",
    "unsupported_types": []
   },
@@ -13005,8 +13005,8 @@
    "path": "rules/Loyalsoldier/domainset/proxy.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 26858,
-   "size": 417375,
+   "entry_count": 26871,
+   "size": 417549,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
    "unsupported_types": []
   },
@@ -13014,8 +13014,8 @@
    "path": "rules/Loyalsoldier/domainset/reject.txt",
    "source": "Loyalsoldier-DS",
    "format": "domainset",
-   "entry_count": 216499,
-   "size": 4764114,
+   "entry_count": 216795,
+   "size": 4770101,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
    "unsupported_types": []
   },
@@ -13050,8 +13050,8 @@
    "path": "rules/Loyalsoldier/ruleset/direct.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 108294,
-   "size": 2877771,
+   "entry_count": 108295,
+   "size": 2877799,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/direct.txt",
    "unsupported_types": []
   },
@@ -13104,8 +13104,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 26858,
-   "size": 765005,
+   "entry_count": 26871,
+   "size": 765348,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -13113,8 +13113,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 216499,
-   "size": 7578601,
+   "entry_count": 216795,
+   "size": 7588436,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -14089,8 +14089,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 151848,
-   "size": 3423593,
+   "entry_count": 151993,
+   "size": 3426502,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -14098,8 +14098,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 364791,
-   "size": 7242148,
+   "entry_count": 364695,
+   "size": 7240401,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -14107,8 +14107,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 129089,
-   "size": 2762505,
+   "entry_count": 128584,
+   "size": 2752776,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -14125,8 +14125,8 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3575,
-   "size": 91977,
+   "entry_count": 3577,
+   "size": 92017,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []
   },
@@ -15205,8 +15205,8 @@
    "path": "rules/SynlenceRule/AI/AI.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 279,
-   "size": 9041,
+   "entry_count": 288,
+   "size": 9259,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/AI/AI.list",
    "unsupported_types": []
   },
@@ -15214,8 +15214,8 @@
    "path": "rules/SynlenceRule/AiCn/AiCn.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 133,
-   "size": 3835,
+   "entry_count": 140,
+   "size": 4027,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/AiCn/AiCn.list",
    "unsupported_types": []
   },
@@ -17941,8 +17941,8 @@
    "path": "rules/SynlenceRule/Companies/Companies.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 7570,
-   "size": 220759,
+   "entry_count": 7578,
+   "size": 221009,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Companies/Companies.list",
    "unsupported_types": []
   },
@@ -18436,8 +18436,8 @@
    "path": "rules/SynlenceRule/Dev/Dev.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 674,
-   "size": 20390,
+   "entry_count": 706,
+   "size": 21224,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Dev/Dev.list",
    "unsupported_types": []
   },
@@ -19768,8 +19768,8 @@
    "path": "rules/SynlenceRule/Finance/Finance.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 662,
-   "size": 18463,
+   "entry_count": 1272,
+   "size": 37013,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Finance/Finance.list",
    "unsupported_types": []
   },
@@ -20371,8 +20371,8 @@
    "path": "rules/SynlenceRule/Geolocation/Geolocation.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 24411,
-   "size": 705390,
+   "entry_count": 24432,
+   "size": 705974,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Geolocation/Geolocation.list",
    "unsupported_types": []
   },
@@ -20380,8 +20380,8 @@
    "path": "rules/SynlenceRule/GeolocationCn/GeolocationCn.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 8145,
-   "size": 218233,
+   "entry_count": 8149,
+   "size": 218340,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/GeolocationCn/GeolocationCn.list",
    "unsupported_types": []
   },
@@ -24265,6 +24265,15 @@
    "unsupported_types": []
   },
   {
+   "path": "rules/SynlenceRule/Mrbeast/Mrbeast.list",
+   "source": "SynlenceRule",
+   "format": "ruleset",
+   "entry_count": 8,
+   "size": 466,
+   "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Mrbeast/Mrbeast.list",
+   "unsupported_types": []
+  },
+  {
    "path": "rules/SynlenceRule/Msi/Msi.list",
    "source": "SynlenceRule",
    "format": "ruleset",
@@ -26032,8 +26041,8 @@
    "path": "rules/SynlenceRule/Proxy/Proxy.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 29418,
-   "size": 835265,
+   "entry_count": 29431,
+   "size": 835608,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Proxy/Proxy.list",
    "unsupported_types": []
   },
@@ -29407,8 +29416,8 @@
    "path": "rules/SynlenceRule/Vercel/Vercel.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 30,
-   "size": 1176,
+   "entry_count": 34,
+   "size": 1279,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Vercel/Vercel.list",
    "unsupported_types": []
   },
@@ -30352,8 +30361,8 @@
    "path": "rules/SynlenceRule/XiaomiAi/XiaomiAi.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 455,
+   "entry_count": 5,
+   "size": 511,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/XiaomiAi/XiaomiAi.list",
    "unsupported_types": []
   },
@@ -32987,8 +32996,8 @@
    "path": "rules/v2fly/category-ai-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 249,
-   "size": 7772,
+   "entry_count": 250,
+   "size": 7795,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -32998,8 +33007,8 @@
    "path": "rules/v2fly/category-ai-chat-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 249,
-   "size": 7782,
+   "entry_count": 250,
+   "size": 7805,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-chat-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -33009,8 +33018,8 @@
    "path": "rules/v2fly/category-ai-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 133,
-   "size": 3787,
+   "entry_count": 140,
+   "size": 3979,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-cn",
    "unsupported_types": []
   },
@@ -33171,8 +33180,8 @@
    "path": "rules/v2fly/category-cn-expat.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 3562,
-   "size": 102331,
+   "entry_count": 3564,
+   "size": 102387,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-cn-expat",
    "unsupported_types": []
   },
@@ -33198,8 +33207,8 @@
    "path": "rules/v2fly/category-companies.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 8697,
-   "size": 257118,
+   "entry_count": 8705,
+   "size": 257368,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-companies",
    "unsupported_types": [
     "REGEXP"
@@ -34509,8 +34518,8 @@
    "path": "rules/v2fly/cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5842,
-   "size": 154906,
+   "entry_count": 5849,
+   "size": 155098,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/cn",
    "unsupported_types": [
     "REGEXP"
@@ -36477,8 +36486,8 @@
    "path": "rules/v2fly/geolocation-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 25966,
-   "size": 751713,
+   "entry_count": 25975,
+   "size": 751986,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-%21cn",
    "unsupported_types": [
     "REGEXP"
@@ -36488,8 +36497,8 @@
    "path": "rules/v2fly/geolocation-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5799,
-   "size": 153878,
+   "entry_count": 5806,
+   "size": 154070,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn",
    "unsupported_types": [
     "REGEXP"
@@ -39666,6 +39675,15 @@
    "entry_count": 77,
    "size": 2451,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/mozilla",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/v2fly/mrbeast.list",
+   "source": "v2fly",
+   "format": "ruleset",
+   "entry_count": 8,
+   "size": 408,
+   "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/mrbeast",
    "unsupported_types": []
   },
   {
@@ -44656,8 +44674,8 @@
    "path": "rules/v2fly/xiaomi-ai.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 3,
-   "size": 248,
+   "entry_count": 5,
+   "size": 304,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/xiaomi-ai",
    "unsupported_types": []
   },
@@ -44674,8 +44692,8 @@
    "path": "rules/v2fly/xiaomi.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 75,
-   "size": 2349,
+   "entry_count": 77,
+   "size": 2405,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/xiaomi",
    "unsupported_types": []
   },

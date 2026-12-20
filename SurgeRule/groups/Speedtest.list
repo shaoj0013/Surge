@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-19 18:44:45 UTC+8
+# UPDATED: 2026-12-20 18:48:07 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9708
+# COUNT: 9710
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
@@ -5685,6 +5685,7 @@ DOMAIN,speedtest.igennetworks.in
 DOMAIN,speedtest.ihrtelecom.com
 DOMAIN,speedtest.il.mycci.net
 DOMAIN,speedtest.ilitha.com
+DOMAIN,speedtest.ilpt.com
 DOMAIN,speedtest.image1tech.net
 DOMAIN,speedtest.imais.com.br
 DOMAIN,speedtest.imcloud.tw
@@ -5966,6 +5967,7 @@ DOMAIN,speedtest.northernaccess.de
 DOMAIN,speedtest.norwoodlight.com
 DOMAIN,speedtest.novateldigital.com
 DOMAIN,speedtest.novatelekom.com.tr
+DOMAIN,speedtest.novatio.es
 DOMAIN,speedtest.nrbn.ca
 DOMAIN,speedtest.nrflvaaa.metronetinc.com
 DOMAIN,speedtest.nsxt.eu
