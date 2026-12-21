@@ -2,15 +2,18 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Mojitianqi 相关域名规则
-# UPDATED: 2026-10-27
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-21
+# UPSTREAM: 2026-12-21
+# DOMAIN-SUFFIX: 10
+# TOTAL: 10
 # SOURCES: fork, lmfirefly
 
 DOMAIN-SUFFIX,airnut.com
 DOMAIN-SUFFIX,moji.com
+DOMAIN-SUFFIX,moji001.com
+DOMAIN-SUFFIX,moji002.com
 DOMAIN-SUFFIX,mojicb.com
+DOMAIN-SUFFIX,mojicdn.com
 DOMAIN-SUFFIX,mojichina.com
 DOMAIN-SUFFIX,mojitest.com
 DOMAIN-SUFFIX,moweather.com
