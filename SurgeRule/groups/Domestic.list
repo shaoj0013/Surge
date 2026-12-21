@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-21 20:56:18 UTC+8
+# UPDATED: 2026-12-22 01:16:08 UTC+8
 # NAME: Domestic
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 111506
+# COUNT: 111507
 # SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list
 
 DOMAIN,api.blipsandchitz.me
@@ -46057,6 +46057,7 @@ DOMAIN-SUFFIX,hoyi-tech.com
 DOMAIN-SUFFIX,hoyip.com
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,hoyoget.com
+DOMAIN-SUFFIX,hoyolab.com
 DOMAIN-SUFFIX,hoyoverse.com
 DOMAIN-SUFFIX,hozest.com
 DOMAIN-SUFFIX,hozin.com

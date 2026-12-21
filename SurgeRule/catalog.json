@@ -1,6 +1,6 @@
 {
  "rule_count": 5001,
- "total_entry_count": 2473941,
+ "total_entry_count": 2474229,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -30,12 +30,12 @@
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 287452
+   "entry_count": 287685
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 666648
+   "entry_count": 666703
   },
   {
    "name": "SynlenceRule",
@@ -13415,8 +13415,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6213,
-   "size": 177551,
+   "entry_count": 6223,
+   "size": 177838,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -13478,8 +13478,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 152266,
-   "size": 5403410,
+   "entry_count": 152422,
+   "size": 5408580,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -13595,8 +13595,8 @@
    "path": "rules/Repcz/Rules/ChinaDomain.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 14623,
-   "size": 404339,
+   "entry_count": 14654,
+   "size": 405223,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaDomain.list",
    "unsupported_types": [
     "DOMAIN-REGEX"
@@ -13606,8 +13606,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5158,
-   "size": 125552,
+   "entry_count": 5165,
+   "size": 125721,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -13734,8 +13734,8 @@
    "path": "rules/Repcz/Rules/Game.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 586,
-   "size": 18501,
+   "entry_count": 607,
+   "size": 19140,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Game.list",
    "unsupported_types": []
   },
@@ -13808,8 +13808,8 @@
    "path": "rules/Repcz/Rules/Nintendo.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 124,
-   "size": 3933,
+   "entry_count": 126,
+   "size": 3997,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Nintendo.list",
    "unsupported_types": []
   },
@@ -13880,8 +13880,8 @@
    "path": "rules/Repcz/Rules/Proxy.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 19586,
-   "size": 553107,
+   "entry_count": 19592,
+   "size": 553317,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Proxy.list",
    "unsupported_types": [
     "DOMAIN-REGEX"
@@ -14098,8 +14098,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 152189,
-   "size": 3430681,
+   "entry_count": 152184,
+   "size": 3430530,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -14107,8 +14107,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 364427,
-   "size": 7236169,
+   "entry_count": 364386,
+   "size": 7235832,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -14116,8 +14116,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 128529,
-   "size": 2749971,
+   "entry_count": 128622,
+   "size": 2758109,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -14179,8 +14179,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1302,
-   "size": 35170,
+   "entry_count": 1310,
+   "size": 35362,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
