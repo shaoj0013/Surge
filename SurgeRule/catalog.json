@@ -1,6 +1,6 @@
 {
  "rule_count": 5001,
- "total_entry_count": 2474891,
+ "total_entry_count": 2475798,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -30,12 +30,12 @@
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 287685
+   "entry_count": 287794
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 666596
+   "entry_count": 667394
   },
   {
    "name": "SynlenceRule",
@@ -13415,8 +13415,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6223,
-   "size": 177838,
+   "entry_count": 6235,
+   "size": 178180,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -13478,8 +13478,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 152422,
-   "size": 5408580,
+   "entry_count": 152509,
+   "size": 5411319,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -13606,8 +13606,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5165,
-   "size": 125721,
+   "entry_count": 5175,
+   "size": 125963,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -14098,8 +14098,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 152351,
-   "size": 3433917,
+   "entry_count": 152271,
+   "size": 3432138,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -14107,8 +14107,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 364344,
-   "size": 7235062,
+   "entry_count": 364944,
+   "size": 7248320,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -14116,8 +14116,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 128386,
-   "size": 2737036,
+   "entry_count": 128658,
+   "size": 2759890,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -14170,8 +14170,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3859,
-   "size": 91286,
+   "entry_count": 3865,
+   "size": 91432,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
