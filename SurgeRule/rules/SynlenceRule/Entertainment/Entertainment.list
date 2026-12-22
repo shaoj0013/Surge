@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-22
+# UPSTREAM: 2026-12-22
 # DOMAIN: 224
-# DOMAIN-SUFFIX: 1894
+# DOMAIN-SUFFIX: 1895
 # URL-REGEX: 10
-# TOTAL: 2128
+# TOTAL: 2129
 # SOURCES: dlc
 
 DOMAIN,a.ppy.sh
@@ -1839,6 +1839,7 @@ DOMAIN-SUFFIX,viu.com
 DOMAIN-SUFFIX,viu.tv
 DOMAIN-SUFFIX,vod360.net
 DOMAIN-SUFFIX,vol.moe
+DOMAIN-SUFFIX,volna.top
 DOMAIN-SUFFIX,vrchat.cloud
 DOMAIN-SUFFIX,vrchat.com
 DOMAIN-SUFFIX,vrchat.net
