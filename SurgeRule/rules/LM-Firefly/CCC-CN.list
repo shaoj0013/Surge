@@ -1,6 +1,13 @@
 ## > CDN-CN
-# 360云
+## > 360云
 
+DOMAIN-SUFFIX,aocde.com
+DOMAIN-SUFFIX,chuangcache.com
+DOMAIN-SUFFIX,chuangcdn.com
+DOMAIN-SUFFIX,dfyun.com.cn
+DOMAIN-SUFFIX,funcdn.com
+DOMAIN-SUFFIX,hydun.com
+DOMAIN-SUFFIX,jiashule.com
 IP-CIDR,1.116.116.0/23,no-resolve
 IP-CIDR,1.116.118.0/23,no-resolve
 IP-CIDR,1.116.216.0/23,no-resolve

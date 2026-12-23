@@ -32,6 +32,8 @@ DOMAIN,an.mail.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.vk.ru
 DOMAIN,api.wqycq.com
+DOMAIN,app-analytics-services.com
+DOMAIN,app-measurement-cn.com
 DOMAIN,b2.mail.ru
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,bs.mail.ru
@@ -41,6 +43,10 @@ DOMAIN,clck.yango.com
 DOMAIN,click.rustore.ru
 DOMAIN,cp2.jkouu.com
 DOMAIN,disney.my.sentry.io
+DOMAIN,google-analytics-cn.com
+DOMAIN,googleoptimize-cn.com
+DOMAIN,googlesyndication-cn.com
+DOMAIN,googletagmanager-cn.com
 DOMAIN,ibrowser.feeds.heytapmobi.com
 DOMAIN,informer.yandex.ru
 DOMAIN,lf-cdn-tos.bytescm.com

@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-20 18:48:07 UTC+8
+# UPDATED: 2026-12-23 20:45:56 UTC+8
 # NAME: Speedtest
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 9710
+# COUNT: 9712
 # SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
 
 DOMAIN,07internet.ro
@@ -6332,6 +6332,7 @@ DOMAIN,speedtest.vpsfree.es
 DOMAIN,speedtest.vsm.sh
 DOMAIN,speedtest.vt.mycci.net
 DOMAIN,speedtest.vuduacres.com
+DOMAIN,speedtest.vulut.com
 DOMAIN,speedtest.vyme.fr
 DOMAIN,speedtest.w-net.us
 DOMAIN,speedtest.wa.edgeix.net.au
@@ -6867,6 +6868,7 @@ DOMAIN,spt.ic.km.ua
 DOMAIN,spt.ict.ufvjm.edu.br
 DOMAIN,spt.ifxnetworks.com
 DOMAIN,spt.ifxnetworks.com.ar
+DOMAIN,spt.ipnetbroadband.com
 DOMAIN,spt.omonia.hr
 DOMAIN,spt.oms.fcu.edu.tw
 DOMAIN,spt.valexcloud.com

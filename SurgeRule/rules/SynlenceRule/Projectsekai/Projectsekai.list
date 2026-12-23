@@ -6,7 +6,7 @@
 # UPSTREAM: 2026-02-01
 # DOMAIN-SUFFIX: 2
 # TOTAL: 2
-# SOURCES: dlc
+# SOURCES: dlc, lmfirefly
 
 DOMAIN-SUFFIX,pjsekai.sega.jp
 DOMAIN-SUFFIX,sekai.colorfulpalette.org
