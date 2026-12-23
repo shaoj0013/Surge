@@ -1,8 +1,8 @@
 {
  "group_count": 44,
- "total_entry_count": 952840,
+ "total_entry_count": 952652,
  "dmit_group_count": 41,
- "dmit_entry_count": 806140,
+ "dmit_entry_count": 806046,
  "groups": [
   {
    "name": "Apple-Push",
@@ -924,9 +924,9 @@
    "policy": "Proxy",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 25410,
-   "size": 399463,
-   "updated_at": "2026-12-21 20:56:19 UTC+8",
+   "entry_count": 25315,
+   "size": 398027,
+   "updated_at": "2026-12-24 01:16:00 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -948,9 +948,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 110,
-   "size": 3189,
-   "updated_at": "2026-12-12 19:14:03 UTC+8",
+   "entry_count": 111,
+   "size": 3214,
+   "updated_at": "2026-12-24 01:16:00 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",
@@ -972,9 +972,9 @@
    "policy": "Proxy",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 25520,
-   "size": 732327,
-   "updated_at": "2026-12-21 20:56:19 UTC+8",
+   "entry_count": 25426,
+   "size": 729681,
+   "updated_at": "2026-12-24 01:16:01 UTC+8",
    "sources": [
     "Sukka/non_ip/global.conf",
     "Loyalsoldier/ruleset/proxy.txt",

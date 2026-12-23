@@ -1,6 +1,6 @@
 {
  "rule_count": 5130,
- "total_entry_count": 2478302,
+ "total_entry_count": 2478269,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -30,7 +30,7 @@
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 287794
+   "entry_count": 287754
   },
   {
    "name": "Sukka",
@@ -60,7 +60,7 @@
   {
    "name": "v2fly",
    "file_count": 1563,
-   "entry_count": 117708
+   "entry_count": 117715
   },
   {
    "name": "手工维护",
@@ -14584,8 +14584,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 6235,
-   "size": 178180,
+   "entry_count": 6241,
+   "size": 178352,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -14647,8 +14647,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 152509,
-   "size": 5411319,
+   "entry_count": 152503,
+   "size": 5411822,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -14656,8 +14656,8 @@
    "path": "rules/Repcz/Rules/AI.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 61,
-   "size": 1874,
+   "entry_count": 62,
+   "size": 1914,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AI.list",
    "unsupported_types": []
   },
@@ -14764,8 +14764,8 @@
    "path": "rules/Repcz/Rules/ChinaDomain.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 14654,
-   "size": 405223,
+   "entry_count": 14669,
+   "size": 405663,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaDomain.list",
    "unsupported_types": [
     "DOMAIN-REGEX"
@@ -14775,8 +14775,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5175,
-   "size": 125963,
+   "entry_count": 5159,
+   "size": 125579,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -14903,10 +14903,12 @@
    "path": "rules/Repcz/Rules/Game.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 607,
-   "size": 19140,
+   "entry_count": 627,
+   "size": 19717,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Game.list",
-   "unsupported_types": []
+   "unsupported_types": [
+    "DOMAIN-REGEX"
+   ]
   },
   {
    "path": "rules/Repcz/Rules/Github.list",
@@ -15049,8 +15051,8 @@
    "path": "rules/Repcz/Rules/Proxy.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 19592,
-   "size": 553317,
+   "entry_count": 19532,
+   "size": 553322,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Proxy.list",
    "unsupported_types": [
     "DOMAIN-REGEX"
@@ -34999,8 +35001,8 @@
    "path": "rules/v2fly/category-public-tracker.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 262,
-   "size": 7265,
+   "entry_count": 269,
+   "size": 7472,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-public-tracker",
    "unsupported_types": []
   },
