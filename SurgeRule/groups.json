@@ -763,7 +763,6 @@
    "mode": "non_ip",
    "section": "应用与专项服务",
    "sources": [
-    "LM-Firefly/Game/HoYoverse.list",
     "LM-Firefly/Domestic-Services/MiHoYo.list",
     "dler-io/miHoYo.list",
     "v2fly/hoyoverse.list",

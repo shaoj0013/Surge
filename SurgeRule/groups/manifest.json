@@ -752,10 +752,9 @@
    "format": "ruleset",
    "mode": "non_ip",
    "entry_count": 27,
-   "size": 1115,
-   "updated_at": "2026-12-12 18:41:42 UTC+8",
+   "size": 1083,
+   "updated_at": "2026-12-23 20:44:27 UTC+8",
    "sources": [
-    "LM-Firefly/Game/HoYoverse.list",
     "LM-Firefly/Domestic-Services/MiHoYo.list",
     "dler-io/miHoYo.list",
     "v2fly/hoyoverse.list",
