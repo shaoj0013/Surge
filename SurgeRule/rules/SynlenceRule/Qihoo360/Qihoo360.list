@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qihoo360 相关域名规则
-# UPDATED: 2026-12-04
-# UPSTREAM: 2026-12-04
-# DOMAIN-SUFFIX: 112
-# TOTAL: 112
-# SOURCES: dlc, lmfirefly
+# UPDATED: 2026-12-24
+# UPSTREAM: 2026-12-24
+# DOMAIN-SUFFIX: 110
+# TOTAL: 110
+# SOURCES: dlc
 
 DOMAIN-SUFFIX,360-api.cn
 DOMAIN-SUFFIX,360-g.cn
@@ -19,7 +19,6 @@ DOMAIN-SUFFIX,360.net
 DOMAIN-SUFFIX,360chou.com
 DOMAIN-SUFFIX,360daikuan.com
 DOMAIN-SUFFIX,360dlcdn.com
-DOMAIN-SUFFIX,360doc.com
 DOMAIN-SUFFIX,360huzhubao.com
 DOMAIN-SUFFIX,360jie.com
 DOMAIN-SUFFIX,360jinrong.net
@@ -98,7 +97,6 @@ DOMAIN-SUFFIX,sou.com
 DOMAIN-SUFFIX,starworldgames.com
 DOMAIN-SUFFIX,theworld.cn
 DOMAIN-SUFFIX,urlqh.cn
-DOMAIN-SUFFIX,useso.com
 DOMAIN-SUFFIX,warsaga.cn
 DOMAIN-SUFFIX,wggames.cn
 DOMAIN-SUFFIX,worldofship.cn

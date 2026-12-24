@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 287
-# TOTAL: 287
+# UPDATED: 2026-12-24
+# UPSTREAM: 2026-12-24
+# DOMAIN-SUFFIX: 291
+# TOTAL: 291
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,17swan.com
@@ -14,6 +14,7 @@ DOMAIN-SUFFIX,37swan.com
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,911dns.cn
 DOMAIN-SUFFIX,911dns.com.cn
+DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,aicdn.work
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
@@ -225,11 +226,14 @@ DOMAIN-SUFFIX,sanguows.com
 DOMAIN-SUFFIX,searchcraft.cn
 DOMAIN-SUFFIX,sg.work
 DOMAIN-SUFFIX,shifen.com
+DOMAIN-SUFFIX,showstart.com
 DOMAIN-SUFFIX,siteapp-static.com
 DOMAIN-SUFFIX,smartapps.cn
 DOMAIN-SUFFIX,submusic.cn
 DOMAIN-SUFFIX,swan366.com
 DOMAIN-SUFFIX,taihe.com
+DOMAIN-SUFFIX,taihemusic.cn
+DOMAIN-SUFFIX,th-music.com
 DOMAIN-SUFFIX,tieba.com
 DOMAIN-SUFFIX,tiebaimg.com
 DOMAIN-SUFFIX,tradaquan.com

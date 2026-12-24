@@ -1,4 +1,4 @@
-## > Ubuntu
+## > Canonical
 
 DOMAIN-SUFFIX,aerialline.com
 DOMAIN-SUFFIX,askubuntu.com
@@ -7,8 +7,14 @@ DOMAIN-SUFFIX,debianadmin.com
 DOMAIN-SUFFIX,debuntu.org
 DOMAIN-SUFFIX,fullcirclemagazine.org
 DOMAIN-SUFFIX,iloveubuntu.net
+DOMAIN-SUFFIX,launchpad.net
+DOMAIN-SUFFIX,launchpadcontent.net
+DOMAIN-SUFFIX,launchpadlibrarian.com
+DOMAIN-SUFFIX,launchpadlibrarian.net
+DOMAIN-SUFFIX,launchpadlibrarian.org
 DOMAIN-SUFFIX,omgubuntu.co.uk
 DOMAIN-SUFFIX,snapcraft.io
+DOMAIN-SUFFIX,snapstore.io
 DOMAIN-SUFFIX,ualinux.com
 DOMAIN-SUFFIX,ubucentrum.net
 DOMAIN-SUFFIX,ubuntu-br.org

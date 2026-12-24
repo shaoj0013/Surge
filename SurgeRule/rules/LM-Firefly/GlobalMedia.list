@@ -26,11 +26,16 @@ DOMAIN,edge.cwtv-vod-ext.top.comcast.net
 DOMAIN,gamer-cds.cdn.hinet.net
 DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,hamifans.emome.net
+DOMAIN,images-eu.ssl-images-amazon.com
+DOMAIN,images-fe.ssl-images-amazon.com
+DOMAIN,images-na.ssl-images-amazon.com
 DOMAIN,itvpnpmobile-a.akamaihd.net
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
+DOMAIN,msh.amazon.co.uk
 DOMAIN,p16-tiktokcdn-com.akamaized.net
+DOMAIN,prod.service.minerva.devices.a2z.com
 DOMAIN,rthklive2-lh.akamaihd.net
 DOMAIN,rthkradio1-live.akamaized.net
 DOMAIN,rthkradio2-live.akamaized.net
@@ -46,6 +51,7 @@ DOMAIN,sky.com
 DOMAIN,sky.com.ssl.d1.sc.omtrdc.net
 DOMAIN,sonyliveevents-nonssai.akamaized.net
 DOMAIN,spotify.map.fastlylb.net
+DOMAIN,static.siege-amazon.com
 DOMAIN,trae-api-sg.mchost.guru
 DOMAIN,vod-dash-uk-live.akamaized.net
 DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
@@ -61,7 +67,6 @@ DOMAIN,vs-cmaf-push-uk-live.akamaized.net
 DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
-DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,bbcfmt
 DOMAIN-KEYWORD,bskyb
 DOMAIN-KEYWORD,dualstack.apiproxy-
@@ -867,7 +872,6 @@ DOMAIN-SUFFIX,linetv.tw
 DOMAIN-SUFFIX,litix.io
 DOMAIN-SUFFIX,litv.tv
 DOMAIN-SUFFIX,livestream.com
-DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,londonreal.tv
 DOMAIN-SUFFIX,lucasfilm.com
