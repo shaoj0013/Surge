@@ -1,20 +1,21 @@
-# UPDATED: 2026-12-20 18:48:07 UTC+8
+# UPDATED: 2026-12-25 01:15:43 UTC+8
 # NAME: AI-Suite
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 382
+# COUNT: 385
 # SOURCES: manual/Apple-AI.list, Sukka/non_ip/ai.conf, Sukka/non_ip/apple_intelligence.conf, dler-io/AI Suite.list, Repcz/Rules/AI.list, Repcz/Custom/AI.list, Repcz/Custom/DeepSeek.list, Repcz/Rules/OpenAI.list, Repcz/Rules/Claude.list, Repcz/Rules/xAI.list, ACL4SSR/AI.list, v2fly/openai.list, v2fly/anthropic.list, v2fly/google-gemini.list, v2fly/github-copilot.list, v2fly/perplexity.list, v2fly/deepseek.list, v2fly/category-ai-!cn.list, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list, SynlenceRule/Claude/Claude.list, SynlenceRule/Gemini/Gemini.list, SynlenceRule/Copilot/Copilot.list, SynlenceRule/GitHubCopilot/GitHubCopilot.list, SynlenceRule/Perplexity/Perplexity.list, SynlenceRule/Deepseek/Deepseek.list, SynlenceRule/Xai/Xai.list, SynlenceRule/AppleIntelligence/AppleIntelligence.list
 
 DOMAIN,account.jetbrains.com
 DOMAIN,accounts.spacex.ai
-DOMAIN,ai.google.dev
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,antigravity-pa.googleapis.com
@@ -108,6 +109,8 @@ DOMAIN-KEYWORD,openaicom-api
 DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aicode.googleapis.com

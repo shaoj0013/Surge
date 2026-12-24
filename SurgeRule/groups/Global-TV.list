@@ -1,4 +1,4 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-25 01:15:43 UTC+8
 # NAME: Global-TV
 # POLICY: Global TV
 # FORMAT: ruleset
@@ -124,6 +124,7 @@ DOMAIN-SUFFIX,bbc.in
 DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 DOMAIN-SUFFIX,bbc.net.uk
 DOMAIN-SUFFIX,bbcchinese.com
+DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
 DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbci.co
 DOMAIN-SUFFIX,bbci.co.uk
@@ -230,7 +231,6 @@ DOMAIN-SUFFIX,joinmaidez.com
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,litix.io
 DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,mobile-collector.newrelic.com
