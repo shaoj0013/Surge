@@ -28,11 +28,12 @@
   },
   {
    "name": "AdBlock-DomainSet",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
    "options": [
-    "extended-matching"
+    "extended-matching",
+    "pre-matching"
    ],
    "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
    "sources": [
@@ -59,12 +60,15 @@
     "sider.ai",
     "featuregates.org",
     "spryptvqguhpwt",
-    "xiaoqiang"
+    "xiaoqiang",
+    "statsigapi.net",
+    "events.statsigapi.net",
+    "stats.pushthesat.com"
    ]
   },
   {
    "name": "AdBlock",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "non_ip",
    "options": [
@@ -93,16 +97,20 @@
     "sider.ai",
     "featuregates.org",
     "spryptvqguhpwt",
-    "xiaoqiang"
+    "xiaoqiang",
+    "statsigapi.net",
+    "events.statsigapi.net",
+    "stats.pushthesat.com"
    ]
   },
   {
    "name": "AntiTrack-DomainSet",
-   "policy": "AntiTrack",
+   "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
    "options": [
-    "extended-matching"
+    "extended-matching",
+    "pre-matching"
    ],
    "subtract_domainset": "AdBlock-DomainSet",
    "section": "反追踪 / HTTPDNS 拦截",
@@ -123,16 +131,20 @@
     "dup.baidustatic.com",
     "msedge.net",
     "footprintdns.com",
-    "gvt2.com"
+    "gvt2.com",
+    "statsigapi.net",
+    "events.statsigapi.net",
+    "stats.pushthesat.com"
    ]
   },
   {
    "name": "AntiTrack",
-   "policy": "AntiTrack",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "non_ip",
    "options": [
-    "extended-matching"
+    "extended-matching",
+    "pre-matching"
    ],
    "subtract_domainset": [
     "AdBlock-DomainSet",
@@ -1147,11 +1159,12 @@
   },
   {
    "name": "AdBlock-IP",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "ip_only",
    "options": [
-    "no-resolve"
+    "no-resolve",
+    "pre-matching"
    ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [

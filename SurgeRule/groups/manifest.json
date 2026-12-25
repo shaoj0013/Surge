@@ -1,8 +1,8 @@
 {
  "group_count": 41,
- "total_entry_count": 515330,
+ "total_entry_count": 515328,
  "dmit_group_count": 41,
- "dmit_entry_count": 515330,
+ "dmit_entry_count": 515328,
  "groups": [
   {
    "name": "Apple-Push",
@@ -29,12 +29,12 @@
   {
    "name": "AdBlock-DomainSet",
    "file": "AdBlock-DomainSet.conf",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 332009,
-   "size": 7094588,
-   "updated_at": "2026-12-25 20:29:44 UTC+8",
+   "entry_count": 332007,
+   "size": 7094549,
+   "updated_at": "2026-12-25 20:40:58 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_phishing.conf",
@@ -48,12 +48,12 @@
   {
    "name": "AdBlock",
    "file": "AdBlock.list",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "non_ip",
    "entry_count": 174,
-   "size": 5388,
-   "updated_at": "2026-12-25 20:29:44 UTC+8",
+   "size": 5387,
+   "updated_at": "2026-12-25 20:40:58 UTC+8",
    "sources": [
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
@@ -64,12 +64,12 @@
   {
    "name": "AntiTrack-DomainSet",
    "file": "AntiTrack-DomainSet.conf",
-   "policy": "AntiTrack",
+   "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
    "entry_count": 5772,
-   "size": 139929,
-   "updated_at": "2026-12-25 20:29:44 UTC+8",
+   "size": 139926,
+   "updated_at": "2026-12-25 20:40:59 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -84,12 +84,12 @@
   {
    "name": "AntiTrack",
    "file": "AntiTrack.list",
-   "policy": "AntiTrack",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "non_ip",
    "entry_count": 11,
-   "size": 836,
-   "updated_at": "2026-12-25 20:29:44 UTC+8",
+   "size": 833,
+   "updated_at": "2026-12-25 20:40:59 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -1022,12 +1022,12 @@
   {
    "name": "AdBlock-IP",
    "file": "AdBlock-IP.list",
-   "policy": "AdBlock",
+   "policy": "REJECT",
    "format": "ruleset",
    "mode": "ip_only",
    "entry_count": 1145,
-   "size": 41809,
-   "updated_at": "2026-12-25 20:08:17 UTC+8",
+   "size": 41808,
+   "updated_at": "2026-12-25 20:41:00 UTC+8",
    "sources": [
     "Sukka/ip/reject.conf",
     "Sukka/non_ip/reject.conf",

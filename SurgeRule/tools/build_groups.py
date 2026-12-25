@@ -28,6 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW_BASE = "https://raw.githubusercontent.com/shaoj0013/Surge/refs/heads/main/SurgeRule/groups"
 DOMAIN_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD"}
 IP_TYPES = {"IP-CIDR", "IP-CIDR6", "IP-ASN"}
+REJECT_POLICIES = {"REJECT", "REJECT-DROP", "REJECT-NO-DROP", "REJECT-TINYGIF"}
+PRE_MATCHING_UNSUPPORTED = {"URL-REGEX", "USER-AGENT", "PROCESS-NAME", "SCRIPT"}
 CN_TZ = timezone(timedelta(hours=8))
 UPDATED_PREFIX = "# UPDATED: "
 _PURE_IP_OR_RE = re.compile(
@@ -66,7 +68,10 @@ POLLUTION_GUARD = {
         "pr", "py", "sg", "sv", "tr", "tw", "ua", "uy", "vn",
     },
     "Proxy-Global-DomainSet": {"and", "prisoner-state-secret-journal-premier"},
-    "AdBlock-DomainSet": {"featuregates.org", "spryptvqguhpwt", "xiaoqiang"},
+    "AdBlock-DomainSet": {
+        "featuregates.org", "spryptvqguhpwt", "xiaoqiang",
+        "statsigapi.net", "events.statsigapi.net",
+    },
 }
 
 
@@ -517,6 +522,22 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
             errors.append(
                 f"DMIT-Rules.conf: 指令不匹配 {fname} (期望 {expected_dir}, 实际 {directive})"
             )
+        opts = [x.strip() for x in parts[3:]]
+        if "pre-matching" in opts:
+            pol = parts[2].strip().strip('"')
+            if pol not in REJECT_POLICIES:
+                errors.append(
+                    f"DMIT-Rules.conf: pre-matching 仅允许 REJECT 系列策略: {line}"
+                )
+            if info["format"] == "ruleset":
+                for rl in (groups_dir / fname).read_text(encoding="utf-8").splitlines():
+                    rs = rl.strip()
+                    if rs and not rs.startswith("#") and "," in rs:
+                        rk = rs.split(",", 1)[0].strip().upper()
+                        if rk in PRE_MATCHING_UNSUPPORTED:
+                            errors.append(
+                                f"DMIT-Rules.conf: pre-matching 规则集 {fname} 含不支持的类型 {rk}: {rs}"
+                            )
 
     if errors:
         print(f"错误: groups 输出校验失败 ({len(errors)} 项):", file=sys.stderr)
@@ -618,6 +639,7 @@ def build(base_dir):
                     v = norm
                 raw_entries.append((k, v))
 
+        has_pre_matching = "pre-matching" in spec.get("options", ())
         filtered = []
         for kind, val in raw_entries:
             if mode == "non_ip" and (
@@ -627,6 +649,8 @@ def build(base_dir):
             ):
                 continue
             if mode == "ip_only" and kind not in IP_TYPES:
+                continue
+            if has_pre_matching and kind in PRE_MATCHING_UNSUPPORTED:
                 continue
             if kind == "PROCESS-NAME" and _is_non_apple_process_name(val):
                 continue
