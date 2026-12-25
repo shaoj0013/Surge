@@ -1,8 +1,8 @@
 {
  "group_count": 44,
- "total_entry_count": 952879,
+ "total_entry_count": 952878,
  "dmit_group_count": 41,
- "dmit_entry_count": 806125,
+ "dmit_entry_count": 806124,
  "groups": [
   {
    "name": "Apple-Push",
@@ -102,9 +102,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 385,
-   "size": 13190,
-   "updated_at": "2026-12-25 01:15:43 UTC+8",
+   "entry_count": 384,
+   "size": 13158,
+   "updated_at": "2026-12-25 09:36:55 UTC+8",
    "sources": [
     "manual/Apple-AI.list",
     "Sukka/non_ip/ai.conf",

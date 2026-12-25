@@ -156,7 +156,8 @@
     "DOMAIN,play.google.com",
     "DOMAIN,ssl.gstatic.com",
     "DOMAIN,login.microsoftonline.com",
-    "DOMAIN,humb.apple.com"
+    "DOMAIN,humb.apple.com",
+    "apps.mzstatic.com"
    ]
   },
   {
