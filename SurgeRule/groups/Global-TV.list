@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:30:24 UTC+8
 # NAME: Global-TV
 # POLICY: Global TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 313
-# SOURCES: Sukka/non_ip/stream_us.conf, Sukka/non_ip/stream_eu.conf, Repcz/Rules/PrimeVideo.list, dler-io/Media/ABC.list, dler-io/Media/Amazon.list, dler-io/Media/BBC iPlayer.list, dler-io/Media/DAZN.list, dler-io/Media/Discovery Plus.list, dler-io/Media/F1 TV.list, dler-io/Media/Fox Now.list, dler-io/Media/Hulu.list, dler-io/Media/PBS.list, dler-io/Media/Pandora.list, dler-io/Media/Soundcloud.list, dler-io/Media/encoreTVB.list, LM-Firefly/Global-Services/AmazonPrimeVideo.list, LM-Firefly/Global-Services/BBC.list, LM-Firefly/Global-Services/DAZN.list, LM-Firefly/Global-Services/DiscoveryPlus.list, LM-Firefly/Global-Services/Hulu.list, LM-Firefly/Global-Services/PBS.list, LM-Firefly/Global-Services/Pandora.list, LM-Firefly/Global-Services/SoundCloud.list, LM-Firefly/Global-Services/TVB.list, ACL4SSR/ABC.list, ACL4SSR/BBC.list, ACL4SSR/BBCiPlayer.list, ACL4SSR/DAZN.list, ACL4SSR/DiscoveryPlus.list, ACL4SSR/EncoreTVB.list, ACL4SSR/FoxNow.list, ACL4SSR/Hulu.list, ACL4SSR/PBS.list, ACL4SSR/Pandora.list, ACL4SSR/SoundCloud.list, v2fly/bbc.list, v2fly/dazn.list, v2fly/discoveryplus.list, v2fly/hulu.list, v2fly/pbs.list, v2fly/primevideo.list, v2fly/soundcloud.list, v2fly/tvb.list, v2fly/twitch.list, SynlenceRule/PrimeVideo/PrimeVideo.list, SynlenceRule/ABC/ABC.list, SynlenceRule/BBC/BBC.list, SynlenceRule/DAZN/DAZN.list, SynlenceRule/DiscoveryPlus/DiscoveryPlus.list, SynlenceRule/FOXNOW/FOXNOW.list, SynlenceRule/Hulu/Hulu.list, SynlenceRule/PBS/PBS.list, SynlenceRule/Pandora/Pandora.list, SynlenceRule/SoundCloud/SoundCloud.list, SynlenceRule/EncoreTVB/EncoreTVB.list, SynlenceRule/TVB/TVB.list, SynlenceRule/Twitch/Twitch.list, Ordiluna/PrimeVideo/PrimeVideo.list, Ordiluna/AmazonPrimeVideo/AmazonPrimeVideo.list, Ordiluna/ABC/ABC.list, Ordiluna/BBC/BBC.list, Ordiluna/DAZN/DAZN.list, Ordiluna/DiscoveryPlus/DiscoveryPlus.list, Ordiluna/FOXNOW/FOXNOW.list, Ordiluna/Hulu/Hulu.list, Ordiluna/HuluUSA/HuluUSA.list, Ordiluna/PBS/PBS.list, Ordiluna/Pandora/Pandora.list, Ordiluna/SoundCloud/SoundCloud.list, Ordiluna/EncoreTVB/EncoreTVB.list, Ordiluna/TVB/TVB.list, Ordiluna/Twitch/Twitch.list
+# COUNT: 309
+# SOURCES: Sukka/non_ip/stream_us.conf, Sukka/non_ip/stream_eu.conf, Repcz/Rules/PrimeVideo.list, dler-io/Media/ABC.list, dler-io/Media/Amazon.list, dler-io/Media/BBC iPlayer.list, dler-io/Media/DAZN.list, dler-io/Media/Discovery Plus.list, dler-io/Media/F1 TV.list, dler-io/Media/Fox Now.list, dler-io/Media/Hulu.list, dler-io/Media/PBS.list, dler-io/Media/Pandora.list, dler-io/Media/Soundcloud.list, dler-io/Media/encoreTVB.list, LM-Firefly/Global-Services/AmazonPrimeVideo.list, LM-Firefly/Global-Services/BBC.list, LM-Firefly/Global-Services/DAZN.list, LM-Firefly/Global-Services/DiscoveryPlus.list, LM-Firefly/Global-Services/Hulu.list, LM-Firefly/Global-Services/PBS.list, LM-Firefly/Global-Services/Pandora.list, LM-Firefly/Global-Services/SoundCloud.list, LM-Firefly/Global-Services/TVB.list, ACL4SSR/ABC.list, ACL4SSR/BBC.list, ACL4SSR/BBCiPlayer.list, ACL4SSR/DAZN.list, ACL4SSR/DiscoveryPlus.list, ACL4SSR/EncoreTVB.list, ACL4SSR/FoxNow.list, ACL4SSR/Hulu.list, ACL4SSR/PBS.list, ACL4SSR/Pandora.list, ACL4SSR/SoundCloud.list, v2fly/bbc.list, v2fly/dazn.list, v2fly/discoveryplus.list, v2fly/hulu.list, v2fly/pbs.list, v2fly/primevideo.list, v2fly/soundcloud.list, v2fly/tvb.list, v2fly/twitch.list, SynlenceRule/PrimeVideo/PrimeVideo.list, SynlenceRule/ABC/ABC.list, SynlenceRule/BBC/BBC.list, SynlenceRule/DAZN/DAZN.list, SynlenceRule/DiscoveryPlus/DiscoveryPlus.list, SynlenceRule/FOXNOW/FOXNOW.list, SynlenceRule/Hulu/Hulu.list, SynlenceRule/PBS/PBS.list, SynlenceRule/Pandora/Pandora.list, SynlenceRule/SoundCloud/SoundCloud.list, SynlenceRule/EncoreTVB/EncoreTVB.list, SynlenceRule/TVB/TVB.list, SynlenceRule/Twitch/Twitch.list, Ordiluna/PrimeVideo/PrimeVideo.list, Ordiluna/ABC/ABC.list, Ordiluna/BBC/BBC.list, Ordiluna/DAZN/DAZN.list, Ordiluna/DiscoveryPlus/DiscoveryPlus.list, Ordiluna/FOXNOW/FOXNOW.list, Ordiluna/Hulu/Hulu.list, Ordiluna/HuluUSA/HuluUSA.list, Ordiluna/PBS/PBS.list, Ordiluna/Pandora/Pandora.list, Ordiluna/SoundCloud/SoundCloud.list, Ordiluna/EncoreTVB/EncoreTVB.list, Ordiluna/TVB/TVB.list, Ordiluna/Twitch/Twitch.list
 
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,aod-hls-uk-live.akamaized.net
@@ -124,6 +124,7 @@ DOMAIN-SUFFIX,bbc.in
 DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 DOMAIN-SUFFIX,bbc.net.uk
 DOMAIN-SUFFIX,bbcchinese.com
+DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
 DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbci.co
 DOMAIN-SUFFIX,bbci.co.uk
@@ -230,7 +231,6 @@ DOMAIN-SUFFIX,joinmaidez.com
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,litix.io
 DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,llnwd.net
 DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,media-amazon.com
 DOMAIN-SUFFIX,mobile-collector.newrelic.com
@@ -296,10 +296,6 @@ DOMAIN-SUFFIX,videos-f.jwpsrv.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 DOMAIN-SUFFIX,yb.uncn.jp
 DOMAIN-SUFFIX,youboranqs01.com
-PROCESS-NAME,com.amazon.avod.thirdpartyclient
-PROCESS-NAME,com.dazn
-PROCESS-NAME,com.hulu.plus
-PROCESS-NAME,tv.twitch.android.app
 USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*
 USER-AGENT,DPlus*

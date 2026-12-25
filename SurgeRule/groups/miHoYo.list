@@ -1,4 +1,4 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:30:24 UTC+8
 # NAME: miHoYo
 # POLICY: miHoYo
 # FORMAT: ruleset
@@ -32,4 +32,4 @@ DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,themisweeps.com
 DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,zenlesszonezero.com
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$)
+DOMAIN-WILDCARD,*-mihayo.akamaized.net

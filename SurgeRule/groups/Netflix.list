@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:31:28 UTC+8
 # NAME: Netflix
 # POLICY: Netflix
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 43
+# COUNT: 42
 # SOURCES: LM-Firefly/Global-Services/Netflix.list, Repcz/Rules/Netflix.list, dler-io/Media/Netflix.list, ACL4SSR/Netflix.list, v2fly/netflix.list, SynlenceRule/Netflix/Netflix.list, Ordiluna/Netflix/Netflix.list
 
 DOMAIN,e13252.dscg.akamaiedge.net
@@ -42,10 +42,9 @@ DOMAIN-SUFFIX,nflxso.net
 DOMAIN-SUFFIX,nflxvideo.net
 DOMAIN-SUFFIX,onetrust.com
 DOMAIN-SUFFIX,us-west-2.amazonaws.com
+DOMAIN-WILDCARD,*apiproxy-device-prod-nlb-*.amazonaws.com
+DOMAIN-WILDCARD,*apiproxy-website-nlb-prod-*.amazonaws.com
+DOMAIN-WILDCARD,*dualstack.apiproxy-*.amazonaws.com
+DOMAIN-WILDCARD,*dualstack.ichnaea-web-*.amazonaws.com
 DOMAIN-WILDCARD,netflixdnstest*.com
-PROCESS-NAME,com.netflix.mediaclient
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\d+)?(?:/|$)
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com(?::\d+)?(?:/|$)
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com(?::\d+)?(?:/|$)
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com(?::\d+)?(?:/|$)
 USER-AGENT,Argo*

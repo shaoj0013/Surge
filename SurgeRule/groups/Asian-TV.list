@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:30:24 UTC+8
 # NAME: Asian-TV
 # POLICY: Asian TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 206
+# COUNT: 194
 # SOURCES: Sukka/non_ip/stream_jp.conf, Sukka/non_ip/stream_hk.conf, Sukka/non_ip/stream_tw.conf, Sukka/non_ip/stream_kr.conf, Sukka/non_ip/stream_biliintl.conf, dler-io/Media/Abema TV.list, dler-io/Media/Bahamut.list, dler-io/Media/DMM.list, dler-io/Media/Fox+.list, dler-io/Media/Hulu Japan.list, dler-io/Media/IQ.list, dler-io/Media/JOOX.list, dler-io/Media/Japonx.list, dler-io/Media/KKBOX.list, dler-io/Media/KKTV.list, dler-io/Media/Line TV.list, dler-io/Media/Niconico.list, dler-io/Media/ViuTV.list, dler-io/Media/myTV SUPER.list, LM-Firefly/Global-Services/AbemaTV.list, LM-Firefly/Global-Services/Bahamut.list, LM-Firefly/Global-Services/BiliBiliHMT.list, LM-Firefly/Global-Services/JOOX.list, LM-Firefly/Global-Services/KKBOX.list, LM-Firefly/Global-Services/LineTV.list, LM-Firefly/Global-Services/Niconico.list, LM-Firefly/Global-Services/ViuTV.list, LM-Firefly/PROXY/DMM.list, ACL4SSR/AbemaTV.list, ACL4SSR/Bahamut.list, ACL4SSR/BilibiliHMT.list, ACL4SSR/Dmm.list, ACL4SSR/HuluJapan.list, ACL4SSR/IqiyiHMT.list, ACL4SSR/Japonx.list, ACL4SSR/JOOX.list, ACL4SSR/KKBOX.list, ACL4SSR/KKTV.list, ACL4SSR/LineTV.list, ACL4SSR/MyTVSuper.list, ACL4SSR/Niconico.list, ACL4SSR/ViuTV.list, v2fly/abema.list, v2fly/bahamut.list, v2fly/dmm.list, v2fly/kkbox.list, v2fly/kktv.list, v2fly/mytvsuper.list, v2fly/niconico.list, SynlenceRule/Abema/Abema.list, SynlenceRule/AbemaTV/AbemaTV.list, SynlenceRule/Bahamut/Bahamut.list, SynlenceRule/BiliBiliIntl/BiliBiliIntl.list, SynlenceRule/DMM/DMM.list, SynlenceRule/FOXPlus/FOXPlus.list, SynlenceRule/Hulujapan/Hulujapan.list, SynlenceRule/Iqiyihmt/Iqiyihmt.list, SynlenceRule/iQIYIIntl/iQIYIIntl.list, SynlenceRule/JOOX/JOOX.list, SynlenceRule/Japonx/Japonx.list, SynlenceRule/KKBOX/KKBOX.list, SynlenceRule/KKTV/KKTV.list, SynlenceRule/LineTV/LineTV.list, SynlenceRule/Niconico/Niconico.list, SynlenceRule/ViuTV/ViuTV.list, SynlenceRule/myTVSUPER/myTVSUPER.list, SynlenceRule/Viu/Viu.list, Ordiluna/Abema/Abema.list, Ordiluna/AbemaTV/AbemaTV.list, Ordiluna/Bahamut/Bahamut.list, Ordiluna/BiliBiliIntl/BiliBiliIntl.list, Ordiluna/DMM/DMM.list, Ordiluna/FOXPlus/FOXPlus.list, Ordiluna/HuluJP/HuluJP.list, Ordiluna/iQIYIIntl/iQIYIIntl.list, Ordiluna/JOOX/JOOX.list, Ordiluna/Japonx/Japonx.list, Ordiluna/KKBOX/KKBOX.list, Ordiluna/KKTV/KKTV.list, Ordiluna/LineTV/LineTV.list, Ordiluna/Niconico/Niconico.list, Ordiluna/ViuTV/ViuTV.list, Ordiluna/myTVSUPER/myTVSUPER.list
 
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
@@ -184,18 +184,6 @@ DOMAIN-SUFFIX,x18r.com
 DOMAIN-SUFFIX,yb.uncn.jp
 DOMAIN-SUFFIX,z18r.co
 DOMAIN-SUFFIX,z18r.com
-PROCESS-NAME,com.bilibili.app.in
-PROCESS-NAME,com.bstar.intl
-PROCESS-NAME,com.hktve.viutv
-PROCESS-NAME,com.iqiyi.i18n
-PROCESS-NAME,com.iqiyi.i18n.tv
-PROCESS-NAME,com.linecorp.linetv
-PROCESS-NAME,com.tencent.ibg.joox
-PROCESS-NAME,com.viu.pad
-PROCESS-NAME,com.viu.phone
-PROCESS-NAME,com.vuclip.viu
-PROCESS-NAME,tv.danmaku.bili
-URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$)
 USER-AGENT,AbemaTV*
 USER-AGENT,Anime*
 USER-AGENT,FOXPlus*

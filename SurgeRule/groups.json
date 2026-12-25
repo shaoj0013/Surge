@@ -18,6 +18,9 @@
     "Ordiluna/iCloudPrivateRelay/iCloudPrivateRelay.list",
     "Ordiluna/AppleAPNs/AppleAPNs.list"
    ],
+   "extra": [
+    "DOMAIN,apple-relay.fastly-edge.com"
+   ],
    "exclude": [
     "akadns.net",
     "DOMAIN,identity.apple.com"
@@ -39,8 +42,7 @@
     "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
-    "Repcz/Rules/Ads_DiDiChuXing.list",
-    "Ordiluna/Advertising/Advertising.list"
+    "Repcz/Rules/Ads_DiDiChuXing.list"
    ],
    "exclude": [
     "metrics.icloud.com",
@@ -54,7 +56,10 @@
     "gvt2.com",
     "onetrust.com",
     "cookielaw.org",
-    "sider.ai"
+    "sider.ai",
+    "featuregates.org",
+    "spryptvqguhpwt",
+    "xiaoqiang"
    ]
   },
   {
@@ -71,8 +76,7 @@
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
-    "Repcz/Rules/Ads_DiDiChuXing.list",
-    "Ordiluna/Advertising/Advertising.list"
+    "Repcz/Rules/Ads_DiDiChuXing.list"
    ],
    "exclude": [
     "metrics.icloud.com",
@@ -86,7 +90,10 @@
     "gvt2.com",
     "onetrust.com",
     "cookielaw.org",
-    "sider.ai"
+    "sider.ai",
+    "featuregates.org",
+    "spryptvqguhpwt",
+    "xiaoqiang"
    ]
   },
   {
@@ -94,6 +101,9 @@
    "policy": "AntiTrack",
    "format": "domainset",
    "mode": "non_ip",
+   "options": [
+    "extended-matching"
+   ],
    "subtract_domainset": "AdBlock-DomainSet",
    "section": "反追踪 / HTTPDNS 拦截",
    "sources": [
@@ -104,7 +114,6 @@
     "ACL4SSR/MIUIPrivacy.list",
     "Repcz/Rules/Ads_EasyListPrivacy.list",
     "Ordiluna/BlockHttpDNS/BlockHttpDNS.list",
-    "Ordiluna/Privacy/Privacy.list",
     "Ordiluna/MIUIPrivacy/MIUIPrivacy.list"
    ],
    "exclude": [
@@ -122,6 +131,9 @@
    "policy": "AntiTrack",
    "format": "ruleset",
    "mode": "non_ip",
+   "options": [
+    "extended-matching"
+   ],
    "subtract_domainset": [
     "AdBlock-DomainSet",
     "AntiTrack-DomainSet"
@@ -208,7 +220,26 @@
     "DOMAIN-KEYWORD,datadog",
     "DOMAIN,api.msn.com",
     "DOMAIN,assets.msn.com",
-    "DOMAIN,static.cloudflareinsights.com"
+    "DOMAIN,static.cloudflareinsights.com",
+    "amazonaws.com",
+    "azureedge.net",
+    "facebook.com",
+    "fbcdn.net",
+    "DOMAIN,connect.facebook.net",
+    "meta.com",
+    "atmeta.com",
+    "DOMAIN,developer.meta.com",
+    "imgix.net",
+    "wp.com",
+    "workos.com",
+    "arkoselabs.com",
+    "statsigapi.net",
+    "livekit.cloud",
+    "DOMAIN-KEYWORD,sift",
+    "DOMAIN,browser-intake-us5-datadoghq.com",
+    "DOMAIN,cdn.growthbook.io",
+    "DOMAIN,cdn.usefathom.com",
+    "DOMAIN-SUFFIX,developerprofiles.google.com"
    ]
   },
   {
@@ -338,8 +369,7 @@
     "dler-io/Media/Disney Plus.list",
     "ACL4SSR/DisneyPlus.list",
     "v2fly/disney.list",
-    "SynlenceRule/Disney/Disney.list",
-    "Ordiluna/Disney/Disney.list"
+    "SynlenceRule/Disney/Disney.list"
    ]
   },
   {
@@ -380,6 +410,9 @@
     "Ordiluna/HBOUSA/HBOUSA.list",
     "Ordiluna/HBOAsia/HBOAsia.list",
     "Ordiluna/HBOHK/HBOHK.list"
+   ],
+   "exclude": [
+    "arkoselabs.com"
    ]
   },
   {
@@ -555,7 +588,6 @@
     "SynlenceRule/TVB/TVB.list",
     "SynlenceRule/Twitch/Twitch.list",
     "Ordiluna/PrimeVideo/PrimeVideo.list",
-    "Ordiluna/AmazonPrimeVideo/AmazonPrimeVideo.list",
     "Ordiluna/ABC/ABC.list",
     "Ordiluna/BBC/BBC.list",
     "Ordiluna/DAZN/DAZN.list",
@@ -569,6 +601,9 @@
     "Ordiluna/EncoreTVB/EncoreTVB.list",
     "Ordiluna/TVB/TVB.list",
     "Ordiluna/Twitch/Twitch.list"
+   ],
+   "exclude": [
+    "llnwd.net"
    ]
   },
   {
@@ -667,11 +702,13 @@
     "SynlenceRule/iCloud/iCloud.list",
     "SynlenceRule/AppleDev/AppleDev.list",
     "SynlenceRule/AppleProxy/AppleProxy.list",
-    "Ordiluna/Apple/Apple.list",
     "Ordiluna/iCloud/iCloud.list",
     "Ordiluna/AppleDev/AppleDev.list",
     "Ordiluna/AppleProxy/AppleProxy.list",
     "Ordiluna/AppleCDN/AppleCDN.list"
+   ],
+   "exclude": [
+    "akadns.net"
    ]
   },
   {
@@ -695,6 +732,9 @@
     "Ordiluna/Cryptocurrency/Cryptocurrency.list",
     "Ordiluna/Binance/Binance.list",
     "Ordiluna/OKX/OKX.list"
+   ],
+   "exclude": [
+    "myqcloud.com"
    ]
   },
   {
@@ -780,7 +820,10 @@
     "githubstatus.com",
     "githubsupport.com",
     "githubuniverse.com",
-    "thegithubshop.com"
+    "thegithubshop.com",
+    "akadns.net",
+    "edgesuite.net",
+    "img-prod-cms-rt-microsoft-com"
    ]
   },
   {
@@ -970,7 +1013,36 @@
     "di.res.netease.com",
     "heroes.nos.netease.com",
     "wowchina.com",
-    "nosdn.127.net"
+    "nosdn.127.net",
+    "and",
+    "ar",
+    "au",
+    "bo",
+    "br",
+    "co",
+    "cu",
+    "do",
+    "ec",
+    "eg",
+    "gt",
+    "hk",
+    "ly",
+    "mx",
+    "my",
+    "ni",
+    "pa",
+    "pe",
+    "ph",
+    "pk",
+    "pr",
+    "py",
+    "sg",
+    "sv",
+    "tr",
+    "tw",
+    "ua",
+    "uy",
+    "vn"
    ]
   },
   {
@@ -1003,12 +1075,29 @@
     "SynlenceRule/ByteDance/ByteDance.list",
     "SynlenceRule/KuaiShou/KuaiShou.list",
     "SynlenceRule/Tencent/Tencent.list",
-    "Ordiluna/China/China.list",
     "Ordiluna/Alibaba/Alibaba.list",
     "Ordiluna/Baidu/Baidu.list",
     "Ordiluna/ByteDance/ByteDance.list",
     "Ordiluna/KuaiShou/KuaiShou.list",
     "Ordiluna/Tencent/Tencent.list"
+   ],
+   "exclude": [
+    "ms",
+    "akadns.net",
+    "aavbook",
+    "biqubao",
+    "whzh",
+    "p16-tiktokcdn-com.akamaized.net",
+    "DOMAIN-KEYWORD,-tiktokcdn-com",
+    "USER-AGENT,TikTok*",
+    "DOMAIN-KEYWORD,microsoft",
+    "DOMAIN-KEYWORD,officecdn",
+    "DOMAIN-WILDCARD,windows-*.net",
+    "USER-AGENT,Microsoft*",
+    "USER-AGENT,AdBlock*",
+    "USER-AGENT,TeamViewer*",
+    "DOMAIN-KEYWORD,beplay",
+    "DOMAIN-WILDCARD,*-mihayo.akamaized.net"
    ]
   },
   {
@@ -1041,6 +1130,10 @@
     "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list",
     "Ordiluna/Global/Global.list",
     "Ordiluna/Proxy/Proxy.list"
+   ],
+   "exclude": [
+    "and",
+    "prisoner-state-secret-journal-premier"
    ]
   },
   {

@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:29:44 UTC+8
 # NAME: Spotify
 # POLICY: Spotify
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 35
+# COUNT: 31
 # SOURCES: dler-io/Media/Spotify.list, LM-Firefly/Global-Services/Spotify.list, Repcz/Rules/Spotify.list, ACL4SSR/Spotify.list, v2fly/spotify.list, SynlenceRule/Spotify/Spotify.list, Ordiluna/Spotify/Spotify.list
 
 DOMAIN,audio4-ak-spotify-com.akamaized.net
@@ -11,10 +11,7 @@ DOMAIN,cdn-spotify-experiments.conductrics.com
 DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,spotify.map.fastly.net
 DOMAIN,spotify.map.fastlylb.net
-DOMAIN-KEYWORD,-spotify-
-DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,spotify
-DOMAIN-KEYWORD,spotify.com
 DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,heads4-ak-spotify-com.akamaized.net
@@ -39,5 +36,4 @@ DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,spotifynewsroom.jp
 DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-SUFFIX,tospotify.com
-PROCESS-NAME,com.spotify.music
 USER-AGENT,Spotify*

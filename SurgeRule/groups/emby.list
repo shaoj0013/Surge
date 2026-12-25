@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:29:44 UTC+8
 # NAME: emby
 # POLICY: emby
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 211
+# COUNT: 210
 # SOURCES: Repcz/Rules/Emby.list, v2fly/category-emby.list, SynlenceRule/Emby/Emby.list, Ordiluna/Emby/Emby.list
 
 DOMAIN,cc.coemn.com
@@ -216,4 +216,3 @@ DOMAIN-SUFFIX,zabc.net
 DOMAIN-SUFFIX,zi0.icu
 DOMAIN-SUFFIX,zn.al
 DOMAIN-SUFFIX,zox.show
-PROCESS-NAME,com.mb.android

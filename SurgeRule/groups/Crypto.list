@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2026-12-25 20:29:44 UTC+8
 # NAME: Crypto
 # POLICY: Crypto
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 461
+# COUNT: 457
 # SOURCES: dler-io/Crypto.list, Repcz/Rules/Crypto.list, ACL4SSR/Crypto.list, ACL4SSR/Binance.list, v2fly/category-cryptocurrency.list, v2fly/binance.list, v2fly/okx.list, SynlenceRule/Crypto/Crypto.list, SynlenceRule/Binance/Binance.list, SynlenceRule/OKX/OKX.list, Ordiluna/Crypto/Crypto.list, Ordiluna/Cryptocurrency/Cryptocurrency.list, Ordiluna/Binance/Binance.list, Ordiluna/OKX/OKX.list
 
 DOMAIN,access.pushsdk.com
@@ -343,7 +343,6 @@ DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,mokexapp.com
 DOMAIN-SUFFIX,moonpay.com
 DOMAIN-SUFFIX,myetherwallet.com
-DOMAIN-SUFFIX,myqcloud.com
 DOMAIN-SUFFIX,mytokenapi.com
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,nexo.com
@@ -464,6 +463,3 @@ DOMAIN-SUFFIX,zb.live
 DOMAIN-SUFFIX,zklighter.elliot.ai
 DOMAIN-SUFFIX,zkscan.io
 DOMAIN-SUFFIX,zksync.io
-PROCESS-NAME,Binance.exe
-PROCESS-NAME,Huobi.exe
-PROCESS-NAME,OKX.exe

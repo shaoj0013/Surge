@@ -16,6 +16,7 @@
 """
 import argparse
 import ipaddress
+import itertools
 import json
 import re
 import sys
@@ -35,6 +36,159 @@ _PURE_IP_OR_RE = re.compile(
 )
 _INNER_IP_RE = re.compile(r"\((IP-ASN|IP-CIDR|IP-CIDR6),([^(),]+)")
 _HAS_IP_TOKEN_RE = re.compile(r"\b(?:IP-CIDR6?|IP-ASN|GEOIP)\b", re.IGNORECASE)
+_ANDROID_PKG_RE = re.compile(
+    r"^(?:com|org|net|tv|tw|xyz|io|cn|me|jp|kr|hk|nekox|mega)"
+    r"\.[a-z0-9_]+(?:\.[a-z0-9_]+)*$",
+    re.IGNORECASE,
+)
+_HOST_URL_PREFIX_RE = re.compile(r"^\^https\?:(?://|\\\/\\\/)")
+_HOST_URL_SUFFIX_RE = re.compile(r"(?:\(\?::\\d\+\)\?)?(?:\(\?:/\|\$\)|\$)$")
+_WILDCARD_SAFE_RE = re.compile(r"^[a-z0-9.*?\-\[\]]+$")
+_OPT_CLASS_RE = re.compile(r"(\[[a-zA-Z0-9\-]+\])\?")
+_LITERAL_GROUP_RE = re.compile(r"\(([a-zA-Z0-9.\-]+(?:\|[a-zA-Z0-9.\-]+)+)\)")
+
+POLLUTION_GUARD = {
+    "AI-Suite": {
+        "amazonaws.com", "azureedge.net", "facebook.com", "fbcdn.net",
+        "meta.com", "atmeta.com", "wp.com", "imgix.net", "workos.com",
+        "arkoselabs.com", "statsigapi.net", "livekit.cloud",
+    },
+    "Domestic-DomainSet": {"ms", "akadns.net", "aavbook", "biqubao", "whzh"},
+    "Apple-Services": {"akadns.net", "appledaily.com", "appledaily.com.hk", "appledaily.com.tw", "nextmedia.com"},
+    "Apple-Push": {"akadns.net", "identity.apple.com"},
+    "Microsoft": {"akadns.net", "edgesuite.net", "img-prod-cms-rt-microsoft-com"},
+    "Crypto": {"myqcloud.com"},
+    "Max": {"arkoselabs.com"},
+    "Global-TV": {"llnwd.net"},
+    "Proxy-Services": {
+        "and", "ar", "au", "bo", "br", "co", "cu", "do", "ec", "eg",
+        "gt", "hk", "ly", "mx", "my", "ni", "pa", "pe", "ph", "pk",
+        "pr", "py", "sg", "sv", "tr", "tw", "ua", "uy", "vn",
+    },
+    "Proxy-Global-DomainSet": {"and", "prisoner-state-secret-journal-premier"},
+    "AdBlock-DomainSet": {"featuregates.org", "spryptvqguhpwt", "xiaoqiang"},
+}
+
+
+def _normalize_domain(val):
+    """将含非 ASCII 字符的 IDN 域名统一转换为小写 Punycode ASCII; 失败返回 None。"""
+    v = val.strip().lower()
+    if not v or v.isascii():
+        return v
+    try:
+        return v.encode("idna").decode("ascii").lower()
+    except UnicodeError:
+        return None
+
+
+def _is_non_apple_process_name(val):
+    """过滤在 macOS/iOS 上永不命中的 Windows (.exe) 与 Android/Java 包名 PROCESS-NAME。"""
+    v = val.strip()
+    vl = v.lower()
+    if vl.endswith(".exe"):
+        return True
+    if not v.startswith("/") and not vl.startswith("com.apple."):
+        if _ANDROID_PKG_RE.match(v):
+            return True
+    return False
+
+
+def _convert_host_url_regex(pattern):
+    """将仅匹配主机名的 URL-REGEX 转为免 MITM 生效的 DOMAIN/DOMAIN-WILDCARD 列表; 否则返回 None。"""
+    m = _HOST_URL_PREFIX_RE.match(pattern)
+    if not m:
+        return None
+    host = pattern[m.end():]
+    host = _HOST_URL_SUFFIX_RE.sub("", host)
+    # 先剥离常见无路径前缀 [^/:]*, 再拒绝含路径/查询斜杠的正则
+    host = re.sub(r"^\[\^/:\]\*\(\^\|\\\.\)", "*", host)
+    host = re.sub(r"^\[\^/:\]\*\.\+", "*", host)
+    if "/" in host or "continue=" in host:
+        return None
+
+    # 归一化含 \. 的字符类后再保护字面量 \., 避免被 .+/.* 替换误吞
+    host = host.replace(r"(---|\.)", "*")
+    host = host.replace(r"[\w\-\.]+", "*")
+    host = host.replace(r"\.", "\x00")
+    host = host.replace(r"\S+", "*")
+    host = host.replace(r"[\w\-]+", "*")
+    host = host.replace(r"[0-9]+", "*")
+    host = host.replace(r"[a-z]{2,6}", "*")
+    host = re.sub(r"\\w\{\d+(?:,\d*)?\}", "*", host)
+    host = host.replace(r"\d+", "*")
+    host = host.replace(".+?", "*")
+    host = host.replace(".+", "*")
+    host = host.replace(".*", "*")
+    host = re.sub(r"([a-zA-Z0-9])\+(?!\?)", r"\1*", host)
+    host = host.replace("\x00", ".")
+
+    # 展开少量可选字符类 [1-7]? 与纯字面分组 (a|b|c), 上限 16 条
+    parts_templates = [host]
+    opt_matches = list(_OPT_CLASS_RE.finditer(host))
+    if len(opt_matches) > 2:
+        return None
+    for _ in opt_matches:
+        next_list = []
+        for tpl in parts_templates:
+            mm = _OPT_CLASS_RE.search(tpl)
+            if not mm:
+                next_list.append(tpl)
+                continue
+            cls_tok = mm.group(1)
+            next_list.append(tpl[:mm.start()] + tpl[mm.end():])
+            next_list.append(tpl[:mm.start()] + cls_tok + tpl[mm.end():])
+        parts_templates = next_list
+        if len(parts_templates) > 16:
+            return None
+
+    expanded = []
+    for tpl in parts_templates:
+        grp_matches = list(_LITERAL_GROUP_RE.finditer(tpl))
+        if not grp_matches:
+            expanded.append(tpl)
+            continue
+        pieces = []
+        pos = 0
+        for gm in grp_matches:
+            pieces.append([tpl[pos:gm.start()]])
+            pieces.append(gm.group(1).split("|"))
+            pos = gm.end()
+        pieces.append([tpl[pos:]])
+        total = 1
+        for p in pieces:
+            total *= len(p)
+        if len(expanded) + total > 16:
+            return None
+        for combo in itertools.product(*pieces):
+            expanded.append("".join(combo))
+
+    results = []
+    seen = set()
+    for item in expanded:
+        item = re.sub(r"\*+", "*", item).lower().strip()
+        if (
+            not item
+            or "." not in item
+            or item.startswith(".")
+            or item.endswith(".")
+            or not _WILDCARD_SAFE_RE.match(item)
+        ):
+            return None
+        kind = "DOMAIN-WILDCARD" if any(c in item for c in "*?[") else "DOMAIN"
+        key = (kind, item)
+        if key not in seen:
+            seen.add(key)
+            results.append(key)
+    return results or None
+
+
+def _prune_redundant_keywords(kw_set):
+    """移除同组内已被更短 DOMAIN-KEYWORD 完全包含的冗余长关键词。"""
+    kept = []
+    for kw in sorted(kw_set, key=lambda s: (len(s), s)):
+        if not any(short in kw for short in kept):
+            kept.append(kw)
+    return kept
 
 
 def _sanitize_url_regex(pattern):
@@ -79,9 +233,17 @@ def load_source_entries(path, fmt):
             if not line:
                 continue
             if line.startswith("."):
-                entries.append(("DOMAIN-SUFFIX", line[1:].lower()))
+                norm = _normalize_domain(line[1:])
+                if norm is None:
+                    print(f"警告: 跳过无效 IDN 域名 ({path.name}): {line}", file=sys.stderr)
+                    continue
+                entries.append(("DOMAIN-SUFFIX", norm))
             else:
-                entries.append(("DOMAIN", line.lower()))
+                norm = _normalize_domain(line)
+                if norm is None:
+                    print(f"警告: 跳过无效 IDN 域名 ({path.name}): {line}", file=sys.stderr)
+                    continue
+                entries.append(("DOMAIN", norm))
             continue
 
         while line.startswith("-"):
@@ -105,6 +267,12 @@ def load_source_entries(path, fmt):
             value = value.split(",", 1)[0].strip().lower()
             if kind in ("DOMAIN", "DOMAIN-SUFFIX") and ("*" in value or "?" in value):
                 kind = "DOMAIN-WILDCARD"
+            elif kind in ("DOMAIN", "DOMAIN-SUFFIX"):
+                norm = _normalize_domain(value)
+                if norm is None:
+                    print(f"警告: 跳过无效 IDN 域名 ({path.name}): {value}", file=sys.stderr)
+                    continue
+                value = norm
         elif kind in IP_TYPES:
             value = value.split(",", 1)[0].strip()
         elif kind == "URL-REGEX":
@@ -112,6 +280,10 @@ def load_source_entries(path, fmt):
             if sanitized is None:
                 print(f"警告: 跳过无效 URL-REGEX ({path.name}): {value[:80]}",
                       file=sys.stderr)
+                continue
+            converted = _convert_host_url_regex(sanitized)
+            if converted is not None:
+                entries.extend(converted)
                 continue
             value = sanitized
         entries.append((kind, value))
@@ -273,23 +445,35 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
                     l == "."
                     or l.endswith(".")
                     or ".." in l
+                    or not l.isascii()
                     or any(ch in l for ch in ("*", "?", ",", " ", "/"))
                 ):
                     errors.append(f"{fname}: 无效 DOMAIN-SET 行: {l}")
+                    continue
+                bare = l[1:] if l.startswith(".") else l
+                if bare in POLLUTION_GUARD.get(entry["name"], ()):
+                    errors.append(f"{fname}: 命中防污染护栏: {l}")
                 continue
             if "," not in l:
                 errors.append(f"{fname}: 缺少逗号分隔符: {l}")
                 continue
             k, rest = l.split(",", 1)
+            if entry["mode"] == "non_ip" and k in ("IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"):
+                errors.append(f"{fname}: non_ip 分组禁止包含 IP 规则: {l}")
+            if k == "PROCESS-NAME" and _is_non_apple_process_name(rest):
+                errors.append(f"{fname}: 残留非 macOS/iOS 平台 PROCESS-NAME: {l}")
             if k in ("DOMAIN", "DOMAIN-SUFFIX"):
                 if (
                     not rest
                     or rest.startswith(".")
                     or rest.endswith(".")
                     or ".." in rest
+                    or not rest.isascii()
                     or any(ch in rest for ch in ("*", "?", " ", "/", ","))
                 ):
                     errors.append(f"{fname}: 无效域名规则: {l}")
+                elif rest in POLLUTION_GUARD.get(entry["name"], ()):
+                    errors.append(f"{fname}: 命中防污染护栏: {l}")
             elif k == "IP-ASN":
                 parts = rest.split(",")
                 if len(parts) != 2 or not parts[0].isdigit() or parts[1] != "no-resolve":
@@ -426,6 +610,12 @@ def build(base_dir):
                 k, v = k.strip().upper(), v.strip()
                 if k in DOMAIN_TYPES:
                     v = v.lower()
+                if k in ("DOMAIN", "DOMAIN-SUFFIX"):
+                    norm = _normalize_domain(v)
+                    if norm is None:
+                        print(f"警告: 跳过无效 IDN 域名 (extra:{name}): {v}", file=sys.stderr)
+                        continue
+                    v = norm
                 raw_entries.append((k, v))
 
         filtered = []
@@ -437,6 +627,8 @@ def build(base_dir):
             ):
                 continue
             if mode == "ip_only" and kind not in IP_TYPES:
+                continue
+            if kind == "PROCESS-NAME" and _is_non_apple_process_name(val):
                 continue
             if kind in ("DOMAIN", "DOMAIN-SUFFIX") and val.lower() in excl_bare:
                 continue
@@ -502,8 +694,13 @@ def build(base_dir):
                 else:
                     other_set.add((kind, val))
             exact_set, suffix_set = prune_redundant_domains(exact_set, suffix_set)
+            kw_set = {v for k, v in other_set if k == "DOMAIN-KEYWORD"}
             body_set = set()
+            for kw in _prune_redundant_keywords(kw_set):
+                body_set.add(f"DOMAIN-KEYWORD,{kw}")
             for k, v in other_set:
+                if k == "DOMAIN-KEYWORD":
+                    continue
                 if k == "DOMAIN-WILDCARD":
                     if _wildcard_covered_by_suffix(v, suffix_set) or (
                         sub_names and _wildcard_covered_by_suffix(v, sub_suffix)
