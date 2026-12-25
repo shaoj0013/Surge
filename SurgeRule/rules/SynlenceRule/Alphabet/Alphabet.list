@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 842
+# DOMAIN-SUFFIX: 843
 # URL-REGEX: 2
-# TOTAL: 863
+# TOTAL: 864
 # SOURCES: dlc
 
 DOMAIN,apps5.oingo.com
@@ -50,6 +50,7 @@ DOMAIN-SUFFIX,advertiserscommunity.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com

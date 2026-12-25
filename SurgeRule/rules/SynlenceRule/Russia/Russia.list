@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 904
-# TOTAL: 906
+# DOMAIN-SUFFIX: 905
+# TOTAL: 907
 # SOURCES: dlc
 
 DOMAIN,kp-config-smart-tv.akamaized.net
@@ -135,6 +135,7 @@ DOMAIN-SUFFIX,de-rt.com
 DOMAIN-SUFFIX,de-rt.org
 DOMAIN-SUFFIX,de-rtnews.com
 DOMAIN-SUFFIX,de-rtnews.net
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,dert.online
 DOMAIN-SUFFIX,dert.site
 DOMAIN-SUFFIX,dert.tech

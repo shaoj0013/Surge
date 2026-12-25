@@ -1,6 +1,6 @@
 {
- "rule_count": 5829,
- "total_entry_count": 2205577,
+ "rule_count": 5830,
+ "total_entry_count": 2206282,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -20,7 +20,7 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 364214
+   "entry_count": 364503
   },
   {
    "name": "Ordiluna",
@@ -30,17 +30,17 @@
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 288097
+   "entry_count": 288439
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 667345
+   "entry_count": 667393
   },
   {
    "name": "SynlenceRule",
    "file_count": 1821,
-   "entry_count": 336240
+   "entry_count": 336205
   },
   {
    "name": "blackmatrix7",
@@ -59,8 +59,8 @@
   },
   {
    "name": "v2fly",
-   "file_count": 1563,
-   "entry_count": 117755
+   "file_count": 1564,
+   "entry_count": 117816
   },
   {
    "name": "手工维护",
@@ -14129,8 +14129,8 @@
    "path": "rules/Loyalsoldier/ruleset/cncidr.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 5427,
-   "size": 131900,
+   "entry_count": 5404,
+   "size": 131341,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/cncidr.txt",
    "unsupported_types": []
   },
@@ -14138,8 +14138,8 @@
    "path": "rules/Loyalsoldier/ruleset/direct.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 108156,
-   "size": 2874052,
+   "entry_count": 108094,
+   "size": 2872358,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/direct.txt",
    "unsupported_types": []
   },
@@ -14192,8 +14192,8 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 26902,
-   "size": 766284,
+   "entry_count": 26907,
+   "size": 766444,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": []
   },
@@ -14201,8 +14201,8 @@
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 217933,
-   "size": 7628557,
+   "entry_count": 218302,
+   "size": 7640928,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": []
   },
@@ -20876,8 +20876,8 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5876,
-   "size": 168136,
+   "entry_count": 5887,
+   "size": 168454,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": []
   },
@@ -20903,8 +20903,8 @@
    "path": "rules/Repcz/Rules/Ads_Dlerio.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 7311,
-   "size": 214734,
+   "entry_count": 7303,
+   "size": 214487,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_Dlerio.list",
    "unsupported_types": []
   },
@@ -20939,8 +20939,8 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 152360,
-   "size": 5404546,
+   "entry_count": 152580,
+   "size": 5411739,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": []
   },
@@ -21067,8 +21067,8 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5401,
-   "size": 131383,
+   "entry_count": 5520,
+   "size": 134235,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": []
   },
@@ -21561,8 +21561,8 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 152150,
-   "size": 3427883,
+   "entry_count": 152342,
+   "size": 3431635,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": []
   },
@@ -21570,8 +21570,8 @@
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 365574,
-   "size": 7263462,
+   "entry_count": 365455,
+   "size": 7259226,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": []
   },
@@ -21579,8 +21579,8 @@
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 127832,
-   "size": 2737206,
+   "entry_count": 127683,
+   "size": 2732183,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": []
   },
@@ -21597,8 +21597,8 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3618,
-   "size": 93097,
+   "entry_count": 3619,
+   "size": 93120,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": []
   },
@@ -21633,8 +21633,8 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3861,
-   "size": 91336,
+   "entry_count": 3862,
+   "size": 91356,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": []
   },
@@ -21642,8 +21642,8 @@
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1536,
-   "size": 40782,
+   "entry_count": 1658,
+   "size": 43710,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": []
   },
@@ -22677,8 +22677,8 @@
    "path": "rules/SynlenceRule/AI/AI.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 288,
-   "size": 9259,
+   "entry_count": 291,
+   "size": 9338,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/AI/AI.list",
    "unsupported_types": []
   },
@@ -22857,8 +22857,8 @@
    "path": "rules/SynlenceRule/Alphabet/Alphabet.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 863,
-   "size": 23958,
+   "entry_count": 864,
+   "size": 23979,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Alphabet/Alphabet.list",
    "unsupported_types": []
   },
@@ -24783,8 +24783,8 @@
    "path": "rules/SynlenceRule/China/China.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 108530,
-   "size": 2884628,
+   "entry_count": 108468,
+   "size": 2882934,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/China/China.list",
    "unsupported_types": []
   },
@@ -25413,8 +25413,8 @@
    "path": "rules/SynlenceRule/Companies/Companies.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 7578,
-   "size": 221009,
+   "entry_count": 7579,
+   "size": 221030,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Companies/Companies.list",
    "unsupported_types": []
   },
@@ -25575,8 +25575,8 @@
    "path": "rules/SynlenceRule/Crypto/Crypto.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 423,
-   "size": 11867,
+   "entry_count": 424,
+   "size": 11899,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Crypto/Crypto.list",
    "unsupported_types": []
   },
@@ -25908,8 +25908,8 @@
    "path": "rules/SynlenceRule/Dev/Dev.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 706,
-   "size": 21224,
+   "entry_count": 708,
+   "size": 21285,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Dev/Dev.list",
    "unsupported_types": []
   },
@@ -26790,8 +26790,8 @@
    "path": "rules/SynlenceRule/Entertainment/Entertainment.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 2129,
-   "size": 63824,
+   "entry_count": 2130,
+   "size": 63859,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Entertainment/Entertainment.list",
    "unsupported_types": []
   },
@@ -26808,8 +26808,8 @@
    "path": "rules/SynlenceRule/EntertainmentRu/EntertainmentRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 36,
-   "size": 1209,
+   "entry_count": 37,
+   "size": 1244,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/EntertainmentRu/EntertainmentRu.list",
    "unsupported_types": []
   },
@@ -27483,8 +27483,8 @@
    "path": "rules/SynlenceRule/Forums/Forums.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 112,
-   "size": 3142,
+   "entry_count": 113,
+   "size": 3174,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Forums/Forums.list",
    "unsupported_types": []
   },
@@ -27825,8 +27825,8 @@
    "path": "rules/SynlenceRule/Gemini/Gemini.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 58,
-   "size": 2538,
+   "entry_count": 61,
+   "size": 2617,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Gemini/Gemini.list",
    "unsupported_types": []
   },
@@ -27843,8 +27843,8 @@
    "path": "rules/SynlenceRule/Geolocation/Geolocation.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 24454,
-   "size": 706637,
+   "entry_count": 24460,
+   "size": 706818,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Geolocation/Geolocation.list",
    "unsupported_types": []
   },
@@ -28122,8 +28122,8 @@
    "path": "rules/SynlenceRule/Google/Google.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 902,
-   "size": 25569,
+   "entry_count": 903,
+   "size": 25590,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Google/Google.list",
    "unsupported_types": []
   },
@@ -33513,8 +33513,8 @@
    "path": "rules/SynlenceRule/Proxy/Proxy.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 29462,
-   "size": 836544,
+   "entry_count": 29467,
+   "size": 836704,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Proxy/Proxy.list",
    "unsupported_types": []
   },
@@ -34206,8 +34206,8 @@
    "path": "rules/SynlenceRule/Russia/Russia.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 906,
-   "size": 24347,
+   "entry_count": 907,
+   "size": 24382,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Russia/Russia.list",
    "unsupported_types": []
   },
@@ -40622,6 +40622,15 @@
    "unsupported_types": []
   },
   {
+   "path": "rules/v2fly/category-captcha.list",
+   "source": "v2fly",
+   "format": "ruleset",
+   "entry_count": 55,
+   "size": 1858,
+   "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-captcha",
+   "unsupported_types": []
+  },
+  {
    "path": "rules/v2fly/category-cas.list",
    "source": "v2fly",
    "format": "ruleset",
@@ -41990,8 +41999,8 @@
    "path": "rules/v2fly/cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5849,
-   "size": 155098,
+   "entry_count": 5851,
+   "size": 155153,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/cn",
    "unsupported_types": [
     "REGEXP"
@@ -43931,8 +43940,8 @@
    "path": "rules/v2fly/geetest.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 2,
-   "size": 223,
+   "entry_count": 4,
+   "size": 278,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geetest",
    "unsupported_types": []
   },
@@ -43969,8 +43978,8 @@
    "path": "rules/v2fly/geolocation-cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 5806,
-   "size": 154070,
+   "entry_count": 5808,
+   "size": 154125,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-cn",
    "unsupported_types": [
     "REGEXP"

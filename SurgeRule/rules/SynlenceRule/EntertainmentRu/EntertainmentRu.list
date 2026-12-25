@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯娱乐类域名
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 34
-# TOTAL: 36
+# DOMAIN-SUFFIX: 35
+# TOTAL: 37
 # SOURCES: dlc
 
 DOMAIN,kp-config-smart-tv.akamaized.net
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,amediateka.ru
 DOMAIN-SUFFIX,beeline.tv
 DOMAIN-SUFFIX,cdnvideo.ru
 DOMAIN-SUFFIX,cdnvideohub.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,ivi.ru
 DOMAIN-SUFFIX,ivi.tv
 DOMAIN-SUFFIX,ivicdn.tv

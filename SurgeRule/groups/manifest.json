@@ -1,8 +1,8 @@
 {
  "group_count": 41,
- "total_entry_count": 515331,
+ "total_entry_count": 515299,
  "dmit_group_count": 41,
- "dmit_entry_count": 515331,
+ "dmit_entry_count": 515299,
  "groups": [
   {
    "name": "Apple-Push",
@@ -32,9 +32,9 @@
    "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 332007,
-   "size": 7094549,
-   "updated_at": "2026-12-25 20:40:58 UTC+8",
+   "entry_count": 332036,
+   "size": 7093009,
+   "updated_at": "2026-12-26 01:16:01 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_phishing.conf",
@@ -720,9 +720,9 @@
    "policy": "Speedtest",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 9738,
-   "size": 219095,
-   "updated_at": "2026-12-25 20:08:16 UTC+8",
+   "entry_count": 9739,
+   "size": 219118,
+   "updated_at": "2026-12-26 01:16:02 UTC+8",
    "sources": [
     "Sukka/domainset/speedtest.conf",
     "LM-Firefly/SpeedTest.list",
@@ -893,9 +893,9 @@
    "policy": "Domestic",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 111317,
-   "size": 1513735,
-   "updated_at": "2026-12-25 22:19:02 UTC+8",
+   "entry_count": 111255,
+   "size": 1512847,
+   "updated_at": "2026-12-26 01:16:03 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",

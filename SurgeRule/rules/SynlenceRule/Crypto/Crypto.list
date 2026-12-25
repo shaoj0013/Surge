@@ -2,13 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 407
+# DOMAIN-SUFFIX: 408
 # PROCESS-NAME: 3
-# TOTAL: 423
+# TOTAL: 424
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 DOMAIN,bybit-exchange.github.io
@@ -59,6 +59,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
