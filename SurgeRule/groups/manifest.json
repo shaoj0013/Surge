@@ -1,8 +1,8 @@
 {
  "group_count": 41,
- "total_entry_count": 515328,
+ "total_entry_count": 515331,
  "dmit_group_count": 41,
- "dmit_entry_count": 515328,
+ "dmit_entry_count": 515331,
  "groups": [
   {
    "name": "Apple-Push",
@@ -107,9 +107,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 394,
-   "size": 13479,
-   "updated_at": "2026-12-25 20:30:24 UTC+8",
+   "entry_count": 398,
+   "size": 13590,
+   "updated_at": "2026-12-25 22:19:01 UTC+8",
    "sources": [
     "manual/Apple-AI.list",
     "Sukka/non_ip/ai.conf",
@@ -184,9 +184,9 @@
    "policy": "DIRECT",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 309,
-   "size": 8714,
-   "updated_at": "2026-12-25 20:08:16 UTC+8",
+   "entry_count": 310,
+   "size": 8740,
+   "updated_at": "2026-12-25 22:19:01 UTC+8",
    "sources": [
     "Sukka/non_ip/direct.conf",
     "Sukka/non_ip/apple_cn.conf",
@@ -893,9 +893,9 @@
    "policy": "Domestic",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 111319,
-   "size": 1513764,
-   "updated_at": "2026-12-25 20:29:45 UTC+8",
+   "entry_count": 111317,
+   "size": 1513735,
+   "updated_at": "2026-12-25 22:19:02 UTC+8",
    "sources": [
     "Sukka/non_ip/domestic.conf",
     "Sukka/non_ip/domestic_cdn.conf",

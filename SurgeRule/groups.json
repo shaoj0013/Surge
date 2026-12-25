@@ -191,6 +191,12 @@
     "Ordiluna/Ai/Ai.list",
     "Ordiluna/Claude/Claude.list"
    ],
+   "extra": [
+    "DOMAIN,accounts.google.com",
+    "DOMAIN-SUFFIX,stripecdn.com",
+    "DOMAIN-SUFFIX,stripe.network",
+    "DOMAIN-SUFFIX,hcaptcha.com"
+   ],
    "exclude": [
     "microsoft.com",
     "cloudflare.app",
@@ -296,6 +302,9 @@
     "SynlenceRule/Direct/Direct.list",
     "SynlenceRule/Publicdirectcdn/Publicdirectcdn.list",
     "Ordiluna/Direct/Direct.list"
+   ],
+   "extra": [
+    "DOMAIN,forge.speedtest.cn"
    ],
    "exclude": [
     "mtalk.google.com",
@@ -1109,7 +1118,9 @@
     "USER-AGENT,AdBlock*",
     "USER-AGENT,TeamViewer*",
     "DOMAIN-KEYWORD,beplay",
-    "DOMAIN-WILDCARD,*-mihayo.akamaized.net"
+    "DOMAIN-WILDCARD,*-mihayo.akamaized.net",
+    "ipify.org",
+    "browserleaks.com"
    ]
   },
   {

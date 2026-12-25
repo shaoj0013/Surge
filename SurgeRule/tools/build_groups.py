@@ -55,7 +55,10 @@ POLLUTION_GUARD = {
         "meta.com", "atmeta.com", "wp.com", "imgix.net", "workos.com",
         "arkoselabs.com", "statsigapi.net", "livekit.cloud",
     },
-    "Domestic-DomainSet": {"ms", "akadns.net", "aavbook", "biqubao", "whzh"},
+    "Domestic-DomainSet": {
+        "ms", "akadns.net", "aavbook", "biqubao", "whzh",
+        "ipify.org", "browserleaks.com",
+    },
     "Apple-Services": {"akadns.net", "appledaily.com", "appledaily.com.hk", "appledaily.com.tw", "nextmedia.com"},
     "Apple-Push": {"akadns.net", "identity.apple.com"},
     "Microsoft": {"akadns.net", "edgesuite.net", "img-prod-cms-rt-microsoft-com"},
