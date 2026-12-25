@@ -1,0 +1,11 @@
+# NAME: AppleID
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2024-01-08 16:02:50
+# DOMAIN: 4
+# TOTAL: 4
+
+DOMAIN,appleid.apple.com
+DOMAIN,appleid.cdn-apple.com
+DOMAIN,gsa.apple.com
+DOMAIN,idmsa.apple.com

@@ -1,0 +1,12 @@
+# NAME: 8btc
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:52
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+
+DOMAIN-SUFFIX,8btc.com
+DOMAIN-SUFFIX,bystack.com
+DOMAIN-SUFFIX,chainnode.com
+DOMAIN-SUFFIX,matpool.com
+DOMAIN-SUFFIX,matpool.net

@@ -226,6 +226,23 @@ def build_sources():
             kind="git_sparse",
             note="blackmatrix7 延续生态, 每日聚合去重后的原生 Surge 规则集",
         ),
+        Source(
+            name="Ordiluna",
+            repos=[("mingforge/ios-rules", "main", "rule/Surge/")],
+            exclude=(
+                "_All.list", "_All_No_Resolve.list", "_Domain.list",
+                "_Resolve.list", "_No_Resolve.list", "_No_IPv6.list",
+                "/AdvertisingTest/", "/AdGuardSDNSFilter/",
+                "/ChinaMax/", "/ChinaMaxNoMedia/", "/ChinaMaxNoIP/",
+                "/ChinaNoMedia/", "/ChinaTest/", "/ChinaIPsTest/",
+                "rule/Surge/AdBlock.list", "rule/Surge/Example.list",
+            ),
+            extensions=(".list",),
+            fmt="ruleset",
+            dest_prefix=Path("rules/Ordiluna"),
+            kind="git_sparse",
+            note="Ordiluna (mingforge/ios-rules) 多源合并每日更新的原生 Surge 规则集",
+        ),
     ]
 
 
@@ -578,6 +595,9 @@ def local_path(source, repo, upstream_path):
         return Path("rules") / source.name / Path(*parts[3:])
     if source.name == "SynlenceRule":
         # Rules/Surge/Telegram/Telegram.list -> rules/SynlenceRule/Telegram/Telegram.list
+        return Path("rules") / source.name / Path(*parts[2:])
+    if source.name == "Ordiluna":
+        # rule/Surge/Telegram/Telegram.list -> rules/Ordiluna/Telegram/Telegram.list
         return Path("rules") / source.name / Path(*parts[2:])
     # GetSomeFries: ruleset/ASN.Telegram.list -> rules/GetSomeFries/ASN.Telegram.list
     return Path("rules") / source.name / Path(*parts[1:])

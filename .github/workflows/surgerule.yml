@@ -26,6 +26,7 @@ on:
           - Repcz
           - dler-io
           - SynlenceRule
+          - Ordiluna
 
 permissions:
   contents: write

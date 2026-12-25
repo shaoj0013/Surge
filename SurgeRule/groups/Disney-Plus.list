@@ -1,11 +1,12 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Disney-Plus
 # POLICY: Disney Plus
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 239
-# SOURCES: LM-Firefly/Global-Services/Disney.list, Repcz/Rules/Disney.list, dler-io/Media/Disney Plus.list, ACL4SSR/DisneyPlus.list, v2fly/disney.list, SynlenceRule/Disney/Disney.list
+# COUNT: 248
+# SOURCES: LM-Firefly/Global-Services/Disney.list, Repcz/Rules/Disney.list, dler-io/Media/Disney Plus.list, ACL4SSR/DisneyPlus.list, v2fly/disney.list, SynlenceRule/Disney/Disney.list, Ordiluna/Disney/Disney.list
 
+DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,20thcenturystudios.com
 DOMAIN-SUFFIX,20thcenturystudios.com.au
@@ -17,6 +18,7 @@ DOMAIN-SUFFIX,abcnews.com
 DOMAIN-SUFFIX,abcnews.edgesuite.net
 DOMAIN-SUFFIX,adobedtm.com
 DOMAIN-SUFFIX,adventuresbydisney.com
+DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
 DOMAIN-SUFFIX,babble.com
 DOMAIN-SUFFIX,babyzone.com
 DOMAIN-SUFFIX,bam.nr-data.net
@@ -149,6 +151,8 @@ DOMAIN-SUFFIX,fxnetwork.com
 DOMAIN-SUFFIX,fxnetworks.com
 DOMAIN-SUFFIX,go-disneyworldgo.com
 DOMAIN-SUFFIX,go.com
+DOMAIN-SUFFIX,happyon.jp
+DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,hongkongdisneyland.com
 DOMAIN-SUFFIX,hooloo.tv
 DOMAIN-SUFFIX,hoolu.com
@@ -162,7 +166,9 @@ DOMAIN-SUFFIX,hu1u.com
 DOMAIN-SUFFIX,huloo.cc
 DOMAIN-SUFFIX,huloo.tv
 DOMAIN-SUFFIX,hulu.com
+DOMAIN-SUFFIX,hulu.hb.omtrdc.net
 DOMAIN-SUFFIX,hulu.jp
+DOMAIN-SUFFIX,hulu.sc.omtrdc.net
 DOMAIN-SUFFIX,hulu.tv
 DOMAIN-SUFFIX,hulu.us
 DOMAIN-SUFFIX,huluaction.com
@@ -215,6 +221,7 @@ DOMAIN-SUFFIX,originalhulu.com
 DOMAIN-SUFFIX,payhulu.com
 DOMAIN-SUFFIX,pixar.com
 DOMAIN-SUFFIX,playmation.com
+DOMAIN-SUFFIX,prod.hjholdings.tv
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,searchlightpictures.com
 DOMAIN-SUFFIX,shanghaidisneyresort.com
@@ -229,6 +236,7 @@ DOMAIN-SUFFIX,starplus.com
 DOMAIN-SUFFIX,starwars.com
 DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
 DOMAIN-SUFFIX,starwarskids.com
+DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,streamingdisney.net
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,themarvelexperiencetour.com
@@ -240,6 +248,7 @@ DOMAIN-SUFFIX,waltdisneystudios.com
 DOMAIN-SUFFIX,watchdisneyfe.com
 DOMAIN-SUFFIX,watchespn.com
 DOMAIN-SUFFIX,wwwhuluplus.com
+DOMAIN-SUFFIX,yb.uncn.jp
 PROCESS-NAME,com.disney.datg.videoplatforms.android.abc
 PROCESS-NAME,com.disney.disneyplus
 URL-REGEX,^https?://hses[1-7]?\.akamaized\.net(?::\d+)?(?:/|$)

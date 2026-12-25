@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: CN-Mainland-TV
 # POLICY: CN Mainland TV
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 399
-# SOURCES: Sukka/non_ip/neteasemusic.conf, Repcz/Rules/Bilibili.list, dler-io/Media/Bilibili.list, dler-io/Media/IQIYI.list, dler-io/Media/Letv.list, dler-io/Media/Netease Music.list, dler-io/Media/Tencent Video.list, dler-io/Media/WeTV.list, dler-io/Media/Youku.list, LM-Firefly/Domestic-Services/BiliBili.list, LM-Firefly/Domestic-Services/iQIYI.list, LM-Firefly/Domestic-Services/LeTV.list, LM-Firefly/Domestic-Services/NeteaseMusic.list, LM-Firefly/Domestic-Services/Youku&Tudou.list, LM-Firefly/Global-Services/WeTV.list, ACL4SSR/Bilibili.list, ACL4SSR/Iqiyi.list, ACL4SSR/LeTV.list, ACL4SSR/NetEaseMusic.list, ACL4SSR/TencentVideo.list, ACL4SSR/Youku.list, v2fly/bilibili.list, v2fly/iqiyi.list, v2fly/youku.list, SynlenceRule/BiliBili/BiliBili.list, SynlenceRule/iQIYI/iQIYI.list, SynlenceRule/LeTV/LeTV.list, SynlenceRule/NetEaseMusic/NetEaseMusic.list, SynlenceRule/TencentVideo/TencentVideo.list, SynlenceRule/WeTV/WeTV.list, SynlenceRule/Youku/Youku.list, SynlenceRule/ChinaMedia/ChinaMedia.list
+# SOURCES: Sukka/non_ip/neteasemusic.conf, Repcz/Rules/Bilibili.list, dler-io/Media/Bilibili.list, dler-io/Media/IQIYI.list, dler-io/Media/Letv.list, dler-io/Media/Netease Music.list, dler-io/Media/Tencent Video.list, dler-io/Media/WeTV.list, dler-io/Media/Youku.list, LM-Firefly/Domestic-Services/BiliBili.list, LM-Firefly/Domestic-Services/iQIYI.list, LM-Firefly/Domestic-Services/LeTV.list, LM-Firefly/Domestic-Services/NeteaseMusic.list, LM-Firefly/Domestic-Services/Youku&Tudou.list, LM-Firefly/Global-Services/WeTV.list, ACL4SSR/Bilibili.list, ACL4SSR/Iqiyi.list, ACL4SSR/LeTV.list, ACL4SSR/NetEaseMusic.list, ACL4SSR/TencentVideo.list, ACL4SSR/Youku.list, v2fly/bilibili.list, v2fly/iqiyi.list, v2fly/youku.list, SynlenceRule/BiliBili/BiliBili.list, SynlenceRule/iQIYI/iQIYI.list, SynlenceRule/LeTV/LeTV.list, SynlenceRule/NetEaseMusic/NetEaseMusic.list, SynlenceRule/TencentVideo/TencentVideo.list, SynlenceRule/WeTV/WeTV.list, SynlenceRule/Youku/Youku.list, SynlenceRule/ChinaMedia/ChinaMedia.list, Ordiluna/BiliBili/BiliBili.list, Ordiluna/iQIYI/iQIYI.list, Ordiluna/LeTV/LeTV.list, Ordiluna/NetEaseMusic/NetEaseMusic.list, Ordiluna/TencentVideo/TencentVideo.list, Ordiluna/WeTV/WeTV.list, Ordiluna/Youku/Youku.list, Ordiluna/ChinaMedia/ChinaMedia.list
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
 DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com

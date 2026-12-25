@@ -1,0 +1,11 @@
+# NAME: WeiZhiYunDong
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-06-14 02:34:08
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+
+DOMAIN-SUFFIX,dicom365.com
+DOMAIN-SUFFIX,dycom365.com
+DOMAIN-SUFFIX,wedcm.com
+DOMAIN-SUFFIX,weiyunyingxiang.com

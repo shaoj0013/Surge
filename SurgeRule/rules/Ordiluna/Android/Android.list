@@ -1,0 +1,12 @@
+# NAME: Android
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN: 2
+# TOTAL: 5
+
+DOMAIN,aida.googleapis.com
+DOMAIN,android.googlesource.com
+DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,androidify.com

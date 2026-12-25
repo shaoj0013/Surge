@@ -1,0 +1,16 @@
+# NAME: KKTV
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-12-17 13:34:38
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 2
+# TOTAL: 7
+
+DOMAIN,kktv-theater.kk.stream
+DOMAIN,theater-kktv.cdn.hinet.net
+DOMAIN-SUFFIX,kktv.com.tw
+DOMAIN-SUFFIX,kktv.me
+DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net
+USER-AGENT,KKTV*
+USER-AGENT,com.kktv.ios.kktv*

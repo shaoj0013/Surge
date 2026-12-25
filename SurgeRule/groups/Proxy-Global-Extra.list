@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-24 01:16:00 UTC+8
+# UPDATED: 2026-12-25 20:08:17 UTC+8
 # NAME: Proxy-Global-Extra
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 111
-# SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list, SynlenceRule/Global/Global.list, SynlenceRule/Proxy/Proxy.list, SynlenceRule/GFW/GFW.list, SynlenceRule/ProxyGFWlist/ProxyGFWlist.list
+# COUNT: 112
+# SOURCES: Sukka/non_ip/global.conf, Loyalsoldier/ruleset/proxy.txt, Loyalsoldier/ruleset/gfw.txt, Repcz/Rules/Proxy.list, Repcz/Rules/ProxyGFW.list, dler-io/Proxy.list, ACL4SSR/ProxyGFWlist.list, v2fly/geolocation-!cn.list, SynlenceRule/Global/Global.list, SynlenceRule/Proxy/Proxy.list, SynlenceRule/GFW/GFW.list, SynlenceRule/ProxyGFWlist/ProxyGFWlist.list, Ordiluna/Global/Global.list, Ordiluna/Proxy/Proxy.list
 
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,1e100
@@ -32,6 +32,7 @@ DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,jav
 DOMAIN-KEYWORD,leak
+DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,onedrive
 DOMAIN-KEYWORD,openai
 DOMAIN-KEYWORD,paypal

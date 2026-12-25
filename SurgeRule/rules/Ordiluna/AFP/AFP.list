@@ -1,0 +1,9 @@
+# NAME: AFP
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:16:57
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+
+DOMAIN-SUFFIX,afp.com
+DOMAIN-SUFFIX,afpforum.com

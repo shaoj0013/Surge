@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Microsoft
 # POLICY: Microsoft
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 753
-# SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list, SynlenceRule/Microsoft/Microsoft.list, SynlenceRule/OneDrive/OneDrive.list
+# COUNT: 759
+# SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list, SynlenceRule/Microsoft/Microsoft.list, SynlenceRule/OneDrive/OneDrive.list, Ordiluna/Microsoft/Microsoft.list, Ordiluna/OneDrive/OneDrive.list, Ordiluna/MicrosoftProxy/MicrosoftProxy.list
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,copilot-workspace.githubnext.com
@@ -79,6 +79,7 @@ DOMAIN-SUFFIX,azure-connectedvehicles-stage.cn
 DOMAIN-SUFFIX,azure-connectedvehicles.cn
 DOMAIN-SUFFIX,azure-devices-int.net
 DOMAIN-SUFFIX,azure-devices-provisioning.cn
+DOMAIN-SUFFIX,azure-devices-provisioning.net
 DOMAIN-SUFFIX,azure-devices.cn
 DOMAIN-SUFFIX,azure-devices.net
 DOMAIN-SUFFIX,azure-dns-1.cn
@@ -112,6 +113,7 @@ DOMAIN-SUFFIX,azurecosmosdb.info
 DOMAIN-SUFFIX,azurecosmosdb.net
 DOMAIN-SUFFIX,azurecr-test.cn
 DOMAIN-SUFFIX,azurecr.cn
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,azuredatabricks.net
 DOMAIN-SUFFIX,azuredevopslaunch.com
 DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -178,6 +180,7 @@ DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,bingtoolbar.com
 DOMAIN-SUFFIX,bingtranslator.com
 DOMAIN-SUFFIX,bingvisualsearch.com
+DOMAIN-SUFFIX,bingviz.com
 DOMAIN-SUFFIX,bingworld.com
 DOMAIN-SUFFIX,biying.cn
 DOMAIN-SUFFIX,biying.com
@@ -299,6 +302,7 @@ DOMAIN-SUFFIX,kidgrid.tv
 DOMAIN-SUFFIX,kumo.com
 DOMAIN-SUFFIX,l-msedge.net
 DOMAIN-SUFFIX,latampartneruniversity.com
+DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,live.cn
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.com.au
@@ -737,6 +741,7 @@ DOMAIN-SUFFIX,xbox360.com
 DOMAIN-SUFFIX,xbox360.eu
 DOMAIN-SUFFIX,xbox360.org
 DOMAIN-SUFFIX,xboxab.com
+DOMAIN-SUFFIX,xboxab.net
 DOMAIN-SUFFIX,xboxgamepass.com
 DOMAIN-SUFFIX,xboxgamestudios.com
 DOMAIN-SUFFIX,xboxlive.cn
@@ -745,6 +750,7 @@ DOMAIN-SUFFIX,xboxone.co
 DOMAIN-SUFFIX,xboxone.com
 DOMAIN-SUFFIX,xboxone.eu
 DOMAIN-SUFFIX,xboxplayanywhere.com
+DOMAIN-SUFFIX,xboxservice.com
 DOMAIN-SUFFIX,xboxservices.com
 DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv

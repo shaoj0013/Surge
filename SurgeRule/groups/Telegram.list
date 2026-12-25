@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-19 01:15:44 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Telegram
 # POLICY: Telegram
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 43
-# SOURCES: Sukka/non_ip/telegram.conf, Repcz/Rules/Telegram_NoIP.list, dler-io/Telegram.list, LM-Firefly/PROXY/Telegram.list, ACL4SSR/Telegram.list, v2fly/telegram.list, SynlenceRule/Telegram/Telegram.list
+# SOURCES: Sukka/non_ip/telegram.conf, Repcz/Rules/Telegram_NoIP.list, dler-io/Telegram.list, LM-Firefly/PROXY/Telegram.list, ACL4SSR/Telegram.list, v2fly/telegram.list, SynlenceRule/Telegram/Telegram.list, Ordiluna/Telegram/Telegram.list
 
 DOMAIN,api.mixpanel.com
 DOMAIN,events-gateway.ncdev.site

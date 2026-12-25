@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Max
 # POLICY: Max
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 105
-# SOURCES: LM-Firefly/Global-Services/HBO.list, Repcz/Rules/HBO.list, dler-io/Media/Max.list, ACL4SSR/HBO.list, ACL4SSR/HBO_GO_HKG.list, v2fly/hbo.list, SynlenceRule/HBO/HBO.list
+# COUNT: 107
+# SOURCES: LM-Firefly/Global-Services/HBO.list, Repcz/Rules/HBO.list, dler-io/Media/Max.list, ACL4SSR/HBO.list, ACL4SSR/HBO_GO_HKG.list, v2fly/hbo.list, SynlenceRule/HBO/HBO.list, Ordiluna/HBO/HBO.list, Ordiluna/HBOUSA/HBOUSA.list, Ordiluna/HBOAsia/HBOAsia.list, Ordiluna/HBOHK/HBOHK.list
 
 DOMAIN,app-analytics-services.com
 DOMAIN,kpck4q-launches.appsflyersdk.com
@@ -12,6 +12,7 @@ DOMAIN,kpck4q-skadsdkless.appsflyersdk.com
 DOMAIN,o0137140.ingest.us.sentry.io
 DOMAIN,out053a3bejgh7t0phqa0csou.litix.io
 DOMAIN,sdk.iad-01.braze.com
+DOMAIN-KEYWORD,.hbogoasia.
 DOMAIN-KEYWORD,hbogoasia
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
@@ -109,5 +110,6 @@ DOMAIN-SUFFIX,s3-ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,warnermediacdn.com
 DOMAIN-SUFFIX,youboranqs01.com
 PROCESS-NAME,com.hbo.hbonow
+USER-AGENT,HBO%20GO%20PROD*
 USER-AGENT,HBO%20NOW*
 USER-AGENT,HBOMAX*

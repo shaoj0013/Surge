@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Scholar
 # POLICY: Scholar
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 516
-# SOURCES: LM-Firefly/PROXY/Scholar.list, dler-io/Scholar.list, ACL4SSR/Scholar.list, v2fly/category-scholar-!cn.list, v2fly/google-scholar.list, SynlenceRule/Scholar/Scholar.list, SynlenceRule/GoogleScholar/GoogleScholar.list
+# SOURCES: LM-Firefly/PROXY/Scholar.list, dler-io/Scholar.list, ACL4SSR/Scholar.list, v2fly/category-scholar-!cn.list, v2fly/google-scholar.list, SynlenceRule/Scholar/Scholar.list, SynlenceRule/GoogleScholar/GoogleScholar.list, Ordiluna/Scholar/Scholar.list, Ordiluna/GlobalScholar/GlobalScholar.list
 
 DOMAIN,angle.com.tw
 DOMAIN,beck-online.beck.de

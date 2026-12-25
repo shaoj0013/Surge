@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 19:14:00 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Speedtest-Extra
 # POLICY: Speedtest
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 10
-# SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list
+# COUNT: 11
+# SOURCES: Sukka/domainset/speedtest.conf, LM-Firefly/SpeedTest.list, dler-io/Speedtest.list, v2fly/category-speedtest.list, SynlenceRule/Speedtest/Speedtest.list, Ordiluna/Speedtest/Speedtest.list
 
 DOMAIN-KEYWORD,ipv6-test
 DOMAIN-KEYWORD,ipv6test
@@ -12,6 +12,7 @@ DOMAIN-KEYWORD,ookla
 DOMAIN-KEYWORD,speedtest
 DOMAIN-KEYWORD,test-ipv6
 DOMAIN-KEYWORD,testipv6
+DOMAIN-KEYWORD,testspeed
 PROCESS-NAME,Speedtest.exe
 PROCESS-NAME,org.zwanoo.android.speedtest
 URL-REGEX,^https?://speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net(?::\d+)?(?:/|$)

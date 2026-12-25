@@ -1,0 +1,14 @@
+# NAME: ACG
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# NOTE: long-tail service; sources: v2fly category-acg.
+
+DOMAIN-SUFFIX,bestdori.com
+DOMAIN-SUFFIX,bowlroll.net
+DOMAIN-SUFFIX,colorfulstage.com
+DOMAIN-SUFFIX,crypton.co.jp
+DOMAIN-SUFFIX,lapriere.jp
+DOMAIN-SUFFIX,magicalmirai.com
+DOMAIN-SUFFIX,mikuexpo.com
+DOMAIN-SUFFIX,piapro.net
+DOMAIN-SUFFIX,snowmiku.com

@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: emby
 # POLICY: emby
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 210
-# SOURCES: Repcz/Rules/Emby.list, v2fly/category-emby.list, SynlenceRule/Emby/Emby.list
+# COUNT: 211
+# SOURCES: Repcz/Rules/Emby.list, v2fly/category-emby.list, SynlenceRule/Emby/Emby.list, Ordiluna/Emby/Emby.list
 
 DOMAIN,cc.coemn.com
 DOMAIN,cdn1.nebula-media.org
@@ -23,6 +23,7 @@ DOMAIN,starharn-cf.nebula-media.org
 DOMAIN,starharn.nebula-media.org
 DOMAIN,web-starharn.nebula-media.org
 DOMAIN,web.nebula-media.org
+DOMAIN-KEYWORD,emby.wtf
 DOMAIN-KEYWORD,jmsooo
 DOMAIN-KEYWORD,odysseyplus
 DOMAIN-SUFFIX,114514.quest

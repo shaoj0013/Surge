@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: TikTok
 # POLICY: TikTok
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 114
-# SOURCES: Repcz/Rules/TikTok.list, LM-Firefly/Global-Services/TikTok.list, dler-io/TikTok.list, ACL4SSR/TikTok.list, v2fly/tiktok.list, SynlenceRule/TikTok/TikTok.list
+# COUNT: 115
+# SOURCES: Repcz/Rules/TikTok.list, LM-Firefly/Global-Services/TikTok.list, dler-io/TikTok.list, ACL4SSR/TikTok.list, v2fly/tiktok.list, SynlenceRule/TikTok/TikTok.list, Ordiluna/TikTok/TikTok.list
 
 DOMAIN,api.snapkit.com
 DOMAIN,cocacola.co.jp
@@ -33,6 +33,7 @@ DOMAIN,roovza.skadsdk.appsflyersdk.com
 DOMAIN,trae-api-sg.mchost.guru
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,bytedance.map.
+DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,musical.ly.
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn

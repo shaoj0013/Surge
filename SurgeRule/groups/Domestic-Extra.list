@@ -1,17 +1,22 @@
-# UPDATED: 2026-12-12 19:14:01 UTC+8
+# UPDATED: 2026-12-25 20:08:17 UTC+8
 # NAME: Domestic-Extra
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 64
-# SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list
+# COUNT: 72
+# SOURCES: Sukka/non_ip/domestic.conf, Sukka/non_ip/domestic_cdn.conf, Loyalsoldier/ruleset/direct.txt, Repcz/Rules/ChinaDomain.list, dler-io/Domestic.list, ACL4SSR/Alibaba.list, ACL4SSR/Baidu.list, ACL4SSR/ByteDance.list, ACL4SSR/Kuaishou.list, ACL4SSR/Tencent.list, v2fly/alibaba.list, v2fly/baidu.list, v2fly/bytedance.list, v2fly/kuaishou.list, v2fly/tencent.list, v2fly/geolocation-cn.list, SynlenceRule/China/China.list, SynlenceRule/GeolocationCn/GeolocationCn.list, SynlenceRule/Alibaba/Alibaba.list, SynlenceRule/Baidu/Baidu.list, SynlenceRule/ByteDance/ByteDance.list, SynlenceRule/KuaiShou/KuaiShou.list, SynlenceRule/Tencent/Tencent.list, Ordiluna/China/China.list, Ordiluna/Alibaba/Alibaba.list, Ordiluna/Baidu/Baidu.list, Ordiluna/ByteDance/ByteDance.list, Ordiluna/KuaiShou/KuaiShou.list, Ordiluna/Tencent/Tencent.list
 
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
+DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,aliyun
+DOMAIN-KEYWORD,baidu
+DOMAIN-KEYWORD,beplay
 DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,officecdn
+DOMAIN-KEYWORD,qiyi
+DOMAIN-KEYWORD,taobao
 DOMAIN-WILDCARD,qhimgs?.com
 DOMAIN-WILDCARD,windows-*.net
 PROCESS-NAME,Thunder
@@ -59,6 +64,7 @@ USER-AGENT,TikTok*
 USER-AGENT,WeChat*
 USER-AGENT,WebTorrent*
 USER-AGENT,YYeTs*
+USER-AGENT,Youku*
 USER-AGENT,arrowio*
 USER-AGENT,balls*
 USER-AGENT,cmb*
@@ -66,7 +72,9 @@ USER-AGENT,cmblife*
 USER-AGENT,eusoft_ting_en_iphone
 USER-AGENT,hearthstone*
 USER-AGENT,hide*
+USER-AGENT,iQIYI*
 USER-AGENT,iQiYi*
+USER-AGENT,iQiyi*
 USER-AGENT,live4iphone*
 USER-AGENT,qqlive4iphone*
 USER-AGENT,ting_en

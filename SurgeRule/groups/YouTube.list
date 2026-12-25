@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-16 01:15:49 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: YouTube
 # POLICY: YouTube
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 192
-# SOURCES: LM-Firefly/Global-Services/YouTube.list, dler-io/Media/YouTube.list, dler-io/Media/YouTube Music.list, Repcz/Rules/YouTube.list, ACL4SSR/YouTube.list, ACL4SSR/YouTubeMusic.list, v2fly/youtube.list, SynlenceRule/YouTube/YouTube.list, SynlenceRule/YouTubeMusic/YouTubeMusic.list
+# SOURCES: LM-Firefly/Global-Services/YouTube.list, dler-io/Media/YouTube.list, dler-io/Media/YouTube Music.list, Repcz/Rules/YouTube.list, ACL4SSR/YouTube.list, ACL4SSR/YouTubeMusic.list, v2fly/youtube.list, SynlenceRule/YouTube/YouTube.list, SynlenceRule/YouTubeMusic/YouTubeMusic.list, Ordiluna/YouTube/YouTube.list, Ordiluna/YouTubeMusic/YouTubeMusic.list
 
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-KEYWORD,youtube

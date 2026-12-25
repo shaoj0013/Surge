@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:43 UTC+8
+# UPDATED: 2026-12-25 20:08:17 UTC+8
 # NAME: AI-Suite-IP
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 859
-# SOURCES: Sukka/ip/ai.conf, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list
+# COUNT: 861
+# SOURCES: Sukka/ip/ai.conf, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list, Ordiluna/OpenAI/OpenAI.list
 
 IP-ASN,20473,no-resolve
 IP-ASN,399358,no-resolve
@@ -193,6 +193,7 @@ IP-CIDR,191.233.251.27/32,no-resolve
 IP-CIDR,191.235.237.21/32,no-resolve
 IP-CIDR,191.235.98.189/32,no-resolve
 IP-CIDR,191.239.243.128/32,no-resolve
+IP-CIDR,199.47.142.0/23,no-resolve
 IP-CIDR,20.100.176.238/32,no-resolve
 IP-CIDR,20.101.89.121/32,no-resolve
 IP-CIDR,20.102.200.13/32,no-resolve
@@ -864,4 +865,5 @@ IP-CIDR,9.205.89.33/32,no-resolve
 IP-CIDR,9.205.91.41/32,no-resolve
 IP-CIDR,9.205.94.183/32,no-resolve
 IP-CIDR,9.205.94.184/31,no-resolve
+IP-CIDR6,2604:f20::/32,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve

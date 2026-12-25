@@ -1,0 +1,9 @@
+# NAME: AppleNews
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-01-26 02:06:40
+# DOMAIN: 2
+# TOTAL: 2
+
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,news-client-search.apple.com

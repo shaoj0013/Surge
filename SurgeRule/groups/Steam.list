@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-12 18:41:42 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Steam
 # POLICY: Steam
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 69
-# SOURCES: LM-Firefly/Game/Steam.list, Repcz/Rules/Steam.list, dler-io/Steam.list, ACL4SSR/Steam.list, v2fly/steam.list, SynlenceRule/Steam/Steam.list
+# SOURCES: LM-Firefly/Game/Steam.list, Repcz/Rules/Steam.list, dler-io/Steam.list, ACL4SSR/Steam.list, v2fly/steam.list, SynlenceRule/Steam/Steam.list, Ordiluna/Steam/Steam.list
 
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
 DOMAIN,lv.queniujq.cn

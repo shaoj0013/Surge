@@ -1,0 +1,12 @@
+# NAME: Roblox
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:19:58
+# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 3
+
+DOMAIN-KEYWORD,roblox
+DOMAIN-SUFFIX,rbxcdn.com
+USER-AGENT,Roblox*

@@ -1,0 +1,11 @@
+# NAME: TestFlight
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:15:11
+# DOMAIN: 2
+# DOMAIN-KEYWORD: 1
+# TOTAL: 3
+
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com
+DOMAIN-KEYWORD,testflight

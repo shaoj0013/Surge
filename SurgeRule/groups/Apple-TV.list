@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-18 19:16:36 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Apple-TV
 # POLICY: Apple TV
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 68
-# SOURCES: iRingo/News/News.list, dler-io/Media/Apple TV.list, dler-io/Media/Apple Music.list, dler-io/Media/Apple News.list, Repcz/Rules/AppleMedia.list, ACL4SSR/AppleNews.list, ACL4SSR/AppleTV.list, v2fly/apple-tvplus.list, v2fly/apple-music.list, SynlenceRule/AppleTV/AppleTV.list, SynlenceRule/AppleMusic/AppleMusic.list, SynlenceRule/AppleNews/AppleNews.list, SynlenceRule/AppleMedia/AppleMedia.list
+# SOURCES: iRingo/News/News.list, dler-io/Media/Apple TV.list, dler-io/Media/Apple Music.list, dler-io/Media/Apple News.list, Repcz/Rules/AppleMedia.list, ACL4SSR/AppleNews.list, ACL4SSR/AppleTV.list, v2fly/apple-tvplus.list, v2fly/apple-music.list, SynlenceRule/AppleTV/AppleTV.list, SynlenceRule/AppleMusic/AppleMusic.list, SynlenceRule/AppleNews/AppleNews.list, SynlenceRule/AppleMedia/AppleMedia.list, Ordiluna/AppleTV/AppleTV.list, Ordiluna/AppleMusic/AppleMusic.list, Ordiluna/AppleNews/AppleNews.list, Ordiluna/AppleMedia/AppleMedia.list
 
 DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,aod-ssl.itunes.apple.com

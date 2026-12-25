@@ -1,0 +1,10 @@
+# NAME: BiliBiliIntl
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:52
+# DOMAIN-SUFFIX: 1
+# PROCESS-NAME: 1
+# TOTAL: 2
+
+DOMAIN-SUFFIX,bilibili.tv
+PROCESS-NAME,com.bstar.intl

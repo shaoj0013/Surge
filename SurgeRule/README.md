@@ -6,9 +6,9 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 5,120 个 |
-| 规则条数 | 2,120,758 条 |
-| 体积 | 57.3 MB (实时统计以 `catalog.json` 为准) |
+| 规则文件 | 5,829 个 |
+| 规则条数 | 2,205,577 条 |
+| 体积 | 60.0 MB (实时统计以 `catalog.json` 为准) |
 
 ## 上游来源
 
@@ -16,6 +16,7 @@
 | --- | --- | --- | --- | --- |
 | **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 667,345 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
 | **SynlenceRule** | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 1,821 | 336,240 | **`blackmatrix7` 延续生态**。以自有 fork 为基地叠加多个活跃源每日去重重建 (`git` 稀疏检出拉取) |
+| **Ordiluna** | [mingforge/ios-rules](https://github.com/mingforge/ios-rules) ([搜索站](https://mingforge.github.io)) | 709 | 84,819 | 多源合并每日更新的原生 Surge 规则集 (`git` 稀疏检出拉取 `rule/Surge/`) |
 | **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,563 | 117,755 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
 | **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 634 | 166,220 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
 | **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,663 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
@@ -37,6 +38,7 @@
 ### 没有收录的部分
 
 - SynlenceRule 的 `_Resolve.list` 变体、`ChinaMax` / `ChinaMaxNoMedia` / `ChinaMaxNoIP` / `ChinaNoMedia` 大合集, 以及 `US` / `SG` / `JP` / `HK` / `TW` / `KR` 等境外国家 GeoIP 包 (仅保留 `CN/CN.list` 与精修服务列表, 避免体积膨胀与重复);
+- Ordiluna (`mingforge/ios-rules`) 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` / `_No_Resolve` / `_No_IPv6` 冗余变体, 以及 `AdvertisingTest` / `AdGuardSDNSFilter` / `ChinaMax*` / `ChinaNoMedia` / `ChinaTest` / `ChinaIPsTest` / `AdBlock.list` / `Example.list` 大合集;
 - blackmatrix7 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` 大合集:
   单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
 - blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
@@ -62,6 +64,7 @@
     │   ├── Repcz/           # Custom/ 与 Rules/ 子目录
     │   ├── dler-io/         # Dler Surge 3 Provider 规则集
     │   ├── SynlenceRule/    # blackmatrix7 延续生态 (每日去重重建)
+    │   ├── Ordiluna/        # mingforge/ios-rules 多源合并 Surge 规则集
     │   ├── blackmatrix7/    # 已归档快照 (2026-10-28), 保留原嵌套目录
     │   ├── Loyalsoldier/
     │   │   └── ruleset/     # RULE-SET 格式
@@ -74,7 +77,7 @@
 
 ## 按策略组汇总 (`groups/`)
 
-基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**41 个活跃汇总文件, 515,122 条规则, 约 9.9 MB**), 完全不依赖已归档的 `blackmatrix7`:
+基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**41 个活跃汇总文件, 515,748 条规则, 约 9.9 MB**), 完全不依赖已归档的 `blackmatrix7`:
 
 - `groups/manifest.json`: 记录各策略组的规则条数、体积、更新时间戳与来源清单
 - `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 41 条活跃汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 41 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)

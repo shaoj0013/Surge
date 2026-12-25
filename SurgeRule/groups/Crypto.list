@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-21 20:56:17 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Crypto
 # POLICY: Crypto
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 461
-# SOURCES: dler-io/Crypto.list, Repcz/Rules/Crypto.list, ACL4SSR/Crypto.list, ACL4SSR/Binance.list, v2fly/category-cryptocurrency.list, v2fly/binance.list, v2fly/okx.list, SynlenceRule/Crypto/Crypto.list, SynlenceRule/Binance/Binance.list, SynlenceRule/OKX/OKX.list
+# SOURCES: dler-io/Crypto.list, Repcz/Rules/Crypto.list, ACL4SSR/Crypto.list, ACL4SSR/Binance.list, v2fly/category-cryptocurrency.list, v2fly/binance.list, v2fly/okx.list, SynlenceRule/Crypto/Crypto.list, SynlenceRule/Binance/Binance.list, SynlenceRule/OKX/OKX.list, Ordiluna/Crypto/Crypto.list, Ordiluna/Cryptocurrency/Cryptocurrency.list, Ordiluna/Binance/Binance.list, Ordiluna/OKX/OKX.list
 
 DOMAIN,access.pushsdk.com
 DOMAIN,app-measurement.com

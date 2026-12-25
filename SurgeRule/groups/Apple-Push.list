@@ -1,16 +1,15 @@
-# UPDATED: 2026-12-18 01:15:54 UTC+8
+# UPDATED: 2026-12-25 20:08:15 UTC+8
 # NAME: Apple-Push
 # POLICY: Apple Push
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 19
-# SOURCES: manual/Apple-Push.list, iRingo/PrivateRelay/iCloud.PrivateRelay.list, Sukka/domainset/icloud_private_relay.conf, dler-io/Apple Push.list, Repcz/Rules/APNs.list, v2fly/icloudprivaterelay.list, SynlenceRule/iCloudPrivateRelay/iCloudPrivateRelay.list, SynlenceRule/Apns/Apns.list
+# COUNT: 18
+# SOURCES: manual/Apple-Push.list, iRingo/PrivateRelay/iCloud.PrivateRelay.list, Sukka/domainset/icloud_private_relay.conf, dler-io/Apple Push.list, Repcz/Rules/APNs.list, v2fly/icloudprivaterelay.list, SynlenceRule/iCloudPrivateRelay/iCloudPrivateRelay.list, SynlenceRule/Apns/Apns.list, Ordiluna/iCloudPrivateRelay/iCloudPrivateRelay.list, Ordiluna/AppleAPNs/AppleAPNs.list
 
 DOMAIN,calendars.icloud.com
 DOMAIN,canary.mask.apple-dns.net
 DOMAIN,doh.dns.apple.com
 DOMAIN,gateway.icloud.com
-DOMAIN,identity.apple.com
 DOMAIN,mask-api.fe.apple-dns.net
 DOMAIN,mask-canary.icloud.com
 DOMAIN,mask-t.apple-dns.net

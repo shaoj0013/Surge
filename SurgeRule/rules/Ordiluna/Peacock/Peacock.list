@@ -1,0 +1,10 @@
+# NAME: Peacock
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:53
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 2
+
+DOMAIN-SUFFIX,peacocktv.com
+USER-AGENT,PeacockMobile*

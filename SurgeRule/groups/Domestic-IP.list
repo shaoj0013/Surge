@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-23 01:15:52 UTC+8
+# UPDATED: 2026-12-25 20:08:18 UTC+8
 # NAME: Domestic-IP
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: ip_only
 # COUNT: 20594
-# SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list, SynlenceRule/ChinaIPs/ChinaIPs.list, SynlenceRule/ChinaIPsBGP/ChinaIPsBGP.list, SynlenceRule/ChinaASN/ChinaASN.list, SynlenceRule/CN/CN.list
+# SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list, SynlenceRule/ChinaIPs/ChinaIPs.list, SynlenceRule/ChinaIPsBGP/ChinaIPsBGP.list, SynlenceRule/ChinaASN/ChinaASN.list, SynlenceRule/CN/CN.list, Ordiluna/ChinaIPs/ChinaIPs.list, Ordiluna/ChinaIPsBGP/ChinaIPsBGP.list, Ordiluna/ChinaASN/ChinaASN.list
 
 IP-ASN,10111,no-resolve
 IP-ASN,10206,no-resolve

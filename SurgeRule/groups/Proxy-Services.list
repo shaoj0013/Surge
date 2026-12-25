@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-25 01:15:43 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Proxy-Services
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1613
-# SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list
+# COUNT: 1620
+# SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list, Ordiluna/Google/Google.list, Ordiluna/GitHub/GitHub.list, Ordiluna/Docker/Docker.list, Ordiluna/PikPak/PikPak.list, Ordiluna/Dropbox/Dropbox.list, Ordiluna/Whatsapp/Whatsapp.list, Ordiluna/Line/Line.list, Ordiluna/KakaoTalk/KakaoTalk.list, Ordiluna/Facebook/Facebook.list, Ordiluna/Tesla/Tesla.list, Ordiluna/Blizzard/Blizzard.list
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,d1q6f0aelx0por.cloudfront.net
@@ -43,15 +43,20 @@ DOMAIN,productionresultssa8.blob.core.windows.net
 DOMAIN,productionresultssa9.blob.core.windows.net
 DOMAIN-KEYWORD,appspot
 DOMAIN-KEYWORD,blogspot
+DOMAIN-KEYWORD,colab
+DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,facebook
 DOMAIN-KEYWORD,fbcdn
+DOMAIN-KEYWORD,generativelanguage
 DOMAIN-KEYWORD,github
 DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
 DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,mypikpak
+DOMAIN-KEYWORD,pa.google
 DOMAIN-KEYWORD,recaptcha
 DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,www.google.
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,1ucrs.com
@@ -759,6 +764,7 @@ DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,github.dev
 DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,github1s.com
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubcopilot.com
@@ -1344,6 +1350,7 @@ DOMAIN-SUFFIX,slides.new
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,solarcity.com
 DOMAIN-SUFFIX,solveforx.com
+DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sportsfacebook.com
 DOMAIN-SUFFIX,sportstream.com
 DOMAIN-SUFFIX,ssl-youtube.2cnt.net

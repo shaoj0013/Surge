@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-23 20:44:27 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: miHoYo
 # POLICY: miHoYo
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 27
-# SOURCES: LM-Firefly/Domestic-Services/MiHoYo.list, dler-io/miHoYo.list, v2fly/hoyoverse.list, v2fly/mihoyo.list, SynlenceRule/Mihoyo/Mihoyo.list, SynlenceRule/HoYoverse/HoYoverse.list
+# SOURCES: LM-Firefly/Domestic-Services/MiHoYo.list, dler-io/miHoYo.list, v2fly/hoyoverse.list, v2fly/mihoyo.list, SynlenceRule/Mihoyo/Mihoyo.list, SynlenceRule/HoYoverse/HoYoverse.list, Ordiluna/HoYoverse/HoYoverse.list
 
 DOMAIN-SUFFIX,benghuai.com
 DOMAIN-SUFFIX,bh3.com

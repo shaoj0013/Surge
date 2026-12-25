@@ -1,0 +1,10 @@
+# NAME: PotatoChat
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2022-11-30 21:11:30
+# IP-CIDR: 3
+# TOTAL: 3
+
+IP-CIDR,13.251.24.0/24,no-resolve
+IP-CIDR,13.251.41.0/24,no-resolve
+IP-CIDR,17.252.156.0/23,no-resolve

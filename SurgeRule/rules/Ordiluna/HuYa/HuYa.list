@@ -1,0 +1,14 @@
+# NAME: HuYa
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-12-24 08:00:02
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+
+DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,huyagame.cn
+DOMAIN-SUFFIX,huyaos.com
+DOMAIN-SUFFIX,msstatic.com
+DOMAIN-SUFFIX,peiwanlu.com
+DOMAIN-SUFFIX,snapplay.com
+DOMAIN-SUFFIX,wanjiashow.com

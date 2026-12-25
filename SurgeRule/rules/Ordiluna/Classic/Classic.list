@@ -1,0 +1,11 @@
+# NAME: Classic
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:17:49
+# DOMAIN: 4
+# TOTAL: 4
+
+DOMAIN,asia.battle.net
+DOMAIN,europe.battle.net
+DOMAIN,useast.battle.net
+DOMAIN,uswest.battle.net

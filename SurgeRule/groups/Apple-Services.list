@@ -1,16 +1,20 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: Apple-Services
 # POLICY: Apple Services
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1635
-# SOURCES: iRingo/Siri/LookUp.Wikipedia.list, Sukka/non_ip/apple_services.conf, Sukka/domainset/apple_cdn.conf, Loyalsoldier/ruleset/apple.txt, Loyalsoldier/ruleset/icloud.txt, Repcz/Rules/Apple.list, dler-io/Apple.list, LM-Firefly/Apple.list, v2fly/apple.list, v2fly/icloud.list, SynlenceRule/Apple/Apple.list, SynlenceRule/iCloud/iCloud.list, SynlenceRule/AppleDev/AppleDev.list, SynlenceRule/AppleProxy/AppleProxy.list
+# COUNT: 1671
+# SOURCES: iRingo/Siri/LookUp.Wikipedia.list, Sukka/non_ip/apple_services.conf, Sukka/domainset/apple_cdn.conf, Loyalsoldier/ruleset/apple.txt, Loyalsoldier/ruleset/icloud.txt, Repcz/Rules/Apple.list, dler-io/Apple.list, LM-Firefly/Apple.list, v2fly/apple.list, v2fly/icloud.list, SynlenceRule/Apple/Apple.list, SynlenceRule/iCloud/iCloud.list, SynlenceRule/AppleDev/AppleDev.list, SynlenceRule/AppleProxy/AppleProxy.list, Ordiluna/Apple/Apple.list, Ordiluna/iCloud/iCloud.list, Ordiluna/AppleDev/AppleDev.list, Ordiluna/AppleProxy/AppleProxy.list, Ordiluna/AppleCDN/AppleCDN.list
 
+DOMAIN,apple-relay.fastly-edge.com
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
+DOMAIN-KEYWORD,apple.com.edgekey.net
 DOMAIN-KEYWORD,buy.itunes.apple.com
 DOMAIN-KEYWORD,icloud
 DOMAIN-KEYWORD,icloud.com.akadns.net
+DOMAIN-KEYWORD,icoudo
+DOMAIN-KEYWORD,icoudos
 DOMAIN-KEYWORD,smp-device
 DOMAIN-KEYWORD,testflight
 DOMAIN-SUFFIX,100beatscheap.com
@@ -255,6 +259,10 @@ DOMAIN-SUFFIX,applecomputerimac.com
 DOMAIN-SUFFIX,applecomputerinc.info
 DOMAIN-SUFFIX,applecomputers.co.nz
 DOMAIN-SUFFIX,applecoronavirus.com
+DOMAIN-SUFFIX,appledaily.com
+DOMAIN-SUFFIX,appledaily.com.hk
+DOMAIN-SUFFIX,appledaily.com.tw
+DOMAIN-SUFFIX,appledaily.hk
 DOMAIN-SUFFIX,appledarwin.com
 DOMAIN-SUFFIX,appledarwin.net
 DOMAIN-SUFFIX,appledns.cn
@@ -267,6 +275,8 @@ DOMAIN-SUFFIX,applefilmmaker.com
 DOMAIN-SUFFIX,applefinalcutproworld.com
 DOMAIN-SUFFIX,applefinalcutproworld.net
 DOMAIN-SUFFIX,applefinalcutproworld.org
+DOMAIN-SUFFIX,applefruity.com
+DOMAIN-SUFFIX,applehealth.com.hk
 DOMAIN-SUFFIX,applehongkong.com
 DOMAIN-SUFFIX,applehongkong.com.hk
 DOMAIN-SUFFIX,appleicloud.cn
@@ -432,6 +442,7 @@ DOMAIN-SUFFIX,appye.com
 DOMAIN-SUFFIX,apyle.com
 DOMAIN-SUFFIX,apzones.com
 DOMAIN-SUFFIX,asto.re
+DOMAIN-SUFFIX,atnext.com
 DOMAIN-SUFFIX,aucheapbeats.com
 DOMAIN-SUFFIX,audiobeatsau.com
 DOMAIN-SUFFIX,audiobeatsbydre.com
@@ -715,6 +726,7 @@ DOMAIN-SUFFIX,beddit.tv
 DOMAIN-SUFFIX,begin-trade.com
 DOMAIN-SUFFIX,bestbeats4u.com
 DOMAIN-SUFFIX,bestiphonestuff.com
+DOMAIN-SUFFIX,bestmallawards.com
 DOMAIN-SUFFIX,bestshoesale2014.net
 DOMAIN-SUFFIX,biitii.com
 DOMAIN-SUFFIX,blackfridaydrebeatsnew.com
@@ -856,6 +868,7 @@ DOMAIN-SUFFIX,darwinsourcecode.com
 DOMAIN-SUFFIX,dashwood360.com
 DOMAIN-SUFFIX,dctbeatsbydre.com
 DOMAIN-SUFFIX,dealsbeatsblackfriday.com
+DOMAIN-SUFFIX,deluxe.com.hk
 DOMAIN-SUFFIX,designeriphonescases.com
 DOMAIN-SUFFIX,desktopmovie.com
 DOMAIN-SUFFIX,desktopmovie.net
@@ -946,6 +959,7 @@ DOMAIN-SUFFIX,edu-research.org
 DOMAIN-SUFFIX,emac.co.in
 DOMAIN-SUFFIX,emac.in
 DOMAIN-SUFFIX,emagic.de
+DOMAIN-SUFFIX,eracom.com.tw
 DOMAIN-SUFFIX,esbeatsbydrebuy.com
 DOMAIN-SUFFIX,etheadphones.com
 DOMAIN-SUFFIX,euroipad.com
@@ -1411,10 +1425,26 @@ DOMAIN-SUFFIX,newmonsterbeatsheadphones.com
 DOMAIN-SUFFIX,newschristmasshopping.com
 DOMAIN-SUFFIX,newton.com
 DOMAIN-SUFFIX,next.com
+DOMAIN-SUFFIX,next.hk
+DOMAIN-SUFFIX,nextdigital.com.hk
+DOMAIN-SUFFIX,nextdigital.com.tw
+DOMAIN-SUFFIX,nextfilm.com.hk
+DOMAIN-SUFFIX,nextmag.com.tw
+DOMAIN-SUFFIX,nextmedia.com
+DOMAIN-SUFFIX,nextmedia.com.tw
+DOMAIN-SUFFIX,nextmgz.com
+DOMAIN-SUFFIX,nextplus.com.hk
+DOMAIN-SUFFIX,nexttv.com.tw
+DOMAIN-SUFFIX,nextwork.com.hk
+DOMAIN-SUFFIX,nextwork.com.tw
+DOMAIN-SUFFIX,nextwork.hk
+DOMAIN-SUFFIX,nextwork.tw
 DOMAIN-SUFFIX,nflhotsalejerseys.com
 DOMAIN-SUFFIX,nicesshop.net
 DOMAIN-SUFFIX,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
+DOMAIN-SUFFIX,nxtdig.com.hk
+DOMAIN-SUFFIX,nxtdig.com.tw
 DOMAIN-SUFFIX,offerairjordanlebron.com
 DOMAIN-SUFFIX,officialbeatsbydreshop.com
 DOMAIN-SUFFIX,officialbeatsbydrestore.com
@@ -1422,6 +1452,7 @@ DOMAIN-SUFFIX,officialdrdre.com
 DOMAIN-SUFFIX,officialheadphone.com
 DOMAIN-SUFFIX,offrezdesipods.com
 DOMAIN-SUFFIX,ogameblog.com
+DOMAIN-SUFFIX,omoplanet.com
 DOMAIN-SUFFIX,onbeatsbydresale.com
 DOMAIN-SUFFIX,onlineapplestore.com
 DOMAIN-SUFFIX,onlinemonsterbeatsonsale.com
@@ -1444,6 +1475,8 @@ DOMAIN-SUFFIX,powerbeats2wireless.com
 DOMAIN-SUFFIX,powerbeatsbydrdre.com
 DOMAIN-SUFFIX,powerbeatsbydre.com
 DOMAIN-SUFFIX,powerbook.eu
+DOMAIN-SUFFIX,privilege.hk
+DOMAIN-SUFFIX,privilege.tw
 DOMAIN-SUFFIX,promonsterbeatsbydre.com
 DOMAIN-SUFFIX,prostudiobeatscybersale.com
 DOMAIN-SUFFIX,pullstring.net
@@ -1474,6 +1507,7 @@ DOMAIN-SUFFIX,sanvaras.com
 DOMAIN-SUFFIX,scnshop.cc
 DOMAIN-SUFFIX,services-apple.net
 DOMAIN-SUFFIX,servicetalk.io
+DOMAIN-SUFFIX,sharpdaily.tw
 DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,shoers.com
 DOMAIN-SUFFIX,shoestop2.com
@@ -1516,6 +1550,7 @@ DOMAIN-SUFFIX,thebeatsbydre.net
 DOMAIN-SUFFIX,thebeatsheadphonesale.com
 DOMAIN-SUFFIX,theuab.net
 DOMAIN-SUFFIX,thinkdifferent.us
+DOMAIN-SUFFIX,tomonews.net
 DOMAIN-SUFFIX,topbeatsbydrdreoutlet.com
 DOMAIN-SUFFIX,topbeatsdealer.com
 DOMAIN-SUFFIX,topbeatsforsale.com
@@ -1527,6 +1562,7 @@ DOMAIN-SUFFIX,truedepth3d.com
 DOMAIN-SUFFIX,tryrating.com
 DOMAIN-SUFFIX,tteshop.com
 DOMAIN-SUFFIX,tvappstore.net
+DOMAIN-SUFFIX,twnextdigital.com
 DOMAIN-SUFFIX,ubnw.net
 DOMAIN-SUFFIX,ukipad.com
 DOMAIN-SUFFIX,unstyle.us

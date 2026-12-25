@@ -1,0 +1,11 @@
+# NAME: SMG
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2025-06-06 09:20:01
+# DOMAIN-SUFFIX: 4
+# TOTAL: 4
+
+DOMAIN-SUFFIX,cptn.tv
+DOMAIN-SUFFIX,sava.sh.cn
+DOMAIN-SUFFIX,smg.cn
+DOMAIN-SUFFIX,smg.sh.cn

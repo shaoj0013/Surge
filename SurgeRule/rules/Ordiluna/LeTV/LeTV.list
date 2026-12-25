@@ -1,0 +1,24 @@
+# NAME: LeTV
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-12-17 13:34:34
+# DOMAIN-SUFFIX: 17
+# TOTAL: 17
+
+DOMAIN-SUFFIX,api.mob.app.letv.com
+DOMAIN-SUFFIX,le.com
+DOMAIN-SUFFIX,leautolink.com
+DOMAIN-SUFFIX,lecloud.com
+DOMAIN-SUFFIX,lecloudapi.com
+DOMAIN-SUFFIX,lelecdn.com
+DOMAIN-SUFFIX,lemall.com
+DOMAIN-SUFFIX,leso.cn
+DOMAIN-SUFFIX,letv.com
+DOMAIN-SUFFIX,letv8.com
+DOMAIN-SUFFIX,letvcdn.com
+DOMAIN-SUFFIX,letvcloud.com
+DOMAIN-SUFFIX,letvimg.com
+DOMAIN-SUFFIX,letvlive.com
+DOMAIN-SUFFIX,letvstore.com
+DOMAIN-SUFFIX,sanguowudi.com
+DOMAIN-SUFFIX,videougc.com

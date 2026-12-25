@@ -1,0 +1,14 @@
+# NAME: LastPass
+# AUTHOR: mingforge
+# REPO: https://github.com/mingforge/ios-rules
+# UPDATED: 2026-12-17 13:34:36
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 1
+# USER-AGENT: 1
+# TOTAL: 5
+
+DOMAIN-SUFFIX,lastpass.com
+DOMAIN-SUFFIX,lastpass.eu
+DOMAIN-SUFFIX,lputil.com
+PROCESS-NAME,LastPass
+USER-AGENT,LastPass*

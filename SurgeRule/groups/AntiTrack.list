@@ -1,11 +1,20 @@
-# UPDATED: 2026-12-25 20:00:32 UTC+8
+# UPDATED: 2026-12-25 20:08:16 UTC+8
 # NAME: AntiTrack
 # POLICY: AntiTrack
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 11
-# SOURCES: GetSomeFries/HTTPDNS.Block.list, dler-io/HTTPDNS.list, v2fly/category-httpdns-cn.list, v2fly/category-telemetry.list, ACL4SSR/MIUIPrivacy.list, Repcz/Rules/Ads_EasyListPrivacy.list
+# COUNT: 20
+# SOURCES: GetSomeFries/HTTPDNS.Block.list, dler-io/HTTPDNS.list, v2fly/category-httpdns-cn.list, v2fly/category-telemetry.list, ACL4SSR/MIUIPrivacy.list, Repcz/Rules/Ads_EasyListPrivacy.list, Ordiluna/BlockHttpDNS/BlockHttpDNS.list, Ordiluna/Privacy/Privacy.list, Ordiluna/MIUIPrivacy/MIUIPrivacy.list
 
+DOMAIN-KEYWORD,analytics.
+DOMAIN-KEYWORD,app-analytics
+DOMAIN-KEYWORD,app-log.
+DOMAIN-KEYWORD,applog.
+DOMAIN-KEYWORD,fzlm
+DOMAIN-KEYWORD,ios-log.
+DOMAIN-KEYWORD,ioslog.
+DOMAIN-KEYWORD,pc-log.
+DOMAIN-KEYWORD,pclog.
 DOMAIN-WILDCARD,aff*.kolektiva.net
 DOMAIN-WILDCARD,collector-*.luigisbox.com
 DOMAIN-WILDCARD,faro-collector-*.grafana-ops.net

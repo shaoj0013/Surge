@@ -14,10 +14,13 @@
     "Repcz/Rules/APNs.list",
     "v2fly/icloudprivaterelay.list",
     "SynlenceRule/iCloudPrivateRelay/iCloudPrivateRelay.list",
-    "SynlenceRule/Apns/Apns.list"
+    "SynlenceRule/Apns/Apns.list",
+    "Ordiluna/iCloudPrivateRelay/iCloudPrivateRelay.list",
+    "Ordiluna/AppleAPNs/AppleAPNs.list"
    ],
    "exclude": [
-    "akadns.net"
+    "akadns.net",
+    "DOMAIN,identity.apple.com"
    ]
   },
   {
@@ -25,7 +28,9 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "options": ["extended-matching"],
+   "options": [
+    "extended-matching"
+   ],
    "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
    "sources": [
     "Sukka/domainset/reject.conf",
@@ -34,7 +39,8 @@
     "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
-    "Repcz/Rules/Ads_DiDiChuXing.list"
+    "Repcz/Rules/Ads_DiDiChuXing.list",
+    "Ordiluna/Advertising/Advertising.list"
    ],
    "exclude": [
     "metrics.icloud.com",
@@ -56,14 +62,17 @@
    "policy": "AdBlock",
    "format": "ruleset",
    "mode": "non_ip",
-   "options": ["extended-matching"],
+   "options": [
+    "extended-matching"
+   ],
    "subtract_domainset": "AdBlock-DomainSet",
    "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
    "sources": [
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
     "Repcz/Rules/Ads_AWAvenue.list",
-    "Repcz/Rules/Ads_DiDiChuXing.list"
+    "Repcz/Rules/Ads_DiDiChuXing.list",
+    "Ordiluna/Advertising/Advertising.list"
    ],
    "exclude": [
     "metrics.icloud.com",
@@ -93,7 +102,10 @@
     "v2fly/category-httpdns-cn.list",
     "v2fly/category-telemetry.list",
     "ACL4SSR/MIUIPrivacy.list",
-    "Repcz/Rules/Ads_EasyListPrivacy.list"
+    "Repcz/Rules/Ads_EasyListPrivacy.list",
+    "Ordiluna/BlockHttpDNS/BlockHttpDNS.list",
+    "Ordiluna/Privacy/Privacy.list",
+    "Ordiluna/MIUIPrivacy/MIUIPrivacy.list"
    ],
    "exclude": [
     "metrics.icloud.com",
@@ -110,7 +122,10 @@
    "policy": "AntiTrack",
    "format": "ruleset",
    "mode": "non_ip",
-   "subtract_domainset": ["AdBlock-DomainSet", "AntiTrack-DomainSet"],
+   "subtract_domainset": [
+    "AdBlock-DomainSet",
+    "AntiTrack-DomainSet"
+   ],
    "section": "反追踪 / HTTPDNS 拦截",
    "sources_from": "AntiTrack-DomainSet"
   },
@@ -148,7 +163,9 @@
     "SynlenceRule/Perplexity/Perplexity.list",
     "SynlenceRule/Deepseek/Deepseek.list",
     "SynlenceRule/Xai/Xai.list",
-    "SynlenceRule/AppleIntelligence/AppleIntelligence.list"
+    "SynlenceRule/AppleIntelligence/AppleIntelligence.list",
+    "Ordiluna/Ai/Ai.list",
+    "Ordiluna/Claude/Claude.list"
    ],
    "exclude": [
     "microsoft.com",
@@ -181,7 +198,17 @@
     "DOMAIN,lh5.googleusercontent.com",
     "DOMAIN,streetviewpixels-pa.googleapis.com",
     "DOMAIN,location.microsoft.com",
-    "DOMAIN,content-autofill.googleapis.com"
+    "DOMAIN,content-autofill.googleapis.com",
+    "googleapis.com",
+    "googleusercontent.com",
+    "apis.google.com",
+    "clients4.google.com",
+    "clients6.google.com",
+    "auth0.com",
+    "DOMAIN-KEYWORD,datadog",
+    "DOMAIN,api.msn.com",
+    "DOMAIN,assets.msn.com",
+    "DOMAIN,static.cloudflareinsights.com"
    ]
   },
   {
@@ -193,7 +220,8 @@
    "sources": [
     "Repcz/Rules/Emby.list",
     "v2fly/category-emby.list",
-    "SynlenceRule/Emby/Emby.list"
+    "SynlenceRule/Emby/Emby.list",
+    "Ordiluna/Emby/Emby.list"
    ]
   },
   {
@@ -208,7 +236,8 @@
     "dler-io/TikTok.list",
     "ACL4SSR/TikTok.list",
     "v2fly/tiktok.list",
-    "SynlenceRule/TikTok/TikTok.list"
+    "SynlenceRule/TikTok/TikTok.list",
+    "Ordiluna/TikTok/TikTok.list"
    ]
   },
   {
@@ -222,7 +251,8 @@
     "Sukka/non_ip/apple_cn.conf",
     "Repcz/Rules/DownloadCDN_CN.list",
     "SynlenceRule/Direct/Direct.list",
-    "SynlenceRule/Publicdirectcdn/Publicdirectcdn.list"
+    "SynlenceRule/Publicdirectcdn/Publicdirectcdn.list",
+    "Ordiluna/Direct/Direct.list"
    ],
    "exclude": [
     "mtalk.google.com",
@@ -292,7 +322,8 @@
     "dler-io/Media/Netflix.list",
     "ACL4SSR/Netflix.list",
     "v2fly/netflix.list",
-    "SynlenceRule/Netflix/Netflix.list"
+    "SynlenceRule/Netflix/Netflix.list",
+    "Ordiluna/Netflix/Netflix.list"
    ]
   },
   {
@@ -307,7 +338,8 @@
     "dler-io/Media/Disney Plus.list",
     "ACL4SSR/DisneyPlus.list",
     "v2fly/disney.list",
-    "SynlenceRule/Disney/Disney.list"
+    "SynlenceRule/Disney/Disney.list",
+    "Ordiluna/Disney/Disney.list"
    ]
   },
   {
@@ -325,7 +357,9 @@
     "ACL4SSR/YouTubeMusic.list",
     "v2fly/youtube.list",
     "SynlenceRule/YouTube/YouTube.list",
-    "SynlenceRule/YouTubeMusic/YouTubeMusic.list"
+    "SynlenceRule/YouTubeMusic/YouTubeMusic.list",
+    "Ordiluna/YouTube/YouTube.list",
+    "Ordiluna/YouTubeMusic/YouTubeMusic.list"
    ]
   },
   {
@@ -341,7 +375,11 @@
     "ACL4SSR/HBO.list",
     "ACL4SSR/HBO_GO_HKG.list",
     "v2fly/hbo.list",
-    "SynlenceRule/HBO/HBO.list"
+    "SynlenceRule/HBO/HBO.list",
+    "Ordiluna/HBO/HBO.list",
+    "Ordiluna/HBOUSA/HBOUSA.list",
+    "Ordiluna/HBOAsia/HBOAsia.list",
+    "Ordiluna/HBOHK/HBOHK.list"
    ]
   },
   {
@@ -356,7 +394,8 @@
     "Repcz/Rules/Spotify.list",
     "ACL4SSR/Spotify.list",
     "v2fly/spotify.list",
-    "SynlenceRule/Spotify/Spotify.list"
+    "SynlenceRule/Spotify/Spotify.list",
+    "Ordiluna/Spotify/Spotify.list"
    ]
   },
   {
@@ -432,7 +471,23 @@
     "SynlenceRule/Niconico/Niconico.list",
     "SynlenceRule/ViuTV/ViuTV.list",
     "SynlenceRule/myTVSUPER/myTVSUPER.list",
-    "SynlenceRule/Viu/Viu.list"
+    "SynlenceRule/Viu/Viu.list",
+    "Ordiluna/Abema/Abema.list",
+    "Ordiluna/AbemaTV/AbemaTV.list",
+    "Ordiluna/Bahamut/Bahamut.list",
+    "Ordiluna/BiliBiliIntl/BiliBiliIntl.list",
+    "Ordiluna/DMM/DMM.list",
+    "Ordiluna/FOXPlus/FOXPlus.list",
+    "Ordiluna/HuluJP/HuluJP.list",
+    "Ordiluna/iQIYIIntl/iQIYIIntl.list",
+    "Ordiluna/JOOX/JOOX.list",
+    "Ordiluna/Japonx/Japonx.list",
+    "Ordiluna/KKBOX/KKBOX.list",
+    "Ordiluna/KKTV/KKTV.list",
+    "Ordiluna/LineTV/LineTV.list",
+    "Ordiluna/Niconico/Niconico.list",
+    "Ordiluna/ViuTV/ViuTV.list",
+    "Ordiluna/myTVSUPER/myTVSUPER.list"
    ]
   },
   {
@@ -498,7 +553,22 @@
     "SynlenceRule/SoundCloud/SoundCloud.list",
     "SynlenceRule/EncoreTVB/EncoreTVB.list",
     "SynlenceRule/TVB/TVB.list",
-    "SynlenceRule/Twitch/Twitch.list"
+    "SynlenceRule/Twitch/Twitch.list",
+    "Ordiluna/PrimeVideo/PrimeVideo.list",
+    "Ordiluna/AmazonPrimeVideo/AmazonPrimeVideo.list",
+    "Ordiluna/ABC/ABC.list",
+    "Ordiluna/BBC/BBC.list",
+    "Ordiluna/DAZN/DAZN.list",
+    "Ordiluna/DiscoveryPlus/DiscoveryPlus.list",
+    "Ordiluna/FOXNOW/FOXNOW.list",
+    "Ordiluna/Hulu/Hulu.list",
+    "Ordiluna/HuluUSA/HuluUSA.list",
+    "Ordiluna/PBS/PBS.list",
+    "Ordiluna/Pandora/Pandora.list",
+    "Ordiluna/SoundCloud/SoundCloud.list",
+    "Ordiluna/EncoreTVB/EncoreTVB.list",
+    "Ordiluna/TVB/TVB.list",
+    "Ordiluna/Twitch/Twitch.list"
    ]
   },
   {
@@ -539,7 +609,15 @@
     "SynlenceRule/TencentVideo/TencentVideo.list",
     "SynlenceRule/WeTV/WeTV.list",
     "SynlenceRule/Youku/Youku.list",
-    "SynlenceRule/ChinaMedia/ChinaMedia.list"
+    "SynlenceRule/ChinaMedia/ChinaMedia.list",
+    "Ordiluna/BiliBili/BiliBili.list",
+    "Ordiluna/iQIYI/iQIYI.list",
+    "Ordiluna/LeTV/LeTV.list",
+    "Ordiluna/NetEaseMusic/NetEaseMusic.list",
+    "Ordiluna/TencentVideo/TencentVideo.list",
+    "Ordiluna/WeTV/WeTV.list",
+    "Ordiluna/Youku/Youku.list",
+    "Ordiluna/ChinaMedia/ChinaMedia.list"
    ]
   },
   {
@@ -561,7 +639,11 @@
     "SynlenceRule/AppleTV/AppleTV.list",
     "SynlenceRule/AppleMusic/AppleMusic.list",
     "SynlenceRule/AppleNews/AppleNews.list",
-    "SynlenceRule/AppleMedia/AppleMedia.list"
+    "SynlenceRule/AppleMedia/AppleMedia.list",
+    "Ordiluna/AppleTV/AppleTV.list",
+    "Ordiluna/AppleMusic/AppleMusic.list",
+    "Ordiluna/AppleNews/AppleNews.list",
+    "Ordiluna/AppleMedia/AppleMedia.list"
    ]
   },
   {
@@ -584,7 +666,12 @@
     "SynlenceRule/Apple/Apple.list",
     "SynlenceRule/iCloud/iCloud.list",
     "SynlenceRule/AppleDev/AppleDev.list",
-    "SynlenceRule/AppleProxy/AppleProxy.list"
+    "SynlenceRule/AppleProxy/AppleProxy.list",
+    "Ordiluna/Apple/Apple.list",
+    "Ordiluna/iCloud/iCloud.list",
+    "Ordiluna/AppleDev/AppleDev.list",
+    "Ordiluna/AppleProxy/AppleProxy.list",
+    "Ordiluna/AppleCDN/AppleCDN.list"
    ]
   },
   {
@@ -603,7 +690,11 @@
     "v2fly/okx.list",
     "SynlenceRule/Crypto/Crypto.list",
     "SynlenceRule/Binance/Binance.list",
-    "SynlenceRule/OKX/OKX.list"
+    "SynlenceRule/OKX/OKX.list",
+    "Ordiluna/Crypto/Crypto.list",
+    "Ordiluna/Cryptocurrency/Cryptocurrency.list",
+    "Ordiluna/Binance/Binance.list",
+    "Ordiluna/OKX/OKX.list"
    ]
   },
   {
@@ -617,7 +708,8 @@
     "dler-io/Discord.list",
     "ACL4SSR/Discord.list",
     "v2fly/discord.list",
-    "SynlenceRule/Discord/Discord.list"
+    "SynlenceRule/Discord/Discord.list",
+    "Ordiluna/Discord/Discord.list"
    ]
   },
   {
@@ -630,7 +722,8 @@
     "dler-io/Google FCM.list",
     "ACL4SSR/GoogleFCM.list",
     "v2fly/googlefcm.list",
-    "SynlenceRule/GoogleFCM/GoogleFCM.list"
+    "SynlenceRule/GoogleFCM/GoogleFCM.list",
+    "Ordiluna/GoogleFCM/GoogleFCM.list"
    ]
   },
   {
@@ -651,7 +744,10 @@
     "v2fly/microsoft.list",
     "v2fly/onedrive.list",
     "SynlenceRule/Microsoft/Microsoft.list",
-    "SynlenceRule/OneDrive/OneDrive.list"
+    "SynlenceRule/OneDrive/OneDrive.list",
+    "Ordiluna/Microsoft/Microsoft.list",
+    "Ordiluna/OneDrive/OneDrive.list",
+    "Ordiluna/MicrosoftProxy/MicrosoftProxy.list"
    ],
    "exclude": [
     "github.com",
@@ -698,7 +794,8 @@
     "LM-Firefly/PROXY/PayPal.list",
     "dler-io/PayPal.list",
     "v2fly/paypal.list",
-    "SynlenceRule/PayPal/PayPal.list"
+    "SynlenceRule/PayPal/PayPal.list",
+    "Ordiluna/PayPal/PayPal.list"
    ]
   },
   {
@@ -714,7 +811,9 @@
     "v2fly/category-scholar-!cn.list",
     "v2fly/google-scholar.list",
     "SynlenceRule/Scholar/Scholar.list",
-    "SynlenceRule/GoogleScholar/GoogleScholar.list"
+    "SynlenceRule/GoogleScholar/GoogleScholar.list",
+    "Ordiluna/Scholar/Scholar.list",
+    "Ordiluna/GlobalScholar/GlobalScholar.list"
    ]
   },
   {
@@ -728,7 +827,8 @@
     "LM-Firefly/SpeedTest.list",
     "dler-io/Speedtest.list",
     "v2fly/category-speedtest.list",
-    "SynlenceRule/Speedtest/Speedtest.list"
+    "SynlenceRule/Speedtest/Speedtest.list",
+    "Ordiluna/Speedtest/Speedtest.list"
    ]
   },
   {
@@ -752,7 +852,8 @@
     "dler-io/Steam.list",
     "ACL4SSR/Steam.list",
     "v2fly/steam.list",
-    "SynlenceRule/Steam/Steam.list"
+    "SynlenceRule/Steam/Steam.list",
+    "Ordiluna/Steam/Steam.list"
    ]
   },
   {
@@ -768,7 +869,8 @@
     "LM-Firefly/PROXY/Telegram.list",
     "ACL4SSR/Telegram.list",
     "v2fly/telegram.list",
-    "SynlenceRule/Telegram/Telegram.list"
+    "SynlenceRule/Telegram/Telegram.list",
+    "Ordiluna/Telegram/Telegram.list"
    ]
   },
   {
@@ -783,7 +885,8 @@
     "ACL4SSR/Twitter.list",
     "v2fly/twitter.list",
     "v2fly/x.list",
-    "SynlenceRule/Twitter/Twitter.list"
+    "SynlenceRule/Twitter/Twitter.list",
+    "Ordiluna/Twitter/Twitter.list"
    ]
   },
   {
@@ -798,7 +901,8 @@
     "v2fly/hoyoverse.list",
     "v2fly/mihoyo.list",
     "SynlenceRule/Mihoyo/Mihoyo.list",
-    "SynlenceRule/HoYoverse/HoYoverse.list"
+    "SynlenceRule/HoYoverse/HoYoverse.list",
+    "Ordiluna/HoYoverse/HoYoverse.list"
    ]
   },
   {
@@ -844,7 +948,18 @@
     "SynlenceRule/KakaoTalk/KakaoTalk.list",
     "SynlenceRule/Facebook/Facebook.list",
     "SynlenceRule/Tesla/Tesla.list",
-    "SynlenceRule/Blizzard/Blizzard.list"
+    "SynlenceRule/Blizzard/Blizzard.list",
+    "Ordiluna/Google/Google.list",
+    "Ordiluna/GitHub/GitHub.list",
+    "Ordiluna/Docker/Docker.list",
+    "Ordiluna/PikPak/PikPak.list",
+    "Ordiluna/Dropbox/Dropbox.list",
+    "Ordiluna/Whatsapp/Whatsapp.list",
+    "Ordiluna/Line/Line.list",
+    "Ordiluna/KakaoTalk/KakaoTalk.list",
+    "Ordiluna/Facebook/Facebook.list",
+    "Ordiluna/Tesla/Tesla.list",
+    "Ordiluna/Blizzard/Blizzard.list"
    ],
    "exclude": [
     "battlenet.com.cn",
@@ -887,7 +1002,13 @@
     "SynlenceRule/Baidu/Baidu.list",
     "SynlenceRule/ByteDance/ByteDance.list",
     "SynlenceRule/KuaiShou/KuaiShou.list",
-    "SynlenceRule/Tencent/Tencent.list"
+    "SynlenceRule/Tencent/Tencent.list",
+    "Ordiluna/China/China.list",
+    "Ordiluna/Alibaba/Alibaba.list",
+    "Ordiluna/Baidu/Baidu.list",
+    "Ordiluna/ByteDance/ByteDance.list",
+    "Ordiluna/KuaiShou/KuaiShou.list",
+    "Ordiluna/Tencent/Tencent.list"
    ]
   },
   {
@@ -917,7 +1038,9 @@
     "SynlenceRule/Global/Global.list",
     "SynlenceRule/Proxy/Proxy.list",
     "SynlenceRule/GFW/GFW.list",
-    "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list"
+    "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list",
+    "Ordiluna/Global/Global.list",
+    "Ordiluna/Proxy/Proxy.list"
    ]
   },
   {
@@ -934,13 +1057,17 @@
    "policy": "AdBlock",
    "format": "ruleset",
    "mode": "ip_only",
-   "options": ["no-resolve"],
+   "options": [
+    "no-resolve"
+   ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
     "Sukka/ip/reject.conf",
     "Sukka/non_ip/reject.conf",
     "GetSomeFries/HTTPDNS.Block.list",
-    "dler-io/HTTPDNS.list"
+    "dler-io/HTTPDNS.list",
+    "Ordiluna/BlockHttpDNS/BlockHttpDNS.list",
+    "Ordiluna/Advertising/Advertising.list"
    ]
   },
   {
@@ -948,12 +1075,15 @@
    "policy": "Apple Push",
    "format": "ruleset",
    "mode": "ip_only",
-   "options": ["no-resolve"],
+   "options": [
+    "no-resolve"
+   ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
     "dler-io/Apple Push.list",
     "Repcz/Rules/APNs.list",
-    "SynlenceRule/Apns/Apns.list"
+    "SynlenceRule/Apns/Apns.list",
+    "Ordiluna/AppleAPNs/AppleAPNs.list"
    ]
   },
   {
@@ -961,12 +1091,15 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "ip_only",
-   "options": ["no-resolve"],
+   "options": [
+    "no-resolve"
+   ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
     "Sukka/ip/ai.conf",
     "SynlenceRule/AI/AI.list",
-    "SynlenceRule/OpenAI/OpenAI.list"
+    "SynlenceRule/OpenAI/OpenAI.list",
+    "Ordiluna/OpenAI/OpenAI.list"
    ]
   },
   {
@@ -974,7 +1107,9 @@
    "policy": "Telegram",
    "format": "ruleset",
    "mode": "ip_only",
-   "options": ["no-resolve"],
+   "options": [
+    "no-resolve"
+   ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
     "Sukka/ip/telegram.conf",
@@ -982,7 +1117,8 @@
     "GetSomeFries/ASN.Telegram.list",
     "Loyalsoldier/ruleset/telegramcidr.txt",
     "Repcz/Rules/Telegram.list",
-    "SynlenceRule/Telegram/Telegram.list"
+    "SynlenceRule/Telegram/Telegram.list",
+    "Ordiluna/Telegram/Telegram.list"
    ]
   },
   {
@@ -990,7 +1126,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "ip_only",
-   "options": ["no-resolve"],
+   "options": [
+    "no-resolve"
+   ],
    "section": "IP 类规则 (必须排在所有纯域名规则之后, 保留 DNS 污染保护)",
    "sources": [
     "Sukka/ip/china_ip.conf",
@@ -1005,7 +1143,10 @@
     "SynlenceRule/ChinaIPs/ChinaIPs.list",
     "SynlenceRule/ChinaIPsBGP/ChinaIPsBGP.list",
     "SynlenceRule/ChinaASN/ChinaASN.list",
-    "SynlenceRule/CN/CN.list"
+    "SynlenceRule/CN/CN.list",
+    "Ordiluna/ChinaIPs/ChinaIPs.list",
+    "Ordiluna/ChinaIPsBGP/ChinaIPsBGP.list",
+    "Ordiluna/ChinaASN/ChinaASN.list"
    ]
   }
  ]
