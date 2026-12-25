@@ -368,16 +368,25 @@ def build(base_dir):
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     fmt_by_rel = {r["path"]: r["format"] for r in catalog.get("rules", [])}
 
-    # 先校验全部声明的来源文件是否存在, 缺任何一个立刻报错退出
-    missing = []
+    # 逐分组检查源文件: 部分缺失时打印警告并跳过, 仅当整组来源全空时报错退出
+    empty_groups = []
     for spec in specs:
+        present = []
         for src in spec["sources"]:
-            if not (rules_dir / src).is_file():
-                missing.append((spec["name"], src))
-    if missing:
-        for gname, src in missing:
-            print(f"错误: 分组 {gname} 引用的源文件不存在: rules/{src}",
-                  file=sys.stderr)
+            if (rules_dir / src).is_file():
+                present.append(src)
+            else:
+                print(
+                    f"警告: 分组 {spec['name']} 跳过缺失源文件: rules/{src}",
+                    flush=True,
+                )
+        if not present:
+            empty_groups.append(spec["name"])
+        else:
+            spec["sources"] = present
+    if empty_groups:
+        for gname in empty_groups:
+            print(f"错误: 分组 {gname} 没有任何有效源文件", file=sys.stderr)
         return 1
 
     groups_dir.mkdir(parents=True, exist_ok=True)
@@ -435,6 +444,20 @@ def build(base_dir):
                 continue
             filtered.append((kind, val))
 
+        sub_spec = spec.get("subtract_domainset")
+        if isinstance(sub_spec, str):
+            sub_names = [sub_spec]
+        elif isinstance(sub_spec, list):
+            sub_names = [s for s in sub_spec if s]
+        else:
+            sub_names = []
+        sub_exact = set()
+        sub_suffix = set()
+        for sn in sub_names:
+            ex_i, sf_i = domainsets.get(sn, (set(), set()))
+            sub_exact |= ex_i
+            sub_suffix |= sf_i
+
         if fmt == "domainset":
             exact_set = set()
             suffix_set = set()
@@ -452,6 +475,15 @@ def build(base_dir):
                 elif kind == "DOMAIN-SUFFIX":
                     suffix_set.add(val)
             exact_set, suffix_set = prune_redundant_domains(exact_set, suffix_set)
+            if sub_names:
+                exact_set = {
+                    v for v in exact_set
+                    if not covered_by_domainset("DOMAIN", v, sub_exact, sub_suffix)
+                }
+                suffix_set = {
+                    v for v in suffix_set
+                    if not covered_by_domainset("DOMAIN-SUFFIX", v, sub_exact, sub_suffix)
+                }
             domainsets[name] = (exact_set, suffix_set)
             lines_body = sorted({f".{v}" for v in suffix_set} | exact_set)
             filename = f"{name}.conf"
@@ -459,8 +491,6 @@ def build(base_dir):
             lines_body = collapse_ip_rules(filtered)
             filename = f"{name}.list"
         else:
-            sub_name = spec.get("subtract_domainset")
-            ds_exact, ds_suffix = domainsets.get(sub_name, (set(), set()))
             exact_set = set()
             suffix_set = set()
             other_set = set()
@@ -476,15 +506,15 @@ def build(base_dir):
             for k, v in other_set:
                 if k == "DOMAIN-WILDCARD":
                     if _wildcard_covered_by_suffix(v, suffix_set) or (
-                        sub_name and _wildcard_covered_by_suffix(v, ds_suffix)
+                        sub_names and _wildcard_covered_by_suffix(v, sub_suffix)
                     ):
                         continue
                 body_set.add(f"{k},{v}")
             for val in exact_set:
-                if not (sub_name and covered_by_domainset("DOMAIN", val, ds_exact, ds_suffix)):
+                if not (sub_names and covered_by_domainset("DOMAIN", val, sub_exact, sub_suffix)):
                     body_set.add(f"DOMAIN,{val}")
             for val in suffix_set:
-                if not (sub_name and covered_by_domainset("DOMAIN-SUFFIX", val, ds_exact, ds_suffix)):
+                if not (sub_names and covered_by_domainset("DOMAIN-SUFFIX", val, sub_exact, sub_suffix)):
                     body_set.add(f"DOMAIN-SUFFIX,{val}")
             lines_body = sorted(body_set)
             filename = f"{name}.list"

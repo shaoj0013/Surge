@@ -29,7 +29,6 @@
    "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
    "sources": [
     "Sukka/domainset/reject.conf",
-    "Sukka/domainset/reject_extra.conf",
     "Sukka/domainset/reject_phishing.conf",
     "Sukka/non_ip/reject.conf",
     "dler-io/AdBlock.list",
@@ -43,7 +42,13 @@
     "clb.yahoo.co.jp",
     "dup.baidustatic.com",
     "juejin.cn",
-    "juejin.im"
+    "juejin.im",
+    "msedge.net",
+    "footprintdns.com",
+    "gvt2.com",
+    "onetrust.com",
+    "cookielaw.org",
+    "sider.ai"
    ]
   },
   {
@@ -66,7 +71,13 @@
     "clb.yahoo.co.jp",
     "dup.baidustatic.com",
     "juejin.cn",
-    "juejin.im"
+    "juejin.im",
+    "msedge.net",
+    "footprintdns.com",
+    "gvt2.com",
+    "onetrust.com",
+    "cookielaw.org",
+    "sider.ai"
    ]
   },
   {
@@ -74,6 +85,7 @@
    "policy": "AntiTrack",
    "format": "domainset",
    "mode": "non_ip",
+   "subtract_domainset": "AdBlock-DomainSet",
    "section": "反追踪 / HTTPDNS 拦截",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
@@ -87,7 +99,10 @@
     "metrics.icloud.com",
     "b0.yahoo.co.jp",
     "clb.yahoo.co.jp",
-    "dup.baidustatic.com"
+    "dup.baidustatic.com",
+    "msedge.net",
+    "footprintdns.com",
+    "gvt2.com"
    ]
   },
   {
@@ -95,7 +110,7 @@
    "policy": "AntiTrack",
    "format": "ruleset",
    "mode": "non_ip",
-   "subtract_domainset": "AntiTrack-DomainSet",
+   "subtract_domainset": ["AdBlock-DomainSet", "AntiTrack-DomainSet"],
    "section": "反追踪 / HTTPDNS 拦截",
    "sources_from": "AntiTrack-DomainSet"
   },
@@ -157,7 +172,16 @@
     "DOMAIN,ssl.gstatic.com",
     "DOMAIN,login.microsoftonline.com",
     "DOMAIN,humb.apple.com",
-    "apps.mzstatic.com"
+    "apps.mzstatic.com",
+    "DOMAIN,api.github.com",
+    "DOMAIN,www.bing.com",
+    "DOMAIN,r.bing.com",
+    "DOMAIN,maps.googleapis.com",
+    "DOMAIN,lh3.googleusercontent.com",
+    "DOMAIN,lh5.googleusercontent.com",
+    "DOMAIN,streetviewpixels-pa.googleapis.com",
+    "DOMAIN,location.microsoft.com",
+    "DOMAIN,content-autofill.googleapis.com"
    ]
   },
   {
@@ -239,7 +263,21 @@
     "DOMAIN-KEYWORD,els-cdn",
     "DOMAIN-KEYWORD,elsevier",
     "DOMAIN-KEYWORD,readcube",
-    "DOMAIN-KEYWORD,sciencedirect"
+    "DOMAIN-KEYWORD,sciencedirect",
+    "DOMAIN-SUFFIX,blackwell-synergy.com",
+    "DOMAIN-SUFFIX,cabdirect.org",
+    "DOMAIN-SUFFIX,doi.org",
+    "DOMAIN-SUFFIX,ieee.org",
+    "DOMAIN-SUFFIX,jstor.org",
+    "DOMAIN-SUFFIX,madsrevolution.net",
+    "DOMAIN-SUFFIX,nature.com",
+    "DOMAIN-SUFFIX,osapublishing.org",
+    "DOMAIN-SUFFIX,oup.com",
+    "DOMAIN-SUFFIX,researchgate.net",
+    "DOMAIN-SUFFIX,scopus.com",
+    "DOMAIN-SUFFIX,springer.com",
+    "DOMAIN-SUFFIX,springernature.com",
+    "DOMAIN-SUFFIX,wiley.com"
    ]
   },
   {
@@ -703,15 +741,6 @@
    "sources_from": "Speedtest-DomainSet"
   },
   {
-   "name": "Speedtest",
-   "policy": "Speedtest",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "dmit_include": false,
-   "section": "应用与专项服务",
-   "sources_from": "Speedtest-DomainSet"
-  },
-  {
    "name": "Steam",
    "policy": "Steam",
    "format": "ruleset",
@@ -871,15 +900,6 @@
    "sources_from": "Domestic-DomainSet"
   },
   {
-   "name": "Domestic",
-   "policy": "Domestic",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "dmit_include": false,
-   "section": "国内直连分流",
-   "sources_from": "Domestic-DomainSet"
-  },
-  {
    "name": "Proxy-Global-DomainSet",
    "policy": "Proxy",
    "format": "domainset",
@@ -906,15 +926,6 @@
    "format": "ruleset",
    "mode": "non_ip",
    "subtract_domainset": "Proxy-Global-DomainSet",
-   "section": "海外代理兜底 (排在国内直连之后)",
-   "sources_from": "Proxy-Global-DomainSet"
-  },
-  {
-   "name": "Proxy-Global",
-   "policy": "Proxy",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "dmit_include": false,
    "section": "海外代理兜底 (排在国内直连之后)",
    "sources_from": "Proxy-Global-DomainSet"
   },

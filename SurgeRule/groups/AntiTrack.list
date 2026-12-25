@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-12 19:14:00 UTC+8
+# UPDATED: 2026-12-25 20:00:32 UTC+8
 # NAME: AntiTrack
 # POLICY: AntiTrack
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 12
+# COUNT: 11
 # SOURCES: GetSomeFries/HTTPDNS.Block.list, dler-io/HTTPDNS.list, v2fly/category-httpdns-cn.list, v2fly/category-telemetry.list, ACL4SSR/MIUIPrivacy.list, Repcz/Rules/Ads_EasyListPrivacy.list
 
 DOMAIN-WILDCARD,aff*.kolektiva.net
@@ -13,7 +13,6 @@ DOMAIN-WILDCARD,faro-collector-prod-*.grafana.net
 DOMAIN-WILDCARD,geotargetly-api-*.com
 DOMAIN-WILDCARD,hn-ping*.hashnode.com
 DOMAIN-WILDCARD,log-*.previewnetworks.com
-DOMAIN-WILDCARD,mcdp-*.outbrain.com
 DOMAIN-WILDCARD,stat.*.v-56.com
 DOMAIN-WILDCARD,stats*.credit-cooperatif.coop
 DOMAIN-WILDCARD,stats-*.p2pnow.ru

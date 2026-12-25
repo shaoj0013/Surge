@@ -1,8 +1,8 @@
 {
- "group_count": 44,
- "total_entry_count": 952878,
+ "group_count": 41,
+ "total_entry_count": 515122,
  "dmit_group_count": 41,
- "dmit_entry_count": 806124,
+ "dmit_entry_count": 515122,
  "groups": [
   {
    "name": "Apple-Push",
@@ -30,12 +30,11 @@
    "policy": "AdBlock",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 584921,
-   "size": 12065064,
-   "updated_at": "2026-12-25 01:15:42 UTC+8",
+   "entry_count": 332012,
+   "size": 7094633,
+   "updated_at": "2026-12-25 20:00:31 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
-    "Sukka/domainset/reject_extra.conf",
     "Sukka/domainset/reject_phishing.conf",
     "Sukka/non_ip/reject.conf",
     "dler-io/AdBlock.list",
@@ -66,9 +65,9 @@
    "policy": "AntiTrack",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 43840,
-   "size": 1001485,
-   "updated_at": "2026-12-16 01:15:48 UTC+8",
+   "entry_count": 5771,
+   "size": 139831,
+   "updated_at": "2026-12-25 20:00:32 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -84,9 +83,9 @@
    "policy": "AntiTrack",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 12,
-   "size": 792,
-   "updated_at": "2026-12-12 19:14:00 UTC+8",
+   "entry_count": 11,
+   "size": 756,
+   "updated_at": "2026-12-25 20:00:32 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -102,9 +101,9 @@
    "policy": "AI Suite",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 384,
-   "size": 13158,
-   "updated_at": "2026-12-25 09:36:55 UTC+8",
+   "entry_count": 375,
+   "size": 12897,
+   "updated_at": "2026-12-25 20:00:32 UTC+8",
    "sources": [
     "manual/Apple-AI.list",
     "Sukka/non_ip/ai.conf",
@@ -175,9 +174,9 @@
    "policy": "DIRECT",
    "format": "ruleset",
    "mode": "non_ip",
-   "entry_count": 323,
-   "size": 9070,
-   "updated_at": "2026-12-18 01:15:58 UTC+8",
+   "entry_count": 309,
+   "size": 8685,
+   "updated_at": "2026-12-25 20:00:32 UTC+8",
    "sources": [
     "Sukka/non_ip/direct.conf",
     "Sukka/non_ip/apple_cn.conf",
@@ -673,24 +672,6 @@
    ]
   },
   {
-   "name": "Speedtest",
-   "file": "Speedtest.list",
-   "policy": "Speedtest",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "entry_count": 9748,
-   "size": 290274,
-   "updated_at": "2026-12-24 20:25:06 UTC+8",
-   "sources": [
-    "Sukka/domainset/speedtest.conf",
-    "LM-Firefly/SpeedTest.list",
-    "dler-io/Speedtest.list",
-    "v2fly/category-speedtest.list",
-    "SynlenceRule/Speedtest/Speedtest.list"
-   ],
-   "compat": true
-  },
-  {
    "name": "Steam",
    "file": "Steam.list",
    "policy": "Steam",
@@ -883,42 +864,6 @@
    ]
   },
   {
-   "name": "Domestic",
-   "file": "Domestic.list",
-   "policy": "Domestic",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "entry_count": 111468,
-   "size": 2965403,
-   "updated_at": "2026-12-23 20:45:58 UTC+8",
-   "sources": [
-    "Sukka/non_ip/domestic.conf",
-    "Sukka/non_ip/domestic_cdn.conf",
-    "Loyalsoldier/ruleset/direct.txt",
-    "Repcz/Rules/ChinaDomain.list",
-    "dler-io/Domestic.list",
-    "ACL4SSR/Alibaba.list",
-    "ACL4SSR/Baidu.list",
-    "ACL4SSR/ByteDance.list",
-    "ACL4SSR/Kuaishou.list",
-    "ACL4SSR/Tencent.list",
-    "v2fly/alibaba.list",
-    "v2fly/baidu.list",
-    "v2fly/bytedance.list",
-    "v2fly/kuaishou.list",
-    "v2fly/tencent.list",
-    "v2fly/geolocation-cn.list",
-    "SynlenceRule/China/China.list",
-    "SynlenceRule/GeolocationCn/GeolocationCn.list",
-    "SynlenceRule/Alibaba/Alibaba.list",
-    "SynlenceRule/Baidu/Baidu.list",
-    "SynlenceRule/ByteDance/ByteDance.list",
-    "SynlenceRule/KuaiShou/KuaiShou.list",
-    "SynlenceRule/Tencent/Tencent.list"
-   ],
-   "compat": true
-  },
-  {
    "name": "Proxy-Global-DomainSet",
    "file": "Proxy-Global-DomainSet.conf",
    "policy": "Proxy",
@@ -965,31 +910,6 @@
     "SynlenceRule/GFW/GFW.list",
     "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list"
    ]
-  },
-  {
-   "name": "Proxy-Global",
-   "file": "Proxy-Global.list",
-   "policy": "Proxy",
-   "format": "ruleset",
-   "mode": "non_ip",
-   "entry_count": 25538,
-   "size": 732896,
-   "updated_at": "2026-12-25 01:15:46 UTC+8",
-   "sources": [
-    "Sukka/non_ip/global.conf",
-    "Loyalsoldier/ruleset/proxy.txt",
-    "Loyalsoldier/ruleset/gfw.txt",
-    "Repcz/Rules/Proxy.list",
-    "Repcz/Rules/ProxyGFW.list",
-    "dler-io/Proxy.list",
-    "ACL4SSR/ProxyGFWlist.list",
-    "v2fly/geolocation-!cn.list",
-    "SynlenceRule/Global/Global.list",
-    "SynlenceRule/Proxy/Proxy.list",
-    "SynlenceRule/GFW/GFW.list",
-    "SynlenceRule/ProxyGFWlist/ProxyGFWlist.list"
-   ],
-   "compat": true
   },
   {
    "name": "AdBlock-IP",

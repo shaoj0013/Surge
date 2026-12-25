@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-17 09:28:56 UTC+8
+# UPDATED: 2026-12-25 19:59:35 UTC+8
 # NAME: AI Suite (Claude)
 # GROUP: Claude
 # SOURCE: SurgeRule https://github.com/shaoj0013/Surge/tree/main/SurgeRule/rules/manual
-# MERGED: 手工维护 (VPS叮 IP 实验室 · Claude 分流规则)
-# EXTRA: 38 条手工补充
-# RULES: 38
+# MERGED: 手工维护 (VPS叮 IP 实验室 · Claude 专属核心与风控规则)
+# EXTRA: 26 条手工补充
+# RULES: 26
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.com
@@ -24,22 +24,10 @@ DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,chatbotclaude.com
 DOMAIN-SUFFIX,claudepages.dev
 DOMAIN-SUFFIX,claudestudio.com
-DOMAIN-SUFFIX,hcaptcha.com
-DOMAIN-SUFFIX,challenges.cloudflare.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
 DOMAIN-SUFFIX,anthropic.auth0.com
-DOMAIN-SUFFIX,r.stripe.com
 DOMAIN-SUFFIX,siftscience.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,intercomassets.com
-DOMAIN-SUFFIX,intercom-messenger.com
-DOMAIN-SUFFIX,us5.datadoghq.com
-DOMAIN-SUFFIX,browser-intake-us5-datadoghq.com
-DOMAIN-SUFFIX,us.sentry.io
 DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,usefathom.com
-DOMAIN-SUFFIX,fcmtoken.googleapis.com
 DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,anthropic-com.ghost.io

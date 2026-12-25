@@ -23,6 +23,6 @@ DOMAIN-SUFFIX,seed-sequoia.siri.apple.com
 # === 4. Apple CDN 资源 (模型推送) ===
 DOMAIN-SUFFIX,cp4.cloudflare.com
 
-# === 5. 定位防暴露 (扩大了匹配范围，包含截图中的 gspe1) ===
-DOMAIN-SUFFIX,ls.apple.com
+# === 5. 定位防暴露 (精确匹配 Apple Intelligence 资格检测，避免误吞国内 cn*.ls.apple.com) ===
+DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,gs-loc.apple.com

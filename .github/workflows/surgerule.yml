@@ -18,7 +18,6 @@ on:
           - Sukka
           - blackmatrix7
           - Loyalsoldier
-          - Loyalsoldier-DS
           - iRingo
           - GetSomeFries
           - v2fly
@@ -41,12 +40,32 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 20
+
+      - id: check
+        name: 检查是否跳过兜底重跑
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            LAST_TS=$(git log -1 --grep='chore(surgerule): 自动更新规则集' --format=%ct || echo 0)
+            NOW_TS=$(date +%s)
+            DIFF=$((NOW_TS - ${LAST_TS:-0}))
+            if [ "${LAST_TS:-0}" -gt 0 ] && [ "$DIFF" -lt 79200 ]; then
+              HOURS=$((DIFF / 3600))
+              echo "skip=true" >> "$GITHUB_OUTPUT"
+              echo "距上次自动更新仅约 ${HOURS} 小时 (<22h), 跳过本次 schedule 兜底运行" | tee -a "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v7
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.11"
 
       - name: 抓取规则
+        if: steps.check.outputs.skip != 'true'
         env:
           # tree API 未认证时限流 60 次/小时, 几个仓库就吃光了
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -61,6 +80,7 @@ jobs:
           python3 SurgeRule/tools/build_groups.py 2>&1 | tee -a /tmp/fetch.log
 
       - name: 提交变更
+        if: steps.check.outputs.skip != 'true'
         run: |
           if [ -z "$(git status --porcelain -- SurgeRule)" ]; then
             echo "规则无变化, 不提交"
@@ -76,7 +96,7 @@ jobs:
           git push
 
       - name: 变更摘要
-        if: always()
+        if: always() && steps.check.outputs.skip != 'true'
         run: |
           {
             echo "### SurgeRule 自动更新"

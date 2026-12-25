@@ -1,6 +1,6 @@
 {
- "rule_count": 5130,
- "total_entry_count": 2479546,
+ "rule_count": 5120,
+ "total_entry_count": 2120758,
  "sources": [
   {
    "name": "ACL4SSR",
@@ -21,11 +21,6 @@
    "name": "Loyalsoldier",
    "file_count": 12,
    "entry_count": 364214
-  },
-  {
-   "name": "Loyalsoldier-DS",
-   "file_count": 10,
-   "entry_count": 358775
   },
   {
    "name": "Repcz",
@@ -65,7 +60,7 @@
   {
    "name": "手工维护",
    "file_count": 6,
-   "entry_count": 141
+   "entry_count": 128
   }
  ],
  "rules": [
@@ -14117,96 +14112,6 @@
    "unsupported_types": []
   },
   {
-   "path": "rules/Loyalsoldier/domainset/apple.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 165,
-   "size": 4260,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/apple.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/direct.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 108156,
-   "size": 1468288,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/direct.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/gfw.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 4493,
-   "size": 64895,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/gfw.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/google.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 112,
-   "size": 2575,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/google.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/greatfire.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 12,
-   "size": 214,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/greatfire.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/icloud.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 53,
-   "size": 766,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/icloud.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/private.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 132,
-   "size": 2624,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/private.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/proxy.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 26902,
-   "size": 418082,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/proxy.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/reject.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 217933,
-   "size": 4795428,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/reject.txt",
-   "unsupported_types": []
-  },
-  {
-   "path": "rules/Loyalsoldier/domainset/tld-not-cn.txt",
-   "source": "Loyalsoldier-DS",
-   "format": "domainset",
-   "entry_count": 817,
-   "size": 5897,
-   "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/tld-not-cn.txt",
-   "unsupported_types": []
-  },
-  {
    "path": "rules/Loyalsoldier/ruleset/apple.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
@@ -14318,12 +14223,13 @@
    "path": "rules/manual/Apple-AI.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 15,
-   "size": 1103,
+   "entry_count": 14,
+   "size": 1108,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN-SUFFIX": 15
+    "DOMAIN-SUFFIX": 13,
+    "DOMAIN": 1
    }
   },
   {
@@ -14343,12 +14249,12 @@
    "path": "rules/manual/Claude.list",
    "source": "手工维护",
    "format": "ruleset",
-   "entry_count": 38,
-   "size": 1453,
+   "entry_count": 26,
+   "size": 1076,
    "upstream": "",
    "unsupported_types": [],
    "type_counts": {
-    "DOMAIN-SUFFIX": 38
+    "DOMAIN-SUFFIX": 26
    }
   },
   {

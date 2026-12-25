@@ -150,16 +150,6 @@ def build_sources():
             note="中等覆盖, 自维护",
         ),
         Source(
-            name="Loyalsoldier-DS",
-            repos=[("Loyalsoldier/surge-rules", "release", None)],
-            # cncidr.txt / telegramcidr.txt 实为 IP-CIDR 格式, 与 ruleset/ 完全相同,
-            # 不能放进 domainset/。
-            exclude=("cncidr.txt", "telegramcidr.txt"),
-            fmt="domainset",
-            dest_prefix=Path("rules/Loyalsoldier/domainset"),
-            note="Loyalsoldier 的 DOMAIN-SET 版本 (仓库根目录的裸域名文件)",
-        ),
-        Source(
             name="iRingo",
             repos=[
                 ("NSRingo/PrivateRelay", "main", "rulesets/"),
@@ -565,9 +555,6 @@ def local_path(source, repo, upstream_path):
     if source.name == "blackmatrix7":
         # rule/Surge/<...> -> rules/blackmatrix7/<...>
         return Path("rules") / source.name / Path(*parts[2:])
-    if source.name == "Loyalsoldier-DS":
-        # 仓库根目录的 apple.txt -> rules/Loyalsoldier/domainset/apple.txt
-        return Path("rules") / "Loyalsoldier" / "domainset" / parts[-1]
     if source.name == "Loyalsoldier":
         # ruleset/apple.txt -> rules/Loyalsoldier/ruleset/apple.txt
         return Path("rules") / "Loyalsoldier" / Path(*parts)

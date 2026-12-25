@@ -6,27 +6,26 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 4,972 个 |
-| 规则条数 | 2,446,558 条 |
-| 体积 | 62.9 MB (实时统计以 `catalog.json` 为准) |
+| 规则文件 | 5,120 个 |
+| 规则条数 | 2,120,758 条 |
+| 体积 | 57.3 MB (实时统计以 `catalog.json` 为准) |
 
 ## 上游来源
 
 | 源 | 上游仓库 | 文件数 | 条数 | 定位 |
 | --- | --- | --- | --- | --- |
-| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 663,883 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
-| **SynlenceRule** | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 1,819 | 335,567 | **`blackmatrix7` 延续生态**。以自有 fork 为基地叠加多个活跃源每日去重重建 (`git` 稀疏检出拉取) |
-| **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,561 | 116,763 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
-| **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 481 | 155,133 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
-| **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,659 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
-| **Repcz** | [Repcz/Tool](https://github.com/Repcz/Tool/tree/X/Surge) | 91 | 280,404 | 面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告) |
-| **dler-io** | [dler-io/Rules](https://github.com/dler-io/Rules/tree/main/Surge/Surge%203/Provider) | 67 | 16,286 | Dler 原生 Surge 规则集 (`AI Suite` / `Apple Push` / `Discord` 等) |
-| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 359,699 | 中等覆盖自维护 (`ruleset/` 格式) |
-| **Loyalsoldier-DS** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 10 | 354,256 | Loyalsoldier 的 `DOMAIN-SET` 版本 (排除仅含 `IP-CIDR` 的 `cncidr.txt`、`telegramcidr.txt`) |
+| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 667,345 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
+| **SynlenceRule** | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 1,821 | 336,240 | **`blackmatrix7` 延续生态**。以自有 fork 为基地叠加多个活跃源每日去重重建 (`git` 稀疏检出拉取) |
+| **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,563 | 117,755 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
+| **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 634 | 166,220 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
+| **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,663 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
+| **Repcz** | [Repcz/Tool](https://github.com/Repcz/Tool/tree/X/Surge) | 91 | 288,097 | 面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告) |
+| **dler-io** | [dler-io/Rules](https://github.com/dler-io/Rules/tree/main/Surge/Surge%203/Provider) | 67 | 16,294 | Dler 原生 Surge 规则集 (`AI Suite` / `Apple Push` / `Discord` 等) |
+| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 364,214 | 中等覆盖自维护 (`ruleset/` 格式) |
 | **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
 | **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
 | **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **静态快照**。按 App / 服务细分区 (**已归档, 默认跳过重复拉取**) |
-| **手工维护** | 仓库根目录 | 5 | 106 | 没有上游来源, 自己维护的规则集 (见下) |
+| **手工维护** | 仓库根目录 | 6 | 128 | 没有上游来源, 自己维护的规则集 (见下) |
 
 ### 选型思路
 
@@ -42,7 +41,7 @@
   单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
 - blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
 - Loyalsoldier / iRingo / GetSomeFries 的 `.yaml` 文件: Clash 格式, Surge 用不了;
-- Loyalsoldier 根目录的 `cncidr.txt` / `telegramcidr.txt`: 实为 `IP-CIDR` 规则集而非 `DOMAIN-SET`, 已收在 `Loyalsoldier/ruleset/` 下, 不重复放入 `domainset/`;
+- Loyalsoldier 根目录的裸域名 `domainset/` 文件: 与 `ruleset/` 内容重复且未被策略组引用, 已移除;
 - `v2fly` 中的 `regexp:` 规则: Surge 的 `RULE-SET` 没有对应的域名正则匹配类型, 展开时已忽略并在 `catalog.json` 记为 `REGEXP`;
 - `LM-Firefly` 中的 `Clash-RuleSet-Classical/`、`Clash-RuleSet-MRS/`、`Subconverter-base/` 目录, 以及 `Special/sources.list` (Ubuntu apt 源列表) 与 `Special/qBittorrent Search Plugin/` (插件脚本链接)。
 
@@ -65,8 +64,7 @@
     │   ├── SynlenceRule/    # blackmatrix7 延续生态 (每日去重重建)
     │   ├── blackmatrix7/    # 已归档快照 (2026-10-28), 保留原嵌套目录
     │   ├── Loyalsoldier/
-    │   │   ├── ruleset/     # RULE-SET 格式
-    │   │   └── domainset/   # DOMAIN-SET 格式
+    │   │   └── ruleset/     # RULE-SET 格式
     │   ├── iRingo/          # News / PrivateRelay / Siri
     │   ├── GetSomeFries/    # ASN.China / ASN.Telegram / HTTPDNS.Block
     │   └── manual/          # 手工维护的规则集 (抓取器每次自动同步)
@@ -76,16 +74,16 @@
 
 ## 按策略组汇总 (`groups/`)
 
-基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**44 个汇总文件; `DMIT-Rules.conf` 活跃引用 41 个文件, 802,539 条规则, 约 15.4 MB; 另保留 3 个全量向后兼容 `.list`, 含兼容共 949,624 条**), 完全不依赖已归档的 `blackmatrix7`:
+基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**41 个活跃汇总文件, 515,122 条规则, 约 9.9 MB**), 完全不依赖已归档的 `blackmatrix7`:
 
 - `groups/manifest.json`: 记录各策略组的规则条数、体积、更新时间戳与来源清单
 - `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 41 条活跃汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 41 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)
 - 多维优化:
-  - **纯域名转 `DOMAIN-SET`**: 对超大纯域名集 (`AdBlock`、`AntiTrack`、`Speedtest`、`Domestic`、`Proxy-Global`) 拆分为 `DOMAIN-SET` (`.conf`, 零 DNS/低内存前缀树索引) + 极小非域名后缀 (`-Extra.list`, 仅 10~184 条), 并保留 `Speedtest.list` / `Domestic.list` / `Proxy-Global.list` 向后兼容
+  - **纯域名转 `DOMAIN-SET`**: 对超大纯域名集 (`AdBlock`、`AntiTrack`、`Speedtest`、`Domestic`、`Proxy-Global`) 拆分为 `DOMAIN-SET` (`.conf`, 零 DNS/低内存前缀树索引) + 极小非域名后缀 (`-Extra.list`, 仅 10~184 条)
   - **子域与通配符归并**: 对 `DOMAIN-SET` 与 `non_ip` 规则集移除已被父级 `DOMAIN-SUFFIX` 完全覆盖的子级 `DOMAIN-SUFFIX`、精确 `DOMAIN` 与等价 `DOMAIN-WILDCARD`
-  - **上游脏规则清洗**: 抓取与汇总双阶段自动剥离行尾 `//`/`#` 注释 (`GetSomeFries/ASN.China.list` 等), 将含 `*`/`?` 的误标 `DOMAIN`/`DOMAIN-SUFFIX` 自动升级为 `DOMAIN-WILDCARD` (防止污染 `DOMAIN-SET`), 自动修复或过滤无效 `URL-REGEX` (如 `[\w-\.]` 转义), 并严格校验 CIDR/ASN 合法性与构建后全量输出一致性
+  - **上游脏规则清洗与容错**: 抓取与汇总双阶段自动剥离行尾 `//`/`#` 注释 (`GetSomeFries/ASN.China.list` 等), 将含 `*`/`?` 的误标 `DOMAIN`/`DOMAIN-SUFFIX` 自动升级为 `DOMAIN-WILDCARD` (防止污染 `DOMAIN-SET`), 自动修复或过滤无效 `URL-REGEX` (如 `[\w-\.]` 转义), 并严格校验 CIDR/ASN 合法性与构建后全量输出一致性; 个别上游文件删除/改名时仅打印 `警告:` 跳过, 仅整组无任何有效源时报错退出
   - **IP 合并与严格隔离**: 解包上游 `OR,((IP-ASN,...))` 复合规则并按 `non_ip` / `ip_only` 分流 (含 IP/GEOIP token 的复合规则也会被 `non_ip` 过滤); `ip_only` 规则经 IPv4/IPv6 CIDR 超网折叠、ASN 去重后统一追加 `no-resolve` 排在末尾
-  - **跨组去重与防误伤**: `AdBlock` / `AntiTrack` / `Domestic` / `Proxy-Global` / `Speedtest` 等扣除对应 `DomainSet` 重复条目; 排除 `Apple-Push` 宽泛 `akadns.net`、`Direct` 全局 Apple/Google/国际学术误杀、`AI-Suite` 通用 Google/Microsoft/Apple 域名 (兼容 Surge 6.100.0 Google Smart Group 单站点合并)、`Microsoft` 旗下 GitHub 溢出条目
+  - **跨组去重与防误伤**: `AntiTrack-DomainSet` 自动扣除 `AdBlock-DomainSet`, `AdBlock` / `AntiTrack` / `Domestic` / `Proxy-Global` / `Speedtest` 等扣除对应 `DomainSet` 重复条目; 排除 `Apple-Push` 宽泛 `akadns.net`、`AdBlock` 误伤站点 (`juejin`/`msedge`/`footprintdns`/`gvt2` 等)、`Direct` 全局 Apple/Google/国际学术误杀、`AI-Suite` 通用 Google/Microsoft/Apple 域名、`Microsoft` 旗下 GitHub 溢出条目
   - **变更时间头**: 每个汇总文件首行带 `# UPDATED: YYYY-MM-DD HH:MM:SS UTC+8`, 仅在规则/头部实质变化时刷新, 保持幂等零噪音 diff
 
 ## 在 Surge 中使用
@@ -148,10 +146,10 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 | --- | --- | --- |
 | `jp-media.list` | 34 | rex（播放源与元数据） |
 | `Apple-Push.list` | 8 | Apple 全球推送与基础服务 |
-| `Apple-AI.list` | 15 | Apple Intelligence & Siri 分流 |
+| `Apple-AI.list` | 14 | Apple Intelligence & Siri 分流 |
 | `rex-media.list` | 7 | rex |
 | `emby-media.list` | 39 | emby |
-| `Claude.list` | 38 | Claude / Anthropic 专项分流（AI Suite） |
+| `Claude.list` | 26 | Claude / Anthropic 专属核心与风控（AI Suite） |
 
 **正本在仓库根目录** (`jp-media.list` 等), 因为 Surge 配置按那个路径引用
 (`raw.githubusercontent.com/.../Surge/refs/heads/main/jp-media.list`)。
@@ -164,7 +162,7 @@ Sukka 自己的 README 也是这么要求的, 本目录的目录划分就是为�
 
 ### GitHub Actions (在用)
 
-`.github/workflows/surgerule.yml` 内置 `cron: "15 5 * * *"` (UTC 05:15 = 北京时间 13:15) 作为兜底定时槽位, 并配合外部 `workflow_dispatch` 触发每日准点更新:
+`.github/workflows/surgerule.yml` 内置 `cron: "15 5 * * *"` (UTC 05:15 = 北京时间 13:15) 作为兜底定时槽位, 并配合外部 `workflow_dispatch` 触发每日准点更新 (若近 22 小时内已有自动更新提交, `schedule` 兜底通道会自动跳过以避免每日双倍提交):
 
 - 抓取 → `build_groups.py` 重建汇总 → 内容变了才 commit + push, 没变就不产生提交
 - 也可以在 Actions 页面手动触发 (支持通过 `--source` 选择单个源, 含 `SynlenceRule`)

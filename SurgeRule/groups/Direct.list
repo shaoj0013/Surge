@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-18 01:15:58 UTC+8
+# UPDATED: 2026-12-25 20:00:32 UTC+8
 # NAME: Direct
 # POLICY: DIRECT
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 323
+# COUNT: 309
 # SOURCES: Sukka/non_ip/direct.conf, Sukka/non_ip/apple_cn.conf, Repcz/Rules/DownloadCDN_CN.list, SynlenceRule/Direct/Direct.list, SynlenceRule/Publicdirectcdn/Publicdirectcdn.list
 
 DOMAIN,127.skk.moe
@@ -140,7 +140,6 @@ DOMAIN-SUFFIX,baomitu.com
 DOMAIN-SUFFIX,beitai.pt
 DOMAIN-SUFFIX,beyond-hd.me
 DOMAIN-SUFFIX,bibliotik.me
-DOMAIN-SUFFIX,blackwell-synergy.com
 DOMAIN-SUFFIX,blutopia.xyz
 DOMAIN-SUFFIX,bogon
 DOMAIN-SUFFIX,bootcss.com
@@ -148,7 +147,6 @@ DOMAIN-SUFFIX,broadcasthe.net
 DOMAIN-SUFFIX,bt.byr.cn
 DOMAIN-SUFFIX,bt.neu6.edu.cn
 DOMAIN-SUFFIX,btschool.club
-DOMAIN-SUFFIX,cabdirect.org
 DOMAIN-SUFFIX,ccfbits.org
 DOMAIN-SUFFIX,cgpeers.com
 DOMAIN-SUFFIX,chdbits.co
@@ -166,7 +164,6 @@ DOMAIN-SUFFIX,dicmusic.club
 DOMAIN-SUFFIX,discfan.net
 DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,dizhensubao.getui.com
-DOMAIN-SUFFIX,doi.org
 DOMAIN-SUFFIX,dscloud.biz
 DOMAIN-SUFFIX,dscloud.me
 DOMAIN-SUFFIX,dscloud.mobi
@@ -214,13 +211,11 @@ DOMAIN-SUFFIX,hudbt.hust.edu.cn
 DOMAIN-SUFFIX,i234.me
 DOMAIN-SUFFIX,icetorrent.org
 DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,ieee.org
 DOMAIN-SUFFIX,internal
 DOMAIN-SUFFIX,j99.info
 DOMAIN-SUFFIX,jiasule.com
 DOMAIN-SUFFIX,joyhd.net
 DOMAIN-SUFFIX,jpopsuki.eu
-DOMAIN-SUFFIX,jstor.org
 DOMAIN-SUFFIX,karagarga.in
 DOMAIN-SUFFIX,keepfrds.com
 DOMAIN-SUFFIX,koodomobile.ca
@@ -233,13 +228,11 @@ DOMAIN-SUFFIX,localdomain
 DOMAIN-SUFFIX,lztr.me
 DOMAIN-SUFFIX,m-team.cc
 DOMAIN-SUFFIX,m2m
-DOMAIN-SUFFIX,madsrevolution.net
 DOMAIN-SUFFIX,moecat.best
 DOMAIN-SUFFIX,msg.vg
 DOMAIN-SUFFIX,myanonamouse.net
 DOMAIN-SUFFIX,myds.me
 DOMAIN-SUFFIX,nanyangpt.com
-DOMAIN-SUFFIX,nature.com
 DOMAIN-SUFFIX,ncore.cc
 DOMAIN-SUFFIX,nebulance.io
 DOMAIN-SUFFIX,nicept.net
@@ -248,8 +241,6 @@ DOMAIN-SUFFIX,ol.epicgames.com
 DOMAIN-SUFFIX,open.cd
 DOMAIN-SUFFIX,oppaiti.me
 DOMAIN-SUFFIX,orpheus.network
-DOMAIN-SUFFIX,osapublishing.org
-DOMAIN-SUFFIX,oup.com
 DOMAIN-SUFFIX,ourbits.club
 DOMAIN-SUFFIX,passthepopcorn.me
 DOMAIN-SUFFIX,plex.direct
@@ -259,17 +250,13 @@ DOMAIN-SUFFIX,pterclub.com
 DOMAIN-SUFFIX,pthome.net
 DOMAIN-SUFFIX,ptsbao.club
 DOMAIN-SUFFIX,redacted.ch
-DOMAIN-SUFFIX,researchgate.net
 DOMAIN-SUFFIX,router
 DOMAIN-SUFFIX,routerlogin.com
 DOMAIN-SUFFIX,routerlogin.net
-DOMAIN-SUFFIX,scopus.com
 DOMAIN-SUFFIX,sdbits.org
 DOMAIN-SUFFIX,securelogin.com.cn
 DOMAIN-SUFFIX,skyey2.com
 DOMAIN-SUFFIX,soulvoice.club
-DOMAIN-SUFFIX,springer.com
-DOMAIN-SUFFIX,springernature.com
 DOMAIN-SUFFIX,springsunday.net
 DOMAIN-SUFFIX,staticfile.org
 DOMAIN-SUFFIX,synology.me
@@ -287,7 +274,6 @@ DOMAIN-SUFFIX,u2.dmhy.org
 DOMAIN-SUFFIX,uhdbits.org
 DOMAIN-SUFFIX,ui.direct
 DOMAIN-SUFFIX,upaiyun.com
-DOMAIN-SUFFIX,wiley.com
 DOMAIN-SUFFIX,xunlei.com
 PROCESS-NAME,BaiduNetdisk_mac
 PROCESS-NAME,BitComet
