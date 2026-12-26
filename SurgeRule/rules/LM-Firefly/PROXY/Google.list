@@ -1,11 +1,35 @@
 ## 🙈 Google
 
+DOMAIN,aicode.clients.google.com
+DOMAIN,aicode.clients6.google.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,android.googlesource.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,app-analytics-services.com
 DOMAIN,app-measurement-cn.com
 DOMAIN,apps5.oingo.com
+DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,avail.googleflights.net
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,dartsearch-cn.net
+DOMAIN,geller-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN,gongyichuangyi.net
 DOMAIN,google-analytics-cn.com
 DOMAIN,googleapis-cn.com
@@ -15,9 +39,16 @@ DOMAIN,googleoptimize-cn.com
 DOMAIN,googlesyndication-cn.com
 DOMAIN,googletagmanager-cn.com
 DOMAIN,gstatic-cn.com
+DOMAIN,labstailwind.pa.googleapis.com
+DOMAIN,notebooklm-pa.googleapis.com
+DOMAIN,notebooklm.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,qiao-cn.com
 DOMAIN,qpx.googleflights.net
 DOMAIN,recaptcha-cn.net
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,www.destinationurl.com
 DOMAIN,www.pxcc.com
 DOMAIN,www.recaptcha-cn.net
@@ -57,7 +88,10 @@ DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,afd.l.google.com
 DOMAIN-SUFFIX,afs.googlesyndication.com
+DOMAIN-SUFFIX,ai.dev
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
+DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,amp-error-reporting.appspot.com
 DOMAIN-SUFFIX,analytics-alv.google.com
 DOMAIN-SUFFIX,analytics.admob.com
@@ -68,6 +102,9 @@ DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
 DOMAIN-SUFFIX,androidtv.com
 DOMAIN-SUFFIX,angulardart.org
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,api.admob.com
 DOMAIN-SUFFIX,api.ai
 DOMAIN-SUFFIX,apigee.com
@@ -92,6 +129,7 @@ DOMAIN-SUFFIX,axislogger.appspot.com
 DOMAIN-SUFFIX,azabu-u.ac.jp
 DOMAIN-SUFFIX,badad.googleplex.com
 DOMAIN-SUFFIX,bandpage.com
+DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,baselinestudy.com
 DOMAIN-SUFFIX,baselinestudy.org
 DOMAIN-SUFFIX,bazel.build
@@ -243,6 +281,7 @@ DOMAIN-SUFFIX,dclk
 DOMAIN-SUFFIX,debug.com
 DOMAIN-SUFFIX,debugproject.com
 DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deja.com
 DOMAIN-SUFFIX,delivery.dmkt-sp.jp
 DOMAIN-SUFFIX,deps.dev
@@ -288,6 +327,8 @@ DOMAIN-SUFFIX,firebaseio.com
 DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
 DOMAIN-SUFFIX,firebaselogging.googleapis.com
 DOMAIN-SUFFIX,fitbit.com
+DOMAIN-SUFFIX,flow.google
+DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,flutter.dev
 DOMAIN-SUFFIX,flutterapp.com
 DOMAIN-SUFFIX,foofle.com
@@ -305,7 +346,11 @@ DOMAIN-SUFFIX,ga-beacon.appspot.com
 DOMAIN-SUFFIX,gateway.dev
 DOMAIN-SUFFIX,gbiz
 DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,geotargetly-1a441.appspot.com
 DOMAIN-SUFFIX,gerritcodereview.com
 DOMAIN-SUFFIX,get.app
@@ -653,6 +698,8 @@ DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,javascriptcounter.appspot.com
 DOMAIN-SUFFIX,jibemobile.com
+DOMAIN-SUFFIX,jules.google
+DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,kaggle.com
 DOMAIN-SUFFIX,kaggle.io
 DOMAIN-SUFFIX,kaggle.net
@@ -661,6 +708,8 @@ DOMAIN-SUFFIX,keyhole.com
 DOMAIN-SUFFIX,keytransparency.com
 DOMAIN-SUFFIX,keytransparency.foo
 DOMAIN-SUFFIX,keytransparency.org
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,lanternal.com
 DOMAIN-SUFFIX,like.com
 DOMAIN-SUFFIX,literally-analytics.appspot.com
@@ -669,6 +718,7 @@ DOMAIN-SUFFIX,m-78.jp
 DOMAIN-SUFFIX,m.doubleclick.net
 DOMAIN-SUFFIX,madewithcode.com
 DOMAIN-SUFFIX,mail-ads.google.com
+DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,marketingplatform.google.com
 DOMAIN-SUFFIX,material.io
 DOMAIN-SUFFIX,mdialog.com
@@ -694,6 +744,10 @@ DOMAIN-SUFFIX,ni
 DOMAIN-SUFFIX,nichibenren.or.jp
 DOMAIN-SUFFIX,nicorette.co.kr
 DOMAIN-SUFFIX,nomulus.foo
+DOMAIN-SUFFIX,notebook.google
+DOMAIN-SUFFIX,notebook.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,oasisfeng.com
 DOMAIN-SUFFIX,oauthz.com
 DOMAIN-SUFFIX,ok.gle
@@ -702,6 +756,8 @@ DOMAIN-SUFFIX,on2.com
 DOMAIN-SUFFIX,onefifteen.net
 DOMAIN-SUFFIX,onefifteen.org
 DOMAIN-SUFFIX,oneworldmanystories.com
+DOMAIN-SUFFIX,opal.google
+DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,opensourceinsight.dev
 DOMAIN-SUFFIX,opensourceinsights.dev
 DOMAIN-SUFFIX,openthread.io
@@ -856,6 +912,7 @@ DOMAIN-SUFFIX,static.doubleclick.net
 DOMAIN-SUFFIX,stats.g.doubleclick.net
 DOMAIN-SUFFIX,stcroixmosquito.com
 DOMAIN-SUFFIX,stcroixmosquitoproject.com
+DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,studywatchbyverily.com
 DOMAIN-SUFFIX,studywatchbyverily.org
 DOMAIN-SUFFIX,stxmosquito.com

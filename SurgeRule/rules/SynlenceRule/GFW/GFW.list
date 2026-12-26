@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
-# DOMAIN-SUFFIX: 4475
-# TOTAL: 4475
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
+# DOMAIN-SUFFIX: 4476
+# TOTAL: 4476
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 DOMAIN-SUFFIX,000webhost.com
@@ -4145,6 +4145,7 @@ DOMAIN-SUFFIX,weights.com
 DOMAIN-SUFFIX,weijingsheng.org
 DOMAIN-SUFFIX,weiming.info
 DOMAIN-SUFFIX,weisuo.ws
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,welt.de
 DOMAIN-SUFFIX,wemigrate.org
 DOMAIN-SUFFIX,wengewang.org

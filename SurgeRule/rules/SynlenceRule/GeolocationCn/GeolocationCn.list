@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8132
+# DOMAIN-SUFFIX: 8134
 # URL-REGEX: 3
-# TOTAL: 8149
+# TOTAL: 8151
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -3059,6 +3059,7 @@ DOMAIN-SUFFIX,geekpark.net
 DOMAIN-SUFFIX,geektool.top
 DOMAIN-SUFFIX,geely.com
 DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
 DOMAIN-SUFFIX,gefund.com.cn
 DOMAIN-SUFFIX,gei6.com
 DOMAIN-SUFFIX,geilicdn.com
@@ -3191,6 +3192,7 @@ DOMAIN-SUFFIX,grzq.com
 DOMAIN-SUFFIX,gsadds.com
 DOMAIN-SUFFIX,gsctyiptv.cn
 DOMAIN-SUFFIX,gseen.com
+DOMAIN-SUFFIX,gsensebot.com
 DOMAIN-SUFFIX,gsgh.cn
 DOMAIN-SUFFIX,gsjtyiptv.cn
 DOMAIN-SUFFIX,gslbdns.com

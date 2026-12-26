@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
-# DOMAIN-SUFFIX: 4399
-# TOTAL: 4399
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
+# DOMAIN-SUFFIX: 4400
+# TOTAL: 4400
 # SOURCES: acl4ssr
 
 DOMAIN-SUFFIX,000webhost.com
@@ -4085,6 +4085,7 @@ DOMAIN-SUFFIX,weights.com
 DOMAIN-SUFFIX,weijingsheng.org
 DOMAIN-SUFFIX,weiming.info
 DOMAIN-SUFFIX,weisuo.ws
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,welt.de
 DOMAIN-SUFFIX,wemigrate.org
 DOMAIN-SUFFIX,wengewang.org

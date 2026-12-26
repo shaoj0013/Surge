@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29234
+# DOMAIN-SUFFIX: 29235
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29467
+# TOTAL: 29468
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,1password.drift.click
@@ -27295,6 +27295,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com

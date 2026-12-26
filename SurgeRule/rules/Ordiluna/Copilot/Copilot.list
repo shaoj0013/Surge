@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-23 08:13:19
-# DOMAIN: 301
+# UPDATED: 2026-12-26 07:45:21
+# DOMAIN: 303
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 543
+# DOMAIN-SUFFIX: 544
 # IP-ASN: 2
 # IP-CIDR: 4
-# TOTAL: 858
+# TOTAL: 861
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh
@@ -24,6 +24,8 @@ DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
@@ -322,6 +324,7 @@ DOMAIN-SUFFIX,agentclientprotocol.com
 DOMAIN-SUFFIX,ai-indeed.com
 DOMAIN-SUFFIX,ai.cloudflare.com
 DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.meta.com
 DOMAIN-SUFFIX,ai.studio

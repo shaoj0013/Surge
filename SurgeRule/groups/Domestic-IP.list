@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:18 UTC+8
+# UPDATED: 2026-12-27 01:16:05 UTC+8
 # NAME: Domestic-IP
 # POLICY: Domestic
 # FORMAT: ruleset
 # MODE: ip_only
-# COUNT: 20594
+# COUNT: 20598
 # SOURCES: Sukka/ip/china_ip.conf, Sukka/ip/china_ip_ipv6.conf, Sukka/ip/domestic.conf, GetSomeFries/ASN.China.list, LM-Firefly/CN-IP.list, Loyalsoldier/ruleset/cncidr.txt, Repcz/Rules/ChinaIP.list, Repcz/Rules/ChinaASN.list, dler-io/Domestic IPs.list, SynlenceRule/ChinaIPs/ChinaIPs.list, SynlenceRule/ChinaIPsBGP/ChinaIPsBGP.list, SynlenceRule/ChinaASN/ChinaASN.list, SynlenceRule/CN/CN.list, Ordiluna/ChinaIPs/ChinaIPs.list, Ordiluna/ChinaIPsBGP/ChinaIPsBGP.list, Ordiluna/ChinaASN/ChinaASN.list
 
 IP-ASN,10111,no-resolve
@@ -9449,6 +9449,7 @@ IP-CIDR,160.22.230.0/23,no-resolve
 IP-CIDR,160.22.244.0/22,no-resolve
 IP-CIDR,160.22.58.0/23,no-resolve
 IP-CIDR,160.22.82.0/23,no-resolve
+IP-CIDR,160.222.168.0/21,no-resolve
 IP-CIDR,160.224.204.0/23,no-resolve
 IP-CIDR,160.224.206.0/24,no-resolve
 IP-CIDR,160.236.148.0/23,no-resolve
@@ -10602,6 +10603,7 @@ IP-CIDR,202.65.96.0/20,no-resolve
 IP-CIDR,202.66.143.225/32,no-resolve
 IP-CIDR,202.66.168.0/22,no-resolve
 IP-CIDR,202.67.0.0/22,no-resolve
+IP-CIDR,202.68.96.0/21,no-resolve
 IP-CIDR,202.69.16.0/20,no-resolve
 IP-CIDR,202.69.4.0/22,no-resolve
 IP-CIDR,202.70.0.0/19,no-resolve
@@ -11709,6 +11711,7 @@ IP-CIDR,203.99.16.0/20,no-resolve
 IP-CIDR,203.99.8.0/21,no-resolve
 IP-CIDR,203.99.80.0/20,no-resolve
 IP-CIDR,204.1.211.0/24,no-resolve
+IP-CIDR,204.10.96.0/21,no-resolve
 IP-CIDR,204.114.176.0/23,no-resolve
 IP-CIDR,204.217.160.0/23,no-resolve
 IP-CIDR,204.217.163.0/24,no-resolve
@@ -12021,6 +12024,7 @@ IP-CIDR,27.0.160.0/21,no-resolve
 IP-CIDR,27.0.188.0/22,no-resolve
 IP-CIDR,27.0.204.0/22,no-resolve
 IP-CIDR,27.0.208.0/21,no-resolve
+IP-CIDR,27.0.80.0/21,no-resolve
 IP-CIDR,27.103.0.0/16,no-resolve
 IP-CIDR,27.105.61.224/27,no-resolve
 IP-CIDR,27.106.128.0/18,no-resolve

@@ -1,8 +1,8 @@
 {
  "group_count": 41,
- "total_entry_count": 515299,
+ "total_entry_count": 515162,
  "dmit_group_count": 41,
- "dmit_entry_count": 515299,
+ "dmit_entry_count": 515162,
  "groups": [
   {
    "name": "Apple-Push",
@@ -32,9 +32,9 @@
    "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 332036,
-   "size": 7093009,
-   "updated_at": "2026-12-26 01:16:01 UTC+8",
+   "entry_count": 331884,
+   "size": 7086467,
+   "updated_at": "2026-12-27 01:16:00 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_phishing.conf",
@@ -67,9 +67,9 @@
    "policy": "REJECT",
    "format": "domainset",
    "mode": "non_ip",
-   "entry_count": 5772,
-   "size": 139926,
-   "updated_at": "2026-12-25 20:40:59 UTC+8",
+   "entry_count": 5783,
+   "size": 140204,
+   "updated_at": "2026-12-27 01:16:01 UTC+8",
    "sources": [
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
@@ -1094,9 +1094,9 @@
    "policy": "Domestic",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 20594,
-   "size": 689992,
-   "updated_at": "2026-12-25 20:08:18 UTC+8",
+   "entry_count": 20598,
+   "size": 690128,
+   "updated_at": "2026-12-27 01:16:05 UTC+8",
    "sources": [
     "Sukka/ip/china_ip.conf",
     "Sukka/ip/china_ip_ipv6.conf",
