@@ -6,23 +6,24 @@
 
 | 指标 | 数值 |
 | --- | --- |
-| 规则文件 | 5,829 个 |
-| 规则条数 | 2,205,577 条 |
-| 体积 | 60.0 MB (实时统计以 `catalog.json` 为准) |
+| 规则文件 | 5,839 个 |
+| 规则条数 | 2,207,427 条 |
+| 体积 | 60.1 MB (实时统计以 `catalog.json` 为准) |
 
 ## 上游来源
 
 | 源 | 上游仓库 | 文件数 | 条数 | 定位 |
 | --- | --- | --- | --- | --- |
-| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 667,345 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
-| **SynlenceRule** | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 1,821 | 336,240 | **`blackmatrix7` 延续生态**。以自有 fork 为基地叠加多个活跃源每日去重重建 (`git` 稀疏检出拉取) |
-| **Ordiluna** | [mingforge/ios-rules](https://github.com/mingforge/ios-rules) ([搜索站](https://mingforge.github.io)) | 709 | 84,819 | 多源合并每日更新的原生 Surge 规则集 (`git` 稀疏检出拉取 `rule/Surge/`) |
-| **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,563 | 117,755 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
-| **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 634 | 166,220 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
-| **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,663 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
-| **Repcz** | [Repcz/Tool](https://github.com/Repcz/Tool/tree/X/Surge) | 91 | 288,097 | 面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告) |
+| **Sukka** | [Sukkaw/Surge](https://github.com/Sukkaw/Surge) | 70 | 662,155 | **主力**。深度匹配 Surge 引擎, 大部分用 `DOMAIN-SET` (拒绝匹配, 内存占用低、无正则开销) |
+| **SynlenceRule** | [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) | 1,822 | 336,267 | **`blackmatrix7` 延续生态**。以自有 fork 为基地叠加多个活跃源每日去重重建 (`git` 稀疏检出拉取) |
+| **Ordiluna** | [mingforge/ios-rules](https://github.com/mingforge/ios-rules) ([搜索站](https://mingforge.github.io)) | 709 | 84,822 | 多源合并每日更新的原生 Surge 规则集 (`git` 稀疏检出拉取 `rule/Surge/`) |
+| **AWAvenue** | [TG-Twilight/AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule) | 8 | 6,700 | 秋风广告规则, 官方原生 Surge `DOMAIN-SET` 与 `RULE-SET` (直连官方取代 `Repcz` 镜像) |
+| **v2fly** | [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) | 1,564 | 117,816 | 社区按 App / 公司细分域名库 (自动展开 `include:` 与 `@attr` 并转为 Surge `RULE-SET`) |
+| **LM-Firefly** | [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) | 634 | 166,340 | 按 `Apple` / `Global-Services` / `Domestic-Services` / `Game` / `Adblock` 等细分的原生 `.list` |
+| **ACL4SSR** | [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR) | 159 | 9,664 | 通用分流规则集 (`Clash/Ruleset/` 下的原生 `.list`) |
+| **Repcz** | [Repcz/Tool](https://github.com/Repcz/Tool/tree/X/Surge) | 91 | 288,349 | 面向 Surge 持续维护的现代规则集 (AI / Emby / 流媒体 / 去广告) |
 | **dler-io** | [dler-io/Rules](https://github.com/dler-io/Rules/tree/main/Surge/Surge%203/Provider) | 67 | 16,294 | Dler 原生 Surge 规则集 (`AI Suite` / `Apple Push` / `Discord` 等) |
-| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 364,214 | 中等覆盖自维护 (`ruleset/` 格式) |
+| **Loyalsoldier** | [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules) | 12 | 364,090 | 中等覆盖自维护 (`ruleset/` 格式) |
 | **iRingo** | [NSRingo/iRingo](https://github.com/NSRingo/iRingo) | 3 | 15 | **Apple 生态**。解决美区 Apple ID 在国内网络下部分系统服务不可用的问题 |
 | **GetSomeFries** | [VirgilClyne/GetSomeFries](https://github.com/VirgilClyne/GetSomeFries) | 3 | 5,160 | ASN 分流 + HTTPDNS 拦截 |
 | **blackmatrix7** | [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) | 691 | 149,627 | **静态快照**。按 App / 服务细分区 (**已归档, 默认跳过重复拉取**) |
@@ -39,6 +40,7 @@
 
 - SynlenceRule 的 `_Resolve.list` 变体、`ChinaMax` / `ChinaMaxNoMedia` / `ChinaMaxNoIP` / `ChinaNoMedia` 大合集, 以及 `US` / `SG` / `JP` / `HK` / `TW` / `KR` 等境外国家 GeoIP 包 (仅保留 `CN/CN.list` 与精修服务列表, 避免体积膨胀与重复);
 - Ordiluna (`mingforge/ios-rules`) 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` / `_No_Resolve` / `_No_IPv6` 冗余变体, 以及 `AdvertisingTest` / `AdGuardSDNSFilter` / `ChinaMax*` / `ChinaNoMedia` / `ChinaTest` / `ChinaIPsTest` / `AdBlock.list` / `Example.list` 大合集;
+- AWAvenue (`TG-Twilight/AWAvenue-Ads-Rule`) 仅收录 `Filters/AWAvenue-Ads-Rule-Surge*.list` 全部 8 个原生 Surge 规则集 (跳过 `.sgmodule` 与 Clash / QuantumultX / AdGuard / RouterOS / SmartDNS 等非 Surge 格式及已停更的 `Strict.txt` / `Replenish.txt`);
 - blackmatrix7 的 `_All` / `_All_No_Resolve` / `_Domain` / `_Resolve` 大合集:
   单个文件就 40MB, 全部加起来 100MB+, 且内容与 Sukka / 国区规则高度重复;
 - blackmatrix7 的 `_MITM.sgmodule`: 是 MITM 模块不是规则集, 需要配合 MITM 配置用;
@@ -65,6 +67,7 @@
     │   ├── dler-io/         # Dler Surge 3 Provider 规则集
     │   ├── SynlenceRule/    # blackmatrix7 延续生态 (每日去重重建)
     │   ├── Ordiluna/        # mingforge/ios-rules 多源合并 Surge 规则集
+    │   ├── AWAvenue/        # TG-Twilight/AWAvenue-Ads-Rule 官方原生 Surge 广告规则
     │   ├── blackmatrix7/    # 已归档快照 (2026-10-28), 保留原嵌套目录
     │   ├── Loyalsoldier/
     │   │   └── ruleset/     # RULE-SET 格式
@@ -77,7 +80,7 @@
 
 ## 按策略组汇总 (`groups/`)
 
-基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**41 个活跃汇总文件, 515,331 条规则, 约 9.9 MB**), 完全不依赖已归档的 `blackmatrix7`:
+基于 `groups.json` 自动将多个活跃上游合并、去重并按 `DOMAIN-SET` / `non_ip` / `ip` 严格隔离生成策略组专属规则集 (**41 个活跃汇总文件, 515,173 条规则, 约 9.9 MB**), 完全不依赖已归档的 `blackmatrix7`:
 
 - `groups/manifest.json`: 记录各策略组的规则条数、体积、更新时间戳与来源清单
 - `groups/DMIT-Rules.conf`: 按推荐匹配顺序生成的完整规则引用段 (共 41 条活跃汇总引用 + `GEOIP` + `FINAL`), 把原先 121 条分散规则集浓缩为 41 条活跃汇总链接, 可直接替换 DMIT 配置的第 8~10 节 (保留第 1~7 节的自建 VPS、内网、RustDesk 与手工媒体集)

@@ -42,7 +42,8 @@
     "Sukka/non_ip/reject.conf",
     "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
-    "Repcz/Rules/Ads_AWAvenue.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
     "Repcz/Rules/Ads_DiDiChuXing.list"
    ],
    "exclude": [
@@ -79,7 +80,7 @@
    "sources": [
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
-    "Repcz/Rules/Ads_AWAvenue.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
     "Repcz/Rules/Ads_DiDiChuXing.list"
    ],
    "exclude": [
@@ -1184,7 +1185,8 @@
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
     "Ordiluna/BlockHttpDNS/BlockHttpDNS.list",
-    "Ordiluna/Advertising/Advertising.list"
+    "Ordiluna/Advertising/Advertising.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list"
    ]
   },
   {

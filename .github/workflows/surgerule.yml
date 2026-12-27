@@ -27,6 +27,7 @@ on:
           - dler-io
           - SynlenceRule
           - Ordiluna
+          - AWAvenue
 
 permissions:
   contents: write

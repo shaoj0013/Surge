@@ -1,10 +1,10 @@
-# UPDATED: 2026-12-25 20:40:58 UTC+8
+# UPDATED: 2026-12-28 00:44:59 UTC+8
 # NAME: AdBlock
 # POLICY: REJECT
 # FORMAT: ruleset
 # MODE: non_ip
 # COUNT: 174
-# SOURCES: Sukka/non_ip/reject.conf, LM-Firefly/Adblock/Adblock.list, Repcz/Rules/Ads_AWAvenue.list, Repcz/Rules/Ads_DiDiChuXing.list
+# SOURCES: Sukka/non_ip/reject.conf, LM-Firefly/Adblock/Adblock.list, AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list, Repcz/Rules/Ads_DiDiChuXing.list
 
 DOMAIN-KEYWORD,-ad.a.yximgs.com
 DOMAIN-KEYWORD,-ad.ixigua.com

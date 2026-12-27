@@ -1,11 +1,16 @@
 {
- "rule_count": 5831,
- "total_entry_count": 2200727,
+ "rule_count": 5839,
+ "total_entry_count": 2207427,
  "sources": [
   {
    "name": "ACL4SSR",
    "file_count": 159,
    "entry_count": 9664
+  },
+  {
+   "name": "AWAvenue",
+   "file_count": 8,
+   "entry_count": 6700
   },
   {
    "name": "GetSomeFries",
@@ -1498,6 +1503,78 @@
    "entry_count": 2,
    "size": 81,
    "upstream": "https://github.com/ACL4SSR/ACL4SSR/blob/master/Clash/Ruleset/Zoom.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-No.Privacy.list",
+   "source": "AWAvenue",
+   "format": "domainset",
+   "entry_count": 759,
+   "size": 16797,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-No.Privacy.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-No.Unwelcome.list",
+   "source": "AWAvenue",
+   "format": "domainset",
+   "entry_count": 894,
+   "size": 19593,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-No.Unwelcome.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-Only.Ads.list",
+   "source": "AWAvenue",
+   "format": "domainset",
+   "entry_count": 662,
+   "size": 14552,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-Only.Ads.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET-No.Privacy.list",
+   "source": "AWAvenue",
+   "format": "ruleset",
+   "entry_count": 781,
+   "size": 22176,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET-No.Privacy.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET-No.Unwelcome.list",
+   "source": "AWAvenue",
+   "format": "ruleset",
+   "entry_count": 916,
+   "size": 25789,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET-No.Unwelcome.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET-Only.Ads.list",
+   "source": "AWAvenue",
+   "format": "ruleset",
+   "entry_count": 684,
+   "size": 19349,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET-Only.Ads.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
+   "source": "AWAvenue",
+   "format": "ruleset",
+   "entry_count": 1013,
+   "size": 28600,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
+   "unsupported_types": []
+  },
+  {
+   "path": "rules/AWAvenue/AWAvenue-Ads-Rule-Surge.list",
+   "source": "AWAvenue",
+   "format": "domainset",
+   "entry_count": 991,
+   "size": 21821,
+   "upstream": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/Filters/AWAvenue-Ads-Rule-Surge.list",
    "unsupported_types": []
   },
   {

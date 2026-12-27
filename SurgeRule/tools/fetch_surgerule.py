@@ -13,6 +13,7 @@
     NSRingo/iRingo                  Apple 生态 (Private Relay / News / Siri)。
     VirgilClyne/GetSomeFries        ASN 分流 + HTTPDNS 拦截。
     SynlenceLab/SynlenceRule        blackmatrix7 延续生态 (每日去重重建)。
+    TG-Twilight/AWAvenue-Ads-Rule   秋风广告规则 (官方原生 Surge DOMAIN-SET / RULE-SET)。
     blackmatrix7/ios_rule_script    按 App / 服务分区 (已归档于 2026-10-28, 默认跳过重抓)。
 
 用法:
@@ -242,6 +243,14 @@ def build_sources():
             dest_prefix=Path("rules/Ordiluna"),
             kind="git_sparse",
             note="Ordiluna (mingforge/ios-rules) 多源合并每日更新的原生 Surge 规则集",
+        ),
+        Source(
+            name="AWAvenue",
+            repos=[("TG-Twilight/AWAvenue-Ads-Rule", "main", "Filters/AWAvenue-Ads-Rule-Surge")],
+            extensions=(".list",),
+            fmt="mixed",
+            dest_prefix=Path("rules/AWAvenue"),
+            note="AWAvenue 秋风广告规则 (官方原生 Surge DOMAIN-SET 与 RULE-SET)",
         ),
     ]
 
@@ -599,6 +608,9 @@ def local_path(source, repo, upstream_path):
     if source.name == "Ordiluna":
         # rule/Surge/Telegram/Telegram.list -> rules/Ordiluna/Telegram/Telegram.list
         return Path("rules") / source.name / Path(*parts[2:])
+    if source.name == "AWAvenue":
+        # Filters/AWAvenue-Ads-Rule-Surge.list -> rules/AWAvenue/AWAvenue-Ads-Rule-Surge.list
+        return Path("rules") / source.name / Path(*parts[1:])
     # GetSomeFries: ruleset/ASN.Telegram.list -> rules/GetSomeFries/ASN.Telegram.list
     return Path("rules") / source.name / Path(*parts[1:])
 

@@ -1,8 +1,8 @@
 {
  "group_count": 41,
- "total_entry_count": 515162,
+ "total_entry_count": 515173,
  "dmit_group_count": 41,
- "dmit_entry_count": 515162,
+ "dmit_entry_count": 515173,
  "groups": [
   {
    "name": "Apple-Push",
@@ -33,15 +33,16 @@
    "format": "domainset",
    "mode": "non_ip",
    "entry_count": 331884,
-   "size": 7086467,
-   "updated_at": "2026-12-27 01:16:00 UTC+8",
+   "size": 7086523,
+   "updated_at": "2026-12-28 00:44:59 UTC+8",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_phishing.conf",
     "Sukka/non_ip/reject.conf",
     "dler-io/AdBlock.list",
     "LM-Firefly/Adblock/Adblock.list",
-    "Repcz/Rules/Ads_AWAvenue.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
     "Repcz/Rules/Ads_DiDiChuXing.list"
    ]
   },
@@ -52,12 +53,12 @@
    "format": "ruleset",
    "mode": "non_ip",
    "entry_count": 174,
-   "size": 5387,
-   "updated_at": "2026-12-25 20:40:58 UTC+8",
+   "size": 5404,
+   "updated_at": "2026-12-28 00:44:59 UTC+8",
    "sources": [
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
-    "Repcz/Rules/Ads_AWAvenue.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
     "Repcz/Rules/Ads_DiDiChuXing.list"
    ]
   },
@@ -1025,16 +1026,17 @@
    "policy": "REJECT",
    "format": "ruleset",
    "mode": "ip_only",
-   "entry_count": 1145,
-   "size": 41808,
-   "updated_at": "2026-12-25 20:41:00 UTC+8",
+   "entry_count": 1156,
+   "size": 42258,
+   "updated_at": "2026-12-28 00:45:01 UTC+8",
    "sources": [
     "Sukka/ip/reject.conf",
     "Sukka/non_ip/reject.conf",
     "GetSomeFries/HTTPDNS.Block.list",
     "dler-io/HTTPDNS.list",
     "Ordiluna/BlockHttpDNS/BlockHttpDNS.list",
-    "Ordiluna/Advertising/Advertising.list"
+    "Ordiluna/Advertising/Advertising.list",
+    "AWAvenue/AWAvenue-Ads-Rule-Surge-RULE-SET.list"
    ]
   },
   {
