@@ -26,10 +26,13 @@
 import argparse
 import concurrent.futures
 import functools
+import hashlib
+import http.client
 import io
 import json
 import os
 import re
+import ssl
 import subprocess
 import sys
 import tarfile
@@ -44,11 +47,16 @@ WORK = ROOT / ".work"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120 Safari/537.36")
 WORKERS = 12
+SOURCE_WORKERS = 6
+RENDERER_VERSION = 1
 # 目录树 / ref 缓存的有效期。GitHub API 未认证时限流 60 次/小时,
 # 每个仓库都重新请求很快就用完了 —— 缓存几小时足够。
 TREE_TTL = 6 * 3600
 _TREE_MEMO = {}
 _REF_MEMO = {}
+_MEMO_LOCK = threading.Lock()
+_TLS_CONTEXT = ssl.create_default_context()
+_THREAD_LOCAL = threading.local()
 
 # 手工维护的规则集: 文件放在仓库根目录 (用户的 Surge 配置按那个路径引用),
 # 这里每次抓取都同步一份到 rules/manual/。
@@ -255,14 +263,72 @@ def build_sources():
     ]
 
 
-def curl_bytes(url, retries=4, timeout=120):
-    """带重试的下载。上游偶发失败是常态, 单次失败不该中断整轮。"""
+def source_config_hash(source):
+    """计算源配置的稳定哈希, 配置变化时自动使 catalog 增量缓存失效。"""
+    payload = json.dumps(
+        [
+            list(source.repos),
+            source.fmt,
+            str(source.dest_prefix),
+            list(source.exclude),
+            list(source.extensions),
+            source.kind,
+        ],
+        ensure_ascii=False,
+    ).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()[:16]
+
+
+def _has_proxy_env():
+    return any(
+        os.environ.get(k)
+        for k in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY",
+                  "http_proxy", "https_proxy", "all_proxy")
+    )
+
+
+def _get_thread_conn(host, port, timeout):
+    conns = getattr(_THREAD_LOCAL, "conns", None)
+    if conns is None:
+        conns = {}
+        _THREAD_LOCAL.conns = conns
+    key = (host, port)
+    conn = conns.get(key)
+    if conn is None:
+        conn = http.client.HTTPSConnection(
+            host, port, timeout=timeout, context=_TLS_CONTEXT)
+        conns[key] = conn
+    else:
+        conn.timeout = timeout
+        if conn.sock is not None:
+            conn.sock.settimeout(timeout)
+    return conn
+
+
+def _drop_thread_conn(host, port):
+    conns = getattr(_THREAD_LOCAL, "conns", None)
+    if not conns:
+        return
+    conn = conns.pop((host, port), None)
+    if conn is not None:
+        try:
+            conn.close()
+        except Exception:
+            pass
+
+
+def curl_bytes(url, retries=4, timeout=120, extra_headers=None):
+    """带重试的 curl 下载兜底。上游偶发失败是常态, 单次失败不该中断整轮。"""
     last = None
+    header_args = []
+    for k, v in (extra_headers or {}).items():
+        header_args += ["-H", f"{k}: {v}"]
     for attempt in range(retries):
         try:
             result = subprocess.run(
                 ["curl", "-sSL", "--fail", "--max-time", str(timeout),
-                 "--retry", "1", "--retry-delay", "1", "-A", UA, url],
+                 "--retry", "1", "--retry-delay", "1", "-A", UA,
+                 *header_args, url],
                 capture_output=True, timeout=timeout + 15)
             if result.returncode == 0 and result.stdout:
                 return result.stdout
@@ -273,26 +339,77 @@ def curl_bytes(url, retries=4, timeout=120):
     raise RuntimeError(f"{url}: {last or '下载失败'}")
 
 
-def _github_api_json(api, retries=3):
-    """请求 GitHub API 并返回解析后的 JSON。"""
-    token = github_token()
+def _https_get_once(url, headers=None, timeout=120):
+    """使用线程局部 HTTPS keep-alive 连接单次请求, 最多跟随 5 次重定向。"""
+    cur_url = url
+    cur_headers = dict(headers or {})
+    orig_host = urllib.parse.urlsplit(url).hostname
+    for _ in range(6):
+        parsed = urllib.parse.urlsplit(cur_url)
+        if parsed.scheme != "https" or not parsed.hostname:
+            raise RuntimeError(f"非 HTTPS 地址: {cur_url}")
+        host = parsed.hostname
+        port = parsed.port or 443
+        target = parsed.path or "/"
+        if parsed.query:
+            target = f"{target}?{parsed.query}"
+        req_headers = {
+            "User-Agent": UA,
+            "Connection": "keep-alive",
+        }
+        for k, v in cur_headers.items():
+            if k.lower() == "authorization" and host != orig_host:
+                continue
+            req_headers[k] = v
+        conn = _get_thread_conn(host, port, timeout)
+        try:
+            conn.request("GET", target, headers=req_headers)
+            resp = conn.getresponse()
+            body = resp.read()
+            status = resp.status
+            location = resp.getheader("Location")
+            if resp.will_close:
+                _drop_thread_conn(host, port)
+        except (http.client.HTTPException, OSError):
+            _drop_thread_conn(host, port)
+            raise
+        if status in (301, 302, 303, 307, 308) and location:
+            cur_url = urllib.parse.urljoin(cur_url, location)
+            continue
+        if status == 200 and body:
+            return body
+        if status >= 400:
+            _drop_thread_conn(host, port)
+        raise RuntimeError(f"HTTP {status}" + ("" if body else " (empty body)"))
+    raise RuntimeError("重定向次数过多")
+
+
+def _https_get_bytes(url, headers=None, retries=4, timeout=120):
+    """优先走线程局部 HTTPS keep-alive 连接池; 有代理或最终失败时回退到 curl。"""
+    if _has_proxy_env() or not url.startswith("https://"):
+        return curl_bytes(url, retries=retries, timeout=timeout, extra_headers=headers)
     last = None
     for attempt in range(retries):
         try:
-            command = ["curl", "-sSL", "--fail", "--max-time", "120",
-                       "-A", UA, "-H", "Accept: application/vnd.github+json"]
-            if token:
-                command += ["-H", f"Authorization: Bearer {token}"]
-            command.append(api)
-            result = subprocess.run(command, capture_output=True, timeout=150)
-            if result.returncode != 0:
-                raise RuntimeError(
-                    result.stderr.decode("utf-8", "ignore")[:200])
-            return json.loads(result.stdout)
+            return _https_get_once(url, headers=headers, timeout=timeout)
         except Exception as exc:
-            last = exc
-        time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(str(last))
+            last = str(exc)
+        if attempt + 1 < retries:
+            time.sleep(1.2 * (attempt + 1))
+    try:
+        return curl_bytes(url, retries=1, timeout=timeout, extra_headers=headers)
+    except Exception as exc:
+        raise RuntimeError(f"{url}: {last or exc}") from exc
+
+
+def _github_api_json(api, retries=3):
+    """请求 GitHub API 并返回解析后的 JSON。"""
+    token = github_token()
+    headers = {"Accept": "application/vnd.github+json"}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    raw = _https_get_bytes(api, headers=headers, retries=retries, timeout=120)
+    return json.loads(raw)
 
 
 def _read_tree_cache(cache):
@@ -309,8 +426,9 @@ def _read_tree_cache(cache):
 def github_tree(repo, branch, retries=3, use_cache=True):
     """列出仓库文件, 返回 ([(路径, 大小, sha)], 是否被截断)。结果缓存几小时。"""
     memo_key = (repo, branch)
-    if memo_key in _TREE_MEMO:
-        return _TREE_MEMO[memo_key]
+    with _MEMO_LOCK:
+        if memo_key in _TREE_MEMO:
+            return _TREE_MEMO[memo_key]
 
     api = f"https://api.github.com/repos/{repo}/git/trees/{branch}?recursive=1"
     cache = WORK / "trees" / f"{repo.replace('/', '__')}@{branch}.json"
@@ -318,7 +436,8 @@ def github_tree(repo, branch, retries=3, use_cache=True):
         try:
             cached = _read_tree_cache(cache)
             if cached is not None:
-                _TREE_MEMO[memo_key] = cached
+                with _MEMO_LOCK:
+                    _TREE_MEMO[memo_key] = cached
                 return cached
         except Exception:
             pass
@@ -338,7 +457,8 @@ def github_tree(repo, branch, retries=3, use_cache=True):
             encoding="utf-8",
         )
         result_pair = (out, truncated)
-        _TREE_MEMO[memo_key] = result_pair
+        with _MEMO_LOCK:
+            _TREE_MEMO[memo_key] = result_pair
         return result_pair
     except Exception as exc:
         # 拉不到就用缓存的旧目录树 —— 上游当天没动的话内容是一样的。
@@ -347,7 +467,8 @@ def github_tree(repo, branch, retries=3, use_cache=True):
                 cached = _read_tree_cache(cache)
                 if cached is not None:
                     log(f"{repo}: 用缓存的目录树兜底")
-                    _TREE_MEMO[memo_key] = cached
+                    with _MEMO_LOCK:
+                        _TREE_MEMO[memo_key] = cached
                     return cached
             except Exception:
                 pass
@@ -357,8 +478,9 @@ def github_tree(repo, branch, retries=3, use_cache=True):
 def github_ref_sha(repo, branch, retries=3, use_cache=True):
     """获取分支最新的 commit SHA, 结果缓存几小时。"""
     memo_key = (repo, branch)
-    if memo_key in _REF_MEMO:
-        return _REF_MEMO[memo_key]
+    with _MEMO_LOCK:
+        if memo_key in _REF_MEMO:
+            return _REF_MEMO[memo_key]
 
     api = f"https://api.github.com/repos/{repo}/git/ref/heads/{branch}"
     cache = WORK / "trees" / f"{repo.replace('/', '__')}@{branch}.ref.json"
@@ -366,7 +488,8 @@ def github_ref_sha(repo, branch, retries=3, use_cache=True):
         try:
             sha = json.loads(cache.read_text(encoding="utf-8")).get("sha", "")
             if sha:
-                _REF_MEMO[memo_key] = sha
+                with _MEMO_LOCK:
+                    _REF_MEMO[memo_key] = sha
                 return sha
         except Exception:
             pass
@@ -378,7 +501,8 @@ def github_ref_sha(repo, branch, retries=3, use_cache=True):
             raise RuntimeError(str(data.get("message"))[:120] or "缺少 commit sha")
         cache.parent.mkdir(parents=True, exist_ok=True)
         cache.write_text(json.dumps({"sha": sha}), encoding="utf-8")
-        _REF_MEMO[memo_key] = sha
+        with _MEMO_LOCK:
+            _REF_MEMO[memo_key] = sha
         return sha
     except Exception as exc:
         if cache.exists():
@@ -386,7 +510,8 @@ def github_ref_sha(repo, branch, retries=3, use_cache=True):
                 sha = json.loads(cache.read_text(encoding="utf-8")).get("sha", "")
                 if sha:
                     log(f"{repo}: 用缓存的分支 SHA 兜底")
-                    _REF_MEMO[memo_key] = sha
+                    with _MEMO_LOCK:
+                        _REF_MEMO[memo_key] = sha
                     return sha
             except Exception:
                 pass
@@ -402,6 +527,7 @@ class Downloader:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self.memo = {}
         self.inflight = {}
+        self.touched_names = set()
         self.guard = threading.Lock()
 
     def _cache_path(self, blob_sha):
@@ -428,8 +554,10 @@ class Downloader:
             path = self._cache_path(cache_key) if cache_key else None
             if path is not None and path.exists() and path.stat().st_size:
                 data = path.read_bytes()
+                with self.guard:
+                    self.touched_names.add(path.name)
             else:
-                data = curl_bytes(url, retries=retries, timeout=timeout)
+                data = _https_get_bytes(url, retries=retries, timeout=timeout)
                 if path is not None:
                     self.cache_dir.mkdir(parents=True, exist_ok=True)
                     tmp_fd, tmp_name = tempfile.mkstemp(
@@ -442,6 +570,8 @@ class Downloader:
                         if os.path.exists(tmp_name):
                             os.unlink(tmp_name)
                         raise
+                    with self.guard:
+                        self.touched_names.add(path.name)
             with self.guard:
                 self.memo[url] = data
             return data
@@ -628,7 +758,22 @@ def render(header, body, fmt):
     return ("\n".join(out) + "\n").encode("utf-8")
 
 
-def _write_ruleset_results(source, results, out_dir, errors, dry_run=False):
+def _source_files_valid(out_dir, entries):
+    """确认给定 catalog 条目对应的本地规则文件全部存在且字节大小一致。"""
+    for entry in entries:
+        rel = entry.get("path")
+        expected_size = entry.get("size")
+        if not rel or expected_size is None:
+            return False
+        p = out_dir / rel
+        if not p.is_file():
+            return False
+        if p.stat().st_size != expected_size:
+            return False
+    return True
+
+
+def _write_ruleset_results(source, results, out_dir, errors, dry_run=False, sha_by_rel=None):
     """执行路径撞名检查、规则解析去重、排序写盘并构造 catalog 条目。"""
     seen = {}
     deduped_results = []
@@ -656,7 +801,7 @@ def _write_ruleset_results(source, results, out_dir, errors, dry_run=False):
         path = out_dir / rel
         content = render(header_of(payload), body, fmt)
         encoded_path = urllib.parse.quote(upstream_path, safe="/")
-        entries.append({
+        entry = {
             "path": str(rel),
             "source": source.name,
             "format": fmt,
@@ -664,7 +809,11 @@ def _write_ruleset_results(source, results, out_dir, errors, dry_run=False):
             "size": len(content),
             "upstream": f"https://github.com/{repo}/blob/{branch}/{encoded_path}",
             "unsupported_types": unsupported,
-        })
+        }
+        blob_sha = (sha_by_rel or {}).get(str(rel))
+        if blob_sha:
+            entry["sha"] = blob_sha
+        entries.append(entry)
         if not dry_run:
             path.parent.mkdir(parents=True, exist_ok=True)
             # 内容没变就不动文件 —— 免得每次都产生一次无意义的时间戳 diff。
@@ -673,14 +822,44 @@ def _write_ruleset_results(source, results, out_dir, errors, dry_run=False):
     return entries
 
 
-def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
-    """抓一个源, 返回 (条目列表, 错误列表, 预期路径集合, 目录树是否截断)。"""
+def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True,
+                 existing_by_path=None, can_reuse=False, old_source_commits=None):
+    """抓一个源, 返回 (条目列表, 错误列表, 预期路径集合, 目录树是否截断, 源版本信息)。"""
     files, truncated = source_files(source, use_cache=use_cache)
-    expected_paths = {
-        str(local_path(source, repo, upstream_path))
-        for repo, _branch, upstream_path, _size, _sha in files
-    }
-    log(f"{source.name}: 上游 {len(files)} 个文件")
+    expected_paths = set()
+    seen_origin = {}
+    reused = []
+    to_fetch = []
+    errors = []
+    sha_by_rel = {}
+    cfg_hash = source_config_hash(source)
+
+    for item in files:
+        repo, branch, upstream_path, _size, sha = item
+        rel = local_path(source, repo, upstream_path)
+        key = str(rel)
+        origin = f"{repo}/{upstream_path}"
+        if key in seen_origin:
+            errors.append(f"路径冲突: {key} 同时对应 {seen_origin[key]} 和 {origin}")
+            continue
+        seen_origin[key] = origin
+        expected_paths.add(key)
+        sha_by_rel[key] = sha
+        if can_reuse and existing_by_path and sha:
+            old = existing_by_path.get(key)
+            if (
+                old
+                and old.get("source") == source.name
+                and old.get("sha") == sha
+                and old.get("size") is not None
+                and (out_dir / rel).is_file()
+                and (out_dir / rel).stat().st_size == old.get("size")
+            ):
+                reused.append(old)
+                continue
+        to_fetch.append(item)
+
+    log(f"{source.name}: 上游 {len(files)} 个文件 (增量复用 {len(reused)}, 拉取 {len(to_fetch)})")
 
     def handle(item):
         repo, branch, upstream_path, _size, sha = item
@@ -695,28 +874,143 @@ def fetch_source(source, downloader, out_dir, dry_run=False, use_cache=True):
                 upstream_path, payload, fmt)
 
     results = []
-    errors = []
-    with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
-        futures = {pool.submit(handle, item): item for item in files}
-        for future in concurrent.futures.as_completed(futures):
-            repo, _branch, upstream_path, _size, _sha = futures[future]
-            try:
+    if to_fetch:
+        with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+            futures = {pool.submit(handle, item): item for item in to_fetch}
+            for future in concurrent.futures.as_completed(futures):
+                repo, _branch, upstream_path, _size, _sha = futures[future]
+                try:
+                    results.append(future.result())
+                except Exception as exc:
+                    errors.append(f"{repo}/{upstream_path}: {exc}")
+
+    new_entries = _write_ruleset_results(
+        source, results, out_dir, errors, dry_run=dry_run, sha_by_rel=sha_by_rel)
+    return reused + new_entries, errors, expected_paths, truncated, {"config_hash": cfg_hash}
+
+
+def _matches_source_filter(source, upstream_path, prefix_no_slash):
+    if prefix_no_slash and not upstream_path.startswith(f"{prefix_no_slash}/"):
+        return False
+    if source.extensions and not upstream_path.endswith(source.extensions):
+        return False
+    if any(bad in upstream_path for bad in source.exclude):
+        return False
+    return True
+
+
+def _fetch_git_sparse_incremental(source, downloader, out_dir, repo, branch,
+                                  prefix_no_slash, prev_sha, commit_sha,
+                                  old_entries, dry_run=False):
+    """通过 GitHub Compare API 仅拉取两次 commit 之间变动的规则文件。"""
+    api = f"https://api.github.com/repos/{repo}/compare/{prev_sha}...{commit_sha}"
+    resp = _github_api_json(api, retries=2)
+    if resp.get("status") != "ahead":
+        raise RuntimeError(f"compare status={resp.get('status')}")
+    files = resp.get("files")
+    if not isinstance(files, list) or len(files) >= 250:
+        raise RuntimeError(f"compare files count invalid/too large: {len(files) if isinstance(files, list) else 'none'}")
+    if len(resp.get("commits") or []) >= 250:
+        raise RuntimeError("compare commits list truncated (>=250)")
+
+    allowed_statuses = {"added", "modified", "removed", "renamed"}
+    kept_by_path = {e["path"]: e for e in old_entries}
+    fetch_items = []
+    sha_by_rel = {}
+    removed_count = 0
+
+    for item in files:
+        status = item.get("status")
+        if status not in allowed_statuses:
+            raise RuntimeError(f"unsupported compare status: {status}")
+        prev_name = item.get("previous_filename")
+        filename = item.get("filename") or ""
+        if status in ("removed", "renamed"):
+            target_rm = prev_name if status == "renamed" else filename
+            if target_rm and _matches_source_filter(source, target_rm, prefix_no_slash):
+                rm_rel = str(local_path(source, repo, target_rm))
+                if kept_by_path.pop(rm_rel, None) is not None:
+                    removed_count += 1
+        if status in ("added", "modified", "renamed") and filename:
+            if _matches_source_filter(source, filename, prefix_no_slash):
+                rel = local_path(source, repo, filename)
+                rel_str = str(rel)
+                kept_by_path.pop(rel_str, None)
+                blob_sha = item.get("sha") or ""
+                sha_by_rel[rel_str] = blob_sha
+                fetch_items.append((rel, filename, blob_sha))
+
+    def handle(entry):
+        rel, upstream_path, blob_sha = entry
+        encoded_path = urllib.parse.quote(upstream_path, safe="/")
+        url = f"https://raw.githubusercontent.com/{repo}/{commit_sha}/{encoded_path}"
+        payload = downloader.get(url, blob_sha=blob_sha)
+        fmt = source.fmt
+        if fmt == "mixed":
+            fmt = detect_format(payload.decode("utf-8-sig", "ignore"), upstream_path)
+        return (rel, repo, branch, upstream_path, payload, fmt)
+
+    results = []
+    if fetch_items:
+        with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+            futures = [pool.submit(handle, it) for it in fetch_items]
+            for future in concurrent.futures.as_completed(futures):
                 results.append(future.result())
-            except Exception as exc:
-                errors.append(f"{repo}/{upstream_path}: {exc}")
 
-    entries = _write_ruleset_results(
-        source, results, out_dir, errors, dry_run=dry_run)
-    return entries, errors, expected_paths, truncated
+    errors = []
+    new_entries = _write_ruleset_results(
+        source, results, out_dir, errors, dry_run=dry_run, sha_by_rel=sha_by_rel)
+    if errors:
+        raise RuntimeError(errors[0])
+
+    merged = list(kept_by_path.values()) + new_entries
+    expected_paths = {e["path"] for e in merged}
+    log(f"{source.name}: 上游 {len(merged)} 个文件 "
+        f"(Compare 增量 {prev_sha[:8]}..{commit_sha[:8]}: 拉取 {len(fetch_items)}, 移除 {removed_count})")
+    return merged, [], expected_paths
 
 
-def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True):
-    """用 git 浅克隆 + 稀疏检出抓取大目录源, 按分支 commit SHA 缓存 tarball。"""
+def fetch_git_sparse(source, downloader, out_dir, dry_run=False, use_cache=True,
+                     existing_by_path=None, can_reuse=False, old_source_commits=None):
+    """用 git 浅克隆 + 稀疏检出抓取大目录源, 支持 commit SHA 跳过与 Compare API 增量拉取。"""
     repo, branch, prefix = source.repos[0]
     prefix_no_slash = (prefix or "").rstrip("/")
     commit_sha = github_ref_sha(repo, branch, use_cache=use_cache)
+    cfg_hash = source_config_hash(source)
+    commit_info = {"sha": commit_sha, "config_hash": cfg_hash}
+
+    old_entries = [
+        e for e in (existing_by_path or {}).values()
+        if e.get("source") == source.name
+    ]
+    old_commit = (old_source_commits or {}).get(source.name)
+
+    if can_reuse and old_commit == commit_info and old_entries and _source_files_valid(out_dir, old_entries):
+        log(f"{source.name}: 上游未变化 ({commit_sha[:12]}), 增量复用 {len(old_entries)} 个文件")
+        return old_entries, [], {e["path"] for e in old_entries}, False, commit_info
+
+    if (
+        can_reuse
+        and isinstance(old_commit, dict)
+        and old_commit.get("config_hash") == cfg_hash
+        and old_commit.get("sha")
+        and old_commit.get("sha") != commit_sha
+        and old_entries
+        and _source_files_valid(out_dir, old_entries)
+    ):
+        prev_sha = old_commit["sha"]
+        try:
+            merged, errs, expected = _fetch_git_sparse_incremental(
+                source, downloader, out_dir, repo, branch, prefix_no_slash,
+                prev_sha, commit_sha, old_entries, dry_run=dry_run,
+            )
+            return merged, errs, expected, False, commit_info
+        except Exception as exc:
+            log(f"  {source.name}: Compare 增量回退至全量稀疏克隆 ({exc})")
+
     cache_dir = WORK / "cache"
     cache_path = cache_dir / f"sparse-{repo.replace('/', '__')}-{commit_sha}.tar.gz"
+    actual_sha = commit_sha
 
     raw_items = []
     if use_cache and cache_path.exists() and cache_path.stat().st_size:
@@ -769,7 +1063,8 @@ def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True
                 rel_sub = p.relative_to(tmp_path).as_posix()
                 raw_items.append((rel_sub, p.read_bytes()))
 
-            if use_cache and actual_sha:
+            # 临时 CI Runner 无需浪费 6~10s 压缩不会持久化的 sparse tarball
+            if use_cache and actual_sha and not os.environ.get("CI"):
                 cache_dir.mkdir(parents=True, exist_ok=True)
                 actual_cache = (
                     cache_dir / f"sparse-{repo.replace('/', '__')}-{actual_sha}.tar.gz"
@@ -792,7 +1087,8 @@ def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True
                     ref_cache.parent.mkdir(parents=True, exist_ok=True)
                     ref_cache.write_text(
                         json.dumps({"sha": actual_sha}), encoding="utf-8")
-                    _REF_MEMO[(repo, branch)] = actual_sha
+                    with _MEMO_LOCK:
+                        _REF_MEMO[(repo, branch)] = actual_sha
 
     results = []
     expected_paths = set()
@@ -809,17 +1105,35 @@ def fetch_git_sparse(source, _downloader, out_dir, dry_run=False, use_cache=True
         expected_paths.add(str(rel))
         results.append((rel, repo, branch, upstream_path, payload, fmt))
 
-    log(f"{source.name}: 上游 {len(results)} 个文件")
+    log(f"{source.name}: 上游 {len(results)} 个文件 (全量稀疏克隆)")
     errors = []
     entries = _write_ruleset_results(
         source, results, out_dir, errors, dry_run=dry_run)
-    return entries, errors, expected_paths, False
+    return entries, errors, expected_paths, False, {"sha": actual_sha, "config_hash": cfg_hash}
 
 
-def fetch_v2fly(source, downloader, out_dir, dry_run=False, use_cache=True):
+def fetch_v2fly(source, downloader, out_dir, dry_run=False, use_cache=True,
+                existing_by_path=None, can_reuse=False, old_source_commits=None):
     """从 v2fly/domain-list-community 单次拉取 tarball 并按官方语义展开。"""
     repo, branch, _prefix = source.repos[0]
     commit_sha = github_ref_sha(repo, branch, use_cache=use_cache)
+    cfg_hash = source_config_hash(source)
+    commit_info = {"sha": commit_sha, "config_hash": cfg_hash}
+
+    old_entries = [
+        e for e in (existing_by_path or {}).values()
+        if e.get("source") == source.name
+    ]
+    if (
+        can_reuse
+        and old_source_commits
+        and old_source_commits.get(source.name) == commit_info
+        and old_entries
+        and _source_files_valid(out_dir, old_entries)
+    ):
+        log(f"{source.name}: 上游未变化 ({commit_sha[:12]}), 增量复用 {len(old_entries)} 个文件")
+        return old_entries, [], {e["path"] for e in old_entries}, False, commit_info
+
     tar_url = f"https://codeload.github.com/{repo}/tar.gz/{commit_sha}"
     payload = downloader.get(tar_url, blob_sha=f"tarball-{commit_sha}", timeout=180)
 
@@ -966,7 +1280,7 @@ def fetch_v2fly(source, downloader, out_dir, dry_run=False, use_cache=True):
             if not path.exists() or path.read_bytes() != content:
                 path.write_bytes(content)
 
-    return entries, errors, expected_paths, False
+    return entries, errors, expected_paths, False, commit_info
 
 
 def prune(out_dir, keep, prefixes=None):
@@ -1058,7 +1372,39 @@ def manual_entries(out_dir):
     return out
 
 
-def build_catalog(entries, out_dir):
+def _prune_stale_cache(cache_dir, active_commits, touched_names, max_age_days=7):
+    """全量更新成功后清理过期缓存文件, 防止 .work/cache 无限膨胀。"""
+    if not cache_dir.exists():
+        return 0
+    active_shas = {
+        info["sha"] for info in (active_commits or {}).values()
+        if isinstance(info, dict) and info.get("sha")
+    }
+    cutoff = time.time() - max_age_days * 86400
+    removed = 0
+    for path in list(cache_dir.iterdir()):
+        if not path.is_file():
+            continue
+        name = path.name
+        if name.startswith("sparse-") and name.endswith(".tar.gz"):
+            if not any(sha in name for sha in active_shas):
+                path.unlink(missing_ok=True)
+                removed += 1
+        elif name.startswith("tarball-") and name.endswith(".bin"):
+            if not any(sha in name for sha in active_shas):
+                path.unlink(missing_ok=True)
+                removed += 1
+        elif name.endswith(".bin") and name not in touched_names:
+            try:
+                if path.stat().st_mtime < cutoff:
+                    path.unlink(missing_ok=True)
+                    removed += 1
+            except OSError:
+                pass
+    return removed
+
+
+def build_catalog(entries, out_dir, source_commits=None):
     by_source = {}
     for entry in entries:
         by_source.setdefault(entry["source"], []).append(entry)
@@ -1068,8 +1414,10 @@ def build_catalog(entries, out_dir):
     if missing:
         log(f"警告: {len(missing)} 个文件没落盘, 索引与实际不符")
     catalog = {
+        "renderer_version": RENDERER_VERSION,
         "rule_count": len(entries),
         "total_entry_count": sum(e["entry_count"] for e in entries),
+        "source_commits": dict(sorted((source_commits or {}).items())),
         "sources": [
             {
                 "name": name,
@@ -1112,15 +1460,23 @@ def main():
             return 1
 
     existing_by_path = {}
+    old_renderer_version = None
+    old_source_commits = {}
     catalog_path = out_dir / "catalog.json"
     if catalog_path.exists():
         try:
             old_catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+            old_renderer_version = old_catalog.get("renderer_version")
+            if isinstance(old_catalog.get("source_commits"), dict):
+                old_source_commits = dict(old_catalog["source_commits"])
             for entry in old_catalog.get("rules", []):
                 if "path" in entry:
                     existing_by_path[entry["path"]] = entry
         except Exception as exc:
             log(f"警告: 读取旧 catalog.json 失败 ({exc}), 将仅基于本轮结果重建")
+
+    can_reuse = use_cache and (old_renderer_version == RENDERER_VERSION)
+    source_commits = dict(old_source_commits)
 
     entries = []
     errors = []
@@ -1128,6 +1484,7 @@ def main():
     prune_keep = set()
     tree_failed = False
 
+    active_sources = []
     for source in sources:
         if source.archived and not args.source and not args.include_archived:
             dest_dir = out_dir / source.dest_prefix
@@ -1139,26 +1496,50 @@ def main():
                 log(f"{source.name}: 上游已归档, 跳过重复拉取 "
                     f"(保留本地 {existing_count} 个文件)")
                 continue
+        active_sources.append(source)
 
+    def run_source(source):
         if source.kind == "v2fly":
             fetcher = fetch_v2fly
         elif source.kind == "git_sparse":
             fetcher = fetch_git_sparse
         else:
             fetcher = fetch_source
-        try:
-            source_entries, source_errors, expected_paths, truncated = fetcher(
-                source, downloader, out_dir,
-                dry_run=args.dry_run, use_cache=use_cache)
-        except Exception as exc:
+        return fetcher(
+            source, downloader, out_dir,
+            dry_run=args.dry_run, use_cache=use_cache,
+            existing_by_path=existing_by_path,
+            can_reuse=can_reuse,
+            old_source_commits=old_source_commits,
+        )
+
+    results_by_name = {}
+    if active_sources:
+        with concurrent.futures.ThreadPoolExecutor(
+            max_workers=min(SOURCE_WORKERS, len(active_sources))
+        ) as pool:
+            future_map = {pool.submit(run_source, src): src for src in active_sources}
+            for future in concurrent.futures.as_completed(future_map):
+                src = future_map[future]
+                try:
+                    results_by_name[src.name] = (True, future.result())
+                except Exception as exc:
+                    results_by_name[src.name] = (False, exc)
+
+    for source in active_sources:
+        ok, payload = results_by_name[source.name]
+        if not ok:
             tree_failed = True
-            errors.append(f"{source.name}: {exc}")
-            log(f"  {source.name}: 拉取目录树失败 ({exc}), 保留已有本地文件")
+            errors.append(f"{source.name}: {payload}")
+            log(f"  {source.name}: 拉取目录树失败 ({payload}), 保留已有本地文件")
             continue
+        source_entries, source_errors, expected_paths, truncated, commit_info = payload
         entries += source_entries
         errors += source_errors
         if source_errors:
             log(f"  {source.name}: {len(source_errors)} 个文件下载失败")
+        if commit_info is not None:
+            source_commits[source.name] = commit_info
         if not truncated:
             prune_prefixes.append(source.dest_prefix)
             prune_keep.update(expected_paths)
@@ -1184,11 +1565,16 @@ def main():
                 preserved.append(old_entry)
 
         catalog_entries = entries + preserved + manual_entries(out_dir)
-        catalog = build_catalog(catalog_entries, out_dir)
+        catalog = build_catalog(catalog_entries, out_dir, source_commits=source_commits)
         log(f"catalog: {catalog['rule_count']} 个文件, "
             f"{catalog['total_entry_count']} 条规则")
         if removed:
             log(f"清理了 {len(removed)} 个上游已删除的文件")
+        if not args.source and not tree_failed:
+            pruned_cache = _prune_stale_cache(
+                WORK / "cache", source_commits, downloader.touched_names)
+            if pruned_cache:
+                log(f"清理了 {pruned_cache} 个过期缓存文件")
         summary_entries = catalog_entries
     else:
         summary_entries = entries
