@@ -41,15 +41,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v7
-        with:
-          fetch-depth: 20
-
       - id: check
         name: 检查是否跳过兜底重跑
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            LAST_TS=$(git log -1 --grep='chore(surgerule): 自动更新规则集' --format=%ct || echo 0)
+            LAST_DATE=$(gh api "repos/${{ github.repository }}/commits?sha=main&per_page=15" \
+              --jq '[.[] | select(.commit.message | startswith("chore(surgerule): 自动更新规则集"))][0].commit.committer.date // ""' 2>/dev/null || echo "")
+            LAST_TS=0
+            if [ -n "$LAST_DATE" ]; then
+              LAST_TS=$(date -d "$LAST_DATE" +%s 2>/dev/null || echo 0)
+            fi
             NOW_TS=$(date +%s)
             DIFF=$((NOW_TS - ${LAST_TS:-0}))
             if [ "${LAST_TS:-0}" -gt 0 ] && [ "$DIFF" -lt 79200 ]; then
@@ -60,6 +63,11 @@ jobs:
             fi
           fi
           echo "skip=false" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v7
+        if: steps.check.outputs.skip != 'true'
+        with:
+          fetch-depth: 1
 
       - uses: actions/setup-python@v7
         if: steps.check.outputs.skip != 'true'
@@ -72,14 +80,19 @@ jobs:
           # tree API 未认证时限流 60 次/小时, 几个仓库就吃光了
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_SOURCE: ${{ inputs.source }}
+          PYTHONUNBUFFERED: "1"
         run: |
           set -o pipefail
           ARGS=()
           if [ -n "$INPUT_SOURCE" ] && [ "$INPUT_SOURCE" != "all" ]; then
             ARGS+=(--source "$INPUT_SOURCE")
           fi
+          T0=$(date +%s)
           python3 SurgeRule/tools/fetch_surgerule.py "${ARGS[@]}" 2>&1 | tee /tmp/fetch.log
+          T1=$(date +%s)
           python3 SurgeRule/tools/build_groups.py 2>&1 | tee -a /tmp/fetch.log
+          T2=$(date +%s)
+          echo "耗时: fetch=$((T1 - T0))s, build_groups=$((T2 - T1))s" | tee -a /tmp/fetch.log
 
       - name: 提交变更
         if: steps.check.outputs.skip != 'true'
@@ -89,7 +102,7 @@ jobs:
             exit 0
           fi
 
-          SUMMARY=$(grep -E '^(完成|catalog|groups:)' /tmp/fetch.log | tr '\n' ' ' | sed 's/  */ /g')
+          SUMMARY=$(grep -E '^(完成|catalog|groups:|耗时:)' /tmp/fetch.log | tr '\n' ' ' | sed 's/  */ /g')
           git config user.name "surgerule-bot"
           git config user.email "surgerule-bot@users.noreply.github.com"
           git add SurgeRule
@@ -104,6 +117,6 @@ jobs:
             echo "### SurgeRule 自动更新"
             echo ""
             echo '```'
-            grep -E '^(完成|catalog|groups:|手工规则集|清理了|失败|警告|  )' /tmp/fetch.log | head -30 || true
+            grep -E '^(完成|catalog|groups:|手工规则集|清理了|失败|警告|耗时:|  )' /tmp/fetch.log | head -30 || true
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
