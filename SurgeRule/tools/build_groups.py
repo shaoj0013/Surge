@@ -15,10 +15,10 @@
     SurgeRule/groups/DMIT-Rules.conf   可直接替换 DMIT 配置第 8~10 节的规则段
 """
 import argparse
-import ipaddress
 import itertools
 import json
 import re
+import socket
 import sys
 import urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -48,6 +48,7 @@ _HOST_URL_SUFFIX_RE = re.compile(r"(?:\(\?::\\d\+\)\?)?(?:\(\?:/\|\$\)|\$)$")
 _WILDCARD_SAFE_RE = re.compile(r"^[a-z0-9.*?\-\[\]]+$")
 _OPT_CLASS_RE = re.compile(r"(\[[a-zA-Z0-9\-]+\])\?")
 _LITERAL_GROUP_RE = re.compile(r"\(([a-zA-Z0-9.\-]+(?:\|[a-zA-Z0-9.\-]+)+)\)")
+_BAD_DOMAIN_CHARS_RE = re.compile(r"[*?, /]")
 
 POLLUTION_GUARD = {
     "AI-Suite": {
@@ -220,7 +221,7 @@ def _wildcard_covered_by_suffix(pattern, suffix_set):
     labels = pattern.lower().split(".")
     last_wild = -1
     for i, lbl in enumerate(labels):
-        if "*" in lbl or "?" in lbl:
+        if "*" in lbl or "?" in lbl or "[" in lbl:
             last_wild = i
     tail = labels[last_wild + 1:]
     if not tail:
@@ -232,57 +233,80 @@ def load_source_entries(path, fmt):
     """读取单个规则文件, 返回归一化后的 [(TYPE, value)] 列表。"""
     entries = []
     text = path.read_text(encoding="utf-8-sig", errors="ignore")
+    is_ascii = text.isascii()
+    append = entries.append
+    domain_types = DOMAIN_TYPES
+    ip_types = IP_TYPES
     for raw in text.splitlines():
         line = raw.strip()
-        if not line or line.startswith("#") or line.startswith(";"):
+        if not line:
+            continue
+        c0 = line[0]
+        if c0 == "#" or c0 == ";":
             continue
         if fmt == "domainset":
-            line = line.split("//", 1)[0].split("#", 1)[0].strip()
+            if "//" in line:
+                line = line.split("//", 1)[0].strip()
+            if "#" in line:
+                line = line.split("#", 1)[0].strip()
             if not line:
                 continue
-            if line.startswith("."):
-                norm = _normalize_domain(line[1:])
+            if line[0] == ".":
+                bare = line[1:]
+                norm = bare.strip().lower() if is_ascii else _normalize_domain(bare)
                 if norm is None:
                     print(f"警告: 跳过无效 IDN 域名 ({path.name}): {line}", file=sys.stderr)
                     continue
-                entries.append(("DOMAIN-SUFFIX", norm))
+                if norm:
+                    append(("DOMAIN-SUFFIX", norm))
+                else:
+                    append(("DOMAIN-SUFFIX", ""))
             else:
-                norm = _normalize_domain(line)
+                norm = line.lower() if is_ascii else _normalize_domain(line)
                 if norm is None:
                     print(f"警告: 跳过无效 IDN 域名 ({path.name}): {line}", file=sys.stderr)
                     continue
-                entries.append(("DOMAIN", norm))
+                append(("DOMAIN", norm))
             continue
 
-        while line.startswith("-"):
-            line = line[1:].strip()
+        if c0 == "-":
+            while line.startswith("-"):
+                line = line[1:].strip()
         if "," not in line:
             continue
         kind, value = line.split(",", 1)
         kind = kind.strip().upper()
         value = value.strip()
         if kind not in ("URL-REGEX", "USER-AGENT", "AND", "OR", "NOT"):
-            value = value.split("//", 1)[0].split("#", 1)[0].strip().rstrip(",").strip()
+            if "//" in value:
+                value = value.split("//", 1)[0]
+            if "#" in value:
+                value = value.split("#", 1)[0]
+            value = value.strip().rstrip(",").strip()
         if not kind or not value or kind == "GEOIP":
             continue
         if kind == "OR" and _PURE_IP_OR_RE.match(value):
             for sub_kind, sub_val in _INNER_IP_RE.findall(value):
                 sub_val = sub_val.strip()
                 if sub_val:
-                    entries.append((sub_kind.upper(), sub_val))
+                    append((sub_kind.upper(), sub_val))
             continue
-        if kind in DOMAIN_TYPES:
-            value = value.split(",", 1)[0].strip().lower()
-            if kind in ("DOMAIN", "DOMAIN-SUFFIX") and ("*" in value or "?" in value):
-                kind = "DOMAIN-WILDCARD"
-            elif kind in ("DOMAIN", "DOMAIN-SUFFIX"):
-                norm = _normalize_domain(value)
-                if norm is None:
-                    print(f"警告: 跳过无效 IDN 域名 ({path.name}): {value}", file=sys.stderr)
-                    continue
-                value = norm
-        elif kind in IP_TYPES:
-            value = value.split(",", 1)[0].strip()
+        if kind in domain_types:
+            if "," in value:
+                value = value.split(",", 1)[0]
+            value = value.strip().lower()
+            if kind in ("DOMAIN", "DOMAIN-SUFFIX"):
+                if "*" in value or "?" in value:
+                    kind = "DOMAIN-WILDCARD"
+                elif not is_ascii:
+                    norm = _normalize_domain(value)
+                    if norm is None:
+                        print(f"警告: 跳过无效 IDN 域名 ({path.name}): {value}", file=sys.stderr)
+                        continue
+                    value = norm
+        elif kind in ip_types:
+            if "," in value:
+                value = value.split(",", 1)[0].strip()
         elif kind == "URL-REGEX":
             sanitized = _sanitize_url_regex(value)
             if sanitized is None:
@@ -294,43 +318,127 @@ def load_source_entries(path, fmt):
                 entries.extend(converted)
                 continue
             value = sanitized
-        entries.append((kind, value))
+        append((kind, value))
     return entries
+
+
+def _has_parent_suffix(domain, suffix_set):
+    """用切片查找替代 split/join, 检查 domain 是否存在任意父级后缀命中 suffix_set。"""
+    idx = domain.find(".")
+    while idx != -1:
+        if domain[idx + 1:] in suffix_set:
+            return True
+        idx = domain.find(".", idx + 1)
+    return False
 
 
 def prune_redundant_domains(exact_set, suffix_set):
     """移除被父级 DOMAIN-SUFFIX 完全覆盖的子级 DOMAIN-SUFFIX 与精确 DOMAIN。"""
     kept_suffix = set()
     for suf in suffix_set:
-        parts = suf.split(".")
-        if not any(".".join(parts[i:]) in suffix_set for i in range(1, len(parts))):
+        if not _has_parent_suffix(suf, suffix_set):
             kept_suffix.add(suf)
 
     kept_exact = set()
     for dom in exact_set:
-        parts = dom.split(".")
-        if not any(".".join(parts[i:]) in kept_suffix for i in range(len(parts))):
+        if dom not in kept_suffix and not _has_parent_suffix(dom, kept_suffix):
             kept_exact.add(dom)
     return kept_exact, kept_suffix
 
 
+def _parse_cidr_interval(val, af, bits):
+    """将 IPv4/IPv6 CIDR 或裸 IP 解析为 (start, end) 整数闭区间; 无效返回 None。"""
+    if "/" in val:
+        addr_s, plen_s = val.split("/", 1)
+        if not plen_s or not plen_s.isascii() or not plen_s.isdigit():
+            return None
+        plen = int(plen_s)
+        if plen > bits or (len(plen_s) > 1 and plen_s[0] == "0"):
+            return None
+    else:
+        addr_s = val
+        plen = bits
+    try:
+        addr_int = int.from_bytes(socket.inet_pton(af, addr_s), "big")
+    except OSError:
+        return None
+    if plen == bits:
+        return (addr_int, addr_int)
+    host_mask = (1 << (bits - plen)) - 1
+    start = addr_int & ~host_mask
+    return (start, start | host_mask)
+
+
+def _is_strict_cidr(val, af, bits):
+    """校验严格 CIDR 格式 (主机位必须全 0 且前缀合法)。"""
+    if "/" not in val:
+        return False
+    addr_s, plen_s = val.split("/", 1)
+    if not plen_s or not plen_s.isascii() or not plen_s.isdigit():
+        return False
+    plen = int(plen_s)
+    if plen > bits or (len(plen_s) > 1 and plen_s[0] == "0"):
+        return False
+    try:
+        addr_int = int.from_bytes(socket.inet_pton(af, addr_s), "big")
+    except OSError:
+        return False
+    if plen == bits:
+        return True
+    host_mask = (1 << (bits - plen)) - 1
+    return (addr_int & host_mask) == 0
+
+
+def _merge_and_emit_cidrs(intervals, label, af, bits, byte_len, body_set):
+    """合并重叠或相邻的整数区间并分解为最简 CIDR 字符串集合。"""
+    if not intervals:
+        return
+    intervals.sort()
+    cur_s, cur_e = intervals[0]
+    merged = []
+    for s, e in intervals[1:]:
+        if s <= cur_e + 1:
+            if e > cur_e:
+                cur_e = e
+        else:
+            merged.append((cur_s, cur_e))
+            cur_s, cur_e = s, e
+    merged.append((cur_s, cur_e))
+
+    full_block = 1 << bits
+    inet_ntop = socket.inet_ntop
+    add = body_set.add
+    for cur, end in merged:
+        while cur <= end:
+            max_size = (cur & -cur) if cur else full_block
+            rem = end - cur + 1
+            limit = max_size if max_size < rem else rem
+            shift = limit.bit_length() - 1
+            plen = bits - shift
+            add(f"{label},{inet_ntop(af, cur.to_bytes(byte_len, 'big'))}/{plen},no-resolve")
+            cur += 1 << shift
+
+
 def collapse_ip_rules(entries):
     """合并重叠/相邻 IPv4/IPv6 网段并对 IP-ASN 去重, 统一附加 ,no-resolve。"""
-    v4_nets = []
-    v6_nets = []
+    v4_intervals = []
+    v6_intervals = []
     body_set = set()
+    af4, af6 = socket.AF_INET, socket.AF_INET6
     for kind, val in entries:
         if kind == "IP-CIDR":
-            try:
-                v4_nets.append(ipaddress.IPv4Network(val, strict=False))
-            except ValueError:
+            iv = _parse_cidr_interval(val, af4, 32)
+            if iv is None:
                 print(f"警告: 跳过无效 IP-CIDR: {val}", file=sys.stderr)
+            else:
+                v4_intervals.append(iv)
             continue
         elif kind == "IP-CIDR6":
-            try:
-                v6_nets.append(ipaddress.IPv6Network(val, strict=False))
-            except ValueError:
+            iv = _parse_cidr_interval(val, af6, 128)
+            if iv is None:
                 print(f"警告: 跳过无效 IP-CIDR6: {val}", file=sys.stderr)
+            else:
+                v6_intervals.append(iv)
             continue
         elif kind == "IP-ASN":
             if not val.isdigit():
@@ -338,10 +446,8 @@ def collapse_ip_rules(entries):
                 continue
         body_set.add(f"{kind},{val},no-resolve")
 
-    for net in ipaddress.collapse_addresses(v4_nets):
-        body_set.add(f"IP-CIDR,{net},no-resolve")
-    for net in ipaddress.collapse_addresses(v6_nets):
-        body_set.add(f"IP-CIDR6,{net},no-resolve")
+    _merge_and_emit_cidrs(v4_intervals, "IP-CIDR", af4, 32, 4, body_set)
+    _merge_and_emit_cidrs(v6_intervals, "IP-CIDR6", af6, 128, 16, body_set)
     return sorted(body_set)
 
 
@@ -353,8 +459,7 @@ def covered_by_domainset(kind, value, ds_exact, ds_suffix):
             return True
     elif kind != "DOMAIN-SUFFIX":
         return False
-    parts = v.split(".")
-    return any(".".join(parts[i:]) in ds_suffix for i in range(len(parts)))
+    return v in ds_suffix or _has_parent_suffix(v, ds_suffix)
 
 
 def now_stamp():
@@ -429,9 +534,11 @@ def build_dmit_conf(specs, manifest_by_name):
     return "\n".join(lines).encode("utf-8")
 
 
-def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
+def validate_outputs(groups_dir, manifest, dmit_conf_bytes, lines_by_file=None):
     """构建后全量语法与引用一致性校验, 防止脏规则进入 groups/ 或 DMIT-Rules.conf。"""
     errors = []
+    bad_dom_search = _BAD_DOMAIN_CHARS_RE.search
+    af4, af6 = socket.AF_INET, socket.AF_INET6
     for entry in manifest["groups"]:
         fname = entry["file"]
         path = groups_dir / fname
@@ -439,48 +546,57 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
             errors.append(f"{fname}: 文件不存在")
             continue
         fmt = entry["format"]
-        lines = [
-            l.strip() for l in path.read_text(encoding="utf-8").splitlines()
-            if l.strip() and not l.strip().startswith("#")
-        ]
+        if lines_by_file is not None and fname in lines_by_file:
+            if path.stat().st_size != entry["size"]:
+                errors.append(
+                    f"{fname}: 文件大小不一致 (manifest={entry['size']}, actual={path.stat().st_size})"
+                )
+            lines = lines_by_file[fname]
+        else:
+            lines = [
+                l.strip() for l in path.read_text(encoding="utf-8").splitlines()
+                if l.strip() and not l.strip().startswith("#")
+            ]
         if len(lines) != entry["entry_count"]:
             errors.append(
                 f"{fname}: 条数不一致 (manifest={entry['entry_count']}, actual={len(lines)})"
             )
+        guard = POLLUTION_GUARD.get(entry["name"], ())
+        is_non_ip = entry["mode"] == "non_ip"
         for l in lines:
             if fmt == "domainset":
                 if (
                     l == "."
-                    or l.endswith(".")
+                    or l[-1] == "."
                     or ".." in l
                     or not l.isascii()
-                    or any(ch in l for ch in ("*", "?", ",", " ", "/"))
+                    or bad_dom_search(l)
                 ):
                     errors.append(f"{fname}: 无效 DOMAIN-SET 行: {l}")
                     continue
-                bare = l[1:] if l.startswith(".") else l
-                if bare in POLLUTION_GUARD.get(entry["name"], ()):
+                bare = l[1:] if l[0] == "." else l
+                if guard and bare in guard:
                     errors.append(f"{fname}: 命中防污染护栏: {l}")
                 continue
             if "," not in l:
                 errors.append(f"{fname}: 缺少逗号分隔符: {l}")
                 continue
             k, rest = l.split(",", 1)
-            if entry["mode"] == "non_ip" and k in ("IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"):
+            if is_non_ip and k in ("IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP"):
                 errors.append(f"{fname}: non_ip 分组禁止包含 IP 规则: {l}")
             if k == "PROCESS-NAME" and _is_non_apple_process_name(rest):
                 errors.append(f"{fname}: 残留非 macOS/iOS 平台 PROCESS-NAME: {l}")
             if k in ("DOMAIN", "DOMAIN-SUFFIX"):
                 if (
                     not rest
-                    or rest.startswith(".")
-                    or rest.endswith(".")
+                    or rest[0] == "."
+                    or rest[-1] == "."
                     or ".." in rest
                     or not rest.isascii()
-                    or any(ch in rest for ch in ("*", "?", " ", "/", ","))
+                    or bad_dom_search(rest)
                 ):
                     errors.append(f"{fname}: 无效域名规则: {l}")
-                elif rest in POLLUTION_GUARD.get(entry["name"], ()):
+                elif guard and rest in guard:
                     errors.append(f"{fname}: 命中防污染护栏: {l}")
             elif k == "IP-ASN":
                 parts = rest.split(",")
@@ -491,12 +607,10 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
                 if len(parts) != 2 or parts[1] != "no-resolve":
                     errors.append(f"{fname}: 无效 CIDR 选项: {l}")
                     continue
-                try:
-                    if k == "IP-CIDR":
-                        ipaddress.IPv4Network(parts[0], strict=True)
-                    else:
-                        ipaddress.IPv6Network(parts[0], strict=True)
-                except ValueError:
+                if k == "IP-CIDR":
+                    if not _is_strict_cidr(parts[0], af4, 32):
+                        errors.append(f"{fname}: 无效 CIDR 网段: {l}")
+                elif not _is_strict_cidr(parts[0], af6, 128):
                     errors.append(f"{fname}: 无效 CIDR 网段: {l}")
             elif k == "URL-REGEX":
                 try:
@@ -533,7 +647,11 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes):
                     f"DMIT-Rules.conf: pre-matching 仅允许 REJECT 系列策略: {line}"
                 )
             if info["format"] == "ruleset":
-                for rl in (groups_dir / fname).read_text(encoding="utf-8").splitlines():
+                if lines_by_file is not None and fname in lines_by_file:
+                    rule_lines = lines_by_file[fname]
+                else:
+                    rule_lines = (groups_dir / fname).read_text(encoding="utf-8").splitlines()
+                for rl in rule_lines:
                     rs = rl.strip()
                     if rs and not rs.startswith("#") and "," in rs:
                         rk = rs.split(",", 1)[0].strip().upper()
@@ -599,6 +717,8 @@ def build(base_dir):
 
     groups_dir.mkdir(parents=True, exist_ok=True)
     domainsets = {}
+    source_cache = {}
+    lines_by_file = {}
     manifest_entries = []
     manifest_by_name = {}
     written_count = 0
@@ -626,7 +746,12 @@ def build(base_dir):
             src_fmt = fmt_by_rel.get(rel_key)
             if src_fmt is None:
                 src_fmt = "domainset" if src.endswith(".conf") else "ruleset"
-            raw_entries.extend(load_source_entries(rules_dir / src, src_fmt))
+            cache_key = (src, src_fmt)
+            cached = source_cache.get(cache_key)
+            if cached is None:
+                cached = load_source_entries(rules_dir / src, src_fmt)
+                source_cache[cache_key] = cached
+            raw_entries.extend(cached)
 
         for extra_line in spec.get("extra", ()):
             if "," in extra_line:
@@ -767,6 +892,7 @@ def build(base_dir):
             payload = f"{UPDATED_PREFIX}{updated_at}\n{stable_text}".encode("utf-8")
 
         expected_files.add(filename)
+        lines_by_file[filename] = lines_body
         if write_if_changed(out_file, payload):
             written_count += 1
 
@@ -809,7 +935,7 @@ def build(base_dir):
     if write_if_changed(groups_dir / "DMIT-Rules.conf", conf_bytes):
         written_count += 1
 
-    if not validate_outputs(groups_dir, manifest, conf_bytes):
+    if not validate_outputs(groups_dir, manifest, conf_bytes, lines_by_file=lines_by_file):
         return 1
 
     print(
