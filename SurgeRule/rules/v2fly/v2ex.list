@@ -1,0 +1,7 @@
+# NAME: v2ex
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/v2ex
+
+DOMAIN-SUFFIX,v2ex.co
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,v2ex.pro

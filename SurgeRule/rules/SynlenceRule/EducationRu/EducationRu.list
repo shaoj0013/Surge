@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯教育类域名
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
-# DOMAIN-SUFFIX: 21
-# TOTAL: 21
+# UPDATED: 2026-12-28
+# UPSTREAM: 2026-12-28
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,altaiobr04.ru
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,kartaslov.ru
 DOMAIN-SUFFIX,mel.fm
 DOMAIN-SUFFIX,melfm.ru
 DOMAIN-SUFFIX,obr03.ru
+DOMAIN-SUFFIX,omgtu.ru
 DOMAIN-SUFFIX,pishi-pravilno.ru
 DOMAIN-SUFFIX,pravilno-pishem.ru
 DOMAIN-SUFFIX,setevoygorodkrasnodar.ru
