@@ -7,8 +7,8 @@
 //      {"expire":"2027-02-11","interfaces":[{"traffic":{"month":[{"rx":1,"tx":2}]}}]}
 
 let args = {};
-if (typeof $argument === 'string') {
-    let pairs = $argument.split(',');
+if (typeof $argument === 'string' && $argument.trim()) {
+    let pairs = $argument.split(/,\s*(?=[a-zA-Z_][a-zA-Z0-9_]*=)/);
     for (let pair of pairs) {
         let idx = pair.indexOf('=');
         if (idx !== -1) {
@@ -21,27 +21,56 @@ if (typeof $argument === 'string') {
 
 let url = args.url;
 let panelTitle = args.title || "VPS 流量监控";
-let limitGB = parseFloat(args.limit || 1000);
+let parsedLimit = parseFloat(args.limit);
+let limitGB = Number.isFinite(parsedLimit) && parsedLimit > 0 ? parsedLimit : 1000;
 let billingMode = args.billing || "sum";
-let offsetGB = parseFloat(args.offset || 0);
-let unitBase = parseInt(args.unit || args.base || 1024);
+let parsedOffset = parseFloat(args.offset);
+let offsetGB = Number.isFinite(parsedOffset) ? parsedOffset : 0;
+let parsedUnit = parseInt(args.unit || args.base, 10);
+let unitBase = Number.isFinite(parsedUnit) && parsedUnit > 0 ? parsedUnit : 1024;
 let expireDateArgs = args.expire;
 let bytesPerGB = Math.pow(unitBase, 3);
 
-// 按 resetDaysLeft / 到期日推算距离下次流量重置的天数
+// 按 resetDaysLeft / 到期日推算距离下次流量重置的天数（避免月末溢出与夏令时误差）
 function resetDaysLeftFromDate(dateStr) {
-    let targetDate = new Date(dateStr + "T00:00:00");
-    if (isNaN(targetDate.getTime())) return null;
-
-    let resetDay = targetDate.getDate();
-    let now = new Date();
-    let todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    let nextResetDate = new Date(now.getFullYear(), now.getMonth(), resetDay);
-    if (now.getDate() >= resetDay) {
-        nextResetDate = new Date(now.getFullYear(), now.getMonth() + 1, resetDay);
+    if (typeof dateStr !== 'string') return null;
+    let m = dateStr.trim().match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return null;
+    let y = parseInt(m[1], 10);
+    let mo = parseInt(m[2], 10);
+    let d = parseInt(m[3], 10);
+    let check = new Date(Date.UTC(y, mo - 1, d));
+    if (
+        check.getUTCFullYear() !== y ||
+        check.getUTCMonth() !== mo - 1 ||
+        check.getUTCDate() !== d
+    ) {
+        return null;
     }
-    let diffTime = nextResetDate.getTime() - todayStart.getTime();
-    return Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+
+    let now = new Date();
+    let ty = now.getFullYear();
+    let tm = now.getMonth();
+    let td = now.getDate();
+
+    let curMonthLast = new Date(ty, tm + 1, 0).getDate();
+    let targetDay = Math.min(d, curMonthLast);
+    let ny = ty;
+    let nm = tm;
+    let nd = targetDay;
+    if (td >= targetDay) {
+        nm += 1;
+        if (nm > 11) {
+            nm = 0;
+            ny += 1;
+        }
+        let nextMonthLast = new Date(ny, nm + 1, 0).getDate();
+        nd = Math.min(d, nextMonthLast);
+    }
+
+    let todayUtc = Date.UTC(ty, tm, td);
+    let nextUtc = Date.UTC(ny, nm, nd);
+    return Math.round((nextUtc - todayUtc) / 86400000);
 }
 
 function pickProduct(json) {
@@ -62,6 +91,9 @@ function latestBytes(arr) {
     return billingMode === "max" ? Math.max(rx, tx) : rx + tx;
 }
 
+if (!url) {
+    $done({title: panelTitle, content: "配置错误: 缺少 url 参数", icon: "exclamationmark.triangle"});
+} else {
 $httpClient.get({url: url}, function(error, response, data) {
     if (error) {
         $done({title: panelTitle, content: "网络错误: 无法连接 API", icon: "network.slash"});
@@ -77,18 +109,22 @@ $httpClient.get({url: url}, function(error, response, data) {
         if (product) {
             // ---- widget 格式：数值由服务端按面板口径计算 ----
             let traffic = product.traffic || {};
-            usedGB = Number(traffic.usedGb || 0);
-            totalGB = Number(traffic.totalGb || limitGB || 0);
-            remainGB = traffic.remainGb !== undefined
-                ? Number(traffic.remainGb)
-                : Math.max(0, totalGB - usedGB);
+            let rawUsed = Number(traffic.usedGb);
+            let rawTotal = Number(traffic.totalGb);
+            let rawRemain = traffic.remainGb != null ? Number(traffic.remainGb) : NaN;
+            usedGB = Number.isFinite(rawUsed) ? rawUsed : 0;
+            totalGB = Number.isFinite(rawTotal) && rawTotal > 0 ? rawTotal : limitGB;
+            remainGB = Number.isFinite(rawRemain) ? rawRemain : Math.max(0, totalGB - usedGB);
             unit = traffic.unit || "GB";
             dateString = product.nextinvoicedate || product.renewal?.nextDueDate || expireDateArgs || "未设置";
-            resetDaysLeft = traffic.resetDaysLeft !== undefined
+            let rawReset = traffic.resetDaysLeft != null
                 ? Number(traffic.resetDaysLeft)
-                : (product.renewal?.resetDaysLeft !== undefined
+                : (product.renewal?.resetDaysLeft != null
                     ? Number(product.renewal.resetDaysLeft)
-                    : resetDaysLeftFromDate(dateString));
+                    : NaN);
+            resetDaysLeft = Number.isFinite(rawReset)
+                ? rawReset
+                : resetDaysLeftFromDate(dateString);
             updatedAt = json.updatedAtLocal || json.updatedAt || "";
             // 数据来源标注: 面板推送 / 实时自采集 / 面板数据已过期
             if (traffic.dataOrigin === "panel-push") {
@@ -141,3 +177,4 @@ $httpClient.get({url: url}, function(error, response, data) {
         $done({title: panelTitle, content: `异常: ${e.message}`, icon: "exclamationmark.triangle"});
     }
 });
+}

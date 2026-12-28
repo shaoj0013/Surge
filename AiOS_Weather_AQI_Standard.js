@@ -1,19 +1,23 @@
 // Developed by Hackl0us (https://github.com/hackl0us)
 
-// STEP 1: 前往 https://aqicn.org/data-platform/token/ 注册账户，将申请的 API Token 填入下方
-const aqicnToken = 'a501c448f5e1bb65745a2b7c772eccd3dd2a9b93'
+// STEP 1: 前往 https://aqicn.org/data-platform/token/ 申请 API Token（请勿将真实 Token 提交到公开仓库）
+// 通过 Surge 脚本参数 argument=<YOUR_TOKEN> 传入，或写入持久化存储键 aqicn_token
+const aqicnToken = (
+	(typeof $argument === 'string' && $argument.trim()) ||
+	(typeof $persistentStore !== 'undefined' && $persistentStore.read('aqicn_token')) ||
+	''
+).trim()
 
-// STEP 2: 参考下方配置片段，在代理工具的配置文件中添加对应的配置。注意：script-path 后应该替换为添加 apicnToken 值后的脚本路径
+// STEP 2: 参考下方配置片段，在代理工具的配置文件中添加对应的配置。注意将 <YOUR_TOKEN> 替换为你的 aqicnToken
 /*
 	[Script]
-	AQI-US = type=http-response, pattern=https://weather-data.apple.com/v1/weather/[\w-]+/[0-9]+\.[0-9]+/[0-9]+\.[0-9]+\?, requires-body=true, script-path=https://raw.githubusercontent.com/shaoj0013/Surge/main/AiOS_Weather_AQI_Standard.js
+	AQI-US = type=http-response, pattern=https://weather-data.apple.com/v1/weather/[\w-]+/[0-9]+\.[0-9]+/[0-9]+\.[0-9]+\?, requires-body=true, argument=<YOUR_TOKEN>, script-path=https://raw.githubusercontent.com/shaoj0013/Surge/main/AiOS_Weather_AQI_Standard.js
 
 	[MITM]
 	hostname = weather-data.apple.com
 */
 
 const AirQualityStandard = {
-	CN: 'HJ6332012.1',
 	US: 'EPA_NowCast.1'
 }
 
@@ -27,35 +31,39 @@ const AirQualityLevel = {
 }
 
 const coordRegex = /https:\/\/weather-data\.apple\.com\/v1\/weather\/[\w-]+\/([0-9]+\.[0-9]+)\/([0-9]+\.[0-9]+)\?/
-const [_, lat, lng] = $request.url.match(coordRegex)
 
 function classifyAirQualityLevel(aqiIndex) {
-	if (aqiIndex >= 0 && aqiIndex <= 50) {
-		return AirQualityLevel.GOOD;
-	} else if (aqiIndex >= 51 && aqiIndex <= 100) {
-		return AirQualityLevel.MODERATE;
-	} else if (aqiIndex >= 101 && aqiIndex <= 150) {
-		return AirQualityLevel.UNHEALTHY_FOR_SENSITIVE;
-	} else if (aqiIndex >= 151 && aqiIndex <= 200) {
-		return AirQualityLevel.UNHEALTHY;
-	} else if (aqiIndex >= 201 && aqiIndex <= 300) {
-		return AirQualityLevel.VERY_UNHEALTHY;
-	} else if (aqiIndex >= 301 && aqiIndex <= 500) {
-		return AirQualityLevel.HAZARDOUS;
+	if (typeof aqiIndex !== 'number' || !Number.isFinite(aqiIndex) || aqiIndex < 0) {
+		return undefined;
 	}
+	if (aqiIndex <= 50) {
+		return AirQualityLevel.GOOD;
+	} else if (aqiIndex <= 100) {
+		return AirQualityLevel.MODERATE;
+	} else if (aqiIndex <= 150) {
+		return AirQualityLevel.UNHEALTHY_FOR_SENSITIVE;
+	} else if (aqiIndex <= 200) {
+		return AirQualityLevel.UNHEALTHY;
+	} else if (aqiIndex <= 300) {
+		return AirQualityLevel.VERY_UNHEALTHY;
+	}
+	return AirQualityLevel.HAZARDOUS;
 }
 
 function modifyWeatherResp(weatherRespBody, aqicnRespBody) {
-	let weatherRespJson = JSON.parse(weatherRespBody)
-	let aqicnRespJson = JSON.parse(aqicnRespBody).data
-	weatherRespJson.air_quality = constructAirQuailityNode(aqicnRespJson)
+	const weatherRespJson = JSON.parse(weatherRespBody)
+	const aqicnRespJson = JSON.parse(aqicnRespBody)
+	if (!aqicnRespJson || aqicnRespJson.status !== 'ok' || !aqicnRespJson.data || !aqicnRespJson.data.city) {
+		return weatherRespBody
+	}
+	weatherRespJson.air_quality = constructAirQuailityNode(aqicnRespJson.data)
 	return JSON.stringify(weatherRespJson)
 }
 
 function getPrimaryPollutant(pollutant) {
 	switch (pollutant) {
 		case 'co':
-			return 'CO2';
+			return 'CO';
 		case 'so2':
 			return 'SO2';
 		case 'no2':
@@ -72,50 +80,72 @@ function getPrimaryPollutant(pollutant) {
 }
 
 function constructAirQuailityNode(aqicnData) {
-	let airQualityNode = { "source": "", "learnMoreURL": "", "isSignificant": true, "airQualityCategoryIndex": 1, "airQualityScale": "", "airQualityIndex": 0, "pollutants": { "CO": { "name": "CO", "amount": 0, "unit": "μg/m3" }, "SO2": { "name": "SO2", "amount": 0, "unit": "μg/m3" }, "NO2": { "name": "NO2", "amount": 0, "unit": "μg/m3" }, "PM2.5": { "name": "PM2.5", "amount": 0, "unit": "μg/m3" }, "OZONE": { "name": "OZONE", "amount": 0, "unit": "μg/m3" }, "PM10": { "name": "PM10", "amount": 0, "unit": "μg/m3" } }, "metadata": { "reported_time": 0, "longitude": 0, "provider_name": "aqicn.org", "expire_time": 2, "provider_logo": "https://i.loli.net/2020/12/27/UqW23eZLFAIbxGV.png", "read_time": 2, "latitude": 0, "v": 1, "language": "", "data_source": 0 }, "name": "AirQuality", "primaryPollutant": "" }
-	const aqicnIndex = aqicnData.aqi
-	airQualityNode.source = aqicnData.city.name
-	airQualityNode.learnMoreURL = aqicnData.city.url + '/cn'
-	airQualityNode.airQualityCategoryIndex = classifyAirQualityLevel(aqicnIndex)
-	airQualityNode.airQualityScale = AirQualityStandard.US
-	airQualityNode.airQualityIndex = aqicnIndex
-	airQualityNode.pollutants.CO.amount = aqicnData.iaqi.co?.v || -1
-	airQualityNode.pollutants.SO2.amount = aqicnData.iaqi.so2?.v || -1
-	airQualityNode.pollutants.NO2.amount = aqicnData.iaqi.no2?.v || -1
-	airQualityNode.pollutants["PM2.5"].amount = aqicnData.iaqi.pm25?.v || -1
-	airQualityNode.pollutants.OZONE.amount = aqicnData.iaqi.o3?.v || -1
-	airQualityNode.pollutants.PM10.amount = aqicnData.iaqi.pm10?.v || -1
-	airQualityNode.metadata.latitude = aqicnData.city.geo[0]
-	airQualityNode.metadata.longitude = aqicnData.city.geo[1]
-	airQualityNode.metadata.read_time = roundHours(new Date(), 'down')
-	airQualityNode.metadata.expire_time = roundHours(new Date(), 'up')
-	airQualityNode.metadata.reported_time = aqicnData.time.v
-	//airQualityNode.metadata.language = $request.headers['Accept-Language']
-	airQualityNode.primaryPollutant = getPrimaryPollutant(aqicnData.dominentpol)
+	const iaqi = aqicnData.iaqi || {}
+	const now = new Date()
+	const airQualityNode = {
+		"source": aqicnData.city.name,
+		"learnMoreURL": aqicnData.city.url + '/cn',
+		"isSignificant": true,
+		"airQualityCategoryIndex": classifyAirQualityLevel(aqicnData.aqi),
+		"airQualityScale": AirQualityStandard.US,
+		"airQualityIndex": aqicnData.aqi,
+		"pollutants": {
+			"CO": { "name": "CO", "amount": iaqi.co?.v ?? -1, "unit": "μg/m3" },
+			"SO2": { "name": "SO2", "amount": iaqi.so2?.v ?? -1, "unit": "μg/m3" },
+			"NO2": { "name": "NO2", "amount": iaqi.no2?.v ?? -1, "unit": "μg/m3" },
+			"PM2.5": { "name": "PM2.5", "amount": iaqi.pm25?.v ?? -1, "unit": "μg/m3" },
+			"OZONE": { "name": "OZONE", "amount": iaqi.o3?.v ?? -1, "unit": "μg/m3" },
+			"PM10": { "name": "PM10", "amount": iaqi.pm10?.v ?? -1, "unit": "μg/m3" }
+		},
+		"metadata": {
+			"reported_time": aqicnData.time?.v ?? 0,
+			"longitude": aqicnData.city.geo?.[1] ?? 0,
+			"provider_name": "aqicn.org",
+			"expire_time": roundHours(new Date(now.getTime()), 'up'),
+			"provider_logo": "https://i.loli.net/2020/12/27/UqW23eZLFAIbxGV.png",
+			"read_time": roundHours(new Date(now.getTime()), 'down'),
+			"latitude": aqicnData.city.geo?.[0] ?? 0,
+			"v": 1,
+			"language": "",
+			"data_source": 0
+		},
+		"name": "AirQuality",
+		"primaryPollutant": getPrimaryPollutant(aqicnData.dominentpol)
+	}
 	return airQualityNode
 }
 
 function roundHours(time, method) {
-	switch (method) {
-		case 'up':
-			time.setHours(time.getHours() + Math.ceil(time.getMinutes() / 60));
-			break;
-		case 'down':
-			time.setHours(time.getHours() + Math.floor(time.getMinutes() / 60));
-			break;
-		default:
-			console.log("Error rounding method");
+	const d = new Date(time.getTime())
+	if (method === 'up') {
+		d.setHours(d.getHours() + 1, 0, 0, 0);
+	} else if (method === 'down') {
+		d.setMinutes(0, 0, 0);
+	} else {
+		console.log("Error rounding method");
 	}
-	time.setMinutes(2, 0, 0);
-	return time;
+	return Math.floor(d.getTime() / 1000);
 }
 
-$httpClient.get(`https://api.waqi.info/feed/geo:${lat};${lng}/?token=${aqicnToken}`, function (error, _response, data) {
-	if (error) {
-		let body = $response.body
-		$done({ body })
-	} else {
-		let body = modifyWeatherResp($response.body, data)
-		$done({ body })
-	}
-});
+const coordMatch = ($request.url || '').match(coordRegex)
+if (!coordMatch) {
+	$done({})
+} else if (!aqicnToken) {
+	console.log("Missing aqicnToken (pass via argument=<TOKEN> or $persistentStore key 'aqicn_token')")
+	$done({ body: $response.body })
+} else {
+	const [, lat, lng] = coordMatch
+	$httpClient.get(`https://api.waqi.info/feed/geo:${lat};${lng}/?token=${encodeURIComponent(aqicnToken)}`, function (error, _response, data) {
+		if (error || !data) {
+			$done({ body: $response.body })
+			return
+		}
+		try {
+			const body = modifyWeatherResp($response.body, data)
+			$done({ body })
+		} catch (e) {
+			console.log(`AQI parse error: ${e.message}`)
+			$done({ body: $response.body })
+		}
+	});
+}
