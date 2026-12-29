@@ -2,13 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 408
+# DOMAIN-SUFFIX: 409
 # PROCESS-NAME: 3
-# TOTAL: 424
+# TOTAL: 425
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 DOMAIN,bybit-exchange.github.io
@@ -318,6 +318,7 @@ DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mocortech.com
 DOMAIN-SUFFIX,myetherwallet.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nansen.ai
 DOMAIN-SUFFIX,nexo.com
 DOMAIN-SUFFIX,nexo.io

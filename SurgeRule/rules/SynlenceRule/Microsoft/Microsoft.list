@@ -3,15 +3,16 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Microsoft 相关域名规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/c6/8c/5bc68c14-5fdf-93b2-9467-764d5ecb5c27/AppIcon-outlook.prod-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-27
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 3
 # DOMAIN-SUFFIX: 753
 # DOMAIN-WILDCARD: 1
 # PROCESS-NAME: 2
+# URL-REGEX: 1
 # USER-AGENT: 3
-# TOTAL: 771
+# TOTAL: 772
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 DOMAIN,aurora-customization-usw2.lithium.com
@@ -782,6 +783,7 @@ DOMAIN-SUFFIX,yammerusercontent.com
 DOMAIN-WILDCARD,onedrive.*
 PROCESS-NAME,OneDrive
 PROCESS-NAME,OneDriveUpdater
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$)
 USER-AGENT,Microsoft*
 USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*

@@ -188,10 +188,13 @@ DOMAIN-SUFFIX,admusicpic.music.126.net
 DOMAIN-SUFFIX,adnet.qq.com
 DOMAIN-SUFFIX,adping.qq.com
 DOMAIN-SUFFIX,adpm.app.qq.com
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
 DOMAIN-SUFFIX,ads-union.jd.com
 DOMAIN-SUFFIX,ads.music.126.net
 DOMAIN-SUFFIX,ads.service.kugou.com
 DOMAIN-SUFFIX,ads.sina.com
+DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.uc.cn
 DOMAIN-SUFFIX,ads.union.jd.com
 DOMAIN-SUFFIX,adsclick.qq.com
@@ -397,6 +400,7 @@ DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
 DOMAIN-SUFFIX,ami-alliance.org.cn
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,anav.com
@@ -796,7 +800,9 @@ DOMAIN-SUFFIX,cainiaoyizhan.com
 DOMAIN-SUFFIX,caiyu.com
 DOMAIN-SUFFIX,capcut.cn
 DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
 DOMAIN-SUFFIX,capcutcdn-us.com
+DOMAIN-SUFFIX,capcutstatic.com
 DOMAIN-SUFFIX,ccb-life.com.cn
 DOMAIN-SUFFIX,ccb.cn
 DOMAIN-SUFFIX,ccb.com
@@ -1107,6 +1113,7 @@ DOMAIN-SUFFIX,cmpay.com
 DOMAIN-SUFFIX,cmread.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
@@ -1196,6 +1203,7 @@ DOMAIN-SUFFIX,dailygn.com
 DOMAIN-SUFFIX,damai.cn
 DOMAIN-SUFFIX,danniao.com
 DOMAIN-SUFFIX,dao123.com
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,data.mistat.india.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
 DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
@@ -1316,6 +1324,7 @@ DOMAIN-SUFFIX,dothework.cn
 DOMAIN-SUFFIX,doticloud.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
@@ -2900,6 +2909,7 @@ DOMAIN-SUFFIX,tencentcloud.com
 DOMAIN-SUFFIX,tencentcloudapi.com
 DOMAIN-SUFFIX,tencentcloudclub.com
 DOMAIN-SUFFIX,tencentcloudcr.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudns.com
 DOMAIN-SUFFIX,tencentcloudsec.com
@@ -2919,6 +2929,7 @@ DOMAIN-SUFFIX,tencentelasticsearch.com
 DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentid.com
 DOMAIN-SUFFIX,tencentidentity.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,tencentproxy.com

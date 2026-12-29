@@ -260,6 +260,7 @@ DOMAIN,sso.xfyun.cn
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static-openstorage.xfyousheng.com
 DOMAIN,static.aiquickdraw.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
@@ -795,6 +796,7 @@ DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stepfun.ai
 DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com

@@ -134,6 +134,7 @@ DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
 DOMAIN,setup.workos.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,us-central1-speechifymobile.cloudfunctions.net
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
@@ -513,6 +514,7 @@ DOMAIN-SUFFIX,spicywriter.com
 DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,sudowrite.com

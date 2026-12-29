@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-29 01:15:52 UTC+8
+# UPDATED: 2026-12-30 01:15:29 UTC+8
 # NAME: Proxy-Services
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1681
+# COUNT: 1683
 # SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list, Ordiluna/Google/Google.list, Ordiluna/GitHub/GitHub.list, Ordiluna/Docker/Docker.list, Ordiluna/PikPak/PikPak.list, Ordiluna/Dropbox/Dropbox.list, Ordiluna/Whatsapp/Whatsapp.list, Ordiluna/Line/Line.list, Ordiluna/KakaoTalk/KakaoTalk.list, Ordiluna/Facebook/Facebook.list, Ordiluna/Tesla/Tesla.list, Ordiluna/Blizzard/Blizzard.list
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
@@ -810,6 +810,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
@@ -1683,6 +1684,7 @@ DOMAIN-SUFFIX,zuckerberg.com
 DOMAIN-SUFFIX,zuckerberg.net
 DOMAIN-SUFFIX,zukunftswerkstatt.de
 DOMAIN-SUFFIX,zynamics.com
+DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net
 PROCESS-NAME,BackupandSync
 USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*
 USER-AGENT,*com.google.Drive*

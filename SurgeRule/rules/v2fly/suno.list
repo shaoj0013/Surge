@@ -1,0 +1,6 @@
+# NAME: suno
+# SOURCE: https://github.com/v2fly/domain-list-community
+# UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/suno
+
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com

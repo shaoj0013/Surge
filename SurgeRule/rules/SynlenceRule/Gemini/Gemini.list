@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# DOMAIN: 31
-# DOMAIN-SUFFIX: 30
-# TOTAL: 61
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN: 32
+# DOMAIN-SUFFIX: 31
+# TOTAL: 63
 # SOURCES: dlc
 
 DOMAIN,aicode.clients.google.com
@@ -39,6 +39,7 @@ DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,ai.dev
@@ -70,4 +71,5 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com

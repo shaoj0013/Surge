@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 138
-# TOTAL: 140
+# DOMAIN-SUFFIX: 143
+# TOTAL: 145
 # SOURCES: dlc
 
 DOMAIN,ai.zhaomi.cn
@@ -52,6 +52,7 @@ DOMAIN-SUFFIX,deepseeksvc.com
 DOMAIN-SUFFIX,diandianlife.top
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doudou.com
@@ -94,7 +95,9 @@ DOMAIN-SUFFIX,miaoda.cn
 DOMAIN-SUFFIX,miaoyanai.com
 DOMAIN-SUFFIX,mimo.mi.com
 DOMAIN-SUFFIX,mimo.xiaomi.com
+DOMAIN-SUFFIX,minimax.cn
 DOMAIN-SUFFIX,minimaxi.com
+DOMAIN-SUFFIX,modelscope.cn
 DOMAIN-SUFFIX,moonshot.cn
 DOMAIN-SUFFIX,myparallelstory.com
 DOMAIN-SUFFIX,n.cn
@@ -108,6 +111,7 @@ DOMAIN-SUFFIX,pixeldance.com
 DOMAIN-SUFFIX,qianwen.aliyun.com
 DOMAIN-SUFFIX,qianwen.com
 DOMAIN-SUFFIX,qianwenai.com
+DOMAIN-SUFFIX,qianwenaiapi.com
 DOMAIN-SUFFIX,rwkv.cn
 DOMAIN-SUFFIX,rwkv.com
 DOMAIN-SUFFIX,safeskill.cn
@@ -118,6 +122,7 @@ DOMAIN-SUFFIX,sensefoundry.cn
 DOMAIN-SUFFIX,sensenova.cn
 DOMAIN-SUFFIX,sensetime.com
 DOMAIN-SUFFIX,shunjing.xin
+DOMAIN-SUFFIX,siliconflow.cn
 DOMAIN-SUFFIX,skillhub.cn
 DOMAIN-SUFFIX,sleeplesshorizon.cn
 DOMAIN-SUFFIX,stepfun.com

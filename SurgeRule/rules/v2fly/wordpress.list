@@ -2,6 +2,8 @@
 # SOURCE: https://github.com/v2fly/domain-list-community
 # UPSTREAM: https://github.com/v2fly/domain-list-community/blob/master/data/wordpress
 
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,w.org
 DOMAIN-SUFFIX,wordcamp.org

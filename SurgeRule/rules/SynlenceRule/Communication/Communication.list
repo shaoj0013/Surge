@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 通信服务
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/e7/85/d8e785a9-0eaa-1ac2-012a-1ab8fb3da96b/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-21
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 158
-# TOTAL: 160
+# DOMAIN-SUFFIX: 159
+# TOTAL: 161
 # SOURCES: dlc
 
 DOMAIN,discord-attachments-uploads-prd.storage.googleapis.com
@@ -130,6 +130,7 @@ DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slackcertified.com
 DOMAIN-SUFFIX,slackdemo.com
 DOMAIN-SUFFIX,slackhq.com
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,teamspeak-services.com

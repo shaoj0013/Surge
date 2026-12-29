@@ -1,0 +1,12 @@
+# NAME: MediascopeRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: MediascopeRu 相关域名规则
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,mediascope.net
+DOMAIN-SUFFIX,tns-counter.ru

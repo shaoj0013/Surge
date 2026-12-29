@@ -2,16 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# DOMAIN: 67
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# DOMAIN: 68
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 216
+# DOMAIN-SUFFIX: 217
 # IP-ASN: 1
 # IP-CIDR: 3
 # IP-CIDR6: 1
 # URL-REGEX: 1
-# TOTAL: 291
+# TOTAL: 293
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 DOMAIN,aicode.clients.google.com
@@ -78,6 +78,7 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,production.museai.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,servd-anthropic-website.b-cdn.net
+DOMAIN,stitch.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
@@ -276,6 +277,7 @@ DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sider.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,suno.ai
 DOMAIN-SUFFIX,suno.com

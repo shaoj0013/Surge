@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:29:44 UTC+8
+# UPDATED: 2026-12-30 01:15:29 UTC+8
 # NAME: Microsoft
 # POLICY: Microsoft
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 763
+# COUNT: 764
 # SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list, SynlenceRule/Microsoft/Microsoft.list, SynlenceRule/OneDrive/OneDrive.list, Ordiluna/Microsoft/Microsoft.list, Ordiluna/OneDrive/OneDrive.list, Ordiluna/MicrosoftProxy/MicrosoftProxy.list
 
 DOMAIN,aurora-customization-usw2.lithium.com
@@ -287,6 +287,7 @@ DOMAIN-SUFFIX,img-prod-cms-rt-microsoft-com.akamaized.net
 DOMAIN-SUFFIX,img-s-msn-com.akamaized.net
 DOMAIN-SUFFIX,ingads.com
 DOMAIN-SUFFIX,insiderdevtour.com
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,internetexplorer.co
 DOMAIN-SUFFIX,internetexplorer.com
 DOMAIN-SUFFIX,intunewiki.com

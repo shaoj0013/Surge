@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-27 07:28:05
-# DOMAIN: 310
+# UPDATED: 2026-12-29 10:48:30
+# DOMAIN: 311
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 538
+# DOMAIN-SUFFIX: 539
 # IP-ASN: 2
 # IP-CIDR: 4
-# TOTAL: 862
+# TOTAL: 864
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh
@@ -243,6 +243,7 @@ DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static-openstorage.xfyousheng.com
 DOMAIN,static.aiquickdraw.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com
@@ -782,6 +783,7 @@ DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,stepfun.ai
 DOMAIN-SUFFIX,stepfun.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai

@@ -3,15 +3,15 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 字节跳动
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/bd/08/78bd08fc-8f6c-be2b-7ea4-59483f77d373/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-01
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 8
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 1061
+# DOMAIN-SUFFIX: 1062
 # IP-CIDR: 1
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 1073
+# TOTAL: 1074
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN,bytedance.map.fastly.net
@@ -320,6 +320,7 @@ DOMAIN-SUFFIX,dou.top
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.cn
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doubo03.com
