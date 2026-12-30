@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 632
+# DOMAIN-SUFFIX: 633
 # URL-REGEX: 2
-# TOTAL: 689
+# TOTAL: 690
 # SOURCES: dlc
 
 DOMAIN,amp.akamaized.net
@@ -99,6 +99,7 @@ DOMAIN-SUFFIX,artixlinux.org
 DOMAIN-SUFFIX,askubuntu.com
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,atscaleconference.com
+DOMAIN-SUFFIX,azurecr.cn
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,badgen.net
 DOMAIN-SUFFIX,bintray.com

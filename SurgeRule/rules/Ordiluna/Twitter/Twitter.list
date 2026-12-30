@@ -1,12 +1,13 @@
 # NAME: Twitter
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-29 10:48:26
+# UPDATED: 2026-12-30 09:15:33
 # DOMAIN-KEYWORD: 1
 # DOMAIN-SUFFIX: 27
 # IP-CIDR: 19
-# TOTAL: 51
+# TOTAL: 52
 
+DOMAIN,ads-api.twitter.com
 DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN-KEYWORD,twitter
 DOMAIN-SUFFIX,ads-twitter.com

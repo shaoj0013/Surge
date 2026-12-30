@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24185
+# DOMAIN-SUFFIX: 24189
 # URL-REGEX: 158
-# TOTAL: 24482
+# TOTAL: 24486
 # SOURCES: dlc
 
 DOMAIN,1password.drift.click
@@ -9648,6 +9648,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as
@@ -11646,6 +11647,7 @@ DOMAIN-SUFFIX,instawank.com
 DOMAIN-SUFFIX,instgram.com
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -22109,6 +22111,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com
 DOMAIN-SUFFIX,vmwservices.com
 DOMAIN-SUFFIX,vmwxw.com
 DOMAIN-SUFFIX,vnanchoi.ca
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vnware.net
 DOMAIN-SUFFIX,voa.gov
 DOMAIN-SUFFIX,voaafaanoromoo.com
@@ -22771,6 +22774,7 @@ DOMAIN-SUFFIX,willyporn.com
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
 DOMAIN-SUFFIX,windows.net
 DOMAIN-SUFFIX,windows.nl

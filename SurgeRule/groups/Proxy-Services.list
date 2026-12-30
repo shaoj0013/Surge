@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-30 01:15:29 UTC+8
+# UPDATED: 2026-12-31 01:15:33 UTC+8
 # NAME: Proxy-Services
 # POLICY: Proxy
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 1683
+# COUNT: 1686
 # SOURCES: Loyalsoldier/ruleset/google.txt, LM-Firefly/PROXY/Google.list, Repcz/Rules/Google.list, v2fly/google.list, LM-Firefly/PROXY/Github.list, Repcz/Rules/Github.list, v2fly/github.list, LM-Firefly/PROXY/Docker.list, ACL4SSR/Docker.list, v2fly/docker.list, v2fly/pikpak.list, LM-Firefly/PROXY/Dropbox.list, v2fly/dropbox.list, ACL4SSR/Whatsapp.list, v2fly/whatsapp.list, ACL4SSR/Line.list, v2fly/line.list, ACL4SSR/KakaoTalk.list, LM-Firefly/PROXY/Facebook.list, Repcz/Rules/Facebook.list, v2fly/facebook.list, LM-Firefly/PROXY/Tesla.list, v2fly/tesla.list, LM-Firefly/Game/Blizzard.list, Repcz/Rules/Blizzard.list, v2fly/blizzard.list, SynlenceRule/Google/Google.list, SynlenceRule/GitHub/GitHub.list, SynlenceRule/Docker/Docker.list, SynlenceRule/PikPak/PikPak.list, SynlenceRule/Dropbox/Dropbox.list, SynlenceRule/Whatsapp/Whatsapp.list, SynlenceRule/Line/Line.list, SynlenceRule/KakaoTalk/KakaoTalk.list, SynlenceRule/Facebook/Facebook.list, SynlenceRule/Tesla/Tesla.list, SynlenceRule/Blizzard/Blizzard.list, Ordiluna/Google/Google.list, Ordiluna/GitHub/GitHub.list, Ordiluna/Docker/Docker.list, Ordiluna/PikPak/PikPak.list, Ordiluna/Dropbox/Dropbox.list, Ordiluna/Whatsapp/Whatsapp.list, Ordiluna/Line/Line.list, Ordiluna/KakaoTalk/KakaoTalk.list, Ordiluna/Facebook/Facebook.list, Ordiluna/Tesla/Tesla.list, Ordiluna/Blizzard/Blizzard.list
 
 DOMAIN,copilotprodattachments.blob.core.windows.net
@@ -77,6 +77,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -220,6 +221,7 @@ DOMAIN-SUFFIX,blzddist1-a.akamaihd.net
 DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 DOMAIN-SUFFIX,blznav.akamaized.net
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
 DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
 DOMAIN-SUFFIX,bnetshopus.akamaized.net
@@ -1037,6 +1039,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com

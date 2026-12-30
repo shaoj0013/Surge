@@ -1,12 +1,12 @@
 # NAME: Game
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:44
+# UPDATED: 2026-12-30 09:15:36
 # DOMAIN: 120
 # DOMAIN-KEYWORD: 16
-# DOMAIN-SUFFIX: 1219
+# DOMAIN-SUFFIX: 1220
 # IP-CIDR: 58
-# TOTAL: 1415
+# TOTAL: 1416
 
 DOMAIN,a.ppy.sh
 DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
@@ -1078,6 +1078,7 @@ DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starcraft2.com
 DOMAIN-SUFFIX,starfox.com
 DOMAIN-SUFFIX,stargazer-games.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starwarsbattlefront.com
 DOMAIN-SUFFIX,starwarsbattlefront2.com
 DOMAIN-SUFFIX,starwarsfallenorder.com

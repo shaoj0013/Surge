@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
-# DOMAIN: 230
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# DOMAIN: 231
 # DOMAIN-SUFFIX: 1908
 # URL-REGEX: 10
-# TOTAL: 2148
+# TOTAL: 2149
 # SOURCES: dlc
 
 DOMAIN,a.ppy.sh
@@ -40,6 +40,7 @@ DOMAIN,d1fijc56o1fzod.cloudfront.net
 DOMAIN,d1g1f25tn8m2e6.cloudfront.net
 DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d1m7jfoe9zdc1j.cloudfront.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,d1mhjrowxxagfy.cloudfront.net
 DOMAIN,d1ndex63qxojbr.cloudfront.net
 DOMAIN,d1nu566dreq9vj.cloudfront.net

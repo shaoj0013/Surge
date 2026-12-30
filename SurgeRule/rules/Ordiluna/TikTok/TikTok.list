@@ -1,13 +1,13 @@
 # NAME: TikTok
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:40
+# UPDATED: 2026-12-30 09:15:40
 # DOMAIN: 9
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 52
+# DOMAIN-SUFFIX: 56
 # PROCESS-NAME: 1
 # USER-AGENT: 1
-# TOTAL: 67
+# TOTAL: 71
 
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
@@ -22,6 +22,10 @@ DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,bytegecko-i18n.com

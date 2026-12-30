@@ -28,6 +28,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
@@ -154,12 +155,14 @@ DOMAIN,images.workoscdn.com
 DOMAIN,imagine.meta.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,integrate.api.nvidia.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,jules.google.com
 DOMAIN,kieai.redpandaai.co
 DOMAIN,labs.google
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
 DOMAIN,llama.developer.meta.com
@@ -495,6 +498,7 @@ DOMAIN-SUFFIX,domoai.app
 DOMAIN-SUFFIX,domoai.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doudou.com
@@ -543,6 +547,7 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net

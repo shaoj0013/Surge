@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
-# DOMAIN-SUFFIX: 291
-# TOTAL: 291
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# DOMAIN-SUFFIX: 294
+# TOTAL: 294
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,17swan.com
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,911dns.cn
 DOMAIN-SUFFIX,911dns.com.cn
 DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,aicdn.work
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
 DOMAIN-SUFFIX,aiqicha.com
@@ -66,6 +67,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.cn
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -127,6 +129,7 @@ DOMAIN-SUFFIX,clouda.com
 DOMAIN-SUFFIX,cloudajs.org
 DOMAIN-SUFFIX,combofin.com
 DOMAIN-SUFFIX,content4ads.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,daoru.in
 DOMAIN-SUFFIX,data-schema.org.cn
 DOMAIN-SUFFIX,dlnel.com

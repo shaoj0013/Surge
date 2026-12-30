@@ -1,9 +1,9 @@
 # NAME: Cryptocurrency
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-25 07:58:04
-# DOMAIN-SUFFIX: 256
-# TOTAL: 264
+# UPDATED: 2026-12-30 09:15:44
+# DOMAIN-SUFFIX: 257
+# TOTAL: 265
 
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
@@ -196,6 +196,7 @@ DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nexo.com
 DOMAIN-SUFFIX,nexo.io
 DOMAIN-SUFFIX,nftstatic.com

@@ -1,12 +1,13 @@
-# UPDATED: 2026-12-25 20:29:44 UTC+8
+# UPDATED: 2026-12-31 01:15:33 UTC+8
 # NAME: Max
 # POLICY: Max
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 104
+# COUNT: 105
 # SOURCES: LM-Firefly/Global-Services/HBO.list, Repcz/Rules/HBO.list, dler-io/Media/Max.list, ACL4SSR/HBO.list, ACL4SSR/HBO_GO_HKG.list, v2fly/hbo.list, SynlenceRule/HBO/HBO.list, Ordiluna/HBO/HBO.list, Ordiluna/HBOUSA/HBOUSA.list, Ordiluna/HBOAsia/HBOAsia.list, Ordiluna/HBOHK/HBOHK.list
 
 DOMAIN,app-analytics-services.com
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN,kpck4q-launches.appsflyersdk.com
 DOMAIN,kpck4q-skadsdkless.appsflyersdk.com
 DOMAIN,o0137140.ingest.us.sentry.io

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 1269
-# TOTAL: 1272
+# DOMAIN-SUFFIX: 1270
+# TOTAL: 1273
 # SOURCES: dlc
 
 DOMAIN,standchartbank.sc.omtrdc.net
@@ -1231,6 +1231,7 @@ DOMAIN-SUFFIX,visasoutheasteurope.com
 DOMAIN-SUFFIX,visb.org
 DOMAIN-SUFFIX,vlb100.ru
 DOMAIN-SUFFIX,vlbb.ru
+DOMAIN-SUFFIX,vneshtbank.ru
 DOMAIN-SUFFIX,vtb-direct.com
 DOMAIN-SUFFIX,vtb-grants.fut.ru
 DOMAIN-SUFFIX,vtb.com

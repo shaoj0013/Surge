@@ -1,11 +1,11 @@
 # NAME: Tencent
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:36
-# DOMAIN-SUFFIX: 2753
+# UPDATED: 2026-12-30 09:15:35
+# DOMAIN-SUFFIX: 2755
 # IP-CIDR: 24
 # USER-AGENT: 5
-# TOTAL: 2783
+# TOTAL: 2785
 
 DOMAIN,wetv.qq.com
 DOMAIN-SUFFIX,001dl.cn
@@ -1955,6 +1955,7 @@ DOMAIN-SUFFIX,tencentcloudipv6.com
 DOMAIN-SUFFIX,tencentcloudlab.com
 DOMAIN-SUFFIX,tencentcloudlive.cn
 DOMAIN-SUFFIX,tencentcloudlive.com
+DOMAIN-SUFFIX,tencentcloudmaas.com
 DOMAIN-SUFFIX,tencentcloudmarket.com
 DOMAIN-SUFFIX,tencentcloudmq.cn
 DOMAIN-SUFFIX,tencentcloudmq.com
@@ -2043,6 +2044,7 @@ DOMAIN-SUFFIX,tencentlegalservices.com
 DOMAIN-SUFFIX,tencentlink.com
 DOMAIN-SUFFIX,tencentlkfz.com
 DOMAIN-SUFFIX,tencentlog.com
+DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.cn
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmdb.com.cn

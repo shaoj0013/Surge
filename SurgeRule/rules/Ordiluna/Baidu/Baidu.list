@@ -1,9 +1,9 @@
 # NAME: Baidu
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-24 08:00:02
-# DOMAIN-SUFFIX: 376
-# TOTAL: 435
+# UPDATED: 2026-12-30 09:15:33
+# DOMAIN-SUFFIX: 379
+# TOTAL: 438
 
 DOMAIN,als.baidu.com
 DOMAIN,cdn.hiphotos.baidu.com
@@ -54,6 +54,7 @@ DOMAIN-SUFFIX,afdconf.baidu.com
 DOMAIN-SUFFIX,aianno.cn
 DOMAIN-SUFFIX,aianno.com
 DOMAIN-SUFFIX,aicdn.work
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aiqicha.cn
 DOMAIN-SUFFIX,aiqicha.com
@@ -107,6 +108,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.cn
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduyangguang.org
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -178,6 +180,7 @@ DOMAIN-SUFFIX,cpro.baidu.com
 DOMAIN-SUFFIX,cpro.baidustatic.com
 DOMAIN-SUFFIX,cpu.baidu.com
 DOMAIN-SUFFIX,cstm.baidu.com
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,daoru.in
 DOMAIN-SUFFIX,data-schema.org.cn
 DOMAIN-SUFFIX,dlnel.com

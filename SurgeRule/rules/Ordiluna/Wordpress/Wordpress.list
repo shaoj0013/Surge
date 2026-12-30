@@ -1,10 +1,12 @@
 # NAME: Wordpress
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:38
+# UPDATED: 2026-12-30 09:15:37
 # DOMAIN-SUFFIX: 10
-# TOTAL: 10
+# TOTAL: 12
 
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN-SUFFIX,videopress.com
 DOMAIN-SUFFIX,w.org
 DOMAIN-SUFFIX,wordcamp.org

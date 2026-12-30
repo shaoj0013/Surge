@@ -1,13 +1,13 @@
 # NAME: Copilot
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-29 10:48:30
-# DOMAIN: 311
+# UPDATED: 2026-12-30 09:15:37
+# DOMAIN: 314
 # DOMAIN-KEYWORD: 6
-# DOMAIN-SUFFIX: 539
+# DOMAIN-SUFFIX: 541
 # IP-ASN: 2
 # IP-CIDR: 4
-# TOTAL: 864
+# TOTAL: 869
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh
@@ -32,6 +32,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity.static.usercontent.goog
@@ -143,11 +144,13 @@ DOMAIN,images.workoscdn.com
 DOMAIN,img-1336283408.cos.accelerate.myqcloud.com
 DOMAIN,in.appcenter.ms
 DOMAIN,integrate.api.nvidia.com
+DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
 DOMAIN,labs.google
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN,liblibai-online.liblib.cloud
 DOMAIN,liblibai-web-static.liblib.cloud
 DOMAIN,llama.developer.meta.com
@@ -484,6 +487,7 @@ DOMAIN-SUFFIX,domoai.app
 DOMAIN-SUFFIX,domoai.com
 DOMAIN-SUFFIX,doubao-dev.com
 DOMAIN-SUFFIX,doubao.com
+DOMAIN-SUFFIX,doubao.link
 DOMAIN-SUFFIX,doubaoapps.com
 DOMAIN-SUFFIX,doubaocdn.com
 DOMAIN-SUFFIX,doudou.com
@@ -531,6 +535,7 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,grazie.aws.intellij.net

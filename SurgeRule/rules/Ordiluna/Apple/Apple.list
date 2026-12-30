@@ -1,15 +1,15 @@
 # NAME: Apple
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-18 07:24:06
-# DOMAIN: 389
+# UPDATED: 2026-12-30 09:15:41
+# DOMAIN: 390
 # DOMAIN-KEYWORD: 9
 # DOMAIN-SUFFIX: 1831
 # IP-CIDR: 10
 # IP-CIDR6: 4
 # PROCESS-NAME: 13
 # USER-AGENT: 23
-# TOTAL: 2294
+# TOTAL: 2295
 
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
@@ -121,6 +121,7 @@ DOMAIN,cvws.icloud-content.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
 DOMAIN,developer.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com
