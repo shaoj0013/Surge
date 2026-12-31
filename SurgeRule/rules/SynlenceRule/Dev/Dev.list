@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 633
+# DOMAIN-SUFFIX: 634
 # URL-REGEX: 2
-# TOTAL: 690
+# TOTAL: 691
 # SOURCES: dlc
 
 DOMAIN,amp.akamaized.net
@@ -472,6 +472,7 @@ DOMAIN-SUFFIX,polymerproject.org
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
 DOMAIN-SUFFIX,pwabuilder.com

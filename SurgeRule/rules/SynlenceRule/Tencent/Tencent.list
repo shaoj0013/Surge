@@ -3,12 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 腾讯
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/2a/b1/a32ab1e5-cd01-25e3-723a-d8fd05d35089/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
-# DOMAIN-SUFFIX: 2603
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 2604
 # IP-CIDR: 20
 # USER-AGENT: 5
-# TOTAL: 2628
+# TOTAL: 2629
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,001dl.cn
@@ -1911,6 +1911,7 @@ DOMAIN-SUFFIX,tencentmaas.com
 DOMAIN-SUFFIX,tencentmdb.cn
 DOMAIN-SUFFIX,tencentmdb.com
 DOMAIN-SUFFIX,tencentmdb.com.cn
+DOMAIN-SUFFIX,tencentmeeting.cn
 DOMAIN-SUFFIX,tencentmeeting.com
 DOMAIN-SUFFIX,tencentmfa.cn
 DOMAIN-SUFFIX,tencentmfa.com

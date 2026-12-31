@@ -1,15 +1,15 @@
 # NAME: Google
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-30 09:15:33
+# UPDATED: 2026-12-31 08:56:26
 # DOMAIN: 268
 # DOMAIN-KEYWORD: 11
-# DOMAIN-SUFFIX: 1187
+# DOMAIN-SUFFIX: 1189
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 5
 # USER-AGENT: 3
-# TOTAL: 1479
+# TOTAL: 1481
 
 DOMAIN,2mdn-cn.net
 DOMAIN,2mdn.net
@@ -309,6 +309,7 @@ DOMAIN-SUFFIX,ads.gmodules.com
 DOMAIN-SUFFIX,ads.google.cn
 DOMAIN-SUFFIX,ads.google.com
 DOMAIN-SUFFIX,ads.youtube.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adscaspion.appspot.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsense.google.cn
@@ -886,6 +887,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com

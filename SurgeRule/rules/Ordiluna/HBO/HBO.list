@@ -1,12 +1,13 @@
 # NAME: HBO
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:34
+# UPDATED: 2026-12-31 08:56:26
 # DOMAIN-SUFFIX: 92
 # PROCESS-NAME: 1
 # USER-AGENT: 2
-# TOTAL: 95
+# TOTAL: 96
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com

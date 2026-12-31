@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国企业查询平台类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-02-05
-# DOMAIN-SUFFIX: 13
-# TOTAL: 13
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,aiqicha.baidu.com
@@ -16,7 +16,9 @@ DOMAIN-SUFFIX,qcc.com
 DOMAIN-SUFFIX,qichacha.com
 DOMAIN-SUFFIX,qichamao.com
 DOMAIN-SUFFIX,qixin.com
+DOMAIN-SUFFIX,qizhidao.com
 DOMAIN-SUFFIX,qyyjt.cn
+DOMAIN-SUFFIX,shuidi.cn
 DOMAIN-SUFFIX,tianyancha.com
 DOMAIN-SUFFIX,x315.com
 DOMAIN-SUFFIX,xcc.cn

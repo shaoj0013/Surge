@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国学术类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-09-20
-# DOMAIN-SUFFIX: 96
-# TOTAL: 96
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 97
+# TOTAL: 97
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,16q.cn
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,bjinfobank.com
 DOMAIN-SUFFIX,blyun.com
 DOMAIN-SUFFIX,cae.cn
 DOMAIN-SUFFIX,cas.cn
+DOMAIN-SUFFIX,cass.cn
 DOMAIN-SUFFIX,ccf.org.cn
 DOMAIN-SUFFIX,chaoxing.cc
 DOMAIN-SUFFIX,chaoxing.com

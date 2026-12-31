@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 1270
-# TOTAL: 1273
+# DOMAIN-SUFFIX: 1271
+# TOTAL: 1274
 # SOURCES: dlc
 
 DOMAIN,standchartbank.sc.omtrdc.net
@@ -1065,6 +1065,7 @@ DOMAIN-SUFFIX,travelexch.com
 DOMAIN-SUFFIX,travelexmoneycard.com
 DOMAIN-SUFFIX,tsbnk.ru
 DOMAIN-SUFFIX,tsukubabank.co.jp
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,tuncommercialbank.com
 DOMAIN-SUFFIX,uab.com.mm
 DOMAIN-SUFFIX,ubrr.ru

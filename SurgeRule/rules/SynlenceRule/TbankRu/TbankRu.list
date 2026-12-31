@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: TbankRu 相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
-# DOMAIN-SUFFIX: 112
-# TOTAL: 112
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 113
+# TOTAL: 113
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,2w.ru
@@ -111,6 +111,7 @@ DOMAIN-SUFFIX,tinsurancefuture.ru
 DOMAIN-SUFFIX,tmiaf.ru
 DOMAIN-SUFFIX,tpension.ru
 DOMAIN-SUFFIX,travel-tec.ru
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,unidraw.io
 DOMAIN-SUFFIX,xn----7sbhmncai5a0arm7c1e.xn--p1ai
 DOMAIN-SUFFIX,xn----8sbkfzespdwig.xn--p1ai

@@ -1,0 +1,17 @@
+# NAME: Nfnews
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Nfnews 相关域名规则
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+DOMAIN-SUFFIX,infzm.com
+DOMAIN-SUFFIX,nfncb.cn
+DOMAIN-SUFFIX,nfnews.com
+DOMAIN-SUFFIX,nfpeople.com
+DOMAIN-SUFFIX,nfzmy.com
+DOMAIN-SUFFIX,oeeee.com
+DOMAIN-SUFFIX,southcn.com

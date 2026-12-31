@@ -3,12 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 小米
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/8b/a0/ce8ba0a5-06c9-9739-8151-db7f0d5f5cb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-18
-# DOMAIN-SUFFIX: 155
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 157
 # IP-CIDR: 9
 # PROCESS-NAME: 2
-# TOTAL: 166
+# TOTAL: 168
 # SOURCES: dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,408399.com
@@ -91,6 +91,7 @@ DOMAIN-SUFFIX,mios.cn
 DOMAIN-SUFFIX,mios.com.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipush.com
 DOMAIN-SUFFIX,miredian.com
 DOMAIN-SUFFIX,miren.cn
@@ -105,6 +106,7 @@ DOMAIN-SUFFIX,miui-fxcse.avlyun.com
 DOMAIN-SUFFIX,miui.cn
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,miyun.com
 DOMAIN-SUFFIX,openvela.com

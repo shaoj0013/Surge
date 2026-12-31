@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国社交媒体类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
-# DOMAIN-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 92
+# TOTAL: 92
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,97973.com
@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,fanfou.com
 DOMAIN-SUFFIX,gracg.com
 DOMAIN-SUFFIX,hammi.cn
 DOMAIN-SUFFIX,hoopchina.com.cn
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,hupu.com
 DOMAIN-SUFFIX,hupucdn.com
 DOMAIN-SUFFIX,immomo.com

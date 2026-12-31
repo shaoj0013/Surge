@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: CnExpat 相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 376
-# TOTAL: 385
+# DOMAIN-SUFFIX: 377
+# TOTAL: 386
 # SOURCES: dlc
 
 DOMAIN,bytedance.map.fastly.net
@@ -392,5 +392,6 @@ DOMAIN-SUFFIX,vivoglobal.com
 DOMAIN-SUFFIX,webnovel.com
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,youku.tv
 DOMAIN-SUFFIX,youkuplay.com

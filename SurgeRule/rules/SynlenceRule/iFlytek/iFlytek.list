@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 科大讯飞
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 152
-# TOTAL: 152
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 155
+# TOTAL: 155
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,4006806555.com
@@ -66,11 +66,13 @@ DOMAIN-SUFFIX,iflyauto-solution.com
 DOMAIN-SUFFIX,iflybi.cn
 DOMAIN-SUFFIX,iflydatahub.com
 DOMAIN-SUFFIX,iflydocs.com
+DOMAIN-SUFFIX,iflyhealth.com
 DOMAIN-SUFFIX,iflyink.com
 DOMAIN-SUFFIX,iflyinsure.cn
 DOMAIN-SUFFIX,iflyiot.com
 DOMAIN-SUFFIX,iflynote.com
 DOMAIN-SUFFIX,iflyos.cn
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflyread.cn
 DOMAIN-SUFFIX,iflyread.com
 DOMAIN-SUFFIX,iflyrec.com
@@ -147,6 +149,7 @@ DOMAIN-SUFFIX,xsmart.link
 DOMAIN-SUFFIX,xunfei.cn
 DOMAIN-SUFFIX,xunfeia.com
 DOMAIN-SUFFIX,xunfeib.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunfeixxj.com
 DOMAIN-SUFFIX,xx-sapce.com
 DOMAIN-SUFFIX,yanshiservice.cn

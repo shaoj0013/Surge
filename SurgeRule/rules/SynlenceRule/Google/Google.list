@@ -3,17 +3,17 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Google 相关域名与 IP规则
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/80/2c/58802c5d-b492-89d5-62f9-1cd04ea84077/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 1
 # DOMAIN-KEYWORD: 3
-# DOMAIN-SUFFIX: 898
+# DOMAIN-SUFFIX: 900
 # IP-CIDR: 4
 # IP-CIDR6: 1
 # PROCESS-NAME: 6
 # URL-REGEX: 2
 # USER-AGENT: 3
-# TOTAL: 918
+# TOTAL: 920
 # SOURCES: acl4ssr, dlc, fork
 
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,adgoogle.net
 DOMAIN-SUFFIX,admeld.com
 DOMAIN-SUFFIX,admob-cn.com
 DOMAIN-SUFFIX,admob.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,adsense.com
 DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -518,6 +519,7 @@ DOMAIN-SUFFIX,googlefiber.com
 DOMAIN-SUFFIX,googlefiber.net
 DOMAIN-SUFFIX,googlefinland.com
 DOMAIN-SUFFIX,googleflights-cn.net
+DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlemail.com
 DOMAIN-SUFFIX,googlemaps.com
 DOMAIN-SUFFIX,googlemashups.com

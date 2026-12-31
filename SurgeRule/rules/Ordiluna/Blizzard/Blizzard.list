@@ -1,10 +1,10 @@
 # NAME: Blizzard
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:33
-# DOMAIN-SUFFIX: 41
+# UPDATED: 2026-12-31 08:56:26
+# DOMAIN-SUFFIX: 42
 # IP-CIDR: 23
-# TOTAL: 73
+# TOTAL: 74
 
 DOMAIN,blizzard.nefficient.co.kr
 DOMAIN,blizzcon-a.akamaihd.net
@@ -31,6 +31,7 @@ DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 DOMAIN-SUFFIX,blznav.akamaized.net
 DOMAIN-SUFFIX,blzstatic.cn
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,bnet.163.com
 DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
 DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net

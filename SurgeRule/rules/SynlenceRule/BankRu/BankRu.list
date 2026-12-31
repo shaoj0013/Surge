@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
-# DOMAIN-SUFFIX: 358
-# TOTAL: 358
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 359
+# TOTAL: 359
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,2w.ru
@@ -324,6 +324,7 @@ DOMAIN-SUFFIX,tpension.ru
 DOMAIN-SUFFIX,transstroybank.ru
 DOMAIN-SUFFIX,travel-tec.ru
 DOMAIN-SUFFIX,tsbnk.ru
+DOMAIN-SUFFIX,tt.ru
 DOMAIN-SUFFIX,ubrr.ru
 DOMAIN-SUFFIX,ubs.com
 DOMAIN-SUFFIX,umbank.ru

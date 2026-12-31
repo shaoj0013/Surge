@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ActivisionBlizzard 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-08-11
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 9
-# DOMAIN-SUFFIX: 43
-# TOTAL: 52
+# DOMAIN-SUFFIX: 44
+# TOTAL: 53
 # SOURCES: dlc
 
 DOMAIN,blizzard.nefficient.co.kr
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,benefitsforeveryworld.com
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blizzardgearstore.com
 DOMAIN-SUFFIX,blz-contentstack.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,callofduty.com
 DOMAIN-SUFFIX,callofdutyendowment.com
 DOMAIN-SUFFIX,callofdutyendowment.org

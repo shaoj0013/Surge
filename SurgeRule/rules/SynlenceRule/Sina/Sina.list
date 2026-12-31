@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 新浪
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/e5/8542e52a-823d-dcd4-8ed0-683a8f37ce94/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# DOMAIN-SUFFIX: 112
-# TOTAL: 112
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 113
+# TOTAL: 113
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 DOMAIN-SUFFIX,001wifi.com
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,appsina.com
 DOMAIN-SUFFIX,ctws.com.cn
 DOMAIN-SUFFIX,cva.com.cn
 DOMAIN-SUFFIX,dnssina.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huoxing.com
 DOMAIN-SUFFIX,ikaola.cn
 DOMAIN-SUFFIX,ilangqu.cn

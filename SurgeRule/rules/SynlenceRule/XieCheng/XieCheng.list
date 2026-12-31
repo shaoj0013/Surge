@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Ctrip（内容相同，仅保留 XieCheng）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/a4/cc/24a4ccc5-3fad-9236-e301-272b4838e640/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-06
-# DOMAIN-SUFFIX: 39
-# TOTAL: 39
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# DOMAIN-SUFFIX: 40
+# TOTAL: 40
 # SOURCES: dlc
 
 DOMAIN-SUFFIX,c-ctrip.com
@@ -32,6 +32,7 @@ DOMAIN-SUFFIX,hhtravel.com
 DOMAIN-SUFFIX,hhtravel.com.tw
 DOMAIN-SUFFIX,izuchebao.com
 DOMAIN-SUFFIX,lvtds.com
+DOMAIN-SUFFIX,occpay.com
 DOMAIN-SUFFIX,opsai.cn
 DOMAIN-SUFFIX,qunaer.com
 DOMAIN-SUFFIX,qunar.com

@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108425
+# DOMAIN-SUFFIX: 108438
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 11
 # IP-CIDR6: 4
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108486
+# TOTAL: 108499
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 DOMAIN,api.blipsandchitz.me
@@ -14410,6 +14410,7 @@ DOMAIN-SUFFIX,bigdatacq.com
 DOMAIN-SUFFIX,bigdatasafe.org
 DOMAIN-SUFFIX,bigdatastudy.net
 DOMAIN-SUFFIX,bigdatawuhan.com
+DOMAIN-SUFFIX,bigdataxy.com
 DOMAIN-SUFFIX,bigddg.com
 DOMAIN-SUFFIX,bige0.com
 DOMAIN-SUFFIX,bigecko.com
@@ -17513,6 +17514,7 @@ DOMAIN-SUFFIX,cat-cn.com
 DOMAIN-SUFFIX,cat898.com
 DOMAIN-SUFFIX,catalike.com
 DOMAIN-SUFFIX,catalyst-loading.com
+DOMAIN-SUFFIX,catarc.tech
 DOMAIN-SUFFIX,catcat321.com
 DOMAIN-SUFFIX,catchingdoll.com
 DOMAIN-SUFFIX,catchyrime.com
@@ -31571,6 +31573,7 @@ DOMAIN-SUFFIX,ezhousetech.com
 DOMAIN-SUFFIX,ezhu.com
 DOMAIN-SUFFIX,ezhun.com
 DOMAIN-SUFFIX,ezhupei.com
+DOMAIN-SUFFIX,ezijing.com
 DOMAIN-SUFFIX,eziot.com
 DOMAIN-SUFFIX,ezjhw.com
 DOMAIN-SUFFIX,ezlippi.com
@@ -48078,6 +48081,7 @@ DOMAIN-SUFFIX,iflying.com
 DOMAIN-SUFFIX,iflyink.com
 DOMAIN-SUFFIX,iflyiot.com
 DOMAIN-SUFFIX,iflynote.com
+DOMAIN-SUFFIX,iflypix.com
 DOMAIN-SUFFIX,iflyread.com
 DOMAIN-SUFFIX,iflyrec.com
 DOMAIN-SUFFIX,iflyresearch.com
@@ -55191,6 +55195,7 @@ DOMAIN-SUFFIX,kdcloud.com
 DOMAIN-SUFFIX,kdclub.net
 DOMAIN-SUFFIX,kdcnu.com
 DOMAIN-SUFFIX,kdf.ink
+DOMAIN-SUFFIX,kdfpy.com
 DOMAIN-SUFFIX,kdgalaxy.com
 DOMAIN-SUFFIX,kdgcsoft.com
 DOMAIN-SUFFIX,kdhaf.com
@@ -55633,6 +55638,8 @@ DOMAIN-SUFFIX,kingdee-soft.com
 DOMAIN-SUFFIX,kingdee.com
 DOMAIN-SUFFIX,kingdee.com.tw
 DOMAIN-SUFFIX,kingdee.org
+DOMAIN-SUFFIX,kingdeect.com
+DOMAIN-SUFFIX,kingdeepay.com
 DOMAIN-SUFFIX,kingdeestar.com
 DOMAIN-SUFFIX,kingdeeyun.com
 DOMAIN-SUFFIX,kingdelgc.com
@@ -63233,6 +63240,7 @@ DOMAIN-SUFFIX,mingjinglu.com
 DOMAIN-SUFFIX,mingjiudu.com
 DOMAIN-SUFFIX,mingjuyoupin.com
 DOMAIN-SUFFIX,minglian.com
+DOMAIN-SUFFIX,mingluji.com
 DOMAIN-SUFFIX,minglunlaw.com
 DOMAIN-SUFFIX,minglv.cc
 DOMAIN-SUFFIX,minglv.com
@@ -81419,6 +81427,7 @@ DOMAIN-SUFFIX,spsb114.com
 DOMAIN-SUFFIX,spsicloudport.com
 DOMAIN-SUFFIX,spsisctgroup.com
 DOMAIN-SUFFIX,spsisncl.com
+DOMAIN-SUFFIX,spsspro.com
 DOMAIN-SUFFIX,spst1.com
 DOMAIN-SUFFIX,spst2.com
 DOMAIN-SUFFIX,spsy.org
@@ -95204,6 +95213,7 @@ DOMAIN-SUFFIX,xfadx.com
 DOMAIN-SUFFIX,xfannix.com
 DOMAIN-SUFFIX,xfaqwlw.com
 DOMAIN-SUFFIX,xfb315.com
+DOMAIN-SUFFIX,xfb365.com
 DOMAIN-SUFFIX,xfbst.com
 DOMAIN-SUFFIX,xfcjn.com
 DOMAIN-SUFFIX,xfcn.com
@@ -98268,6 +98278,7 @@ DOMAIN-SUFFIX,xundns.net
 DOMAIN-SUFFIX,xundupdf.com
 DOMAIN-SUFFIX,xunfan.net
 DOMAIN-SUFFIX,xunfang.com
+DOMAIN-SUFFIX,xunfeihealthcare.com
 DOMAIN-SUFFIX,xunfeivr.com
 DOMAIN-SUFFIX,xunfeixxj.com
 DOMAIN-SUFFIX,xungejiang.com
@@ -101531,6 +101542,7 @@ DOMAIN-SUFFIX,yonho.com
 DOMAIN-SUFFIX,yonjan.com
 DOMAIN-SUFFIX,yonkersz.com
 DOMAIN-SUFFIX,yonlive.com
+DOMAIN-SUFFIX,yonsuite.com
 DOMAIN-SUFFIX,yonthin.com
 DOMAIN-SUFFIX,yonyou.com
 DOMAIN-SUFFIX,yonyouaud.com
@@ -102807,6 +102819,7 @@ DOMAIN-SUFFIX,yundaltl.com
 DOMAIN-SUFFIX,yundangnet.com
 DOMAIN-SUFFIX,yundaomen.com
 DOMAIN-SUFFIX,yundasys.com
+DOMAIN-SUFFIX,yundeeiot.com
 DOMAIN-SUFFIX,yundianseo.com
 DOMAIN-SUFFIX,yundiantech.com
 DOMAIN-SUFFIX,yundingdun.com
