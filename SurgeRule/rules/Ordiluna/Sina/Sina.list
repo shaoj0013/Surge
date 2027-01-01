@@ -1,10 +1,10 @@
 # NAME: Sina
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-17 13:34:45
+# UPDATED: 2027-01-01 09:14:59
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 143
-# TOTAL: 144
+# DOMAIN-SUFFIX: 144
+# TOTAL: 145
 
 DOMAIN-KEYWORD,weibo
 DOMAIN-SUFFIX,001wifi.com
@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,ctws.com.cn
 DOMAIN-SUFFIX,cva.com.cn
 DOMAIN-SUFFIX,dnssina.com
 DOMAIN-SUFFIX,hk.weibo.com
+DOMAIN-SUFFIX,hstong.com
 DOMAIN-SUFFIX,huoxing.com
 DOMAIN-SUFFIX,ikaola.cn
 DOMAIN-SUFFIX,ilangqu.cn

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: PublicTracker 相关域名规则
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # DOMAIN: 197
-# DOMAIN-SUFFIX: 72
-# TOTAL: 269
+# DOMAIN-SUFFIX: 73
+# TOTAL: 270
 # SOURCES: dlc
 
 DOMAIN,0d.kebhana.mx
@@ -245,6 +245,7 @@ DOMAIN-SUFFIX,nnm-club.info
 DOMAIN-SUFFIX,nyaatracker.com
 DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,ololosh.space
+DOMAIN-SUFFIX,opentor.org
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
 DOMAIN-SUFFIX,peckservers.com

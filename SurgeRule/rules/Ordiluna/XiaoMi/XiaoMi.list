@@ -1,11 +1,11 @@
 # NAME: XiaoMi
 # AUTHOR: mingforge
 # REPO: https://github.com/mingforge/ios-rules
-# UPDATED: 2026-12-21 07:08:53
-# DOMAIN-SUFFIX: 182
+# UPDATED: 2027-01-01 09:15:00
+# DOMAIN-SUFFIX: 184
 # IP-CIDR: 19
 # PROCESS-NAME: 1
-# TOTAL: 202
+# TOTAL: 204
 
 DOMAIN-SUFFIX,408399.com
 DOMAIN-SUFFIX,408399.net
@@ -107,6 +107,7 @@ DOMAIN-SUFFIX,mios.cn
 DOMAIN-SUFFIX,mios.com.cn
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,mipay.com
+DOMAIN-SUFFIX,mipay.net
 DOMAIN-SUFFIX,mipush.com
 DOMAIN-SUFFIX,miredian.com
 DOMAIN-SUFFIX,miren.cn
@@ -122,6 +123,7 @@ DOMAIN-SUFFIX,miui-fxcse.avlyun.com
 DOMAIN-SUFFIX,miui.cn
 DOMAIN-SUFFIX,miui.com
 DOMAIN-SUFFIX,miwifi.com
+DOMAIN-SUFFIX,mixiaojin.com
 DOMAIN-SUFFIX,mixinshe.com
 DOMAIN-SUFFIX,miyun.com
 DOMAIN-SUFFIX,openvela.com

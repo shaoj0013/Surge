@@ -1,7 +1,7 @@
 {
  "renderer_version": 1,
  "rule_count": 5855,
- "total_entry_count": 2227359,
+ "total_entry_count": 2228401,
  "source_commits": {
   "ACL4SSR": {
    "config_hash": "9dbe345656e05f56"
@@ -19,7 +19,7 @@
    "config_hash": "e2b7e4e4c25f40cf"
   },
   "Ordiluna": {
-   "sha": "ca9f02b45253e2d2df827b5c02e9a216c7a4e577",
+   "sha": "de7f524b1b38c9457251d67e9765bff890197b79",
    "config_hash": "b20071f030f82ef7"
   },
   "Repcz": {
@@ -29,7 +29,7 @@
    "config_hash": "82b0c6833f9d908a"
   },
   "SynlenceRule": {
-   "sha": "5c8538a2a37bbc1b478e6e9868313bc44d5ff2a4",
+   "sha": "7634b59584f20b4bfba22ebe603ed3be7f56eab1",
    "config_hash": "2c49415231e29020"
   },
   "dler-io": {
@@ -39,7 +39,7 @@
    "config_hash": "d60943dea1ca2dc3"
   },
   "v2fly": {
-   "sha": "a54b319844636541ebe75d7b0d35cf390cd631a6",
+   "sha": "6b562c47662274fd1c274e0ff6add469d31e3d14",
    "config_hash": "21cc623af82e87ef"
   }
  },
@@ -67,27 +67,27 @@
   {
    "name": "Loyalsoldier",
    "file_count": 12,
-   "entry_count": 369363
+   "entry_count": 369829
   },
   {
    "name": "Ordiluna",
    "file_count": 709,
-   "entry_count": 85123
+   "entry_count": 85162
   },
   {
    "name": "Repcz",
    "file_count": 91,
-   "entry_count": 292537
+   "entry_count": 292978
   },
   {
    "name": "Sukka",
    "file_count": 70,
-   "entry_count": 670724
+   "entry_count": 670771
   },
   {
    "name": "SynlenceRule",
    "file_count": 1830,
-   "entry_count": 336933
+   "entry_count": 336973
   },
   {
    "name": "blackmatrix7",
@@ -107,7 +107,7 @@
   {
    "name": "v2fly",
    "file_count": 1572,
-   "entry_count": 118531
+   "entry_count": 118540
   },
   {
    "name": "手工维护",
@@ -15123,21 +15123,21 @@
    "path": "rules/Loyalsoldier/ruleset/cncidr.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 5404,
-   "size": 131341,
+   "entry_count": 5407,
+   "size": 131494,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/cncidr.txt",
    "unsupported_types": [],
-   "sha": "53ba4c2b4bbd84bd09669c3ba77a7fea802dabcc"
+   "sha": "e6601b25d1fc88c417637e570b58fe7859b89fb5"
   },
   {
    "path": "rules/Loyalsoldier/ruleset/direct.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 108564,
-   "size": 2887510,
+   "entry_count": 108611,
+   "size": 2888794,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/direct.txt",
    "unsupported_types": [],
-   "sha": "ac1a5add497ca04983dd39f551b040b8e348fc48"
+   "sha": "71458b4be99dca042a2720a4afc6ec9e8d201e48"
   },
   {
    "path": "rules/Loyalsoldier/ruleset/gfw.txt",
@@ -15193,21 +15193,21 @@
    "path": "rules/Loyalsoldier/ruleset/proxy.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 27068,
-   "size": 771418,
+   "entry_count": 27069,
+   "size": 771438,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/proxy.txt",
    "unsupported_types": [],
-   "sha": "f5b73a8036fa2993b7219149146f4f951bef8019"
+   "sha": "f951f231b7adccc2247b1129bc006ade267a2f82"
   },
   {
    "path": "rules/Loyalsoldier/ruleset/reject.txt",
    "source": "Loyalsoldier",
    "format": "ruleset",
-   "entry_count": 222487,
-   "size": 7776822,
+   "entry_count": 222902,
+   "size": 7790608,
    "upstream": "https://github.com/Loyalsoldier/surge-rules/blob/release/ruleset/reject.txt",
    "unsupported_types": [],
-   "sha": "513d438b97096c327c6e42b5796a6516c7b3abc1"
+   "sha": "671eb56d6d4e8946d757b190dc3ad777c22c75f1"
   },
   {
    "path": "rules/Loyalsoldier/ruleset/telegramcidr.txt",
@@ -15716,8 +15716,8 @@
    "path": "rules/Ordiluna/Ai/Ai.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 570,
-   "size": 16785,
+   "entry_count": 595,
+   "size": 17618,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/Ai/Ai.list",
    "unsupported_types": []
   },
@@ -16697,8 +16697,8 @@
    "path": "rules/Ordiluna/ChinaGame/ChinaGame.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 327,
-   "size": 8925,
+   "entry_count": 329,
+   "size": 8977,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/ChinaGame/ChinaGame.list",
    "unsupported_types": []
   },
@@ -17291,8 +17291,8 @@
    "path": "rules/Ordiluna/DiDi/DiDi.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 26,
-   "size": 882,
+   "entry_count": 27,
+   "size": 915,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/DiDi/DiDi.list",
    "unsupported_types": []
   },
@@ -17885,8 +17885,8 @@
    "path": "rules/Ordiluna/Game/Game.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 1417,
-   "size": 42832,
+   "entry_count": 1419,
+   "size": 42884,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/Game/Game.list",
    "unsupported_types": []
   },
@@ -18551,8 +18551,8 @@
    "path": "rules/Ordiluna/iFlytek/iFlytek.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 165,
-   "size": 4682,
+   "entry_count": 168,
+   "size": 4772,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/iFlytek/iFlytek.list",
    "unsupported_types": []
   },
@@ -19190,8 +19190,8 @@
    "path": "rules/Ordiluna/MeiTuan/MeiTuan.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 19,
-   "size": 629,
+   "entry_count": 21,
+   "size": 675,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/MeiTuan/MeiTuan.list",
    "unsupported_types": []
   },
@@ -20243,8 +20243,8 @@
    "path": "rules/Ordiluna/Sina/Sina.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 144,
-   "size": 4050,
+   "entry_count": 145,
+   "size": 4075,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/Sina/Sina.list",
    "unsupported_types": []
   },
@@ -20639,8 +20639,8 @@
    "path": "rules/Ordiluna/Tencent/Tencent.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 2785,
-   "size": 81686,
+   "entry_count": 2786,
+   "size": 81718,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/Tencent/Tencent.list",
    "unsupported_types": []
   },
@@ -21368,8 +21368,8 @@
    "path": "rules/Ordiluna/XiaoMi/XiaoMi.list",
    "source": "Ordiluna",
    "format": "ruleset",
-   "entry_count": 202,
-   "size": 6334,
+   "entry_count": 204,
+   "size": 6386,
    "upstream": "https://github.com/mingforge/ios-rules/blob/main/rule/Surge/XiaoMi/XiaoMi.list",
    "unsupported_types": []
   },
@@ -21902,11 +21902,11 @@
    "path": "rules/Repcz/Rules/AdGuardChinese.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5952,
-   "size": 170296,
+   "entry_count": 5965,
+   "size": 170662,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AdGuardChinese.list",
    "unsupported_types": [],
-   "sha": "7151b0d11d704df8c2725983f5619e4cb5d7d811"
+   "sha": "6457e253601ca4213599ce89a8d99701f865ee57"
   },
   {
    "path": "rules/Repcz/Rules/Ads_AWAvenue.list",
@@ -21942,21 +21942,21 @@
    "path": "rules/Repcz/Rules/Ads_EasyListChina.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5687,
-   "size": 163237,
+   "entry_count": 5614,
+   "size": 161377,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_EasyListChina.list",
    "unsupported_types": [],
-   "sha": "59ae291018c7e237c9020900ee407bce8869d7c8"
+   "sha": "e36fc7a98818a423d33f3fab72a22b267b544d44"
   },
   {
    "path": "rules/Repcz/Rules/Ads_EasyListPrivacy.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 43579,
-   "size": 1561886,
+   "entry_count": 43856,
+   "size": 1570357,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_EasyListPrivacy.list",
    "unsupported_types": [],
-   "sha": "38eaa78d24deea25c916f62829f5ccb3a28a3171"
+   "sha": "ebcbf597c7bd78e010758f188644b64be6be1169"
   },
   {
    "path": "rules/Repcz/Rules/Ads_limbopro.list",
@@ -21972,11 +21972,11 @@
    "path": "rules/Repcz/Rules/Ads_SukkaW.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 156810,
-   "size": 5552234,
+   "entry_count": 157037,
+   "size": 5559639,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/Ads_SukkaW.list",
    "unsupported_types": [],
-   "sha": "fc982fbb429810671cefe02bc6c5dedd3d27db50"
+   "sha": "a7de0ba894c1fe3840999f06f91f314636dd1817"
   },
   {
    "path": "rules/Repcz/Rules/AI.list",
@@ -22042,11 +22042,11 @@
    "path": "rules/Repcz/Rules/AppleServers.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 25,
-   "size": 737,
+   "entry_count": 29,
+   "size": 890,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/AppleServers.list",
    "unsupported_types": [],
-   "sha": "934b82101b3f59e7194de274bb1706628836491b"
+   "sha": "a9093e5b3acb92dd22477c8e7e4f778832028fad"
   },
   {
    "path": "rules/Repcz/Rules/Bahamut.list",
@@ -22114,11 +22114,11 @@
    "path": "rules/Repcz/Rules/ChinaIP.list",
    "source": "Repcz",
    "format": "ruleset",
-   "entry_count": 5170,
-   "size": 125918,
+   "entry_count": 5163,
+   "size": 125750,
    "upstream": "https://github.com/Repcz/Tool/blob/X/Surge/Rules/ChinaIP.list",
    "unsupported_types": [],
-   "sha": "4d4ae9eb8425c398423f2c3017768405c5dd680c"
+   "sha": "bfdf9835198ef31f6c7868263b4034f244394c16"
   },
   {
    "path": "rules/Repcz/Rules/Claude.list",
@@ -22662,31 +22662,31 @@
    "path": "rules/Sukka/domainset/reject.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 156586,
-   "size": 3517424,
+   "entry_count": 156799,
+   "size": 3521588,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject.conf",
    "unsupported_types": [],
-   "sha": "66af59f8bd6f2434b5180e03afa1ab2e8b4c2db6"
+   "sha": "0b19b7c05c5db16bc3522422f60e52db48f62210"
   },
   {
    "path": "rules/Sukka/domainset/reject_extra.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 364703,
-   "size": 7252282,
+   "entry_count": 364840,
+   "size": 7251072,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_extra.conf",
    "unsupported_types": [],
-   "sha": "4fe3d6f367f5fea7311adbc15886da599ba61931"
+   "sha": "28b267b62759ee85be05f8dc0996612474904aa7"
   },
   {
    "path": "rules/Sukka/domainset/reject_phishing.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 127708,
-   "size": 2735947,
+   "entry_count": 127405,
+   "size": 2726080,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/reject_phishing.conf",
    "unsupported_types": [],
-   "sha": "449a03c83b03c983f3bf8d9d2c41df88e908430a"
+   "sha": "615330cc79c61d8d7d74cb4f66c18b773930f11c"
   },
   {
    "path": "rules/Sukka/domainset/reject_sukka.conf",
@@ -22702,11 +22702,11 @@
    "path": "rules/Sukka/domainset/speedtest.conf",
    "source": "Sukka",
    "format": "domainset",
-   "entry_count": 3625,
-   "size": 93298,
+   "entry_count": 3628,
+   "size": 93378,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/domainset/speedtest.conf",
    "unsupported_types": [],
-   "sha": "78165736748a1c23268b10cfa498a35c39ebc9c8"
+   "sha": "cdec569aad334058071c8ea4b76f0e68f773dc7f"
   },
   {
    "path": "rules/Sukka/ip/ai.conf",
@@ -22742,21 +22742,21 @@
    "path": "rules/Sukka/ip/china_ip.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 3858,
-   "size": 91259,
+   "entry_count": 3859,
+   "size": 91283,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip.conf",
    "unsupported_types": [],
-   "sha": "b26fc50925a0e2c194c98e42d76262d7bb4b9218"
+   "sha": "2164e1384958745f758a8f57b2d9a998599a3036"
   },
   {
    "path": "rules/Sukka/ip/china_ip_ipv6.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 1312,
-   "size": 35490,
+   "entry_count": 1304,
+   "size": 35298,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/ip/china_ip_ipv6.conf",
    "unsupported_types": [],
-   "sha": "c331b4fb28fe48ebbd447ba1ede5cffbe9ddcf2a"
+   "sha": "00606b3db15a3e2e635013120fde23c66c02c5d4"
   },
   {
    "path": "rules/Sukka/ip/domestic.conf",
@@ -22962,11 +22962,11 @@
    "path": "rules/Sukka/non_ip/apple_services.conf",
    "source": "Sukka",
    "format": "ruleset",
-   "entry_count": 25,
-   "size": 1070,
+   "entry_count": 29,
+   "size": 1223,
    "upstream": "https://github.com/SukkaLab/ruleset.skk.moe/blob/master/List/non_ip/apple_services.conf",
    "unsupported_types": [],
-   "sha": "8ecabc86c392d939a4c543e9f7ae6c1dcef17b02"
+   "sha": "03f90b83860fa9efe53211edf56a7e9db9f4809b"
   },
   {
    "path": "rules/Sukka/non_ip/cdn.conf",
@@ -24905,10 +24905,11 @@
    "path": "rules/SynlenceRule/BankRu/BankRu.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 359,
-   "size": 9847,
+   "entry_count": 361,
+   "size": 9914,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/BankRu/BankRu.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "b9c2ca0bce95fa4b278015fa13be38bfb1c762e4"
   },
   {
    "path": "rules/SynlenceRule/BaoFengYingYin/BaoFengYingYin.list",
@@ -25958,10 +25959,11 @@
    "path": "rules/SynlenceRule/China/China.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 108499,
-   "size": 2883785,
+   "entry_count": 108533,
+   "size": 2884714,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/China/China.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "e5973fb741274a84a47353326c00c848eebf0e63"
   },
   {
    "path": "rules/SynlenceRule/ChinaASN/ChinaASN.list",
@@ -28137,9 +28139,10 @@
    "source": "SynlenceRule",
    "format": "ruleset",
    "entry_count": 584,
-   "size": 18088,
+   "size": 18068,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Facebook/Facebook.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "c21e029f4de3419ea44d6a266311d1a710016405"
   },
   {
    "path": "rules/SynlenceRule/FacebookDev/FacebookDev.list",
@@ -28415,10 +28418,11 @@
    "path": "rules/SynlenceRule/Finance/Finance.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 1274,
-   "size": 37061,
+   "entry_count": 1276,
+   "size": 37128,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Finance/Finance.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "96657cb9fb103690186cf531d4c707b9f1c6a132"
   },
   {
    "path": "rules/SynlenceRule/FindMy/FindMy.list",
@@ -34715,10 +34719,11 @@
    "path": "rules/SynlenceRule/Proxy/Proxy.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 29533,
-   "size": 838570,
+   "entry_count": 29534,
+   "size": 838590,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/Proxy/Proxy.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "bf8abf0a473b08232eaa40e14836e29aaa187cf6"
   },
   {
    "path": "rules/SynlenceRule/ProxyGFWlist/ProxyGFWlist.list",
@@ -34796,10 +34801,11 @@
    "path": "rules/SynlenceRule/PublicTracker/PublicTracker.list",
    "source": "SynlenceRule",
    "format": "ruleset",
-   "entry_count": 269,
-   "size": 7527,
+   "entry_count": 270,
+   "size": 7553,
    "upstream": "https://github.com/SynlenceLab/SynlenceRule/blob/main/Rules/Surge/PublicTracker/PublicTracker.list",
-   "unsupported_types": []
+   "unsupported_types": [],
+   "sha": "f0b964cb1f7a2542644dfd2dbf162617c758224c"
   },
   {
    "path": "rules/SynlenceRule/Pubmatic/Pubmatic.list",
@@ -41827,8 +41833,8 @@
    "path": "rules/v2fly/category-bank-ru.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 364,
-   "size": 9943,
+   "entry_count": 366,
+   "size": 10010,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-bank-ru",
    "unsupported_types": []
   },
@@ -42134,8 +42140,8 @@
    "path": "rules/v2fly/category-finance.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 1279,
-   "size": 37140,
+   "entry_count": 1281,
+   "size": 37207,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-finance",
    "unsupported_types": []
   },
@@ -42549,8 +42555,8 @@
    "path": "rules/v2fly/category-public-tracker.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 269,
-   "size": 7472,
+   "entry_count": 270,
+   "size": 7498,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-public-tracker",
    "unsupported_types": []
   },
@@ -42576,8 +42582,8 @@
    "path": "rules/v2fly/category-ru.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 2490,
-   "size": 66697,
+   "entry_count": 2492,
+   "size": 66764,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/category-ru",
    "unsupported_types": []
   },
@@ -45214,8 +45220,8 @@
    "path": "rules/v2fly/geolocation-!cn.list",
    "source": "v2fly",
    "format": "ruleset",
-   "entry_count": 26030,
-   "size": 753097,
+   "entry_count": 26032,
+   "size": 753164,
    "upstream": "https://github.com/v2fly/domain-list-community/blob/master/data/geolocation-%21cn",
    "unsupported_types": [
     "REGEXP"
