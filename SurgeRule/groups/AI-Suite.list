@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-31 01:15:33 UTC+8
+# UPDATED: 2027-01-01 17:45:51 UTC+8
 # NAME: AI-Suite
 # POLICY: AI Suite
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 564
+# COUNT: 553
 # SOURCES: manual/Apple-AI.list, Sukka/non_ip/ai.conf, Sukka/non_ip/apple_intelligence.conf, dler-io/AI Suite.list, Repcz/Rules/AI.list, Repcz/Custom/AI.list, Repcz/Custom/DeepSeek.list, Repcz/Rules/OpenAI.list, Repcz/Rules/Claude.list, Repcz/Rules/xAI.list, ACL4SSR/AI.list, v2fly/openai.list, v2fly/anthropic.list, v2fly/google-gemini.list, v2fly/github-copilot.list, v2fly/perplexity.list, v2fly/deepseek.list, v2fly/category-ai-!cn.list, SynlenceRule/AI/AI.list, SynlenceRule/OpenAI/OpenAI.list, SynlenceRule/Claude/Claude.list, SynlenceRule/Gemini/Gemini.list, SynlenceRule/Copilot/Copilot.list, SynlenceRule/GitHubCopilot/GitHubCopilot.list, SynlenceRule/Perplexity/Perplexity.list, SynlenceRule/Deepseek/Deepseek.list, SynlenceRule/Xai/Xai.list, SynlenceRule/AppleIntelligence/AppleIntelligence.list, Ordiluna/Ai/Ai.list, Ordiluna/Claude/Claude.list
 
 DOMAIN,account.jetbrains.com
@@ -35,14 +35,11 @@ DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,ar-genai.graph.meta.com
-DOMAIN,browser-intake-datadoghq.com
 DOMAIN,build.nvidia.com
 DOMAIN,cdn.workos.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-reports.github.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,default.exp-tas.com
@@ -77,7 +74,6 @@ DOMAIN,notebooklm.googleapis.com
 DOMAIN,oauth.account.jetbrains.com
 DOMAIN,odc.officeapps.live.com
 DOMAIN,openai-api.arkoselabs.com
-DOMAIN,openai.qualtrics.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
@@ -95,9 +91,7 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,production.museai.com
 DOMAIN,q.eu-central-1.amazonaws.com
 DOMAIN,q.us-east-1.amazonaws.com
-DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,runway-static-assets.s3.amazonaws.com
-DOMAIN,self.events.data.microsoft.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,services.bingapis.com
 DOMAIN,setup.workos.com
@@ -151,7 +145,6 @@ DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,antspace.dev
 DOMAIN-SUFFIX,anythingllm.com
 DOMAIN-SUFFIX,api.microsoftapp.net
-DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
@@ -287,7 +280,6 @@ DOMAIN-SUFFIX,fal.media
 DOMAIN-SUFFIX,fal.run
 DOMAIN-SUFFIX,falrun.com
 DOMAIN-SUFFIX,fathom.video
-DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,firecrawl.dev
 DOMAIN-SUFFIX,fireflies.ai
 DOMAIN-SUFFIX,firefly.adobe.com
@@ -307,7 +299,6 @@ DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,genmo.ai
-DOMAIN-SUFFIX,genspark.ai
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN-SUFFIX,glean.com
 DOMAIN-SUFFIX,google.ai
@@ -493,8 +484,6 @@ DOMAIN-SUFFIX,rytr.me
 DOMAIN-SUFFIX,sambanova.ai
 DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,seed-sequoia.siri.apple.com
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sequoia.apple.com
 DOMAIN-SUFFIX,sequoia.siri.apple.com
 DOMAIN-SUFFIX,sider.ai

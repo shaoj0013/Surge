@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:30:24 UTC+8
+# UPDATED: 2027-01-01 17:36:58 UTC+8
 # NAME: Global-TV
 # POLICY: Global TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 309
+# COUNT: 228
 # SOURCES: Sukka/non_ip/stream_us.conf, Sukka/non_ip/stream_eu.conf, Repcz/Rules/PrimeVideo.list, dler-io/Media/ABC.list, dler-io/Media/Amazon.list, dler-io/Media/BBC iPlayer.list, dler-io/Media/DAZN.list, dler-io/Media/Discovery Plus.list, dler-io/Media/F1 TV.list, dler-io/Media/Fox Now.list, dler-io/Media/Hulu.list, dler-io/Media/PBS.list, dler-io/Media/Pandora.list, dler-io/Media/Soundcloud.list, dler-io/Media/encoreTVB.list, LM-Firefly/Global-Services/AmazonPrimeVideo.list, LM-Firefly/Global-Services/BBC.list, LM-Firefly/Global-Services/DAZN.list, LM-Firefly/Global-Services/DiscoveryPlus.list, LM-Firefly/Global-Services/Hulu.list, LM-Firefly/Global-Services/PBS.list, LM-Firefly/Global-Services/Pandora.list, LM-Firefly/Global-Services/SoundCloud.list, LM-Firefly/Global-Services/TVB.list, ACL4SSR/ABC.list, ACL4SSR/BBC.list, ACL4SSR/BBCiPlayer.list, ACL4SSR/DAZN.list, ACL4SSR/DiscoveryPlus.list, ACL4SSR/EncoreTVB.list, ACL4SSR/FoxNow.list, ACL4SSR/Hulu.list, ACL4SSR/PBS.list, ACL4SSR/Pandora.list, ACL4SSR/SoundCloud.list, v2fly/bbc.list, v2fly/dazn.list, v2fly/discoveryplus.list, v2fly/hulu.list, v2fly/pbs.list, v2fly/primevideo.list, v2fly/soundcloud.list, v2fly/tvb.list, v2fly/twitch.list, SynlenceRule/PrimeVideo/PrimeVideo.list, SynlenceRule/ABC/ABC.list, SynlenceRule/BBC/BBC.list, SynlenceRule/DAZN/DAZN.list, SynlenceRule/DiscoveryPlus/DiscoveryPlus.list, SynlenceRule/FOXNOW/FOXNOW.list, SynlenceRule/Hulu/Hulu.list, SynlenceRule/PBS/PBS.list, SynlenceRule/Pandora/Pandora.list, SynlenceRule/SoundCloud/SoundCloud.list, SynlenceRule/EncoreTVB/EncoreTVB.list, SynlenceRule/TVB/TVB.list, SynlenceRule/Twitch/Twitch.list, Ordiluna/PrimeVideo/PrimeVideo.list, Ordiluna/ABC/ABC.list, Ordiluna/BBC/BBC.list, Ordiluna/DAZN/DAZN.list, Ordiluna/DiscoveryPlus/DiscoveryPlus.list, Ordiluna/FOXNOW/FOXNOW.list, Ordiluna/Hulu/Hulu.list, Ordiluna/HuluUSA/HuluUSA.list, Ordiluna/PBS/PBS.list, Ordiluna/Pandora/Pandora.list, Ordiluna/SoundCloud/SoundCloud.list, Ordiluna/EncoreTVB/EncoreTVB.list, Ordiluna/TVB/TVB.list, Ordiluna/Twitch/Twitch.list
 
 DOMAIN,aod-dash-uk-live.akamaized.net
@@ -49,8 +49,6 @@ DOMAIN,ddacn6pr5v0tl.cloudfront.net
 DOMAIN,dgeft87wbj63p.cloudfront.net
 DOMAIN,discovery-us.conax.cloud
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
-DOMAIN,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io
-DOMAIN,dplus-northamerica.media-edge.prod-vod.h264.io
 DOMAIN,dqrpb9wgowsf5.cloudfront.net
 DOMAIN,ds0h3roq6wcgc.cloudfront.net
 DOMAIN,dykkng5hnh52u.cloudfront.net
@@ -66,7 +64,6 @@ DOMAIN,live-mediashield-ava-hulustream-com.akamaized.net
 DOMAIN,msh.amazon.co.uk
 DOMAIN,prod-api.crackle.com
 DOMAIN,static.siege-amazon.com
-DOMAIN,staticasiafox.akamaized.net
 DOMAIN,tubi.tv
 DOMAIN,tubitv.com
 DOMAIN,tvbtracking.azurewebsites.net
@@ -92,12 +89,8 @@ DOMAIN-KEYWORD,discovery.uplynk.com
 DOMAIN-KEYWORD,ttvnw
 DOMAIN-KEYWORD,uk-live
 DOMAIN-KEYWORD,voddazn
-DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,95599.cn
-DOMAIN-SUFFIX,abc-studios.com
-DOMAIN-SUFFIX,abc.com
 DOMAIN-SUFFIX,abchina.com
-DOMAIN-SUFFIX,abcnews.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazonprimevideo.cn
@@ -116,7 +109,6 @@ DOMAIN-SUFFIX,atv-ps-fe.amazon.com
 DOMAIN-SUFFIX,atv-ps.amazon.com
 DOMAIN-SUFFIX,avodmp4s3ww-a.akamaihd.net
 DOMAIN-SUFFIX,bbc
-DOMAIN-SUFFIX,bbc-reporting-api.app
 DOMAIN-SUFFIX,bbc.co
 DOMAIN-SUFFIX,bbc.co.uk
 DOMAIN-SUFFIX,bbc.com
@@ -136,13 +128,10 @@ DOMAIN-SUFFIX,bigbigchannel.com.hk
 DOMAIN-SUFFIX,bigbigshop.com
 DOMAIN-SUFFIX,bitmovin.com
 DOMAIN-SUFFIX,bscabank.com
-DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,cbsaavideo.com
 DOMAIN-SUFFIX,cbsi.com
 DOMAIN-SUFFIX,cbsivideo.com
 DOMAIN-SUFFIX,content.jwplatform.com
-DOMAIN-SUFFIX,control.kochava.com
-DOMAIN-SUFFIX,cws-hulu.conviva.com
 DOMAIN-SUFFIX,d151l6v8er5bdm.cloudfront.net
 DOMAIN-SUFFIX,d1sgwhnao7452x.cloudfront.net
 DOMAIN-SUFFIX,dazn-api.com
@@ -166,88 +155,29 @@ DOMAIN-SUFFIX,discoveryplus.co.uk
 DOMAIN-SUFFIX,discoveryplus.com
 DOMAIN-SUFFIX,discoveryplus.in
 DOMAIN-SUFFIX,dnitv.com
-DOMAIN-SUFFIX,edgedatg.com
 DOMAIN-SUFFIX,encoretvb.com
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,f1esports.com
 DOMAIN-SUFFIX,f1manager.com
 DOMAIN-SUFFIX,f1play.com
-DOMAIN-SUFFIX,findyourlimits.com
-DOMAIN-SUFFIX,fls-na.amazon.com
 DOMAIN-SUFFIX,formula1.com
 DOMAIN-SUFFIX,fox.com
 DOMAIN-SUFFIX,foxdcg.com
-DOMAIN-SUFFIX,foxplus.com
-DOMAIN-SUFFIX,freehulu.com
-DOMAIN-SUFFIX,fwmrm.net
 DOMAIN-SUFFIX,getblueshift.com
-DOMAIN-SUFFIX,go.com
-DOMAIN-SUFFIX,happyon.jp
-DOMAIN-SUFFIX,hjholdings.jp
-DOMAIN-SUFFIX,hooloo.tv
-DOMAIN-SUFFIX,hoolu.com
-DOMAIN-SUFFIX,hoolu.tv
-DOMAIN-SUFFIX,hu1u.com
-DOMAIN-SUFFIX,huloo.cc
-DOMAIN-SUFFIX,huloo.tv
-DOMAIN-SUFFIX,hulu.com
-DOMAIN-SUFFIX,hulu.hb.omtrdc.net
-DOMAIN-SUFFIX,hulu.jp
-DOMAIN-SUFFIX,hulu.playback.edge.bamgrid.com
-DOMAIN-SUFFIX,hulu.sc.omtrdc.net
-DOMAIN-SUFFIX,hulu.tv
-DOMAIN-SUFFIX,hulu.us
-DOMAIN-SUFFIX,huluaction.com
-DOMAIN-SUFFIX,huluad.com
-DOMAIN-SUFFIX,huluapp.com
-DOMAIN-SUFFIX,huluasks.com
-DOMAIN-SUFFIX,hulucall.com
-DOMAIN-SUFFIX,hulufree.com
-DOMAIN-SUFFIX,hulugans.com
-DOMAIN-SUFFIX,hulugermany.com
-DOMAIN-SUFFIX,hulugo.com
-DOMAIN-SUFFIX,huluim.com
-DOMAIN-SUFFIX,huluinstantmessenger.com
-DOMAIN-SUFFIX,huluitaly.com
 DOMAIN-SUFFIX,hulumail.com
-DOMAIN-SUFFIX,hulunet.com
-DOMAIN-SUFFIX,hulunetwork.com
-DOMAIN-SUFFIX,huluplus.com
-DOMAIN-SUFFIX,hulupremium.com
-DOMAIN-SUFFIX,hulupurchase.com
-DOMAIN-SUFFIX,huluqa.com
-DOMAIN-SUFFIX,hulurussia.com
-DOMAIN-SUFFIX,huluspain.com
-DOMAIN-SUFFIX,hulusports.com
-DOMAIN-SUFFIX,hulustream.com
-DOMAIN-SUFFIX,huluteam.com
-DOMAIN-SUFFIX,hulutv.com
-DOMAIN-SUFFIX,huluusa.com
 DOMAIN-SUFFIX,indazn.com
 DOMAIN-SUFFIX,indaznlab.com
-DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,itv.com
-DOMAIN-SUFFIX,joinmaidez.com
 DOMAIN-SUFFIX,jtvnw.net
-DOMAIN-SUFFIX,litix.io
 DOMAIN-SUFFIX,live-video.net
-DOMAIN-SUFFIX,logx.optimizely.com
 DOMAIN-SUFFIX,media-amazon.com
-DOMAIN-SUFFIX,mobile-collector.newrelic.com
-DOMAIN-SUFFIX,mushymush.tv
-DOMAIN-SUFFIX,myhulu.com
-DOMAIN-SUFFIX,mytvsuper.com
-DOMAIN-SUFFIX,mytvsuperlimited.hb.omtrdc.net
-DOMAIN-SUFFIX,mytvsuperlimited.sc.omtrdc.net
 DOMAIN-SUFFIX,neigbuy.com
 DOMAIN-SUFFIX,openaboc.cn
 DOMAIN-SUFFIX,openaboc.com
 DOMAIN-SUFFIX,openaboc.com.cn
-DOMAIN-SUFFIX,originalhulu.com
 DOMAIN-SUFFIX,p-cdn.us
 DOMAIN-SUFFIX,pandora.com
 DOMAIN-SUFFIX,paramountplus.com
-DOMAIN-SUFFIX,payhulu.com
 DOMAIN-SUFFIX,pbs.org
 DOMAIN-SUFFIX,peacocktv.com
 DOMAIN-SUFFIX,pluto.tv
@@ -257,13 +187,10 @@ DOMAIN-SUFFIX,primevideo.com
 DOMAIN-SUFFIX,primevideo.info
 DOMAIN-SUFFIX,primevideo.org
 DOMAIN-SUFFIX,primevideo.tv
-DOMAIN-SUFFIX,prod.hjholdings.tv
 DOMAIN-SUFFIX,prod.service.minerva.devices.a2z.com
 DOMAIN-SUFFIX,production-public.tubi.io
 DOMAIN-SUFFIX,pv-cdn.net
-DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,s.yimg.jp
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sho.com
 DOMAIN-SUFFIX,showtime.com
 DOMAIN-SUFFIX,sndcdn.com
@@ -271,11 +198,8 @@ DOMAIN-SUFFIX,soundcloud.app.goo.gl
 DOMAIN-SUFFIX,soundcloud.cloud
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloudmail.com
-DOMAIN-SUFFIX,streaks.jp
-DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,theplatform.com
 DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,tvb.com.au
 DOMAIN-SUFFIX,tvbanywhere.com
 DOMAIN-SUFFIX,tvbanywhere.com.sg
@@ -293,15 +217,11 @@ DOMAIN-SUFFIX,twitchsvc.net
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,video.a2z.com
 DOMAIN-SUFFIX,videos-f.jwpsrv.com
-DOMAIN-SUFFIX,wwwhuluplus.com
-DOMAIN-SUFFIX,yb.uncn.jp
-DOMAIN-SUFFIX,youboranqs01.com
 USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*
 USER-AGENT,DPlus*
 USER-AGENT,FOX NOW*
 USER-AGENT,FOX%20NOW*
-USER-AGENT,FOXPlus*
 USER-AGENT,Hulu*
 USER-AGENT,ITV_Player*
 USER-AGENT,InstantVideo.US*
@@ -314,4 +234,3 @@ USER-AGENT,SoundCloud*
 USER-AGENT,TVer-Release*
 USER-AGENT,discovery+*
 USER-AGENT,encoreTVB*
-USER-AGENT,mytv*

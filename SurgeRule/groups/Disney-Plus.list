@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:30:24 UTC+8
+# UPDATED: 2027-01-01 17:36:58 UTC+8
 # NAME: Disney-Plus
 # POLICY: Disney Plus
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 238
+# COUNT: 227
 # SOURCES: LM-Firefly/Global-Services/Disney.list, Repcz/Rules/Disney.list, dler-io/Media/Disney Plus.list, ACL4SSR/DisneyPlus.list, v2fly/disney.list, SynlenceRule/Disney/Disney.list
 
 DOMAIN,hses.akamaized.net
@@ -20,21 +20,17 @@ DOMAIN-SUFFIX,adobedtm.com
 DOMAIN-SUFFIX,adventuresbydisney.com
 DOMAIN-SUFFIX,babble.com
 DOMAIN-SUFFIX,babyzone.com
-DOMAIN-SUFFIX,bam.nr-data.net
 DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bamtech.net
 DOMAIN-SUFFIX,beautyandthebeastmusical.co.uk
 DOMAIN-SUFFIX,braze.com
 DOMAIN-SUFFIX,callhulu.com
 DOMAIN-SUFFIX,cdn.optimizely.com
-DOMAIN-SUFFIX,conviva.com
-DOMAIN-SUFFIX,d9.flashtalking.com
 DOMAIN-SUFFIX,detpress.com
 DOMAIN-SUFFIX,dilcdn.com
 DOMAIN-SUFFIX,disney-asia.com
 DOMAIN-SUFFIX,disney-discount.com
 DOMAIN-SUFFIX,disney-plus.net
-DOMAIN-SUFFIX,disney-portal.my.onetrust.com
 DOMAIN-SUFFIX,disney-studio.com
 DOMAIN-SUFFIX,disney-studio.net
 DOMAIN-SUFFIX,disney.asia
@@ -55,7 +51,6 @@ DOMAIN-SUFFIX,disney.com.hk
 DOMAIN-SUFFIX,disney.com.tw
 DOMAIN-SUFFIX,disney.cz
 DOMAIN-SUFFIX,disney.de
-DOMAIN-SUFFIX,disney.demdex.net
 DOMAIN-SUFFIX,disney.dk
 DOMAIN-SUFFIX,disney.es
 DOMAIN-SUFFIX,disney.fi
@@ -67,7 +62,6 @@ DOMAIN-SUFFIX,disney.in
 DOMAIN-SUFFIX,disney.io
 DOMAIN-SUFFIX,disney.it
 DOMAIN-SUFFIX,disney.my
-DOMAIN-SUFFIX,disney.my.sentry.io
 DOMAIN-SUFFIX,disney.nl
 DOMAIN-SUFFIX,disney.no
 DOMAIN-SUFFIX,disney.ph
@@ -114,9 +108,7 @@ DOMAIN-SUFFIX,disneymusicpromotion.com
 DOMAIN-SUFFIX,disneynewseries.com
 DOMAIN-SUFFIX,disneynow.com
 DOMAIN-SUFFIX,disneypeoplesurveys.com
-DOMAIN-SUFFIX,disneyplus.bn5x.net
 DOMAIN-SUFFIX,disneyplus.com
-DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
 DOMAIN-SUFFIX,disneyprivacycenter.com
 DOMAIN-SUFFIX,disneyredirects.com
 DOMAIN-SUFFIX,disneysrivieraresort.com
@@ -137,10 +129,8 @@ DOMAIN-SUFFIX,dtci.technology
 DOMAIN-SUFFIX,edgedatg.com
 DOMAIN-SUFFIX,espn.co.uk
 DOMAIN-SUFFIX,espn.com
-DOMAIN-SUFFIX,espn.hb.omtrdc.net
 DOMAIN-SUFFIX,espn.net
 DOMAIN-SUFFIX,espncdn.com
-DOMAIN-SUFFIX,espndotcom.tt.omtrdc.net
 DOMAIN-SUFFIX,espnqa.com
 DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,findyourlimits.com
@@ -192,7 +182,6 @@ DOMAIN-SUFFIX,huluteam.com
 DOMAIN-SUFFIX,hulutv.com
 DOMAIN-SUFFIX,huluusa.com
 DOMAIN-SUFFIX,joinmaidez.com
-DOMAIN-SUFFIX,js-agent.newrelic.com
 DOMAIN-SUFFIX,lucasfilm.com
 DOMAIN-SUFFIX,marvel.com
 DOMAIN-SUFFIX,marvel10thanniversary.com

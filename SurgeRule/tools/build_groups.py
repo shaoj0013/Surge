@@ -76,6 +76,10 @@ POLLUTION_GUARD = {
         "featuregates.org", "spryptvqguhpwt", "xiaoqiang",
         "statsigapi.net", "events.statsigapi.net",
     },
+    "AdBlock-Keyword": {
+        "featuregates.org", "spryptvqguhpwt", "xiaoqiang",
+        "statsigapi.net", "events.statsigapi.net",
+    },
 }
 
 
@@ -229,6 +233,39 @@ def _wildcard_covered_by_suffix(pattern, suffix_set):
     return any(".".join(tail[i:]) in suffix_set for i in range(len(tail)))
 
 
+def _pattern_subsumes(q, p):
+    """保守判断通配模式 q 的匹配集合是否完全覆盖模式 p (用于 UA/PN/WILDCARD 跨组去重)。
+
+    只使用不会误判的规则: q == p、q == "*", 以及单字面段模式 (命中即包含某固定
+    子串或受首/尾锚定约束):
+      - q = "*R*": 凡命中 p 的串必含 p 的某个字面段, R 是其中一段的子串即覆盖;
+      - q = "R*":  p 的首个字面段以 R 开头即覆盖 (凡命中 p 的串以该段开头);
+      - q = "*R":  p 的末个字面段以 R 结尾即覆盖。
+    多字面段模式 (如 "v*.x.com") 结构约束无法仅凭子串判定, 只做精确去重。
+    含 ? / [] 的模式同样只做精确去重。
+    """
+    if q == p:
+        return True
+    if q == "*":
+        return True
+    if "?" in q or "[" in q or "?" in p or "[" in p:
+        return False
+    if "*" not in q:
+        return False
+    q_runs = [r for r in q.split("*") if r]
+    if len(q_runs) != 1:
+        return False
+    run = q_runs[0]
+    p_runs = p.split("*")
+    if q.startswith("*") and q.endswith("*"):
+        return any(run in rp for rp in p_runs)
+    if q.endswith("*"):
+        return bool(p_runs) and p_runs[0].startswith(run)
+    if q.startswith("*"):
+        return bool(p_runs) and p_runs[-1].endswith(run)
+    return False
+
+
 def load_source_entries(path, fmt):
     """读取单个规则文件, 返回归一化后的 [(TYPE, value)] 列表。"""
     entries = []
@@ -344,6 +381,115 @@ def prune_redundant_domains(exact_set, suffix_set):
         if dom not in kept_suffix and not _has_parent_suffix(dom, kept_suffix):
             kept_exact.add(dom)
     return kept_exact, kept_suffix
+
+
+class _WinIdx:
+    """级联胜者索引: 排在前面的普通组与全部 pre-matching REJECT 组的匹配能力并集。"""
+
+    __slots__ = ("ex", "sf", "kw", "ua", "pn", "ur", "wc")
+
+    def __init__(self):
+        self.ex = set()
+        self.sf = set()
+        self.kw = set()
+        self.ua = set()
+        self.pn = set()
+        self.ur = set()
+        self.wc = set()
+
+    def merge(self, other):
+        self.ex |= other.ex
+        self.sf |= other.sf
+        self.kw |= other.kw
+        self.ua |= other.ua
+        self.pn |= other.pn
+        self.ur |= other.ur
+        self.wc |= other.wc
+
+    def clone(self):
+        new = _WinIdx()
+        new.merge(self)
+        return new
+
+
+def _index_lines(lines, fmt):
+    """从一组输出行提取匹配能力索引, 供后续分组做跨组级联扣除。"""
+    idx = _WinIdx()
+    for line in lines:
+        if fmt == "domainset":
+            if line.startswith("."):
+                idx.sf.add(line[1:])
+            else:
+                idx.ex.add(line)
+            continue
+        if "," not in line:
+            continue
+        kind, val = line.split(",", 1)
+        if kind == "DOMAIN":
+            idx.ex.add(val.lower())
+        elif kind == "DOMAIN-SUFFIX":
+            idx.sf.add(val.lower())
+        elif kind == "DOMAIN-KEYWORD":
+            idx.kw.add(val.lower())
+        elif kind == "DOMAIN-WILDCARD":
+            idx.wc.add(val.lower())
+        elif kind == "USER-AGENT":
+            idx.ua.add(val)
+        elif kind == "PROCESS-NAME":
+            idx.pn.add(val)
+        elif kind == "URL-REGEX":
+            idx.ur.add(val)
+    return idx
+
+
+def cascade_filter(lines, fmt, win):
+    """剔除本组中已被胜者索引 win 完全覆盖的死规则 (按 DMIT-Rules.conf 顺序级联)。
+
+    DOMAIN / DOMAIN-SUFFIX 做集合运算 (含父级后缀); DOMAIN-KEYWORD 做包含式;
+    DOMAIN-WILDCARD 做后缀覆盖 + 模式包含; USER-AGENT / PROCESS-NAME 做精确+包含式;
+    URL-REGEX 仅精确去重。KEYWORD→DOMAIN 因子串检查开销过大暂不参与。
+    """
+    ex, sf, kw = win.ex, win.sf, win.kw
+    kept = []
+    for line in lines:
+        if fmt == "domainset":
+            if line.startswith("."):
+                val = line[1:]
+                if val in sf or _has_parent_suffix(val, sf):
+                    continue
+            elif line in ex or line in sf or _has_parent_suffix(line, sf):
+                continue
+            kept.append(line)
+            continue
+        if "," not in line:
+            kept.append(line)
+            continue
+        kind, val = line.split(",", 1)
+        if kind == "DOMAIN":
+            if val in ex or val in sf or _has_parent_suffix(val, sf):
+                continue
+        elif kind == "DOMAIN-SUFFIX":
+            if val in sf or _has_parent_suffix(val, sf):
+                continue
+        elif kind == "DOMAIN-KEYWORD":
+            if any(k2 in val for k2 in kw):
+                continue
+        elif kind == "DOMAIN-WILDCARD":
+            if _wildcard_covered_by_suffix(val, sf) or any(
+                _pattern_subsumes(q, val) for q in win.wc
+            ):
+                continue
+        elif kind == "USER-AGENT":
+            if val in win.ua or any(_pattern_subsumes(q, val) for q in win.ua):
+                continue
+        elif kind == "PROCESS-NAME":
+            if val in win.pn or any(_pattern_subsumes(q, val) for q in win.pn):
+                continue
+        elif kind == "URL-REGEX":
+            if val in win.ur:
+                continue
+        kept.append(line)
+    return kept
 
 
 def _parse_cidr_interval(val, af, bits):
@@ -598,6 +744,13 @@ def validate_outputs(groups_dir, manifest, dmit_conf_bytes, lines_by_file=None):
                     errors.append(f"{fname}: 无效域名规则: {l}")
                 elif guard and rest in guard:
                     errors.append(f"{fname}: 命中防污染护栏: {l}")
+            elif (
+                k == "DOMAIN-KEYWORD"
+                and guard
+                and entry["policy"] in REJECT_POLICIES
+                and any(rest in g for g in guard)
+            ):
+                errors.append(f"{fname}: DOMAIN-KEYWORD 命中防污染护栏: {l}")
             elif k == "IP-ASN":
                 parts = rest.split(",")
                 if len(parts) != 2 or not parts[0].isdigit() or parts[1] != "no-resolve":
@@ -675,7 +828,7 @@ def build(base_dir):
     groups_dir = base_dir / "groups"
 
     specs = json.loads(groups_path.read_text(encoding="utf-8")).get("groups", [])
-    specs_by_name = {}
+    specs_by_name = {spec["name"]: spec for spec in specs}
     for spec in specs:
         ref_name = spec.get("sources_from")
         if ref_name:
@@ -689,7 +842,6 @@ def build(base_dir):
             spec["sources"] = list(ref_spec["sources"])
             if "exclude" not in spec and "exclude" in ref_spec:
                 spec["exclude"] = list(ref_spec["exclude"])
-        specs_by_name[spec["name"]] = spec
 
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     fmt_by_rel = {r["path"]: r["format"] for r in catalog.get("rules", [])}
@@ -718,11 +870,7 @@ def build(base_dir):
     groups_dir.mkdir(parents=True, exist_ok=True)
     domainsets = {}
     source_cache = {}
-    lines_by_file = {}
-    manifest_entries = []
-    manifest_by_name = {}
-    written_count = 0
-    expected_files = {"manifest.json", "DMIT-Rules.conf"}
+    built = []
 
     for spec in specs:
         name = spec["name"]
@@ -768,8 +916,14 @@ def build(base_dir):
                 raw_entries.append((k, v))
 
         has_pre_matching = "pre-matching" in spec.get("options", ())
+        keep_types = spec.get("keep_types")
+        drop_types = spec.get("drop_types")
         filtered = []
         for kind, val in raw_entries:
+            if keep_types and kind not in keep_types:
+                continue
+            if drop_types and kind in drop_types:
+                continue
             if mode == "non_ip" and (
                 kind in IP_TYPES
                 or kind == "GEOIP"
@@ -868,6 +1022,40 @@ def build(base_dir):
             lines_body = sorted(body_set)
             filename = f"{name}.list"
 
+        built.append((spec, lines_body, filename, _index_lines(lines_body, fmt)))
+
+    # 阶段 B: 按 DMIT-Rules.conf 顺序级联扣除跨组死规则后写盘。
+    # pre-matching 组在全部常规规则之前生效: 普通组扣除「所有 pre 组并集 ∪ 更前的普通组」,
+    # pre 组之间仅按顺序互相扣除。
+    lines_by_file = {}
+    manifest_entries = []
+    manifest_by_name = {}
+    written_count = 0
+    expected_files = {"manifest.json", "DMIT-Rules.conf"}
+
+    pre_union = _WinIdx()
+    for spec, _body, _fname, idx in built:
+        if "pre-matching" in spec.get("options", ()):
+            pre_union.merge(idx)
+    combined = pre_union.clone()
+    pre_seen = _WinIdx()
+    cascade_removed = 0
+
+    for spec, body, filename, idx in built:
+        name = spec["name"]
+        policy = spec["policy"]
+        fmt = spec["format"]
+        mode = spec["mode"]
+        sources = spec["sources"]
+        is_pre = "pre-matching" in spec.get("options", ())
+        win = pre_seen if is_pre else combined
+        lines_body = cascade_filter(body, fmt, win)
+        cascade_removed += len(body) - len(lines_body)
+        if is_pre:
+            pre_seen.merge(idx)
+        else:
+            combined.merge(idx)
+
         header = [
             f"# NAME: {name}",
             f"# POLICY: {policy}",
@@ -942,7 +1130,7 @@ def build(base_dir):
         f"groups: {manifest['group_count']} 个汇总文件 "
         f"(DMIT 活跃 {manifest['dmit_group_count']} 个 / {manifest['dmit_entry_count']} 条, "
         f"含兼容共 {manifest['total_entry_count']} 条) "
-        f"(新增/更新 {written_count} 个, 清理 {len(removed)} 个)",
+        f"(新增/更新 {written_count} 个, 清理 {len(removed)} 个, 级联去死规则 {cascade_removed} 条)",
         flush=True,
     )
     return 0

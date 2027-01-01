@@ -35,7 +35,7 @@
     "extended-matching",
     "pre-matching"
    ],
-   "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
+   "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 关键词/通配符 pre-matching + URL-REGEX)",
    "sources": [
     "Sukka/domainset/reject.conf",
     "Sukka/domainset/reject_phishing.conf",
@@ -64,8 +64,31 @@
     "xiaoqiang",
     "statsigapi.net",
     "events.statsigapi.net",
-    "stats.pushthesat.com"
+    "stats.pushthesat.com",
+    "we.tm",
+    "webair.com",
+    "tiscali.it",
+    "webhop.net"
    ]
+  },
+  {
+   "name": "AdBlock-Keyword",
+   "policy": "REJECT",
+   "format": "ruleset",
+   "mode": "non_ip",
+   "options": [
+    "extended-matching",
+    "pre-matching"
+   ],
+   "keep_types": [
+    "DOMAIN",
+    "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD"
+   ],
+   "subtract_domainset": "AdBlock-DomainSet",
+   "sources_from": "AdBlock",
+   "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 关键词/通配符 pre-matching + URL-REGEX)"
   },
   {
    "name": "AdBlock",
@@ -75,8 +98,14 @@
    "options": [
     "extended-matching"
    ],
+   "drop_types": [
+    "DOMAIN",
+    "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD"
+   ],
    "subtract_domainset": "AdBlock-DomainSet",
-   "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 少量非域名规则)",
+   "section": "广告拦截 (DOMAIN-SET 零 DNS 匹配 + 关键词/通配符 pre-matching + URL-REGEX)",
    "sources": [
     "Sukka/non_ip/reject.conf",
     "LM-Firefly/Adblock/Adblock.list",
@@ -101,7 +130,11 @@
     "xiaoqiang",
     "statsigapi.net",
     "events.statsigapi.net",
-    "stats.pushthesat.com"
+    "stats.pushthesat.com",
+    "we.tm",
+    "webair.com",
+    "tiscali.it",
+    "webhop.net"
    ]
   },
   {

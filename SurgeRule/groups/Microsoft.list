@@ -1,13 +1,12 @@
-# UPDATED: 2026-12-30 01:15:29 UTC+8
+# UPDATED: 2027-01-01 17:45:51 UTC+8
 # NAME: Microsoft
 # POLICY: Microsoft
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 764
+# COUNT: 753
 # SOURCES: Sukka/non_ip/microsoft.conf, Sukka/non_ip/microsoft_cdn.conf, Repcz/Rules/Microsoft.list, Repcz/Rules/OneDrive.list, dler-io/Microsoft.list, LM-Firefly/Microsoft.list, ACL4SSR/Microsoft.list, ACL4SSR/OneDrive.list, v2fly/microsoft.list, v2fly/onedrive.list, SynlenceRule/Microsoft/Microsoft.list, SynlenceRule/OneDrive/OneDrive.list, Ordiluna/Microsoft/Microsoft.list, Ordiluna/OneDrive/OneDrive.list, Ordiluna/MicrosoftProxy/MicrosoftProxy.list
 
 DOMAIN,aurora-customization-usw2.lithium.com
-DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,hotmail
@@ -36,10 +35,7 @@ DOMAIN-SUFFIX,api-extractor.com
 DOMAIN-SUFFIX,apihub-internal.cn
 DOMAIN-SUFFIX,apisof.net
 DOMAIN-SUFFIX,appcenter.ms
-DOMAIN-SUFFIX,applicationinsights.io
-DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,appserviceenvironment.cn
-DOMAIN-SUFFIX,aria.ms
 DOMAIN-SUFFIX,asp.net
 DOMAIN-SUFFIX,aspnetcdn.com
 DOMAIN-SUFFIX,assets-yammer.com
@@ -203,13 +199,10 @@ DOMAIN-SUFFIX,chinacloud-mobile.cn
 DOMAIN-SUFFIX,chinacloudapi.cn
 DOMAIN-SUFFIX,chinacloudapp.cn
 DOMAIN-SUFFIX,chinacloudsites.cn
-DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,clipchamp.com
 DOMAIN-SUFFIX,cloudapp.net
 DOMAIN-SUFFIX,cloudappsecurity.com
 DOMAIN-SUFFIX,codethemicrobit.com
-DOMAIN-SUFFIX,copilot-stg.com
-DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,cortana.ai
 DOMAIN-SUFFIX,cortanaanalytics.com
 DOMAIN-SUFFIX,cortanaskills.com
@@ -310,7 +303,6 @@ DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net
 DOMAIN-SUFFIX,livingyourambition.com
-DOMAIN-SUFFIX,localytics.com
 DOMAIN-SUFFIX,lync.cn
 DOMAIN-SUFFIX,lync.com
 DOMAIN-SUFFIX,m12.vc
@@ -477,7 +469,6 @@ DOMAIN-SUFFIX,mpnevolution.com
 DOMAIN-SUFFIX,ms-studiosmedia.com
 DOMAIN-SUFFIX,ms365surfaceoffer.com
 DOMAIN-SUFFIX,msa.akadns6.net
-DOMAIN-SUFFIX,msads.net
 DOMAIN-SUFFIX,msappproxy.cn
 DOMAIN-SUFFIX,msappproxy.net
 DOMAIN-SUFFIX,msauth.cn
@@ -543,7 +534,6 @@ DOMAIN-SUFFIX,mwf-service.akamaized.net
 DOMAIN-SUFFIX,myhomemsn.com
 DOMAIN-SUFFIX,mymicrosoft.com
 DOMAIN-SUFFIX,myoctocat.com
-DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,nextechafrica.net
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,npmjs.com
@@ -574,7 +564,6 @@ DOMAIN-SUFFIX,officeppe.net
 DOMAIN-SUFFIX,officewebapps.cn
 DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,onecollector.cloudapp.aria
-DOMAIN-SUFFIX,onecollector.cloudapp.aria.akadns.net
 DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.com

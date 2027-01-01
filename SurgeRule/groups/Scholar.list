@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:08:16 UTC+8
+# UPDATED: 2027-01-01 17:36:58 UTC+8
 # NAME: Scholar
 # POLICY: Scholar
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 516
+# COUNT: 515
 # SOURCES: LM-Firefly/PROXY/Scholar.list, dler-io/Scholar.list, ACL4SSR/Scholar.list, v2fly/category-scholar-!cn.list, v2fly/google-scholar.list, SynlenceRule/Scholar/Scholar.list, SynlenceRule/GoogleScholar/GoogleScholar.list, Ordiluna/Scholar/Scholar.list, Ordiluna/GlobalScholar/GlobalScholar.list
 
 DOMAIN,angle.com.tw
@@ -493,7 +493,6 @@ DOMAIN-SUFFIX,wolframalpha.com
 DOMAIN-SUFFIX,wolframalpha.net
 DOMAIN-SUFFIX,wolframcdn.com
 DOMAIN-SUFFIX,wolframcloud.com
-DOMAIN-SUFFIX,wolterskluwer.com
 DOMAIN-SUFFIX,worldbank.org
 DOMAIN-SUFFIX,worldscientific.com
 DOMAIN-SUFFIX,xn--fiq80y.hk

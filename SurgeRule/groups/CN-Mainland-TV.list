@@ -1,68 +1,27 @@
-# UPDATED: 2026-12-25 20:31:53 UTC+8
+# UPDATED: 2027-01-01 17:45:51 UTC+8
 # NAME: CN-Mainland-TV
 # POLICY: CN Mainland TV
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 390
+# COUNT: 323
 # SOURCES: Sukka/non_ip/neteasemusic.conf, Repcz/Rules/Bilibili.list, dler-io/Media/Bilibili.list, dler-io/Media/IQIYI.list, dler-io/Media/Letv.list, dler-io/Media/Netease Music.list, dler-io/Media/Tencent Video.list, dler-io/Media/WeTV.list, dler-io/Media/Youku.list, LM-Firefly/Domestic-Services/BiliBili.list, LM-Firefly/Domestic-Services/iQIYI.list, LM-Firefly/Domestic-Services/LeTV.list, LM-Firefly/Domestic-Services/NeteaseMusic.list, LM-Firefly/Domestic-Services/Youku&Tudou.list, LM-Firefly/Global-Services/WeTV.list, ACL4SSR/Bilibili.list, ACL4SSR/Iqiyi.list, ACL4SSR/LeTV.list, ACL4SSR/NetEaseMusic.list, ACL4SSR/TencentVideo.list, ACL4SSR/Youku.list, v2fly/bilibili.list, v2fly/iqiyi.list, v2fly/youku.list, SynlenceRule/BiliBili/BiliBili.list, SynlenceRule/iQIYI/iQIYI.list, SynlenceRule/LeTV/LeTV.list, SynlenceRule/NetEaseMusic/NetEaseMusic.list, SynlenceRule/TencentVideo/TencentVideo.list, SynlenceRule/WeTV/WeTV.list, SynlenceRule/Youku/Youku.list, SynlenceRule/ChinaMedia/ChinaMedia.list, Ordiluna/BiliBili/BiliBili.list, Ordiluna/iQIYI/iQIYI.list, Ordiluna/LeTV/LeTV.list, Ordiluna/NetEaseMusic/NetEaseMusic.list, Ordiluna/TencentVideo/TencentVideo.list, Ordiluna/WeTV/WeTV.list, Ordiluna/Youku/Youku.list, Ordiluna/ChinaMedia/ChinaMedia.list
 
 DOMAIN,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
-DOMAIN,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjsgrzdrc3z.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjsgrzdrctt.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjsgrzdrctu.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjz8yzdnc31.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjz8yzdnc3t.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjzgazdrpba.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com
-DOMAIN,0gr4uqmtt8y41hcjzgazdrpjt.ourdvsss.com
-DOMAIN,0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com
 DOMAIN,112-81-125-43.dhost.00cdn.com
 DOMAIN,113-219-145-1.ksyungslb.com
 DOMAIN,114-236-92-129.ksyungslb.com
 DOMAIN,17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net
 DOMAIN,180-101-74-1.ksyungslb.com
-DOMAIN,1geadrmttge3nhcjwgazdope.ourdvsss.com
-DOMAIN,1geadrmttge3nhcjwgwzdqqe.ourdvsss.com
-DOMAIN,1gr3uomttgr31hcjo8yzdnco.ourdvsss.com
-DOMAIN,1gr3uomttgr31hcjo8yzdnpy.ourdvsss.com
-DOMAIN,1gr3uomttgr31hcjtgezdkcy.ourdvsss.com
-DOMAIN,1gr4uqmtt8y41hcjigazdqca.ourdvsss.com
-DOMAIN,1gr4uqmtt8y41hcjigazdqce.ourdvsss.com
-DOMAIN,1gr4uqmtt8y41hcjigazdqco.ourdvsss.com
-DOMAIN,1gr4uqmtt8y41hcjigazdqpo.ourdvsss.com
-DOMAIN,1gr4uqmtt8y41hcjzgwzdkqe.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdcca.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdcco.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdkca.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdkco.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdkpe.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdkpy.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj38yzdkqy.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj3gczdcpa.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj3gczdcpe.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj3gczdcpo.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcj3gczdcqy.ourdvsss.com
-DOMAIN,1gr5dgmttgha1hcttgrzdnpo.ourdvsss.com
-DOMAIN,1graukmttga4nhcjtgozdgce.ourdvsss.com
 DOMAIN,218-91-225-1.ksyungslb.com
 DOMAIN,219-155-150-1.ksyungslb.com
 DOMAIN,222-188-6-1.ksyungslb.com
 DOMAIN,36-104-134-1.ksyungslb.com
 DOMAIN,36-25-252-1.ksyungslb.com
-DOMAIN,3ge3drmttga5nhcbqge3ur.ourdvsss.com
-DOMAIN,3geauymtsgrzdnqbofa5do.ourdvsss.com
-DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com
-DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com
-DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com
-DOMAIN,4go41hcjtgazdoctqge4o.ourdvsss.com
 DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
 DOMAIN,aqqmusic.tc.qq.com
 DOMAIN,dldir1.qq.com
 DOMAIN,iacc.qq.com
 DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
-DOMAIN,ios.video.mpush.qq.com
 DOMAIN,moo.qq.com
 DOMAIN,netease.ugcvideoss.ourdvs.com
 DOMAIN,rdelivery.qq.com
@@ -91,9 +50,6 @@ DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acfun.com
 DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,acg.tv
-DOMAIN-SUFFIX,acgvideo.com
-DOMAIN-SUFFIX,ads1.lfengmobile.com
-DOMAIN-SUFFIX,afp.pplive.com
 DOMAIN-SUFFIX,ai.xiaomi.com
 DOMAIN-SUFFIX,aianno.cn
 DOMAIN-SUFFIX,aianno.com
@@ -101,7 +57,6 @@ DOMAIN-SUFFIX,aiqiyicloud-mgmt.com
 DOMAIN-SUFFIX,aiqiyicloud.com
 DOMAIN-SUFFIX,aiqiyicloud.net
 DOMAIN-SUFFIX,aixifan.com
-DOMAIN-SUFFIX,androidgo.duapp.com
 DOMAIN-SUFFIX,animetamashi.cn
 DOMAIN-SUFFIX,animetamashi.com
 DOMAIN-SUFFIX,anitama.cn
@@ -122,9 +77,7 @@ DOMAIN-SUFFIX,biliapi.net
 DOMAIN-SUFFIX,bilibili.cc
 DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,bilibili.co
-DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.net
-DOMAIN-SUFFIX,bilibili.tv
 DOMAIN-SUFFIX,bilibiligame.cn
 DOMAIN-SUFFIX,bilibiligame.co
 DOMAIN-SUFFIX,bilibiligame.net
@@ -144,7 +97,6 @@ DOMAIN-SUFFIX,biligame.net
 DOMAIN-SUFFIX,biligo.com
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,biliintl.co
-DOMAIN-SUFFIX,biliintl.com
 DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
@@ -158,12 +110,10 @@ DOMAIN-SUFFIX,cctvlibrary.com.cn
 DOMAIN-SUFFIX,cctvpic.com
 DOMAIN-SUFFIX,cctvpro.cn
 DOMAIN-SUFFIX,cctvpro.com.cn
-DOMAIN-SUFFIX,cdn.zampdsp.com
 DOMAIN-SUFFIX,chinaepg.cn
 DOMAIN-SUFFIX,chinalive.com
 DOMAIN-SUFFIX,cibntv.net
 DOMAIN-SUFFIX,citv.net.cn
-DOMAIN-SUFFIX,cm.fancyapi.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cnms.net.cn
 DOMAIN-SUFFIX,cntv.cn
@@ -184,7 +134,6 @@ DOMAIN-SUFFIX,domesticmediapay.cn
 DOMAIN-SUFFIX,domesticmediapay.com
 DOMAIN-SUFFIX,dreamcast.hk
 DOMAIN-SUFFIX,dyhgames.com
-DOMAIN-SUFFIX,e8h2ty.tdum.alibaba.com
 DOMAIN-SUFFIX,gamenow.club
 DOMAIN-SUFFIX,gitv.cn
 DOMAIN-SUFFIX,gitv.tv
@@ -212,7 +161,6 @@ DOMAIN-SUFFIX,ipanda.cn
 DOMAIN-SUFFIX,ipanda.com
 DOMAIN-SUFFIX,ipanda.com.cn
 DOMAIN-SUFFIX,ipanda.net
-DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,iqiyi.com
 DOMAIN-SUFFIX,iqiyi.demo.uwp
 DOMAIN-SUFFIX,iqiyiedge.com
@@ -222,7 +170,6 @@ DOMAIN-SUFFIX,itc.cn
 DOMAIN-SUFFIX,ixigua.com
 DOMAIN-SUFFIX,jiangbing.cn
 DOMAIN-SUFFIX,jstucdn.com
-DOMAIN-SUFFIX,koowo.com
 DOMAIN-SUFFIX,kugou.com
 DOMAIN-SUFFIX,kumiao.com
 DOMAIN-SUFFIX,kumiao.tv
@@ -256,20 +203,14 @@ DOMAIN-SUFFIX,migu.cn
 DOMAIN-SUFFIX,miguvideo.com
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,missevan.com
-DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,music.126.com
 DOMAIN-SUFFIX,music.126.net
 DOMAIN-SUFFIX,music.163.com
 DOMAIN-SUFFIX,music.163.com.163jiasu.com
 DOMAIN-SUFFIX,music.qq.com
 DOMAIN-SUFFIX,music.tc.qq.com
-DOMAIN-SUFFIX,music.xiaomi.com
-DOMAIN-SUFFIX,noxagile.duapp.com
 DOMAIN-SUFFIX,ns6mitkxo.cn
 DOMAIN-SUFFIX,olympicchannelchina.cn
-DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
-DOMAIN-SUFFIX,p.bstarstatic.com
-DOMAIN-SUFFIX,pgdt.gtimg.cn
 DOMAIN-SUFFIX,pplive.cn
 DOMAIN-SUFFIX,pps.tv
 DOMAIN-SUFFIX,ppsimg.com
@@ -288,12 +229,10 @@ DOMAIN-SUFFIX,qqmusic.qq.com
 DOMAIN-SUFFIX,qqvideo.gtimg.com
 DOMAIN-SUFFIX,qy.com
 DOMAIN-SUFFIX,qy.net
-DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,sanguowudi.com
 DOMAIN-SUFFIX,sharejoytech.com
 DOMAIN-SUFFIX,sk2cdsnw.cn
 DOMAIN-SUFFIX,smtcdns.net
-DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,sogoodtech1.cn
 DOMAIN-SUFFIX,sohu.com
 DOMAIN-SUFFIX,sohu.com.cn
@@ -307,16 +246,11 @@ DOMAIN-SUFFIX,tvcc.cn
 DOMAIN-SUFFIX,tvcc.com.cn
 DOMAIN-SUFFIX,ukoo.com.cn
 DOMAIN-SUFFIX,updream.cn
-DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
 DOMAIN-SUFFIX,v-56.com
 DOMAIN-SUFFIX,v.qq.com
 DOMAIN-SUFFIX,v.smtcdns.com
-DOMAIN-SUFFIX,v1d.szbdyd.com
 DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,videojj.com
 DOMAIN-SUFFIX,videougc.com
 DOMAIN-SUFFIX,wenyupages.com
 DOMAIN-SUFFIX,wetv.vip
@@ -347,7 +281,6 @@ DOMAIN-SUFFIX,youkuhonor.com
 DOMAIN-SUFFIX,youkuplay.com
 DOMAIN-SUFFIX,youqoo.net
 DOMAIN-SUFFIX,yun-app.net
-DOMAIN-SUFFIX,zamplus.com
 DOMAIN-SUFFIX,zggbdszt.cn
 DOMAIN-SUFFIX,zggbdszt.com.cn
 DOMAIN-SUFFIX,zggbdszt.net.cn

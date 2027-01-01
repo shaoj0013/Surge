@@ -1,12 +1,11 @@
-# UPDATED: 2026-12-29 01:15:52 UTC+8
+# UPDATED: 2027-01-01 17:45:51 UTC+8
 # NAME: YouTube
 # POLICY: YouTube
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 207
+# COUNT: 206
 # SOURCES: LM-Firefly/Global-Services/YouTube.list, dler-io/Media/YouTube.list, dler-io/Media/YouTube Music.list, Repcz/Rules/YouTube.list, ACL4SSR/YouTube.list, ACL4SSR/YouTubeMusic.list, v2fly/youtube.list, SynlenceRule/YouTube/YouTube.list, SynlenceRule/YouTubeMusic/YouTubeMusic.list, Ordiluna/YouTube/YouTube.list, Ordiluna/YouTubeMusic/YouTubeMusic.list
 
-DOMAIN,jnn-pa.googleapis.com
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-KEYWORD,youtube
 DOMAIN-SUFFIX,ggpht.cn

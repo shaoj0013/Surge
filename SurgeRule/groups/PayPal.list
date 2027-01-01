@@ -1,9 +1,9 @@
-# UPDATED: 2026-12-25 20:29:44 UTC+8
+# UPDATED: 2027-01-01 17:36:58 UTC+8
 # NAME: PayPal
 # POLICY: PayPal
 # FORMAT: ruleset
 # MODE: non_ip
-# COUNT: 248
+# COUNT: 247
 # SOURCES: Repcz/Rules/PayPal.list, LM-Firefly/PROXY/PayPal.list, dler-io/PayPal.list, v2fly/paypal.list, SynlenceRule/PayPal/PayPal.list, Ordiluna/PayPal/PayPal.list
 
 DOMAIN-KEYWORD,paypal
@@ -171,7 +171,6 @@ DOMAIN-SUFFIX,paypal.net.cn
 DOMAIN-SUFFIX,paypal.org.cn
 DOMAIN-SUFFIX,paypal.so
 DOMAIN-SUFFIX,paypal.us
-DOMAIN-SUFFIX,paypalbeacon.com
 DOMAIN-SUFFIX,paypalbenefits.com
 DOMAIN-SUFFIX,paypalbrasil.com
 DOMAIN-SUFFIX,paypalcommunity.cn
